@@ -1,0 +1,127 @@
+{
+ "id": "github.com/magentron/chkrootkit",
+ "name": "chkrootkit",
+ "original_url": "https://github.com/Magentron/chkrootkit",
+ "owner": "Magentron",
+ "repo": "chkrootkit",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:48:07Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:48:08Z",
+   "note": "mirror 0.1 MB, 0 tags, fsck=ok"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:48:08Z",
+   "note": "license status no_license_file: not confirmed open source"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:48:08Z",
+   "note": "ecosystems=['c_cpp'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/Magentron/chkrootkit",
+ "pinned_commit": "c00b5a40f61cc969e56fa2fe3375741c4164c896",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/Magentron/chkrootkit.git",
+ "store_size_mb": 0.1,
+ "tags": 0,
+ "integrity": "ok",
+ "file_count": 16,
+ "legal_files": [
+  "COPYRIGHT"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "Makefile"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "a58a7b56c0a193a4983dcc462c4a170dcd9c9395"
+ ],
+ "license_spdx": [],
+ "review_reasons": [
+  "license: no_license_file"
+ ],
+ "categories": [
+  "ai_agents",
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/magentron/chkrootkit",
+  "checked_at": "2026-12-07T05:33:04Z",
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/Magentron/chkrootkit",
+  "archived": true,
+  "default_branch": "master",
+  "head_commit": "c00b5a40f61cc969e56fa2fe3375741c4164c896",
+  "repo_status": "archived",
+  "license_files": [],
+  "license_spdx": [],
+  "license_status": "no_license_file"
+ },
+ "summary": {
+  "id": "github.com/magentron/chkrootkit",
+  "name": "chkrootkit",
+  "original_url": "https://github.com/Magentron/chkrootkit",
+  "canonical_url": "https://github.com/Magentron/chkrootkit",
+  "owner": "Magentron",
+  "host": "github.com",
+  "categories": [
+   "ai_agents",
+   "defensive_monitoring"
+  ],
+  "license_spdx": [],
+  "license_status": "no_license_file",
+  "language": null,
+  "ecosystems": [
+   "c_cpp"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "c00b5a40f61cc969e56fa2fe3375741c4164c896",
+  "repo_status": "archived",
+  "import_state": "needs_review",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 0.1,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 0,
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source",
+   "license: no_license_file",
+   "ecosystems=['c_cpp'] hooks=1 secrets=0"
+  ]
+ }
+}

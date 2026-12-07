@@ -1,0 +1,85 @@
+{
+ "id": "github.com/openrefine/openrefine",
+ "name": "OpenRefine",
+ "original_url": "https://github.com/OpenRefine/OpenRefine",
+ "owner": "OpenRefine",
+ "repo": "OpenRefine",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 408064,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:52:15Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:52:15Z",
+   "note": "repository ~398 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/OpenRefine/OpenRefine",
+ "pinned_commit": "156b85fe3e51fdae5672dff5b310e750c5b963af",
+ "default_branch": "master",
+ "categories": [
+  "documents_data"
+ ],
+ "validation": {
+  "id": "github.com/openrefine/openrefine",
+  "checked_at": "2026-12-07T05:33:08Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/OpenRefine/OpenRefine",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "156b85fe3e51fdae5672dff5b310e750c5b963af",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.txt",
+    "spdx": "BSD-3-Clause"
+   }
+  ],
+  "license_spdx": [
+   "BSD-3-Clause"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/openrefine/openrefine",
+  "name": "OpenRefine",
+  "original_url": "https://github.com/OpenRefine/OpenRefine",
+  "canonical_url": "https://github.com/OpenRefine/OpenRefine",
+  "owner": "OpenRefine",
+  "host": "github.com",
+  "categories": [
+   "documents_data"
+  ],
+  "license_spdx": [
+   "BSD-3-Clause"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "master",
+  "pinned_commit": "156b85fe3e51fdae5672dff5b310e750c5b963af",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository ~398 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

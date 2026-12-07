@@ -1,0 +1,123 @@
+{
+ "id": "github.com/fastapi/fastapi",
+ "name": "FastAPI",
+ "original_url": "https://github.com/fastapi/fastapi",
+ "owner": "fastapi",
+ "repo": "fastapi",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:10Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:44:31Z",
+   "note": "mirror 215.4 MB, 361 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:44:32Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:44:32Z",
+   "note": "ecosystems=['python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/fastapi/fastapi",
+ "pinned_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/fastapi/fastapi.git",
+ "store_size_mb": 215.4,
+ "tags": 361,
+ "integrity": "ok",
+ "file_count": 3292,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "406c092a3bf65bbd4405ce87611a7e0b9c0ae706"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "data_platform"
+ ],
+ "validation": {
+  "id": "github.com/fastapi/fastapi",
+  "checked_at": "2026-12-07T05:32:58Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/fastapi/fastapi",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/fastapi/fastapi",
+  "name": "FastAPI",
+  "original_url": "https://github.com/fastapi/fastapi",
+  "canonical_url": "https://github.com/fastapi/fastapi",
+  "owner": "fastapi",
+  "host": "github.com",
+  "categories": [
+   "data_platform"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 215.4,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

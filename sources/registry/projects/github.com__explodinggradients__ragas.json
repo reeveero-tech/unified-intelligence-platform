@@ -1,0 +1,138 @@
+{
+ "id": "github.com/explodinggradients/ragas",
+ "name": "Ragas",
+ "original_url": "https://github.com/explodinggradients/ragas",
+ "owner": "explodinggradients",
+ "repo": "ragas",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:10Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:44:14Z",
+   "note": "mirror 79.8 MB, 92 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:44:15Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:44:15Z",
+   "note": "ecosystems=['c_cpp', 'python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/vibrantlabsai/ragas",
+ "pinned_commit": "8c63f10d500c44efbf24fdb9e2920de2104c321c",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/vibrantlabsai/ragas.git",
+ "store_size_mb": 79.8,
+ "tags": 92,
+ "integrity": "ok",
+ "file_count": 694,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "Makefile",
+   "docs/Makefile"
+  ],
+  "python": [
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "5b2a57e8d40739b8c0299c92143cb3d27faa2b26"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "ai_agents"
+ ],
+ "validation": {
+  "id": "github.com/explodinggradients/ragas",
+  "checked_at": "2026-12-07T05:32:58Z",
+  "issues": [
+   "repository moved/renamed to github.com/vibrantlabsai/ragas"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "renamed_to": "github.com/vibrantlabsai/ragas",
+  "resolved_url": "https://github.com/vibrantlabsai/ragas",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "8c63f10d500c44efbf24fdb9e2920de2104c321c",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/explodinggradients/ragas",
+  "name": "Ragas",
+  "original_url": "https://github.com/explodinggradients/ragas",
+  "canonical_url": "https://github.com/vibrantlabsai/ragas",
+  "owner": "explodinggradients",
+  "host": "github.com",
+  "categories": [
+   "ai_agents"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "8c63f10d500c44efbf24fdb9e2920de2104c321c",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 79.8,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 0,
+  "issues": [
+   "repository moved/renamed to github.com/vibrantlabsai/ragas"
+  ]
+ }
+}

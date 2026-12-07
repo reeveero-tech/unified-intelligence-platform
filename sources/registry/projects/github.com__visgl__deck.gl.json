@@ -1,0 +1,85 @@
+{
+ "id": "github.com/visgl/deck.gl",
+ "name": "deck.gl",
+ "original_url": "https://github.com/visgl/deck.gl",
+ "owner": "visgl",
+ "repo": "deck.gl",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 1923628,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:02:22Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T06:02:22Z",
+   "note": "repository ~1879 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/visgl/deck.gl",
+ "pinned_commit": "9e3257b6604df3ed7b9f92f26b02f415c7a7f78c",
+ "default_branch": "master",
+ "categories": [
+  "geoint"
+ ],
+ "validation": {
+  "id": "github.com/visgl/deck.gl",
+  "checked_at": "2026-12-07T05:33:17Z",
+  "issues": [],
+  "http_status": 429,
+  "reachable": false,
+  "resolved_url": "https://github.com/visgl/deck.gl",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "9e3257b6604df3ed7b9f92f26b02f415c7a7f78c",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/visgl/deck.gl",
+  "name": "deck.gl",
+  "original_url": "https://github.com/visgl/deck.gl",
+  "canonical_url": "https://github.com/visgl/deck.gl",
+  "owner": "visgl",
+  "host": "github.com",
+  "categories": [
+   "geoint"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "master",
+  "pinned_commit": "9e3257b6604df3ed7b9f92f26b02f415c7a7f78c",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository ~1879 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

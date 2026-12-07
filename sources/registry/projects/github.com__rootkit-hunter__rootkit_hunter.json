@@ -1,0 +1,70 @@
+{
+ "id": "github.com/rootkit-hunter/rootkit_hunter",
+ "name": "rkhunter",
+ "original_url": "https://github.com/Rootkit-Hunter/rootkit_hunter",
+ "owner": "Rootkit-Hunter",
+ "repo": "rootkit_hunter",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "rejected",
+ "history": [
+  {
+   "state": "rejected",
+   "at": "2026-12-07T06:00:25Z",
+   "note": "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  }
+ ],
+ "categories": [
+  "ai_agents",
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/rootkit-hunter/rootkit_hunter",
+  "checked_at": "2026-12-07T05:33:12Z",
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  ],
+  "http_status": 404,
+  "reachable": false,
+  "resolved_url": "https://github.com/Rootkit-Hunter/rootkit_hunter",
+  "archived": false,
+  "default_branch": null,
+  "head_commit": null,
+  "repo_status": "unavailable",
+  "license_status": "unknown"
+ },
+ "summary": {
+  "id": "github.com/rootkit-hunter/rootkit_hunter",
+  "name": "rkhunter",
+  "original_url": "https://github.com/Rootkit-Hunter/rootkit_hunter",
+  "canonical_url": "https://github.com/Rootkit-Hunter/rootkit_hunter",
+  "owner": "Rootkit-Hunter",
+  "host": "github.com",
+  "categories": [
+   "ai_agents",
+   "defensive_monitoring"
+  ],
+  "license_spdx": [],
+  "license_status": "unknown",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": null,
+  "pinned_commit": null,
+  "repo_status": "unavailable",
+  "import_state": "rejected",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+   "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  ]
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "id": "github.com/lief-project/lief",
+ "name": "LIEF",
+ "original_url": "https://github.com/lief-project/LIEF",
+ "owner": "lief-project",
+ "repo": "LIEF",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:46:54Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:47:07Z",
+   "note": "mirror 222.8 MB, 43 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:47:08Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:47:08Z",
+   "note": "ecosystems=['c_cpp', 'java', 'python', 'rust'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/lief-project/LIEF",
+ "pinned_commit": "59c027da0864d5f39adea97385c4e0078558a9a5",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/lief-project/LIEF.git",
+ "store_size_mb": 222.8,
+ "tags": 43,
+ "integrity": "ok",
+ "file_count": 3780,
+ "legal_files": [
+  "AUTHORS",
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "CMakeLists.txt",
+   "api/CMakeLists.txt",
+   "api/python/CMakeLists.txt",
+   "api/rust/CMakeLists.txt",
+   "fuzzing/CMakeLists.txt",
+   "package/CMakeLists.txt",
+   "plugins/binaryninja/CMakeLists.txt",
+   "plugins/ghidra/CMakeLists.txt",
+   "profiling/CMakeLists.txt",
+   "src/ART/CMakeLists.txt",
+   "src/Abstract/CMakeLists.txt",
+   "src/BinaryStream/CMakeLists.txt",
+   "src/CMakeLists.txt",
+   "src/COFF/CMakeLists.txt",
+   "src/DEX/CMakeLists.txt",
+   "src/DWARF/CMakeLists.txt",
+   "src/ELF/CMakeLists.txt",
+   "src/MachO/CMakeLists.txt",
+   "src/OAT/CMakeLists.txt",
+   "src/ObjC/CMakeLists.txt",
+   "src/PDB/CMakeLists.txt",
+   "src/PE/CMakeLists.txt",
+   "src/VDEX/CMakeLists.txt",
+   "src/asm/CMakeLists.txt",
+   "src/dyld-shared-cache/CMakeLists.txt",
+   "src/platforms/CMakeLists.txt",
+   "src/runtime/CMakeLists.txt"
+  ],
+  "python": [
+   "api/python/pyproject.toml",
+   "doc/requirements.txt",
+   "scripts/metrics/requirements.txt"
+  ],
+  "java": [
+   "plugins/ghidra/build.gradle"
+  ],
+  "rust": [
+   "tools/Cargo.toml",
+   "tools/common/Cargo.toml",
+   "tools/lief-dwarfdump/Cargo.toml",
+   "tools/lief-patchelf/Cargo.toml"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "java",
+  "python",
+  "rust"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "306a191a033a734b0ac8c932194ebcb93ec2363b"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "malware_re"
+ ],
+ "validation": {
+  "id": "github.com/lief-project/lief",
+  "checked_at": "2026-12-07T05:33:03Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/lief-project/LIEF",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "59c027da0864d5f39adea97385c4e0078558a9a5",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/lief-project/lief",
+  "name": "LIEF",
+  "original_url": "https://github.com/lief-project/LIEF",
+  "canonical_url": "https://github.com/lief-project/LIEF",
+  "owner": "lief-project",
+  "host": "github.com",
+  "categories": [
+   "malware_re"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "java",
+   "python",
+   "rust"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "59c027da0864d5f39adea97385c4e0078558a9a5",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,java,python,rust",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 222.8,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

@@ -8,6 +8,8 @@ Tests: tests/integration/test_runtime.py, tests/integration/test_e2e.py
 """
 from __future__ import annotations
 
+from app.runtime.python_runtime import RuntimeEnvironmentMissing
+
 from app.contracts.adapter import ProcessOutcome, ResourceLimits, RuntimeSpec
 from app.contracts.manifest import ToolManifest
 from app.contracts.results import ResultEnvelope
@@ -43,12 +45,14 @@ async def execute(settings: Settings, task: TaskEnvelope, manifest: ToolManifest
                        args=adapter.build_args(task, manifest.data),
                        env=secret_env, workdir=str(settings.data_dir / "work" / task.task_id / str(task.attempt)),
                        timeout_seconds=task.timeout_seconds,
-                       limits=ResourceLimits(cpu_seconds=res.get("cpu_seconds", 300), memory_mb=res.get("memory_mb", 1024)),
-                       network=policy)
+                       limits=ResourceLimits(cpu_seconds=res.get("cpu_seconds", 300), memory_mb=res.get("memory_mb", 1024),
+                                             max_processes=res.get("max_processes", 64),
+                                             max_file_mb=res.get("disk_mb", 512)),
+                       network=policy, trust=manifest.trust)
     driver = driver_cls(allow_without_netns=manifest.trust == "builtin")
     try:
         outcome = await driver.execute(spec, should_cancel)
-    except NetworkIsolationUnavailable as e:
+    except (NetworkIsolationUnavailable, RuntimeEnvironmentMissing) as e:
         return None, _refused(task, e.code, str(e))
     except FileNotFoundError as e:
         return None, _refused(task, "entrypoint_missing", str(e))

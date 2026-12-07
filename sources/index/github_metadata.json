@@ -1,0 +1,302 @@
+{
+ "github.com/abrignoni/ileapp": {
+  "disk_kb": 340056
+ },
+ "github.com/airbytehq/airbyte": {
+  "disk_kb": 713502
+ },
+ "github.com/all-hands-ai/openhands": {
+  "disk_kb": 738116
+ },
+ "github.com/apache/airflow": {
+  "disk_kb": 842307
+ },
+ "github.com/apache/beam": {
+  "disk_kb": 1142041
+ },
+ "github.com/apache/camel": {
+  "disk_kb": 1629610
+ },
+ "github.com/apache/flink": {
+  "disk_kb": 565126
+ },
+ "github.com/apache/kafka": {
+  "disk_kb": 334996
+ },
+ "github.com/apache/nifi": {
+  "disk_kb": 327948
+ },
+ "github.com/apache/spark": {
+  "disk_kb": 667078
+ },
+ "github.com/apache/superset": {
+  "disk_kb": 1611641
+ },
+ "github.com/apache/tika": {
+  "disk_kb": 394192
+ },
+ "github.com/aquasecurity/trivy": {
+  "disk_kb": 950265
+ },
+ "github.com/arize-ai/phoenix": {
+  "disk_kb": 587218
+ },
+ "github.com/berriai/litellm": {
+  "disk_kb": 3408487
+ },
+ "github.com/cacti/cacti": {
+  "disk_kb": 409607
+ },
+ "github.com/cesiumgs/cesium": {
+  "disk_kb": 1300418
+ },
+ "github.com/checkmk/checkmk": {
+  "disk_kb": 7096468
+ },
+ "github.com/clickhouse/clickhouse": {
+  "disk_kb": 18861132
+ },
+ "github.com/cline/cline": {
+  "disk_kb": 639914
+ },
+ "github.com/continuedev/continue": {
+  "disk_kb": 872784
+ },
+ "github.com/crewaiinc/crewai": {
+  "disk_kb": 312189
+ },
+ "github.com/dagster-io/dagster": {
+  "disk_kb": 1536745
+ },
+ "github.com/datahub-project/datahub": {
+  "disk_kb": 667236
+ },
+ "github.com/deepset-ai/haystack": {
+  "disk_kb": 533881
+ },
+ "github.com/docling-project/docling": {
+  "disk_kb": 493304
+ },
+ "github.com/duckdb/duckdb": {
+  "disk_kb": 609535
+ },
+ "github.com/erocarrera/pefile": {
+  "disk_kb": 1269348
+ },
+ "github.com/exadel-inc/compreface": {
+  "disk_kb": 566295
+ },
+ "github.com/ffmpeg/ffmpeg": {
+  "disk_kb": 523586
+ },
+ "github.com/fleetdm/fleet": {
+  "disk_kb": 2234972
+ },
+ "github.com/geoserver/geoserver": {
+  "disk_kb": 728796
+ },
+ "github.com/ggml-org/llama.cpp": {
+  "disk_kb": 542469
+ },
+ "github.com/grafana/grafana": {
+  "disk_kb": 2220164
+ },
+ "github.com/grafana/loki": {
+  "disk_kb": 586023
+ },
+ "github.com/gstreamer/gstreamer": {
+  "disk_kb": 390516
+ },
+ "github.com/huggingface/transformers": {
+  "disk_kb": 590659
+ },
+ "github.com/ibotpeaches/apktool": {
+  "disk_kb": 361618
+ },
+ "github.com/icij/datashare": {
+  "disk_kb": 422327
+ },
+ "github.com/jupyterlab/jupyterlab": {
+  "disk_kb": 321741
+ },
+ "github.com/kde/kdenlive": {
+  "disk_kb": 5427522
+ },
+ "github.com/kubernetes/kubernetes": {
+  "disk_kb": 1568667
+ },
+ "github.com/langchain-ai/langchain": {
+  "disk_kb": 645923
+ },
+ "github.com/langchain-ai/langgraph": {
+  "disk_kb": 537264
+ },
+ "github.com/librenms/librenms": {
+  "disk_kb": 404156
+ },
+ "github.com/maplibre/maplibre-gl-js": {
+  "disk_kb": 1093198
+ },
+ "github.com/maplibre/maplibre-native": {
+  "disk_kb": 6466897
+ },
+ "github.com/metabase/metabase": {
+  "disk_kb": 2633844
+ },
+ "github.com/micmacign/micmac": {
+  "disk_kb": 1233784
+ },
+ "github.com/mindee/doctr": {
+  "disk_kb": 636356
+ },
+ "github.com/mlflow/mlflow": {
+  "disk_kb": 1528113
+ },
+ "github.com/mobsf/mobile-security-framework-mobsf": {
+  "disk_kb": 1550075
+ },
+ "github.com/nationalsecurityagency/ghidra": {
+  "disk_kb": 418735
+ },
+ "github.com/nautobot/nautobot": {
+  "disk_kb": 332739
+ },
+ "github.com/netdata/netdata": {
+  "disk_kb": 352287
+ },
+ "github.com/ntop/ntopng": {
+  "disk_kb": 411638
+ },
+ "github.com/open-metadata/openmetadata": {
+  "disk_kb": 3812602
+ },
+ "github.com/open-policy-agent/opa": {
+  "disk_kb": 3758095
+ },
+ "github.com/open-telemetry/opentelemetry-collector-contrib": {
+  "disk_kb": 972155
+ },
+ "github.com/open-webui/open-webui": {
+  "disk_kb": 849054
+ },
+ "github.com/opencti-platform/connectors": {
+  "disk_kb": 844839
+ },
+ "github.com/opencti-platform/opencti": {
+  "disk_kb": 998526
+ },
+ "github.com/opencv/opencv": {
+  "disk_kb": 575347
+ },
+ "github.com/opennms/opennms": {
+  "disk_kb": 868594
+ },
+ "github.com/openrefine/openrefine": {
+  "disk_kb": 408064
+ },
+ "github.com/opensearch-project/opensearch": {
+  "disk_kb": 630250
+ },
+ "github.com/opensearch-project/opensearch-dashboards": {
+  "disk_kb": 3290067
+ },
+ "github.com/openshot/openshot-qt": {
+  "disk_kb": 799167
+ },
+ "github.com/orfeotoolbox/otb": {
+  "disk_kb": 573354
+ },
+ "github.com/osgeo/gdal": {
+  "disk_kb": 497586
+ },
+ "github.com/paddlepaddle/paddleocr": {
+  "disk_kb": 1956427
+ },
+ "github.com/postgis/postgis": {
+  "disk_kb": 319121
+ },
+ "github.com/postgres/postgres": {
+  "disk_kb": 838520
+ },
+ "github.com/promptfoo/promptfoo": {
+  "disk_kb": 857352
+ },
+ "github.com/prowler-cloud/prowler": {
+  "disk_kb": 348865
+ },
+ "github.com/pulumi/pulumi": {
+  "disk_kb": 404771
+ },
+ "github.com/pydantic/pydantic": {
+  "disk_kb": 475080
+ },
+ "github.com/pymupdf/pymupdf": {
+  "disk_kb": 365662
+ },
+ "github.com/qgis/qgis": {
+  "disk_kb": 5745488
+ },
+ "github.com/redcanaryco/atomic-red-team": {
+  "disk_kb": 628481
+ },
+ "github.com/roocodeinc/roo-code": {
+  "disk_kb": 368021
+ },
+ "github.com/run-llama/llama_index": {
+  "disk_kb": 564191
+ },
+ "github.com/saltstack/salt": {
+  "disk_kb": 632116
+ },
+ "github.com/samugit83/redamon": {
+  "disk_kb": 409308
+ },
+ "github.com/sentinel-hub/eo-learn": {
+  "disk_kb": 574802
+ },
+ "github.com/sgl-project/sglang": {
+  "disk_kb": 600216
+ },
+ "github.com/sharpai/deepcamera": {
+  "disk_kb": 540265
+ },
+ "github.com/sleuthkit/autopsy": {
+  "disk_kb": 2459492
+ },
+ "github.com/specterops/bloodhound": {
+  "disk_kb": 3552593
+ },
+ "github.com/sqlite/sqlite": {
+  "disk_kb": 608919
+ },
+ "github.com/tinyhumansai/openhuman": {
+  "disk_kb": 455708
+ },
+ "github.com/videolan/vlc": {
+  "disk_kb": 705219
+ },
+ "github.com/visgl/deck.gl": {
+  "disk_kb": 1923628
+ },
+ "github.com/vladmandic/human": {
+  "disk_kb": 583276
+ },
+ "github.com/vllm-project/vllm": {
+  "disk_kb": 407071
+ },
+ "github.com/wazuh/wazuh": {
+  "disk_kb": 593841
+ },
+ "github.com/wireshark/wireshark": {
+  "disk_kb": 1637111
+ },
+ "github.com/ytisf/thezoo": {
+  "disk_kb": 1119740
+ },
+ "github.com/zabbix/zabbix": {
+  "disk_kb": 2173466
+ },
+ "github.com/zeek/zeek": {
+  "disk_kb": 307084
+ }
+}

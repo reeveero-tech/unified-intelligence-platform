@@ -1,0 +1,84 @@
+{
+ "id": "github.com/swe-agent/swe-agent",
+ "name": "SWE-agent",
+ "original_url": "https://github.com/SWE-agent/SWE-agent",
+ "owner": "SWE-agent",
+ "repo": "SWE-agent",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:02:22Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T06:02:22Z",
+   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
+  }
+ ],
+ "canonical_url": "https://github.com/SWE-agent/SWE-agent",
+ "pinned_commit": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+ "default_branch": "main",
+ "categories": [
+  "ai_agents"
+ ],
+ "validation": {
+  "id": "github.com/swe-agent/swe-agent",
+  "checked_at": "2026-12-07T05:33:15Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/SWE-agent/SWE-agent",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/swe-agent/swe-agent",
+  "name": "SWE-agent",
+  "original_url": "https://github.com/SWE-agent/SWE-agent",
+  "canonical_url": "https://github.com/SWE-agent/SWE-agent",
+  "owner": "SWE-agent",
+  "host": "github.com",
+  "categories": [
+   "ai_agents"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "main",
+  "pinned_commit": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
+  ]
+ }
+}

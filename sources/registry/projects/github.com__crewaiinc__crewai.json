@@ -1,0 +1,90 @@
+{
+ "id": "github.com/crewaiinc/crewai",
+ "name": "CrewAI",
+ "original_url": "https://github.com/crewAIInc/crewAI",
+ "owner": "crewAIInc",
+ "repo": "crewAI",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 312189,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:42Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:42:42Z",
+   "note": "repository ~305 MB exceeds this host's per-repo cap 300 MB; deferred"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:47:25Z",
+   "note": "repository ~305 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/crewAIInc/crewAI",
+ "pinned_commit": "4a8b2e56c9d81348f1cfc2eea899eb3e6c079946",
+ "default_branch": "main",
+ "categories": [
+  "ai_agents"
+ ],
+ "validation": {
+  "id": "github.com/crewaiinc/crewai",
+  "checked_at": "2026-12-07T05:32:56Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/crewAIInc/crewAI",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "4a8b2e56c9d81348f1cfc2eea899eb3e6c079946",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/crewaiinc/crewai",
+  "name": "CrewAI",
+  "original_url": "https://github.com/crewAIInc/crewAI",
+  "canonical_url": "https://github.com/crewAIInc/crewAI",
+  "owner": "crewAIInc",
+  "host": "github.com",
+  "categories": [
+   "ai_agents"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "main",
+  "pinned_commit": "4a8b2e56c9d81348f1cfc2eea899eb3e6c079946",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository ~305 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

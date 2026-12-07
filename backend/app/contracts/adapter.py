@@ -22,6 +22,8 @@ class ResourceLimits:
     cpu_seconds: int = 300
     memory_mb: int = 1024
     max_output_bytes: int = 1_000_000
+    max_processes: int = 64
+    max_file_mb: int = 512
 
 
 @dataclass
@@ -40,6 +42,7 @@ class RuntimeSpec:
     timeout_seconds: int
     limits: ResourceLimits
     network: NetworkPolicy
+    trust: str = "external"
 
 
 @dataclass

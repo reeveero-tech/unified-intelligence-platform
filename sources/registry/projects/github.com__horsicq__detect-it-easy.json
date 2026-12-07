@@ -1,0 +1,129 @@
+{
+ "id": "github.com/horsicq/detect-it-easy",
+ "name": "Detect It Easy",
+ "original_url": "https://github.com/horsicq/Detect-It-Easy",
+ "owner": "horsicq",
+ "repo": "Detect-It-Easy",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:45:30Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:45:39Z",
+   "note": "mirror 36.8 MB, 4 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:45:41Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:45:41Z",
+   "note": "ecosystems=['container', 'node'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/horsicq/Detect-It-Easy",
+ "pinned_commit": "d50ecc22f4778be599f857e9255feb74866912f5",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/horsicq/Detect-It-Easy.git",
+ "store_size_mb": 36.8,
+ "tags": 4,
+ "integrity": "ok",
+ "file_count": 6577,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "node": [
+   "autotools/dbcompiler/package-lock.json",
+   "autotools/dbcompiler/package.json"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "node"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "e80fb7aca2a0d6875a9fcf167fe78bf22632f8d7"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "malware_re"
+ ],
+ "validation": {
+  "id": "github.com/horsicq/detect-it-easy",
+  "checked_at": "2026-12-07T05:33:01Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/horsicq/Detect-It-Easy",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "d50ecc22f4778be599f857e9255feb74866912f5",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/horsicq/detect-it-easy",
+  "name": "Detect It Easy",
+  "original_url": "https://github.com/horsicq/Detect-It-Easy",
+  "canonical_url": "https://github.com/horsicq/Detect-It-Easy",
+  "owner": "horsicq",
+  "host": "github.com",
+  "categories": [
+   "malware_re"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "node"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "d50ecc22f4778be599f857e9255feb74866912f5",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,node",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 36.8,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

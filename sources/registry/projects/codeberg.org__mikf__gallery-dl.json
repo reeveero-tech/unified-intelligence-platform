@@ -1,0 +1,159 @@
+{
+ "id": "codeberg.org/mikf/gallery-dl",
+ "name": "gallery-dl",
+ "original_url": "https://codeberg.org/mikf/gallery-dl",
+ "owner": "mikf",
+ "repo": "gallery-dl",
+ "host": "codeberg.org",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:36:23Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:36:28Z",
+   "note": "mirror 30.0 MB, 223 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:36:29Z",
+   "note": "GPL-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:36:29Z",
+   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=2 secrets=2"
+  }
+ ],
+ "canonical_url": "https://codeberg.org/mikf/gallery-dl",
+ "pinned_commit": "412bad29b34a9d31f9a109cc5d776014009c8488",
+ "default_branch": "master",
+ "store_path": "collection/_store/codeberg.org/mikf/gallery-dl.git",
+ "store_size_mb": 30.0,
+ "tags": 223,
+ "integrity": "ok",
+ "file_count": 847,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "c_cpp": [
+   "Makefile"
+  ],
+  "python": [
+   "pyproject.toml",
+   "requirements.txt",
+   "setup.cfg",
+   "setup.py"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "Makefile",
+  "setup.py"
+ ],
+ "python_requirements": [
+  "requests>=2.11.0"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "google_api_key",
+    "file": "gallery_dl/extractor/blogger.py"
+   },
+   {
+    "rule": "google_api_key",
+    "file": "gallery_dl/extractor/tenor.py"
+   }
+  ]
+ },
+ "root_commits": [
+  "f738f3ae58d4893c15803b91e96c0cae88024c3f"
+ ],
+ "license_spdx": [
+  "GPL-2.0"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "media_analysis"
+ ],
+ "validation": {
+  "id": "codeberg.org/mikf/gallery-dl",
+  "checked_at": "2026-12-07T05:32:41Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://codeberg.org/mikf/gallery-dl",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "412bad29b34a9d31f9a109cc5d776014009c8488",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "GPL-2.0"
+   }
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "codeberg.org/mikf/gallery-dl",
+  "name": "gallery-dl",
+  "original_url": "https://codeberg.org/mikf/gallery-dl",
+  "canonical_url": "https://codeberg.org/mikf/gallery-dl",
+  "owner": "mikf",
+  "host": "codeberg.org",
+  "categories": [
+   "media_analysis"
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "412bad29b34a9d31f9a109cc5d776014009c8488",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 30.0,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile",
+   "setup.py"
+  ],
+  "secret_hits": 2,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

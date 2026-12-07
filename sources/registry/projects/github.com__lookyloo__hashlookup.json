@@ -1,0 +1,68 @@
+{
+ "id": "github.com/lookyloo/hashlookup",
+ "name": "CIRCL Hash Lookup",
+ "original_url": "https://github.com/Lookyloo/hashlookup",
+ "owner": "Lookyloo",
+ "repo": "hashlookup",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "rejected",
+ "history": [
+  {
+   "state": "rejected",
+   "at": "2026-12-07T05:47:35Z",
+   "note": "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  }
+ ],
+ "categories": [
+  "threat_intel"
+ ],
+ "validation": {
+  "id": "github.com/lookyloo/hashlookup",
+  "checked_at": "2026-12-07T05:33:03Z",
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  ],
+  "http_status": 404,
+  "reachable": false,
+  "resolved_url": "https://github.com/Lookyloo/hashlookup",
+  "archived": false,
+  "default_branch": null,
+  "head_commit": null,
+  "repo_status": "unavailable",
+  "license_status": "unknown"
+ },
+ "summary": {
+  "id": "github.com/lookyloo/hashlookup",
+  "name": "CIRCL Hash Lookup",
+  "original_url": "https://github.com/Lookyloo/hashlookup",
+  "canonical_url": "https://github.com/Lookyloo/hashlookup",
+  "owner": "Lookyloo",
+  "host": "github.com",
+  "categories": [
+   "threat_intel"
+  ],
+  "license_spdx": [],
+  "license_status": "unknown",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": null,
+  "pinned_commit": null,
+  "repo_status": "unavailable",
+  "import_state": "rejected",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+   "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  ]
+ }
+}

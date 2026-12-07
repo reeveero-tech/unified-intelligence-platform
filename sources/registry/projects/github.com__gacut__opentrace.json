@@ -1,0 +1,130 @@
+{
+ "id": "github.com/gacut/opentrace",
+ "name": "OpenTrace",
+ "original_url": "https://github.com/Gacut/OpenTrace",
+ "owner": "Gacut",
+ "repo": "OpenTrace",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:36Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:44:36Z",
+   "note": "mirror 0.2 MB, 4 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:44:36Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:44:36Z",
+   "note": "ecosystems=['python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/Gacut/OpenTrace",
+ "pinned_commit": "baa5a241da2ba75f307ff82649f891b1c2f35575",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/Gacut/OpenTrace.git",
+ "store_size_mb": 0.2,
+ "tags": 4,
+ "integrity": "ok",
+ "file_count": 55,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "pyproject.toml",
+   "requirements.txt"
+  ]
+ },
+ "ecosystems": [
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "python_requirements": [
+  "PySide6==6.11.1",
+  "pytest==9.1.1",
+  "pytest-qt==4.5.0",
+  "pyinstaller==6.21.0"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "52e19d3d22bb5a4fadd48d812e8d504fb14d5d63"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "osint"
+ ],
+ "validation": {
+  "id": "github.com/gacut/opentrace",
+  "checked_at": "2026-12-07T05:32:59Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/Gacut/OpenTrace",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "baa5a241da2ba75f307ff82649f891b1c2f35575",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/gacut/opentrace",
+  "name": "OpenTrace",
+  "original_url": "https://github.com/Gacut/OpenTrace",
+  "canonical_url": "https://github.com/Gacut/OpenTrace",
+  "owner": "Gacut",
+  "host": "github.com",
+  "categories": [
+   "osint"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "baa5a241da2ba75f307ff82649f891b1c2f35575",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 0.2,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

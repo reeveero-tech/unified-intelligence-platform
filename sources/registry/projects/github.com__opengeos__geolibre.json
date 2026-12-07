@@ -1,0 +1,184 @@
+{
+ "id": "github.com/opengeos/geolibre",
+ "name": "GeoLibre",
+ "original_url": "https://github.com/opengeos/GeoLibre",
+ "owner": "opengeos",
+ "repo": "GeoLibre",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:51:32Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:52:11Z",
+   "note": "mirror 161.2 MB, 48 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:52:12Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:52:12Z",
+   "note": "ecosystems=['container', 'node', 'python'] hooks=1 secrets=5"
+  }
+ ],
+ "canonical_url": "https://github.com/opengeos/GeoLibre",
+ "pinned_commit": "32ad1179f97624d18b4da5b57c3d13d501fc8d88",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/opengeos/GeoLibre.git",
+ "store_size_mb": 161.2,
+ "tags": 48,
+ "integrity": "ok",
+ "file_count": 4440,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile",
+   "backend/geolibre_server_api/Dockerfile",
+   "docker-compose.yml",
+   "workers/collab-node/Dockerfile"
+  ],
+  "node": [
+   "apps/geolibre-desktop/package.json",
+   "apps/geolibre-mcp-app/package.json",
+   "package-lock.json",
+   "package.json",
+   "packages/collab-core/package.json",
+   "packages/core/package.json",
+   "packages/embed/package.json",
+   "packages/geolibre-layer-limiter/package.json",
+   "packages/map/package.json",
+   "packages/plugins/package.json",
+   "packages/processing/package.json",
+   "packages/ui/package.json",
+   "workers/ai-proxy/package.json",
+   "workers/collab-node/package.json",
+   "workers/collab/package.json",
+   "workers/tiles/package.json",
+   "workers/viewer/package.json"
+  ],
+  "python": [
+   "backend/geolibre_server/pyproject.toml",
+   "backend/geolibre_server_api/pyproject.toml",
+   "python/pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "node",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "package.json#postinstall"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "aws_access_key",
+    "file": "tests/issue-report.test.ts"
+   },
+   {
+    "rule": "aws_access_key",
+    "file": "tests/s3-core.test.ts"
+   },
+   {
+    "rule": "github_token",
+    "file": "tests/issue-report.test.ts"
+   },
+   {
+    "rule": "google_api_key",
+    "file": "tests/issue-report.test.ts"
+   },
+   {
+    "rule": "openai_key",
+    "file": "tests/issue-report.test.ts"
+   }
+  ]
+ },
+ "root_commits": [
+  "d99d66b509f62a45877da03184c0907aebf87e41"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "geoint"
+ ],
+ "validation": {
+  "id": "github.com/opengeos/geolibre",
+  "checked_at": "2026-12-07T05:33:08Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/opengeos/GeoLibre",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "32ad1179f97624d18b4da5b57c3d13d501fc8d88",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/opengeos/geolibre",
+  "name": "GeoLibre",
+  "original_url": "https://github.com/opengeos/GeoLibre",
+  "canonical_url": "https://github.com/opengeos/GeoLibre",
+  "owner": "opengeos",
+  "host": "github.com",
+  "categories": [
+   "geoint"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "node",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "32ad1179f97624d18b4da5b57c3d13d501fc8d88",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,node,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 161.2,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "package.json#postinstall"
+  ],
+  "secret_hits": 5,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

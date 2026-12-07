@@ -1,0 +1,140 @@
+{
+ "id": "github.com/serengil/deepface",
+ "name": "DeepFace",
+ "original_url": "https://github.com/serengil/deepface",
+ "owner": "serengil",
+ "repo": "deepface",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:01:00Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T06:01:04Z",
+   "note": "mirror 68.6 MB, 26 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T06:01:05Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T06:01:05Z",
+   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=2 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/serengil/deepface",
+ "pinned_commit": "632617bfae55a9cc4d100bfbb9535249954d57a8",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/serengil/deepface.git",
+ "store_size_mb": 68.6,
+ "tags": 26,
+ "integrity": "ok",
+ "file_count": 392,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile",
+   "docker/docker-compose.yml"
+  ],
+  "c_cpp": [
+   "Makefile"
+  ],
+  "python": [
+   "setup.py"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "Makefile",
+  "setup.py"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "850baea44ae74d1acf648e23e4535a54a6fe638b"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "media_analysis"
+ ],
+ "validation": {
+  "id": "github.com/serengil/deepface",
+  "checked_at": "2026-12-07T05:33:13Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/serengil/deepface",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "632617bfae55a9cc4d100bfbb9535249954d57a8",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/serengil/deepface",
+  "name": "DeepFace",
+  "original_url": "https://github.com/serengil/deepface",
+  "canonical_url": "https://github.com/serengil/deepface",
+  "owner": "serengil",
+  "host": "github.com",
+  "categories": [
+   "media_analysis"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "632617bfae55a9cc4d100bfbb9535249954d57a8",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 68.6,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile",
+   "setup.py"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

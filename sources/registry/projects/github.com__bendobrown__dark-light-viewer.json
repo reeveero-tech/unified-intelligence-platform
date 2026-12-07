@@ -1,0 +1,115 @@
+{
+ "id": "github.com/bendobrown/dark-light-viewer",
+ "name": "Dark Light Viewer",
+ "original_url": "https://github.com/bendobrown/Dark-Light-Viewer",
+ "owner": "bendobrown",
+ "repo": "Dark-Light-Viewer",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:01Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:42:01Z",
+   "note": "mirror 0.1 MB, 2 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:42:01Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:42:01Z",
+   "note": "ecosystems=[] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/bendobrown/Dark-Light-Viewer",
+ "pinned_commit": "cd61461317f0c78fb2ebf767a72c3f4f8bbc4426",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/bendobrown/Dark-Light-Viewer.git",
+ "store_size_mb": 0.1,
+ "tags": 2,
+ "integrity": "ok",
+ "file_count": 5,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {},
+ "ecosystems": [],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "6a2dc21879b6ccb5504d701f52a9323f3f2a5ddf"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "uncategorized"
+ ],
+ "validation": {
+  "id": "github.com/bendobrown/dark-light-viewer",
+  "checked_at": "2026-12-07T05:32:53Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/bendobrown/Dark-Light-Viewer",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "cd61461317f0c78fb2ebf767a72c3f4f8bbc4426",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/bendobrown/dark-light-viewer",
+  "name": "Dark Light Viewer",
+  "original_url": "https://github.com/bendobrown/Dark-Light-Viewer",
+  "canonical_url": "https://github.com/bendobrown/Dark-Light-Viewer",
+  "owner": "bendobrown",
+  "host": "github.com",
+  "categories": [
+   "uncategorized"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "main",
+  "pinned_commit": "cd61461317f0c78fb2ebf767a72c3f4f8bbc4426",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 0.1,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

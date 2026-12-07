@@ -1,0 +1,146 @@
+{
+ "id": "github.com/pyannote/pyannote-audio",
+ "name": "pyannote.audio",
+ "original_url": "https://github.com/pyannote/pyannote-audio",
+ "owner": "pyannote",
+ "repo": "pyannote-audio",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:59:34Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:59:46Z",
+   "note": "mirror 359.7 MB, 51 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:59:47Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:59:47Z",
+   "note": "ecosystems=['c_cpp', 'python'] hooks=0 secrets=1"
+  }
+ ],
+ "canonical_url": "https://github.com/pyannote/pyannote-audio",
+ "pinned_commit": "8edacbbfe59c081a444ea86af2c3bf70ba4a8e1d",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/pyannote/pyannote-audio.git",
+ "store_size_mb": 359.7,
+ "tags": 51,
+ "integrity": "ok",
+ "file_count": 204,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [
+  {
+   "path": "tutorials/AMI-diarization-setup",
+   "url": "https://github.com/pyannote/AMI-diarization-setup.git",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "doc/Makefile"
+  ],
+  "python": [
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "aws_access_key",
+    "file": "notebook/example.ipynb"
+   }
+  ]
+ },
+ "root_commits": [
+  "70e306ae64e5e01f00aec1e85d2b0d738e3b9664",
+  "1a9ba13602d97baeb028007ac391fee6d26d1067"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "media_analysis"
+ ],
+ "validation": {
+  "id": "github.com/pyannote/pyannote-audio",
+  "checked_at": "2026-12-07T05:33:11Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/pyannote/pyannote-audio",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "8edacbbfe59c081a444ea86af2c3bf70ba4a8e1d",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/pyannote/pyannote-audio",
+  "name": "pyannote.audio",
+  "original_url": "https://github.com/pyannote/pyannote-audio",
+  "canonical_url": "https://github.com/pyannote/pyannote-audio",
+  "owner": "pyannote",
+  "host": "github.com",
+  "categories": [
+   "media_analysis"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "8edacbbfe59c081a444ea86af2c3bf70ba4a8e1d",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 359.7,
+  "submodules": 1,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 1,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

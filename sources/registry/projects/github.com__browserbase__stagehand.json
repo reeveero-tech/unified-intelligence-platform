@@ -1,0 +1,156 @@
+{
+ "id": "github.com/browserbase/stagehand",
+ "name": "Stagehand",
+ "original_url": "https://github.com/browserbase/stagehand",
+ "owner": "browserbase",
+ "repo": "stagehand",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:04Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:42:20Z",
+   "note": "mirror 313.2 MB, 289 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:42:21Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:42:21Z",
+   "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=2"
+  }
+ ],
+ "canonical_url": "https://github.com/browserbase/stagehand",
+ "pinned_commit": "e9c01b35120b944ed9fd92c5b86d1797ec577c87",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/browserbase/stagehand.git",
+ "store_size_mb": 313.2,
+ "tags": 289,
+ "integrity": "ok",
+ "file_count": 1844,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "node": [
+   "package.json",
+   "packages/cli/package.json",
+   "packages/docs/package.json",
+   "packages/evals/package.json",
+   "packages/extension/package.json",
+   "packages/protocol/package.json",
+   "packages/sdk-python/package.json",
+   "packages/sdk-ts/package.json",
+   "pnpm-lock.yaml"
+  ],
+  "container": [
+   "packages/cli/Dockerfile"
+  ],
+  "python": [
+   "packages/sdk-python/pyproject.toml",
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "node",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "google_api_key",
+    "file": "packages/integrations/core/conformance/cases/run.json"
+   },
+   {
+    "rule": "openai_key",
+    "file": "packages/integrations/mastra/tests/session.test.ts"
+   }
+  ]
+ },
+ "root_commits": [
+  "96d0e89d999d900f1a455b5324b6209d1822fb0c"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "web_intel"
+ ],
+ "validation": {
+  "id": "github.com/browserbase/stagehand",
+  "checked_at": "2026-12-07T05:32:55Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/browserbase/stagehand",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "e9c01b35120b944ed9fd92c5b86d1797ec577c87",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/browserbase/stagehand",
+  "name": "Stagehand",
+  "original_url": "https://github.com/browserbase/stagehand",
+  "canonical_url": "https://github.com/browserbase/stagehand",
+  "owner": "browserbase",
+  "host": "github.com",
+  "categories": [
+   "web_intel"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "node",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "e9c01b35120b944ed9fd92c5b86d1797ec577c87",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,node,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 313.2,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 2,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

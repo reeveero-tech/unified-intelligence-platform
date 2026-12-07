@@ -1,0 +1,172 @@
+{
+ "id": "github.com/argoproj/argo-cd",
+ "name": "Argo CD",
+ "original_url": "https://github.com/argoproj/argo-cd",
+ "owner": "argoproj",
+ "repo": "argo-cd",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:40:06Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:40:56Z",
+   "note": "mirror 621.5 MB, 631 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:40:58Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:40:58Z",
+   "note": "ecosystems=['c_cpp', 'container', 'go', 'node', 'python'] hooks=1 secrets=3"
+  }
+ ],
+ "canonical_url": "https://github.com/argoproj/argo-cd",
+ "pinned_commit": "1211894333b37eb367f896ea7deb810ca58f8d63",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/argoproj/argo-cd.git",
+ "store_size_mb": 621.5,
+ "tags": 631,
+ "integrity": "ok",
+ "file_count": 6371,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "c_cpp": [
+   "Makefile",
+   "gitops-engine/Makefile"
+  ],
+  "python": [
+   "docs/requirements.txt"
+  ],
+  "go": [
+   "gitops-engine/go.mod",
+   "go.mod",
+   "hack/get-previous-release/go.mod",
+   "hack/tools/go.mod"
+  ],
+  "node": [
+   "ui/package.json",
+   "ui/pnpm-lock.yaml"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "go",
+  "node",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "aws_access_key",
+    "file": "util/helm/testdata/minio/README.md"
+   },
+   {
+    "rule": "aws_access_key",
+    "file": "util/helm/testdata/minio/values.yaml"
+   },
+   {
+    "rule": "slack_token",
+    "file": "docs/operator-manual/notifications/services/slack.md"
+   }
+  ]
+ },
+ "root_commits": [
+  "c00a93dd2ab5c13be31b0b126ad5c8bdddcd1722",
+  "eab17ce9fbf42709330a07e3d0612000e5d2d955",
+  "a67038ae2e9cb9b9b16423702f98b41e36601001"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "automation_orchestration"
+ ],
+ "validation": {
+  "id": "github.com/argoproj/argo-cd",
+  "checked_at": "2026-12-07T05:32:53Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/argoproj/argo-cd",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "1211894333b37eb367f896ea7deb810ca58f8d63",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/argoproj/argo-cd",
+  "name": "Argo CD",
+  "original_url": "https://github.com/argoproj/argo-cd",
+  "canonical_url": "https://github.com/argoproj/argo-cd",
+  "owner": "argoproj",
+  "host": "github.com",
+  "categories": [
+   "automation_orchestration"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "go",
+   "node",
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "1211894333b37eb367f896ea7deb810ca58f8d63",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,go,node,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 621.5,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 3,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

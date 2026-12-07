@@ -1,0 +1,83 @@
+{
+ "id": "github.com/volatilityfoundation/volatility3",
+ "name": "Volatility 3",
+ "original_url": "https://github.com/volatilityfoundation/volatility3",
+ "owner": "volatilityfoundation",
+ "repo": "volatility3",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:02:22Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T06:02:22Z",
+   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
+  }
+ ],
+ "canonical_url": "https://github.com/volatilityfoundation/volatility3",
+ "pinned_commit": "39f3fd6774446f8ec22beee2d0c60c440e35ca6b",
+ "default_branch": "develop",
+ "categories": [
+  "dfir"
+ ],
+ "validation": {
+  "id": "github.com/volatilityfoundation/volatility3",
+  "checked_at": "2026-12-07T05:33:17Z",
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ],
+  "http_status": 429,
+  "reachable": false,
+  "resolved_url": "https://github.com/volatilityfoundation/volatility3",
+  "archived": false,
+  "default_branch": "develop",
+  "head_commit": "39f3fd6774446f8ec22beee2d0c60c440e35ca6b",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.txt",
+    "spdx": null
+   }
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized"
+ },
+ "summary": {
+  "id": "github.com/volatilityfoundation/volatility3",
+  "name": "Volatility 3",
+  "original_url": "https://github.com/volatilityfoundation/volatility3",
+  "canonical_url": "https://github.com/volatilityfoundation/volatility3",
+  "owner": "volatilityfoundation",
+  "host": "github.com",
+  "categories": [
+   "dfir"
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "develop",
+  "pinned_commit": "39f3fd6774446f8ec22beee2d0c60c440e35ca6b",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review",
+   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
+  ]
+ }
+}

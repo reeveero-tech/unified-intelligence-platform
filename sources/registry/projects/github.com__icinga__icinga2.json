@@ -1,0 +1,167 @@
+{
+ "id": "github.com/icinga/icinga2",
+ "name": "Icinga",
+ "original_url": "https://github.com/Icinga/icinga2",
+ "owner": "Icinga",
+ "repo": "icinga2",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:45:32Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:45:47Z",
+   "note": "mirror 195.5 MB, 144 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:45:48Z",
+   "note": "AGPL-3.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:45:48Z",
+   "note": "ecosystems=['c_cpp', 'dotnet'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/Icinga/icinga2",
+ "pinned_commit": "75d1d967ed6603f1f92c3eb0c8fb2d3198e02684",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/Icinga/icinga2.git",
+ "store_size_mb": 195.5,
+ "tags": 144,
+ "integrity": "ok",
+ "file_count": 1203,
+ "legal_files": [
+  "AUTHORS",
+  "LICENSE.md"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "CMakeLists.txt",
+   "agent/CMakeLists.txt",
+   "choco/CMakeLists.txt",
+   "doc/CMakeLists.txt",
+   "etc/CMakeLists.txt",
+   "etc/initsystem/CMakeLists.txt",
+   "icinga-app/CMakeLists.txt",
+   "icinga-installer/CMakeLists.txt",
+   "itl/CMakeLists.txt",
+   "itl/plugins-contrib.d/CMakeLists.txt",
+   "lib/CMakeLists.txt",
+   "lib/base/CMakeLists.txt",
+   "lib/checker/CMakeLists.txt",
+   "lib/cli/CMakeLists.txt",
+   "lib/compat/CMakeLists.txt",
+   "lib/config/CMakeLists.txt",
+   "lib/db_ido/CMakeLists.txt",
+   "lib/db_ido_mysql/CMakeLists.txt",
+   "lib/db_ido_pgsql/CMakeLists.txt",
+   "lib/icinga/CMakeLists.txt",
+   "lib/icingadb/CMakeLists.txt",
+   "lib/livestatus/CMakeLists.txt",
+   "lib/methods/CMakeLists.txt",
+   "lib/mysql_shim/CMakeLists.txt",
+   "lib/notification/CMakeLists.txt",
+   "lib/otel/CMakeLists.txt",
+   "lib/perfdata/CMakeLists.txt",
+   "lib/pgsql_shim/CMakeLists.txt",
+   "lib/remote/CMakeLists.txt",
+   "plugins/CMakeLists.txt",
+   "third-party/CMakeLists.txt",
+   "third-party/mmatch/CMakeLists.txt",
+   "third-party/socketpair/CMakeLists.txt",
+   "third-party/utf8cpp/CMakeLists.txt",
+   "tools/CMakeLists.txt",
+   "tools/mkclass/CMakeLists.txt",
+   "tools/mkembedconfig/CMakeLists.txt",
+   "tools/mkunity/CMakeLists.txt"
+  ],
+  "dotnet": [
+   "agent/windows-setup-agent/Icinga2SetupAgent.csproj"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "dotnet"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "6bb44ed91ae8e68576458110e90f74dc528e9679",
+  "e11994038dc0a70331da06b7e293838752f3cbaf"
+ ],
+ "license_spdx": [
+  "AGPL-3.0"
+ ],
+ "categories": [
+  "network_infra"
+ ],
+ "validation": {
+  "id": "github.com/icinga/icinga2",
+  "checked_at": "2026-12-07T05:33:01Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/Icinga/icinga2",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "75d1d967ed6603f1f92c3eb0c8fb2d3198e02684",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.md",
+    "spdx": "AGPL-3.0"
+   }
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/icinga/icinga2",
+  "name": "Icinga",
+  "original_url": "https://github.com/Icinga/icinga2",
+  "canonical_url": "https://github.com/Icinga/icinga2",
+  "owner": "Icinga",
+  "host": "github.com",
+  "categories": [
+   "network_infra"
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "dotnet"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "75d1d967ed6603f1f92c3eb0c8fb2d3198e02684",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,dotnet",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 195.5,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

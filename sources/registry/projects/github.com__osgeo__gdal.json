@@ -1,0 +1,85 @@
+{
+ "id": "github.com/osgeo/gdal",
+ "name": "GDAL",
+ "original_url": "https://github.com/OSGeo/gdal",
+ "owner": "OSGeo",
+ "repo": "gdal",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 497586,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:52:15Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:52:15Z",
+   "note": "repository ~486 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/OSGeo/gdal",
+ "pinned_commit": "34b78dc899e77b8a78a88eb8017cb9e3a357120e",
+ "default_branch": "master",
+ "categories": [
+  "geoint"
+ ],
+ "validation": {
+  "id": "github.com/osgeo/gdal",
+  "checked_at": "2026-12-07T05:33:09Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/OSGeo/gdal",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "34b78dc899e77b8a78a88eb8017cb9e3a357120e",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.TXT",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/osgeo/gdal",
+  "name": "GDAL",
+  "original_url": "https://github.com/OSGeo/gdal",
+  "canonical_url": "https://github.com/OSGeo/gdal",
+  "owner": "OSGeo",
+  "host": "github.com",
+  "categories": [
+   "geoint"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "master",
+  "pinned_commit": "34b78dc899e77b8a78a88eb8017cb9e3a357120e",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository ~486 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

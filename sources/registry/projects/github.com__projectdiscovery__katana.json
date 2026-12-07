@@ -1,0 +1,147 @@
+{
+ "id": "github.com/projectdiscovery/katana",
+ "name": "Katana",
+ "original_url": "https://github.com/projectdiscovery/katana",
+ "owner": "projectdiscovery",
+ "repo": "katana",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:59:32Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:59:35Z",
+   "note": "mirror 31.1 MB, 24 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:59:35Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:59:35Z",
+   "note": "ecosystems=['c_cpp', 'container', 'go'] hooks=1 secrets=1"
+  }
+ ],
+ "canonical_url": "https://github.com/projectdiscovery/katana",
+ "pinned_commit": "954b4b17ffac72d5f09fc9d862b052b706961cb8",
+ "default_branch": "dev",
+ "store_path": "collection/_store/github.com/projectdiscovery/katana.git",
+ "store_size_mb": 31.1,
+ "tags": 24,
+ "integrity": "ok",
+ "file_count": 272,
+ "legal_files": [
+  "LICENSE.md"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "c_cpp": [
+   "Makefile"
+  ],
+  "go": [
+   "go.mod"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "go"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "aws_access_key",
+    "file": "pkg/knowledgebase/extractors/secrets/secrets_test.go"
+   }
+  ]
+ },
+ "root_commits": [
+  "eed0e33049830e3c917c5ab5baeeea3cfec740b0"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "web_intel"
+ ],
+ "validation": {
+  "id": "github.com/projectdiscovery/katana",
+  "checked_at": "2026-12-07T05:33:10Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/projectdiscovery/katana",
+  "archived": false,
+  "default_branch": "dev",
+  "head_commit": "954b4b17ffac72d5f09fc9d862b052b706961cb8",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.md",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/projectdiscovery/katana",
+  "name": "Katana",
+  "original_url": "https://github.com/projectdiscovery/katana",
+  "canonical_url": "https://github.com/projectdiscovery/katana",
+  "owner": "projectdiscovery",
+  "host": "github.com",
+  "categories": [
+   "web_intel"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "go"
+  ],
+  "default_branch": "dev",
+  "pinned_commit": "954b4b17ffac72d5f09fc9d862b052b706961cb8",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,go",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 31.1,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 1,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

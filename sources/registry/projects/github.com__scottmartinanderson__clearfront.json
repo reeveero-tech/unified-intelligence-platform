@@ -1,0 +1,139 @@
+{
+ "id": "github.com/scottmartinanderson/clearfront",
+ "name": "Clearfront",
+ "original_url": "https://github.com/scottmartinanderson/clearfront",
+ "owner": "scottmartinanderson",
+ "repo": "clearfront",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:00:57Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T06:00:58Z",
+   "note": "mirror 3.5 MB, 6 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T06:00:58Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T06:00:58Z",
+   "note": "ecosystems=['container', 'python'] hooks=0 secrets=1"
+  }
+ ],
+ "canonical_url": "https://github.com/scottmartinanderson/clearfront",
+ "pinned_commit": "4fa50326283c77fad0d84e93d0367b50944fb8e3",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/scottmartinanderson/clearfront.git",
+ "store_size_mb": 3.5,
+ "tags": 6,
+ "integrity": "ok",
+ "file_count": 120,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile",
+   "docker-compose.yml"
+  ],
+  "python": [
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "aws_access_key",
+    "file": "tests/test_github_code_search.py"
+   }
+  ]
+ },
+ "root_commits": [
+  "9d1308bf0b5ed691f8ab237dba20166d3cdb8190"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "uncategorized"
+ ],
+ "validation": {
+  "id": "github.com/scottmartinanderson/clearfront",
+  "checked_at": "2026-12-07T05:33:12Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/scottmartinanderson/clearfront",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "4fa50326283c77fad0d84e93d0367b50944fb8e3",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/scottmartinanderson/clearfront",
+  "name": "Clearfront",
+  "original_url": "https://github.com/scottmartinanderson/clearfront",
+  "canonical_url": "https://github.com/scottmartinanderson/clearfront",
+  "owner": "scottmartinanderson",
+  "host": "github.com",
+  "categories": [
+   "uncategorized"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "4fa50326283c77fad0d84e93d0367b50944fb8e3",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 3.5,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 1,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

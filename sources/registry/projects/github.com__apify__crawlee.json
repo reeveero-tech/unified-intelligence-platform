@@ -1,0 +1,150 @@
+{
+ "id": "github.com/apify/crawlee",
+ "name": "Crawlee",
+ "original_url": "https://github.com/apify/crawlee",
+ "owner": "apify",
+ "repo": "crawlee",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:39:11Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:39:21Z",
+   "note": "mirror 243.7 MB, 655 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:39:24Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:39:24Z",
+   "note": "ecosystems=['node'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/apify/crawlee",
+ "pinned_commit": "16487d1c3c2be9b4c0d19a73a32f0b1a872b737d",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/apify/crawlee.git",
+ "store_size_mb": 243.7,
+ "tags": 655,
+ "integrity": "ok",
+ "file_count": 3289,
+ "legal_files": [
+  "LICENSE.md"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "node": [
+   "docs/package.json",
+   "package.json",
+   "packages/basic-crawler/package.json",
+   "packages/browser-crawler/package.json",
+   "packages/browser-pool/package.json",
+   "packages/cheerio-crawler/package.json",
+   "packages/cli/package.json",
+   "packages/core/package.json",
+   "packages/crawlee/package.json",
+   "packages/fs-storage/package.json",
+   "packages/http-client/package.json",
+   "packages/http-crawler/package.json",
+   "packages/impit-client/package.json",
+   "packages/otel/package.json",
+   "packages/playwright-crawler/package.json",
+   "packages/puppeteer-crawler/package.json",
+   "packages/stagehand-crawler/package.json",
+   "packages/templates/package.json",
+   "packages/types/package.json",
+   "packages/upgrade/package.json",
+   "packages/utils/package.json",
+   "pnpm-lock.yaml",
+   "website/package.json",
+   "website/roa-loader/package.json"
+  ]
+ },
+ "ecosystems": [
+  "node"
+ ],
+ "install_hooks_flagged": [
+  "package.json#prepare"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "38a55bd7cc1f6f30af071acd025ebdea54d4d0e6"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "web_intel"
+ ],
+ "validation": {
+  "id": "github.com/apify/crawlee",
+  "checked_at": "2026-12-07T05:32:52Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/apify/crawlee",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "16487d1c3c2be9b4c0d19a73a32f0b1a872b737d",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.md",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/apify/crawlee",
+  "name": "Crawlee",
+  "original_url": "https://github.com/apify/crawlee",
+  "canonical_url": "https://github.com/apify/crawlee",
+  "owner": "apify",
+  "host": "github.com",
+  "categories": [
+   "web_intel"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "node"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "16487d1c3c2be9b4c0d19a73a32f0b1a872b737d",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:node",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 243.7,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "package.json#prepare"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

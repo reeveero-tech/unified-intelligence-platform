@@ -1,0 +1,115 @@
+{
+ "id": "github.com/dave-theunsub/clamtk",
+ "name": "ClamTk",
+ "original_url": "https://github.com/dave-theunsub/clamtk",
+ "owner": "dave-theunsub",
+ "repo": "clamtk",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:43:11Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:43:11Z",
+   "note": "mirror 0.6 MB, 11 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:43:11Z",
+   "note": "BSD-3-Clause"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:43:11Z",
+   "note": "ecosystems=[] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/dave-theunsub/clamtk",
+ "pinned_commit": "694833d27c800e7c3ac4ff6dd44f0b2e65025260",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/dave-theunsub/clamtk.git",
+ "store_size_mb": 0.6,
+ "tags": 11,
+ "integrity": "ok",
+ "file_count": 32,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {},
+ "ecosystems": [],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "c6737ff0ead22a2635f2c1b5e7dcd0f5c4662211"
+ ],
+ "license_spdx": [
+  "BSD-3-Clause"
+ ],
+ "categories": [
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/dave-theunsub/clamtk",
+  "checked_at": "2026-12-07T05:32:57Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/dave-theunsub/clamtk",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "694833d27c800e7c3ac4ff6dd44f0b2e65025260",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "BSD-3-Clause"
+   }
+  ],
+  "license_spdx": [
+   "BSD-3-Clause"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/dave-theunsub/clamtk",
+  "name": "ClamTk",
+  "original_url": "https://github.com/dave-theunsub/clamtk",
+  "canonical_url": "https://github.com/dave-theunsub/clamtk",
+  "owner": "dave-theunsub",
+  "host": "github.com",
+  "categories": [
+   "defensive_monitoring"
+  ],
+  "license_spdx": [
+   "BSD-3-Clause"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "master",
+  "pinned_commit": "694833d27c800e7c3ac4ff6dd44f0b2e65025260",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 0.6,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

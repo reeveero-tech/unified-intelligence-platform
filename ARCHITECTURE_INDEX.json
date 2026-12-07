@@ -9,6 +9,10 @@
    "description": "Copy to .env and fill in. Never commit .env. There are deliberately no working defaults."
   },
   {
+   "path": ".github/workflows/ci.yml",
+   "description": "name: ci"
+  },
+  {
    "path": ".gitignore",
    "description": "Ignore runtime data, envs, build output and secrets"
   },
@@ -26,7 +30,7 @@
   },
   {
    "path": "README.md",
-   "description": "Unified Intelligence Platform"
+   "description": "Unified Intelligence Platform (UIP)"
   },
   {
    "path": "backend/Dockerfile",
@@ -297,6 +301,10 @@
    "description": "DNS resolver settings for platform and containers."
   },
   {
+   "path": "backend/app/network/egress_proxy.py",
+   "description": "Deny by default: a request whose host is not in the task's declared_destinations is answered 403 and never dialled."
+  },
+  {
    "path": "backend/app/network/external_api_manager.py",
    "description": "Registry of external APIs, keys (secret refs), quotas."
   },
@@ -314,7 +322,7 @@
   },
   {
    "path": "backend/app/network/network_request_logging.py",
-   "description": "Logs every outbound request: tool, destination, bytes, status."
+   "description": "Tests: tests/unit/test_egress_proxy.py (sink contract), integration via DB session factory."
   },
   {
    "path": "backend/app/network/proxy_configuration.py",
@@ -358,7 +366,7 @@
   },
   {
    "path": "backend/app/orchestration/retry_manager.py",
-   "description": "manifest retry.backoff_seconds.  Tests: tests/integration/test_e2e.py::test_failure_retries_then_fails"
+   "description": "manifest retry.backoff_seconds.  Single source of retry policy: manifest retry.retry_on is authoritative for every failure kind, including"
   },
   {
    "path": "backend/app/orchestration/task_queue_manager.py",
@@ -378,7 +386,7 @@
   },
   {
    "path": "backend/app/orchestration/workflow_engine.py",
-   "description": "Interprets workflow definitions (DAG of steps with input bindings)."
+   "description": "steps run when all `needs` are terminal; independent steps run in parallel up to `max_parallel`"
   },
   {
    "path": "backend/app/runtime/__init__.py",
@@ -422,7 +430,7 @@
   },
   {
    "path": "backend/app/runtime/python_runtime.py",
-   "description": "when a per-tool venv exists (created by the installation manager, phase 4), else the platform interpreter"
+   "description": "when a per-tool venv exists. The platform interpreter is used ONLY for trust=builtin tools; any other tool without"
   },
   {
    "path": "backend/app/runtime/rust_runtime.py",
@@ -673,8 +681,28 @@
    "description": "Default platform configuration (lowest precedence; overridden by env vars UIP_*). Loaded by core/config_manager."
   },
   {
+   "path": "config/seccomp/tool-worker.json",
+   "description": "defaultAction\": \"SCMP_ACT_ERRNO\","
+  },
+  {
+   "path": "config/seccomp/tool-worker.json.md",
+   "description": "tool-worker.json"
+  },
+  {
+   "path": "config/taxonomy.json",
+   "description": "]}"
+  },
+  {
+   "path": "config/taxonomy.json.md",
+   "description": "taxonomy.json"
+  },
+  {
    "path": "db/schema.sql",
    "description": "SUPERSEDED by backend/app/storage/models.py + backend/alembic (ADR-0016). Kept as phase-0 reference only."
+  },
+  {
+   "path": "docker-compose.nocgroup.yml",
+   "description": "ONLY for hosts whose cgroup v2 hierarchy cannot be delegated (nested CI sandboxes). Removes container-level"
   },
   {
    "path": "docker-compose.yml",
@@ -745,6 +773,10 @@
    "description": "ADR-0016: ORM models + Alembic migrations are the executable schema"
   },
   {
+   "path": "docs/adr/0017-source-store-and-import-states.md",
+   "description": "ADR-0017: Independent source store and separated import / preparation / execution states"
+  },
+  {
    "path": "docs/architecture/ARCHITECTURE_DECISIONS.md",
    "description": "Architecture Decisions"
   },
@@ -778,7 +810,7 @@
   },
   {
    "path": "docs/architecture/IMPLEMENTATION_ROADMAP.md",
-   "description": "Implementation Roadmap"
+   "description": "CURRENT STATUS (2026-12-07).** Phase 1 delivered API/auth, DB, queue, workers and recovery (originally planned for phases 2-3)."
   },
   {
    "path": "docs/architecture/NETWORK_DESIGN.md",
@@ -806,11 +838,23 @@
   },
   {
    "path": "docs/audit/ARCHITECTURE_AUDIT.md",
-   "description": "Architecture Audit — Unified Intelligence Platform (phase 1 skeleton)"
+   "description": "HISTORICAL BASELINE (pre-Phase-1 skeleton).** This audit describes the 240-file skeleton before any implementation. It is kept as a record and does NOT describe"
+  },
+  {
+   "path": "docs/audit/INDEPENDENT_REVIEW_2026-12-07.md",
+   "description": "مراجعة مستقلة لآخر نسخة من Unified Intelligence Platform"
   },
   {
    "path": "docs/implementation/PHASE_1_IMPLEMENTATION_REPORT.md",
    "description": "Phase 1 Implementation Report: bootable platform with a tested end-to-end execution cycle"
+  },
+  {
+   "path": "docs/implementation/PHASE_2_REMEDIATION_AND_IMPORT_REPORT.md",
+   "description": "Phase 2 — Remediation and source import report"
+  },
+  {
+   "path": "dump.rdb",
+   "description": "REDIS0012\tredis-ver\u00058.0.5"
   },
   {
    "path": "frontend/.dockerignore",
@@ -965,6 +1009,14 @@
    "description": "tool-manifest.schema.json (sidecar)"
   },
   {
+   "path": "manifests/schema/workflow.schema.json",
+   "description": "$id\": \"uip/workflow.schema.json\","
+  },
+  {
+   "path": "manifests/schema/workflow.schema.json.md",
+   "description": "workflow.schema.json"
+  },
+  {
    "path": "manifests/tools/README.md",
    "description": "manifests/tools/"
   },
@@ -985,16 +1037,24 @@
    "description": "Pytest configuration: asyncio auto mode; backend and repo root on sys.path via tests/conftest.py."
   },
   {
+   "path": "scripts/classify_projects.py",
+   "description": "keyword rules over its name, repo id and detected ecosystems. A project is stored ONCE; categories are labels."
+  },
+  {
    "path": "scripts/generate_file_map.py",
    "description": "Regenerate docs/architecture/FILE_MAP.md and ARCHITECTURE_INDEX.json from the file tree, taking each file's"
   },
   {
+   "path": "scripts/import_report.py",
+   "description": "results and import registry. Outputs:"
+  },
+  {
    "path": "scripts/import_tool.py",
-   "description": "Import one tool: git clone --mirror (history, tags), git lfs fetch --all, submodule update --recursive, checkout into collection/<category>/<id>, create draft m"
+   "description": "collection/_store/<host>/<owner>/<repo>.git   full `git clone --mirror` (all history, branches, tags)"
   },
   {
    "path": "scripts/index_sources.py",
-   "description": "Parse sources/input-sources.md, normalize URLs (lowercase host, strip .git/trailing slash), classify source type by URL pattern + registry lookups, detect dupli"
+   "description": "normalizes URLs to a canonical key (host/owner/repo, lowercase, no .git / trailing slash / tree paths),"
   },
   {
    "path": "scripts/scan_secrets.py",
@@ -1005,12 +1065,80 @@
    "description": "Validate all manifests/tools/*.json against the schema; used in CI."
   },
   {
+   "path": "scripts/validate_sources.py",
+   "description": "reachability + canonical location (HTTP redirects reveal renamed/transferred repos)"
+  },
+  {
    "path": "sources/README.md",
    "description": "sources/"
   },
   {
+   "path": "sources/index/duplicates.json",
+   "description": ""
+  },
+  {
+   "path": "sources/index/duplicates.json.md",
+   "description": "duplicates.json"
+  },
+  {
+   "path": "sources/index/github_metadata.json",
+   "description": "github.com/abrignoni/ileapp\": {"
+  },
+  {
+   "path": "sources/index/github_metadata.json.md",
+   "description": "github_metadata.json"
+  },
+  {
+   "path": "sources/index/import_log.jsonl",
+   "description": ""
+  },
+  {
+   "path": "sources/index/registry.json",
+   "description": "codeberg.org/consenttheater/playbill\": {"
+  },
+  {
+   "path": "sources/index/registry.json.md",
+   "description": "registry.json"
+  },
+  {
+   "path": "sources/index/source_index.json",
+   "description": "["
+  },
+  {
+   "path": "sources/index/source_index.json.md",
+   "description": "source_index.json"
+  },
+  {
+   "path": "sources/index/summary.json",
+   "description": "lists\": ["
+  },
+  {
+   "path": "sources/index/summary.json.md",
+   "description": "summary.json"
+  },
+  {
+   "path": "sources/index/validation.jsonl",
+   "description": ""
+  },
+  {
    "path": "sources/input-sources.md",
    "description": "Input sources"
+  },
+  {
+   "path": "sources/lists/list-600-projects.md",
+   "description": "600 مشروع وأداة"
+  },
+  {
+   "path": "sources/reports/import_summary.json",
+   "description": "source_lists\": ["
+  },
+  {
+   "path": "sources/reports/import_summary.json.md",
+   "description": "import_summary.json"
+  },
+  {
+   "path": "sources/reports/projects.csv",
+   "description": "id,name,original_url,canonical_url,owner,host,categories,license_spdx,license_status,language,ecosystems,default_branch,pinned_commit,repo_status,import_state,v"
   },
   {
    "path": "sources/source-index.schema.json",
@@ -1079,6 +1207,18 @@
   {
    "path": "tests/structural/test_manifest_schema.py",
    "description": "Structural test: manifest JSON schema required fields == contracts.manifest.REQUIRED_FIELDS.\"\"\""
+  },
+  {
+   "path": "tests/unit/test_egress_proxy.py",
+   "description": "Unit tests: egress proxy allowlist enforcement (deny-by-default, 403/407) and decision logging.\"\"\""
+  },
+  {
+   "path": "tests/unit/test_runtime_hardening.py",
+   "description": "Security gate: bounded output, venv refusal, unified retry policy (no DB/Redis needed).\"\"\""
+  },
+  {
+   "path": "tests/unit/test_workflow_engine.py",
+   "description": "Unit tests: workflow engine DAG, fan-out/fan-in, approvals, failure policy, crash resume, cycle detection.\"\"\""
   },
   {
    "path": "workers/__init__.py",

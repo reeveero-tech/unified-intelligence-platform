@@ -1,0 +1,212 @@
+{
+ "id": "github.com/open-jarvis/openjarvis",
+ "name": "OpenJarvis",
+ "original_url": "https://github.com/open-jarvis/OpenJarvis",
+ "owner": "open-jarvis",
+ "repo": "OpenJarvis",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:51:07Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:51:18Z",
+   "note": "mirror 156.3 MB, 412 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:51:22Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:51:22Z",
+   "note": "ecosystems=['c_cpp', 'container', 'node', 'python', 'rust'] hooks=1 secrets=14"
+  }
+ ],
+ "canonical_url": "https://github.com/open-jarvis/OpenJarvis",
+ "pinned_commit": "6d5f2efb44c6871d0c0bb036574f3a0eebb4ddc6",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/open-jarvis/OpenJarvis.git",
+ "store_size_mb": 156.3,
+ "tags": 412,
+ "integrity": "ok",
+ "file_count": 2240,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "Makefile"
+  ],
+  "container": [
+   "deploy/docker/Dockerfile",
+   "deploy/docker/docker-compose.yml"
+  ],
+  "node": [
+   "frontend/package-lock.json",
+   "frontend/package.json"
+  ],
+  "rust": [
+   "frontend/src-tauri/Cargo.toml",
+   "rust/Cargo.toml"
+  ],
+  "python": [
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "node",
+  "python",
+  "rust"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "aws_access_key",
+    "file": "docs/user-guide/security.md"
+   },
+   {
+    "rule": "aws_access_key",
+    "file": "tests/analytics/test_redaction.py"
+   },
+   {
+    "rule": "aws_access_key",
+    "file": "tests/security/test_boundary_guard.py"
+   },
+   {
+    "rule": "aws_access_key",
+    "file": "tests/security/test_credential_stripper.py"
+   },
+   {
+    "rule": "aws_access_key",
+    "file": "tests/security/test_log_sanitization.py"
+   },
+   {
+    "rule": "aws_access_key",
+    "file": "tests/security/test_scanner.py"
+   },
+   {
+    "rule": "github_token",
+    "file": "tests/security/test_credential_stripper.py"
+   },
+   {
+    "rule": "github_token",
+    "file": "tests/security/test_taint.py"
+   },
+   {
+    "rule": "slack_token",
+    "file": "tests/analytics/test_redaction.py"
+   },
+   {
+    "rule": "slack_token",
+    "file": "tests/channels/test_slack_messaging.py"
+   },
+   {
+    "rule": "slack_token",
+    "file": "tests/connectors/test_slack_connector.py"
+   },
+   {
+    "rule": "slack_token",
+    "file": "tests/security/test_log_sanitization.py"
+   },
+   {
+    "rule": "slack_token",
+    "file": "tests/security/test_scanner.py"
+   },
+   {
+    "rule": "slack_token",
+    "file": "tests/server/test_connectors_router.py"
+   }
+  ]
+ },
+ "root_commits": [
+  "8798e2ee4f5c548c5de1236a3e2891fe2520e992"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "ai_agents"
+ ],
+ "validation": {
+  "id": "github.com/open-jarvis/openjarvis",
+  "checked_at": "2026-12-07T05:33:07Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/open-jarvis/OpenJarvis",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "6d5f2efb44c6871d0c0bb036574f3a0eebb4ddc6",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/open-jarvis/openjarvis",
+  "name": "OpenJarvis",
+  "original_url": "https://github.com/open-jarvis/OpenJarvis",
+  "canonical_url": "https://github.com/open-jarvis/OpenJarvis",
+  "owner": "open-jarvis",
+  "host": "github.com",
+  "categories": [
+   "ai_agents"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "node",
+   "python",
+   "rust"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "6d5f2efb44c6871d0c0bb036574f3a0eebb4ddc6",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,node,python,rust",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 156.3,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 14,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

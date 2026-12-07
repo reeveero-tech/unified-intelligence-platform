@@ -1,0 +1,64 @@
+{
+ "id": "gnu.org/software/ddrescue",
+ "name": "GNU ddrescue",
+ "original_url": "https://www.gnu.org/software/ddrescue/",
+ "owner": null,
+ "repo": null,
+ "host": "gnu.org",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "rejected",
+ "history": [
+  {
+   "state": "rejected",
+   "at": "2026-12-07T06:02:23Z",
+   "note": "upstream not_a_git_repository_url: URL is a project homepage, not a repository; upstream source location must be resolved manually"
+  }
+ ],
+ "categories": [
+  "dfir"
+ ],
+ "validation": {
+  "id": "gnu.org/software/ddrescue",
+  "checked_at": "2026-12-07T05:33:18Z",
+  "issues": [
+   "URL is a project homepage, not a repository; upstream source location must be resolved manually"
+  ],
+  "reachable": true,
+  "http_status": 200,
+  "repo_status": "not_a_git_repository_url",
+  "license_status": "needs_review"
+ },
+ "summary": {
+  "id": "gnu.org/software/ddrescue",
+  "name": "GNU ddrescue",
+  "original_url": "https://www.gnu.org/software/ddrescue/",
+  "canonical_url": null,
+  "owner": null,
+  "host": "gnu.org",
+  "categories": [
+   "dfir"
+  ],
+  "license_spdx": [],
+  "license_status": "needs_review",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": null,
+  "pinned_commit": null,
+  "repo_status": "not_a_git_repository_url",
+  "import_state": "rejected",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "URL is a project homepage, not a repository; upstream source location must be resolved manually",
+   "upstream not_a_git_repository_url: URL is a project homepage, not a repository; upstream source location must be resolved manually"
+  ]
+ }
+}

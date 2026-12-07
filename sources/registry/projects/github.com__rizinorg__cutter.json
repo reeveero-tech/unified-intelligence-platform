@@ -1,0 +1,145 @@
+{
+ "id": "github.com/rizinorg/cutter",
+ "name": "Cutter",
+ "original_url": "https://github.com/rizinorg/cutter",
+ "owner": "rizinorg",
+ "repo": "cutter",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:00:25Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T06:00:28Z",
+   "note": "mirror 34.1 MB, 73 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T06:00:38Z",
+   "note": "AGPL-3.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T06:00:38Z",
+   "note": "ecosystems=['c_cpp', 'container'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/rizinorg/cutter",
+ "pinned_commit": "5d44c1dee00c614258aca7f7c62edff0c3e2e73d",
+ "default_branch": "dev",
+ "store_path": "collection/_store/github.com/rizinorg/cutter.git",
+ "store_size_mb": 34.1,
+ "tags": 73,
+ "integrity": "ok",
+ "file_count": 922,
+ "legal_files": [
+  "COPYING"
+ ],
+ "submodules": [
+  {
+   "path": "rizin",
+   "url": "https://github.com/rizinorg/rizin",
+   "mirrored": false,
+   "error": "fatal: could not open '/workspace/uip/collection/_store/github.com/rizinorg/rizin.git.partial/objects/pack/tmp_pack_PZQWbR' for reading: No such file or directory\nfatal: fetch-pack: invalid index-pack"
+  },
+  {
+   "path": "src/translations",
+   "url": "https://github.com/rizinorg/cutter-translations",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "CMakeLists.txt",
+   "dist/CMakeLists.txt",
+   "docker/Makefile",
+   "docs/Makefile",
+   "src/CMakeLists.txt"
+  ],
+  "container": [
+   "docker/Dockerfile"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "bb860098edb67485037a93970689b1a12a8af4bc"
+ ],
+ "license_spdx": [
+  "AGPL-3.0"
+ ],
+ "categories": [
+  "malware_re"
+ ],
+ "validation": {
+  "id": "github.com/rizinorg/cutter",
+  "checked_at": "2026-12-07T05:33:12Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/rizinorg/cutter",
+  "archived": false,
+  "default_branch": "dev",
+  "head_commit": "5d44c1dee00c614258aca7f7c62edff0c3e2e73d",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "COPYING",
+    "spdx": "AGPL-3.0"
+   }
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/rizinorg/cutter",
+  "name": "Cutter",
+  "original_url": "https://github.com/rizinorg/cutter",
+  "canonical_url": "https://github.com/rizinorg/cutter",
+  "owner": "rizinorg",
+  "host": "github.com",
+  "categories": [
+   "malware_re"
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container"
+  ],
+  "default_branch": "dev",
+  "pinned_commit": "5d44c1dee00c614258aca7f7c62edff0c3e2e73d",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 34.1,
+  "submodules": 2,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

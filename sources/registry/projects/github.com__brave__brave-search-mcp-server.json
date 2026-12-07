@@ -1,0 +1,138 @@
+{
+ "id": "github.com/brave/brave-search-mcp-server",
+ "name": "Brave Search MCP Server",
+ "original_url": "https://github.com/brave/brave-search-mcp-server",
+ "owner": "brave",
+ "repo": "brave-search-mcp-server",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:02Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:42:02Z",
+   "note": "mirror 1.6 MB, 105 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:42:02Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:42:02Z",
+   "note": "ecosystems=['container', 'node'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/brave/brave-search-mcp-server",
+ "pinned_commit": "4ec7ebb19cb86044357d0a4b1ccccdbd81cf5246",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/brave/brave-search-mcp-server.git",
+ "store_size_mb": 1.6,
+ "tags": 105,
+ "integrity": "ok",
+ "file_count": 98,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile",
+   "docker-compose.yml"
+  ],
+  "node": [
+   "package-lock.json",
+   "package.json"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "node"
+ ],
+ "install_hooks_flagged": [
+  "package.json#prepare"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "68a25a68ceae34776739d62751c2e5ef2fc96276"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "mcp_servers",
+  "osint",
+  "web_intel"
+ ],
+ "validation": {
+  "id": "github.com/brave/brave-search-mcp-server",
+  "checked_at": "2026-12-07T05:32:55Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/brave/brave-search-mcp-server",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "4ec7ebb19cb86044357d0a4b1ccccdbd81cf5246",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/brave/brave-search-mcp-server",
+  "name": "Brave Search MCP Server",
+  "original_url": "https://github.com/brave/brave-search-mcp-server",
+  "canonical_url": "https://github.com/brave/brave-search-mcp-server",
+  "owner": "brave",
+  "host": "github.com",
+  "categories": [
+   "mcp_servers",
+   "osint",
+   "web_intel"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "node"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "4ec7ebb19cb86044357d0a4b1ccccdbd81cf5246",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,node",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 1.6,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "package.json#prepare"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

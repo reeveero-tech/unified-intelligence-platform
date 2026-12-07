@@ -1,0 +1,135 @@
+{
+ "id": "github.com/microsoft/sysmonforlinux",
+ "name": "Sysmon for Linux",
+ "original_url": "https://github.com/microsoft/SysmonForLinux",
+ "owner": "microsoft",
+ "repo": "SysmonForLinux",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:48:45Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:48:45Z",
+   "note": "mirror 8.1 MB, 18 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:48:46Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:48:46Z",
+   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/microsoft/Sysmon-Linux",
+ "pinned_commit": "312fe35f85fa9e5ff2d7aa9ab817bbce3d6a313d",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/microsoft/Sysmon-Linux.git",
+ "store_size_mb": 8.1,
+ "tags": 18,
+ "integrity": "ok",
+ "file_count": 223,
+ "legal_files": [
+  "LICENSE.txt"
+ ],
+ "submodules": [
+  {
+   "path": "sysmonCommon",
+   "url": "https://github.com/Microsoft/SysmonCommon.git",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "CMakeLists.txt"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "8b1494df700af27e84e4825534d485186e6109fd"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/microsoft/sysmonforlinux",
+  "checked_at": "2026-12-07T05:33:05Z",
+  "issues": [
+   "repository moved/renamed to github.com/microsoft/Sysmon-Linux"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "renamed_to": "github.com/microsoft/Sysmon-Linux",
+  "resolved_url": "https://github.com/microsoft/Sysmon-Linux",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "312fe35f85fa9e5ff2d7aa9ab817bbce3d6a313d",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.txt",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/microsoft/sysmonforlinux",
+  "name": "Sysmon for Linux",
+  "original_url": "https://github.com/microsoft/SysmonForLinux",
+  "canonical_url": "https://github.com/microsoft/Sysmon-Linux",
+  "owner": "microsoft",
+  "host": "github.com",
+  "categories": [
+   "defensive_monitoring"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "312fe35f85fa9e5ff2d7aa9ab817bbce3d6a313d",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 8.1,
+  "submodules": 1,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository moved/renamed to github.com/microsoft/Sysmon-Linux"
+  ]
+ }
+}

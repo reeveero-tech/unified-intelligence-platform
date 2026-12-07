@@ -1,0 +1,68 @@
+{
+ "id": "github.com/darthnull/iosbackup",
+ "name": "iOSbackup",
+ "original_url": "https://github.com/darthnull/iOSbackup",
+ "owner": "darthnull",
+ "repo": "iOSbackup",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "rejected",
+ "history": [
+  {
+   "state": "rejected",
+   "at": "2026-12-07T05:43:11Z",
+   "note": "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  }
+ ],
+ "categories": [
+  "mobile_devices"
+ ],
+ "validation": {
+  "id": "github.com/darthnull/iosbackup",
+  "checked_at": "2026-12-07T05:32:56Z",
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  ],
+  "http_status": 404,
+  "reachable": false,
+  "resolved_url": "https://github.com/darthnull/iOSbackup",
+  "archived": false,
+  "default_branch": null,
+  "head_commit": null,
+  "repo_status": "unavailable",
+  "license_status": "unknown"
+ },
+ "summary": {
+  "id": "github.com/darthnull/iosbackup",
+  "name": "iOSbackup",
+  "original_url": "https://github.com/darthnull/iOSbackup",
+  "canonical_url": "https://github.com/darthnull/iOSbackup",
+  "owner": "darthnull",
+  "host": "github.com",
+  "categories": [
+   "mobile_devices"
+  ],
+  "license_spdx": [],
+  "license_status": "unknown",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": null,
+  "pinned_commit": null,
+  "repo_status": "unavailable",
+  "import_state": "rejected",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+   "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  ]
+ }
+}

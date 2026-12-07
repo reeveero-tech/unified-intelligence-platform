@@ -1,0 +1,152 @@
+{
+ "id": "github.com/aquasecurity/tracee",
+ "name": "Tracee",
+ "original_url": "https://github.com/aquasecurity/tracee",
+ "owner": "aquasecurity",
+ "repo": "tracee",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:39:28Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:39:54Z",
+   "note": "mirror 233.2 MB, 88 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:39:56Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:39:56Z",
+   "note": "ecosystems=['c_cpp', 'container', 'go'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/aquasecurity/tracee",
+ "pinned_commit": "2f9dc40c20b17c2ba27f6d92b25e62790bd48a62",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/aquasecurity/tracee.git",
+ "store_size_mb": 233.2,
+ "tags": 88,
+ "integrity": "ok",
+ "file_count": 1483,
+ "legal_files": [
+  "LICENSE",
+  "NOTICE"
+ ],
+ "submodules": [
+  {
+   "path": "3rdparty/libbpf",
+   "url": "https://github.com/libbpf/libbpf.git",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "Makefile",
+   "cmd/traceectl/Makefile"
+  ],
+  "go": [
+   "api/go.mod",
+   "cmd/traceectl/go.mod",
+   "common-extended/go.mod",
+   "common/go.mod",
+   "detectors/go.mod",
+   "go.mod",
+   "types/go.mod"
+  ],
+  "container": [
+   "performance/dashboard/docker-compose.yml"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "go"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "b30fc5c5fef87c30c6259af8754774996e87938f"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/aquasecurity/tracee",
+  "checked_at": "2026-12-07T05:32:52Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/aquasecurity/tracee",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "2f9dc40c20b17c2ba27f6d92b25e62790bd48a62",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/aquasecurity/tracee",
+  "name": "Tracee",
+  "original_url": "https://github.com/aquasecurity/tracee",
+  "canonical_url": "https://github.com/aquasecurity/tracee",
+  "owner": "aquasecurity",
+  "host": "github.com",
+  "categories": [
+   "defensive_monitoring"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "go"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "2f9dc40c20b17c2ba27f6d92b25e62790bd48a62",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,go",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 233.2,
+  "submodules": 1,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

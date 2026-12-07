@@ -1,0 +1,127 @@
+{
+ "id": "github.com/felt/tippecanoe",
+ "name": "Tippecanoe",
+ "original_url": "https://github.com/felt/tippecanoe",
+ "owner": "felt",
+ "repo": "tippecanoe",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:11Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:44:33Z",
+   "note": "mirror 163.8 MB, 190 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:44:35Z",
+   "note": "BSD-2-Clause"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:44:35Z",
+   "note": "ecosystems=['c_cpp'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/felt/tippecanoe",
+ "pinned_commit": "a888304b19cf1ed144341a8218a9421f47248d4e",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/felt/tippecanoe.git",
+ "store_size_mb": 163.8,
+ "tags": 190,
+ "integrity": "ok",
+ "file_count": 562,
+ "legal_files": [
+  "LICENSE.md"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "Makefile"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "c3cda93a77311b03d21b93ec6d89ee7ff50f5a49"
+ ],
+ "license_spdx": [
+  "BSD-2-Clause"
+ ],
+ "categories": [
+  "geoint"
+ ],
+ "validation": {
+  "id": "github.com/felt/tippecanoe",
+  "checked_at": "2026-12-07T05:32:58Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/felt/tippecanoe",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "a888304b19cf1ed144341a8218a9421f47248d4e",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.md",
+    "spdx": "BSD-2-Clause"
+   }
+  ],
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/felt/tippecanoe",
+  "name": "Tippecanoe",
+  "original_url": "https://github.com/felt/tippecanoe",
+  "canonical_url": "https://github.com/felt/tippecanoe",
+  "owner": "felt",
+  "host": "github.com",
+  "categories": [
+   "geoint"
+  ],
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "a888304b19cf1ed144341a8218a9421f47248d4e",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 163.8,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

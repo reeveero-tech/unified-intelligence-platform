@@ -1,0 +1,253 @@
+{
+ "id": "github.com/dbt-labs/dbt-core",
+ "name": "dbt Core",
+ "original_url": "https://github.com/dbt-labs/dbt-core",
+ "owner": "dbt-labs",
+ "repo": "dbt-core",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:43:11Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:43:25Z",
+   "note": "mirror 193.9 MB, 391 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:43:26Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:43:26Z",
+   "note": "ecosystems=['c_cpp', 'container', 'node', 'python', 'rust'] hooks=0 secrets=1"
+  }
+ ],
+ "canonical_url": "https://github.com/dbt-labs/dbt",
+ "pinned_commit": "66eddba6bb05b30fb34422e5bcd121623a1223a0",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/dbt-labs/dbt.git",
+ "store_size_mb": 193.9,
+ "tags": 391,
+ "integrity": "ok",
+ "file_count": 7085,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "rust": [
+   "Cargo.toml",
+   "crates/adbc-record-replay/Cargo.toml",
+   "crates/dbt-adapter-core/Cargo.toml",
+   "crates/dbt-adapter-engine/Cargo.toml",
+   "crates/dbt-adapter-sql/Cargo.toml",
+   "crates/dbt-adapter/Cargo.toml",
+   "crates/dbt-adbc/Cargo.toml",
+   "crates/dbt-agate/Cargo.toml",
+   "crates/dbt-artifact-download/Cargo.toml",
+   "crates/dbt-auth/Cargo.toml",
+   "crates/dbt-base/Cargo.toml",
+   "crates/dbt-cancel/Cargo.toml",
+   "crates/dbt-ci/Cargo.toml",
+   "crates/dbt-clap-core/Cargo.toml",
+   "crates/dbt-classification-types/Cargo.toml",
+   "crates/dbt-cloud-api/Cargo.toml",
+   "crates/dbt-cloud-config/Cargo.toml",
+   "crates/dbt-common/Cargo.toml",
+   "crates/dbt-compilation/Cargo.toml",
+   "crates/dbt-csv/Cargo.toml",
+   "crates/dbt-dag/Cargo.toml",
+   "crates/dbt-datafusion-errors/Cargo.toml",
+   "crates/dbt-defer/Cargo.toml",
+   "crates/dbt-deps/Cargo.toml",
+   "crates/dbt-df-providers/Cargo.toml",
+   "crates/dbt-dist-classify/Cargo.toml",
+   "crates/dbt-dist/Cargo.toml",
+   "crates/dbt-docs-core/Cargo.toml",
+   "crates/dbt-docs-server/Cargo.toml",
+   "crates/dbt-env/Cargo.toml",
+   "crates/dbt-error/Cargo.toml",
+   "crates/dbt-features/Cargo.toml",
+   "crates/dbt-file-security/Cargo.toml",
+   "crates/dbt-flags/Cargo.toml",
+   "crates/dbt-freshness/Cargo.toml",
+   "crates/dbt-frontend-common/Cargo.toml",
+   "crates/dbt-goldie/Cargo.toml",
+   "crates/dbt-handles/Cargo.toml",
+   "crates/dbt-index-core/Cargo.toml",
+   "crates/dbt-init/Cargo.toml",
+   "crates/dbt-jinja-ctx/Cargo.toml",
+   "crates/dbt-jinja-filters/Cargo.toml",
+   "crates/dbt-jinja-utils/Cargo.toml",
+   "crates/dbt-jinja-vars/Cargo.toml",
+   "crates/dbt-lease/Cargo.toml",
+   "crates/dbt-lineage-core/Cargo.toml",
+   "crates/dbt-loader/Cargo.toml",
+   "crates/dbt-login/Cargo.toml",
+   "crates/dbt-main/Cargo.toml",
+   "crates/dbt-metadata-parquet/Cargo.toml",
+   "crates/dbt-metadata/Cargo.toml",
+   "crates/dbt-metricflow/Cargo.toml",
+   "crates/dbt-parser/Cargo.toml",
+   "crates/dbt-path/Cargo.toml",
+   "crates/dbt-platform-auth/Cargo.toml",
+   "crates/dbt-platform/Cargo.toml",
+   "crates/dbt-pretty-table/Cargo.toml",
+   "crates/dbt-proc-macros/Cargo.toml",
+   "crates/dbt-profile-schemas/Cargo.toml",
+   "crates/dbt-profile/Cargo.toml",
+   "crates/dbt-pse/Cargo.toml",
+   "crates/dbt-python-core/Cargo.toml",
+   "crates/dbt-runtime-macros/Cargo.toml",
+   "crates/dbt-runtime/Cargo.toml",
+   "crates/dbt-sa-adapter-tests/Cargo.toml",
+   "crates/dbt-sa-cli/Cargo.toml",
+   "crates/dbt-sa-python/Cargo.toml",
+   "crates/dbt-scheduler/Cargo.toml",
+   "crates/dbt-schema-store/Cargo.toml",
+   "crates/dbt-schemas-core/Cargo.toml",
+   "crates/dbt-schemas/Cargo.toml",
+   "crates/dbt-selector-parser/Cargo.toml",
+   "crates/dbt-skills/Cargo.toml",
+   "crates/dbt-sql-base/Cargo.toml",
+   "crates/dbt-sql-keywords/Cargo.toml",
+   "crates/dbt-sqlparser-compat/Cargo.toml",
+   "crates/dbt-state/Cargo.toml",
+   "crates/dbt-tasks-core/Cargo.toml",
+   "crates/dbt-tasks-sa/Cargo.toml",
+   "crates/dbt-telemetry/Cargo.toml",
+   "crates/dbt-test-containers/Cargo.toml",
+   "crates/dbt-test-primitives/Cargo.toml",
+   "crates/dbt-test-utils/Cargo.toml",
+   "crates/dbt-tracing/Cargo.toml",
+   "crates/dbt-tracked-stmt/Cargo.toml",
+   "crates/dbt-tui-progress/Cargo.toml",
+   "crates/dbt-vortex/Cargo.toml",
+   "crates/minijinja-typecheck-builtins/Cargo.toml",
+   "crates/proto-rust-macros/Cargo.toml",
+   "crates/proto-rust/Cargo.toml",
+   "crates/vortex-client/Cargo.toml",
+   "crates/vortex-events/Cargo.toml"
+  ],
+  "container": [
+   "crates/dbt-docs-server/Dockerfile",
+   "crates/dbt-docs-server/docker-compose.yml"
+  ],
+  "node": [
+   "crates/dbt-docs-server/package.json",
+   "crates/dbt-docs-server/pnpm-lock.yaml"
+  ],
+  "c_cpp": [
+   "crates/dbt-jinja/Makefile"
+  ],
+  "python": [
+   "crates/dbt-sa-python/pyproject.toml",
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "node",
+  "python",
+  "rust"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "github_token",
+    "file": "crates/dbt-deps/src/utils.rs"
+   }
+  ]
+ },
+ "root_commits": [
+  "fd7567fb4dd60530a512f3e6218050cb66f0dcea"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "offensive_security",
+  "data_platform"
+ ],
+ "validation": {
+  "id": "github.com/dbt-labs/dbt-core",
+  "checked_at": "2026-12-07T05:32:57Z",
+  "issues": [
+   "repository moved/renamed to github.com/dbt-labs/dbt"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "renamed_to": "github.com/dbt-labs/dbt",
+  "resolved_url": "https://github.com/dbt-labs/dbt",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "66eddba6bb05b30fb34422e5bcd121623a1223a0",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/dbt-labs/dbt-core",
+  "name": "dbt Core",
+  "original_url": "https://github.com/dbt-labs/dbt-core",
+  "canonical_url": "https://github.com/dbt-labs/dbt",
+  "owner": "dbt-labs",
+  "host": "github.com",
+  "categories": [
+   "offensive_security",
+   "data_platform"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "node",
+   "python",
+   "rust"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "66eddba6bb05b30fb34422e5bcd121623a1223a0",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,node,python,rust",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 193.9,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 1,
+  "issues": [
+   "repository moved/renamed to github.com/dbt-labs/dbt",
+   "secret-like strings in tree"
+  ]
+ }
+}

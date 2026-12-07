@@ -1,0 +1,136 @@
+{
+ "id": "github.com/ollama/ollama",
+ "name": "Ollama",
+ "original_url": "https://github.com/ollama/ollama",
+ "owner": "ollama",
+ "repo": "ollama",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:51:07Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:52:09Z",
+   "note": "mirror 720.8 MB, 748 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:52:10Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:52:10Z",
+   "note": "ecosystems=['c_cpp', 'container', 'go'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/ollama/ollama",
+ "pinned_commit": "5823000cfc7ce4f4d30b291503eeedd0441a9510",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/ollama/ollama.git",
+ "store_size_mb": 720.8,
+ "tags": 748,
+ "integrity": "ok",
+ "file_count": 1845,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "CMakeLists.txt",
+   "cmake/mlx/CMakeLists.txt",
+   "llama/server/CMakeLists.txt",
+   "mlx/CMakeLists.txt"
+  ],
+  "container": [
+   "Dockerfile"
+  ],
+  "go": [
+   "go.mod"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "go"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "8fa91332fa942909fb9206876e41c64599fe33ca"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "ai_agents"
+ ],
+ "validation": {
+  "id": "github.com/ollama/ollama",
+  "checked_at": "2026-12-07T05:33:07Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/ollama/ollama",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "5823000cfc7ce4f4d30b291503eeedd0441a9510",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/ollama/ollama",
+  "name": "Ollama",
+  "original_url": "https://github.com/ollama/ollama",
+  "canonical_url": "https://github.com/ollama/ollama",
+  "owner": "ollama",
+  "host": "github.com",
+  "categories": [
+   "ai_agents"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "go"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "5823000cfc7ce4f4d30b291503eeedd0441a9510",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,go",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 720.8,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

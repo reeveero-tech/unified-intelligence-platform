@@ -1,0 +1,151 @@
+{
+ "id": "github.com/fluxcd/flux2",
+ "name": "Flux CD",
+ "original_url": "https://github.com/fluxcd/flux2",
+ "owner": "fluxcd",
+ "repo": "flux2",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:14Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:44:17Z",
+   "note": "mirror 16.4 MB, 218 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:44:17Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:44:17Z",
+   "note": "ecosystems=['c_cpp', 'container', 'go'] hooks=1 secrets=2"
+  }
+ ],
+ "canonical_url": "https://github.com/fluxcd/flux2",
+ "pinned_commit": "bbaaff69c53a0c3422eef80a7612e8e9486ba3df",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/fluxcd/flux2.git",
+ "store_size_mb": 16.4,
+ "tags": 218,
+ "integrity": "ok",
+ "file_count": 836,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "c_cpp": [
+   "Makefile"
+  ],
+  "go": [
+   "go.mod"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "go"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "github_token",
+    "file": "cmd/flux/create_secret_git_test.go"
+   },
+   {
+    "rule": "github_token",
+    "file": "cmd/flux/testdata/create_secret/git/git-bearer-token.yaml"
+   }
+  ]
+ },
+ "root_commits": [
+  "ebdabaf98d8c94092dadcf88a959795d4e06b651"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "automation_orchestration"
+ ],
+ "validation": {
+  "id": "github.com/fluxcd/flux2",
+  "checked_at": "2026-12-07T05:32:58Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/fluxcd/flux2",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "bbaaff69c53a0c3422eef80a7612e8e9486ba3df",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/fluxcd/flux2",
+  "name": "Flux CD",
+  "original_url": "https://github.com/fluxcd/flux2",
+  "canonical_url": "https://github.com/fluxcd/flux2",
+  "owner": "fluxcd",
+  "host": "github.com",
+  "categories": [
+   "automation_orchestration"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "go"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "bbaaff69c53a0c3422eef80a7612e8e9486ba3df",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,go",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 16.4,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 2,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

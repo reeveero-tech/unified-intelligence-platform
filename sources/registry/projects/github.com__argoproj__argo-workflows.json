@@ -1,0 +1,155 @@
+{
+ "id": "github.com/argoproj/argo-workflows",
+ "name": "Argo Workflows",
+ "original_url": "https://github.com/argoproj/argo-workflows",
+ "owner": "argoproj",
+ "repo": "argo-workflows",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:40:58Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:41:39Z",
+   "note": "mirror 594.9 MB, 412 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:41:40Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:41:40Z",
+   "note": "ecosystems=['c_cpp', 'container', 'go', 'node', 'python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/argoproj/argo-workflows",
+ "pinned_commit": "cc0332b89255c62bbfa30820d412d8794c5572bd",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/argoproj/argo-workflows.git",
+ "store_size_mb": 594.9,
+ "tags": 412,
+ "integrity": "ok",
+ "file_count": 3810,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   ".devcontainer/builder/Dockerfile",
+   ".oss-scanner/Dockerfile",
+   "Dockerfile"
+  ],
+  "node": [
+   ".github/pr-readiness/package-lock.json",
+   ".github/pr-readiness/package.json",
+   "dev/nix/package.json",
+   "ui/package.json",
+   "ui/yarn.lock"
+  ],
+  "c_cpp": [
+   "Makefile",
+   "sdks/java/Makefile"
+  ],
+  "python": [
+   "docs/requirements.txt"
+  ],
+  "go": [
+   "go.mod",
+   "hack/embeddoc/go.mod"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "go",
+  "node",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "3ed1dfeb073829d3c4f92b95c9a74118caaec1b4"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "automation_orchestration"
+ ],
+ "validation": {
+  "id": "github.com/argoproj/argo-workflows",
+  "checked_at": "2026-12-07T05:32:53Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/argoproj/argo-workflows",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "cc0332b89255c62bbfa30820d412d8794c5572bd",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/argoproj/argo-workflows",
+  "name": "Argo Workflows",
+  "original_url": "https://github.com/argoproj/argo-workflows",
+  "canonical_url": "https://github.com/argoproj/argo-workflows",
+  "owner": "argoproj",
+  "host": "github.com",
+  "categories": [
+   "automation_orchestration"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "go",
+   "node",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "cc0332b89255c62bbfa30820d412d8794c5572bd",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,go,node,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 594.9,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "id": "github.com/oetiker/smokeping",
+ "name": "Smokeping",
+ "original_url": "https://github.com/oetiker/SmokePing",
+ "owner": "oetiker",
+ "repo": "SmokePing",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:50:35Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:50:37Z",
+   "note": "mirror 4.1 MB, 35 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:50:37Z",
+   "note": "GPL-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:50:37Z",
+   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/oetiker/SmokePing",
+ "pinned_commit": "54e23d2e48841e1579853dd45d0ed934965ef80a",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/oetiker/SmokePing.git",
+ "store_size_mb": 4.1,
+ "tags": 35,
+ "integrity": "ok",
+ "file_count": 140,
+ "legal_files": [
+  "COPYRIGHT",
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "configure.ac"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "3623e33d0ae10eaeca653e00a3796495dbc0f713"
+ ],
+ "license_spdx": [
+  "GPL-2.0"
+ ],
+ "categories": [
+  "network_infra"
+ ],
+ "validation": {
+  "id": "github.com/oetiker/smokeping",
+  "checked_at": "2026-12-07T05:33:07Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/oetiker/SmokePing",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "54e23d2e48841e1579853dd45d0ed934965ef80a",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "GPL-2.0"
+   }
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/oetiker/smokeping",
+  "name": "Smokeping",
+  "original_url": "https://github.com/oetiker/SmokePing",
+  "canonical_url": "https://github.com/oetiker/SmokePing",
+  "owner": "oetiker",
+  "host": "github.com",
+  "categories": [
+   "network_infra"
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "54e23d2e48841e1579853dd45d0ed934965ef80a",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 4.1,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

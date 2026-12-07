@@ -1,0 +1,128 @@
+{
+ "id": "github.com/encode/starlette",
+ "name": "Starlette",
+ "original_url": "https://github.com/encode/starlette",
+ "owner": "encode",
+ "repo": "starlette",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:10Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:44:13Z",
+   "note": "mirror 68.8 MB, 202 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:44:13Z",
+   "note": "BSD-2-Clause"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:44:13Z",
+   "note": "ecosystems=['python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/Kludex/starlette",
+ "pinned_commit": "3b1f01ec1e1900837158b08651377a41d25e9817",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/Kludex/starlette.git",
+ "store_size_mb": 68.8,
+ "tags": 202,
+ "integrity": "ok",
+ "file_count": 152,
+ "legal_files": [
+  "LICENSE.md"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "5a9fe3f048664eef8f958581c6b7be8f7abf71cc"
+ ],
+ "license_spdx": [
+  "BSD-2-Clause"
+ ],
+ "categories": [
+  "data_platform"
+ ],
+ "validation": {
+  "id": "github.com/encode/starlette",
+  "checked_at": "2026-12-07T05:32:57Z",
+  "issues": [
+   "repository moved/renamed to github.com/Kludex/starlette"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "renamed_to": "github.com/Kludex/starlette",
+  "resolved_url": "https://github.com/Kludex/starlette",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "3b1f01ec1e1900837158b08651377a41d25e9817",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.md",
+    "spdx": "BSD-2-Clause"
+   }
+  ],
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/encode/starlette",
+  "name": "Starlette",
+  "original_url": "https://github.com/encode/starlette",
+  "canonical_url": "https://github.com/Kludex/starlette",
+  "owner": "encode",
+  "host": "github.com",
+  "categories": [
+   "data_platform"
+  ],
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "3b1f01ec1e1900837158b08651377a41d25e9817",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 68.8,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository moved/renamed to github.com/Kludex/starlette"
+  ]
+ }
+}

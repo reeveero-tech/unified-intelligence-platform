@@ -1,0 +1,158 @@
+{
+ "id": "github.com/modelcontextprotocol/csharp-sdk",
+ "name": "MCP C# SDK",
+ "original_url": "https://github.com/modelcontextprotocol/csharp-sdk",
+ "owner": "modelcontextprotocol",
+ "repo": "csharp-sdk",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:48:50Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:48:54Z",
+   "note": "mirror 22.1 MB, 51 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:48:54Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:48:54Z",
+   "note": "ecosystems=['c_cpp', 'dotnet', 'node'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/modelcontextprotocol/csharp-sdk",
+ "pinned_commit": "77d62a99a04aa4f5aef7659ada8234cc6c202dd4",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/modelcontextprotocol/csharp-sdk.git",
+ "store_size_mb": 22.1,
+ "tags": 51,
+ "integrity": "ok",
+ "file_count": 974,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "Makefile"
+  ],
+  "node": [
+   "package-lock.json",
+   "package.json"
+  ],
+  "dotnet": [
+   "samples/AspNetCoreMcpPerSessionTools/AspNetCoreMcpPerSessionTools.csproj",
+   "samples/AspNetCoreMcpServer/AspNetCoreMcpServer.csproj",
+   "samples/ChatWithTools/ChatWithTools.csproj",
+   "samples/EverythingServer/EverythingServer.csproj",
+   "samples/InMemoryTransport/InMemoryTransport.csproj",
+   "samples/ProtectedMcpClient/ProtectedMcpClient.csproj",
+   "samples/ProtectedMcpServer/ProtectedMcpServer.csproj",
+   "samples/QuickstartClient/QuickstartClient.csproj",
+   "samples/QuickstartWeatherServer/QuickstartWeatherServer.csproj",
+   "samples/SkillsClient/SkillsClient.csproj",
+   "samples/SkillsServer/SkillsServer.csproj",
+   "samples/TasksExtension/TasksExtension.csproj",
+   "samples/TestServerWithHosting/TestServerWithHosting.csproj",
+   "samples/WeatherAppServer/WeatherAppServer.csproj",
+   "src/ModelContextProtocol.Analyzers/ModelContextProtocol.Analyzers.csproj",
+   "src/ModelContextProtocol.AspNetCore/ModelContextProtocol.AspNetCore.csproj",
+   "src/ModelContextProtocol.Core/ModelContextProtocol.Core.csproj",
+   "src/ModelContextProtocol.Extensions.Apps/ModelContextProtocol.Extensions.Apps.csproj",
+   "src/ModelContextProtocol.Extensions.Skills/ModelContextProtocol.Extensions.Skills.csproj",
+   "src/ModelContextProtocol.Extensions.Tasks/ModelContextProtocol.Extensions.Tasks.csproj",
+   "src/ModelContextProtocol/ModelContextProtocol.csproj"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "dotnet",
+  "node"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "fdbd94b3f9fd5823b932fb5913cbe66ef7881c8a"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "mcp_servers"
+ ],
+ "validation": {
+  "id": "github.com/modelcontextprotocol/csharp-sdk",
+  "checked_at": "2026-12-07T05:33:05Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/modelcontextprotocol/csharp-sdk",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "77d62a99a04aa4f5aef7659ada8234cc6c202dd4",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/modelcontextprotocol/csharp-sdk",
+  "name": "MCP C# SDK",
+  "original_url": "https://github.com/modelcontextprotocol/csharp-sdk",
+  "canonical_url": "https://github.com/modelcontextprotocol/csharp-sdk",
+  "owner": "modelcontextprotocol",
+  "host": "github.com",
+  "categories": [
+   "mcp_servers"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "dotnet",
+   "node"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "77d62a99a04aa4f5aef7659ada8234cc6c202dd4",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,dotnet,node",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 22.1,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

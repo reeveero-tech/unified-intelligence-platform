@@ -1,0 +1,85 @@
+{
+ "id": "github.com/sentinel-hub/eo-learn",
+ "name": "eo-eo-learn",
+ "original_url": "https://github.com/sentinel-hub/eo-learn",
+ "owner": "sentinel-hub",
+ "repo": "eo-learn",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 574802,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:00:59Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T06:00:59Z",
+   "note": "repository ~561 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/sentinel-hub/eo-learn",
+ "pinned_commit": "16dfd957402e0d11de5689fd351322054f955d5a",
+ "default_branch": "master",
+ "categories": [
+  "satellite_air"
+ ],
+ "validation": {
+  "id": "github.com/sentinel-hub/eo-learn",
+  "checked_at": "2026-12-07T05:33:13Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/sentinel-hub/eo-learn",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "16dfd957402e0d11de5689fd351322054f955d5a",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/sentinel-hub/eo-learn",
+  "name": "eo-eo-learn",
+  "original_url": "https://github.com/sentinel-hub/eo-learn",
+  "canonical_url": "https://github.com/sentinel-hub/eo-learn",
+  "owner": "sentinel-hub",
+  "host": "github.com",
+  "categories": [
+   "satellite_air"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "master",
+  "pinned_commit": "16dfd957402e0d11de5689fd351322054f955d5a",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository ~561 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

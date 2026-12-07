@@ -1,0 +1,90 @@
+{
+ "id": "github.com/ggml-org/llama.cpp",
+ "name": "llama.cpp",
+ "original_url": "https://github.com/ggml-org/llama.cpp",
+ "owner": "ggml-org",
+ "repo": "llama.cpp",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 542469,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:40Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:44:40Z",
+   "note": "repository ~530 MB exceeds this host's per-repo cap 300 MB; deferred"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:47:35Z",
+   "note": "repository ~530 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/ggml-org/llama.cpp",
+ "pinned_commit": "6606b17dd38199a6320ea788536ab14007ebe60c",
+ "default_branch": "master",
+ "categories": [
+  "ai_agents"
+ ],
+ "validation": {
+  "id": "github.com/ggml-org/llama.cpp",
+  "checked_at": "2026-12-07T05:32:59Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/ggml-org/llama.cpp",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "6606b17dd38199a6320ea788536ab14007ebe60c",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/ggml-org/llama.cpp",
+  "name": "llama.cpp",
+  "original_url": "https://github.com/ggml-org/llama.cpp",
+  "canonical_url": "https://github.com/ggml-org/llama.cpp",
+  "owner": "ggml-org",
+  "host": "github.com",
+  "categories": [
+   "ai_agents"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "master",
+  "pinned_commit": "6606b17dd38199a6320ea788536ab14007ebe60c",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository ~530 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "id": "github.com/bitdefender/drakvuf",
+ "name": "DRAKVUF",
+ "original_url": "https://github.com/bitdefender/drakvuf",
+ "owner": "bitdefender",
+ "repo": "drakvuf",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "rejected",
+ "history": [
+  {
+   "state": "rejected",
+   "at": "2026-12-07T05:42:01Z",
+   "note": "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  }
+ ],
+ "categories": [
+  "malware_re"
+ ],
+ "validation": {
+  "id": "github.com/bitdefender/drakvuf",
+  "checked_at": "2026-12-07T05:32:54Z",
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  ],
+  "http_status": 404,
+  "reachable": false,
+  "resolved_url": "https://github.com/bitdefender/drakvuf",
+  "archived": false,
+  "default_branch": null,
+  "head_commit": null,
+  "repo_status": "unavailable",
+  "license_status": "unknown"
+ },
+ "summary": {
+  "id": "github.com/bitdefender/drakvuf",
+  "name": "DRAKVUF",
+  "original_url": "https://github.com/bitdefender/drakvuf",
+  "canonical_url": "https://github.com/bitdefender/drakvuf",
+  "owner": "bitdefender",
+  "host": "github.com",
+  "categories": [
+   "malware_re"
+  ],
+  "license_spdx": [],
+  "license_status": "unknown",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": null,
+  "pinned_commit": null,
+  "repo_status": "unavailable",
+  "import_state": "rejected",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+   "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "id": "github.com/apache/camel-k",
+ "name": "Apache Camel K",
+ "original_url": "https://github.com/apache/camel-k",
+ "owner": "apache",
+ "repo": "camel-k",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:38:53Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:39:02Z",
+   "note": "mirror 142.8 MB, 228 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:39:02Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:39:02Z",
+   "note": "ecosystems=['c_cpp', 'container', 'go', 'java'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/apache/camel-k",
+ "pinned_commit": "af4997621bc2dabb7d9000225071dbe72eb729da",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/apache/camel-k.git",
+ "store_size_mb": 142.8,
+ "tags": 228,
+ "integrity": "ok",
+ "file_count": 1558,
+ "legal_files": [
+  "LICENSE",
+  "NOTICE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "Makefile",
+   "script/Makefile"
+  ],
+  "container": [
+   "build/Dockerfile"
+  ],
+  "go": [
+   "go.mod"
+  ],
+  "java": [
+   "script/camel-k-runtime-archetype/pom.xml"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "go",
+  "java"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "55fca8ee59ca67450bd114065872b0849917f132"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "automation_orchestration"
+ ],
+ "validation": {
+  "id": "github.com/apache/camel-k",
+  "checked_at": "2026-12-07T05:32:52Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/apache/camel-k",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "af4997621bc2dabb7d9000225071dbe72eb729da",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/apache/camel-k",
+  "name": "Apache Camel K",
+  "original_url": "https://github.com/apache/camel-k",
+  "canonical_url": "https://github.com/apache/camel-k",
+  "owner": "apache",
+  "host": "github.com",
+  "categories": [
+   "automation_orchestration"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "go",
+   "java"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "af4997621bc2dabb7d9000225071dbe72eb729da",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,go,java",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 142.8,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

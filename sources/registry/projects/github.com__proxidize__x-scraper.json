@@ -1,0 +1,130 @@
+{
+ "id": "github.com/proxidize/x-scraper",
+ "name": "x-scraper",
+ "original_url": "https://github.com/proxidize/x-scraper",
+ "owner": "proxidize",
+ "repo": "x-scraper",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:59:34Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:59:34Z",
+   "note": "mirror 0.2 MB, 0 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:59:34Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:59:34Z",
+   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/proxidize/x-scraper",
+ "pinned_commit": "90423e9b693102c48c79b42f48bd59c529e56570",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/proxidize/x-scraper.git",
+ "store_size_mb": 0.2,
+ "tags": 0,
+ "integrity": "ok",
+ "file_count": 30,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "python": [
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "4f3325a958c56a3182b0095e355b5ec196145e8d"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "socmint",
+  "web_intel"
+ ],
+ "validation": {
+  "id": "github.com/proxidize/x-scraper",
+  "checked_at": "2026-12-07T05:33:10Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/proxidize/x-scraper",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "90423e9b693102c48c79b42f48bd59c529e56570",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/proxidize/x-scraper",
+  "name": "x-scraper",
+  "original_url": "https://github.com/proxidize/x-scraper",
+  "canonical_url": "https://github.com/proxidize/x-scraper",
+  "owner": "proxidize",
+  "host": "github.com",
+  "categories": [
+   "socmint",
+   "web_intel"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "90423e9b693102c48c79b42f48bd59c529e56570",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 0.2,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

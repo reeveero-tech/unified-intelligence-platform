@@ -1,0 +1,90 @@
+{
+ "id": "github.com/erocarrera/pefile",
+ "name": "pefile",
+ "original_url": "https://github.com/erocarrera/pefile",
+ "owner": "erocarrera",
+ "repo": "pefile",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 1269348,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:10Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:44:10Z",
+   "note": "repository ~1240 MB exceeds this host's per-repo cap 300 MB; deferred"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:47:35Z",
+   "note": "repository ~1240 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/erocarrera/pefile",
+ "pinned_commit": "f99b40bee086e6532e023ed72483e6eda54b465c",
+ "default_branch": "master",
+ "categories": [
+  "malware_re"
+ ],
+ "validation": {
+  "id": "github.com/erocarrera/pefile",
+  "checked_at": "2026-12-07T05:32:58Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/erocarrera/pefile",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "f99b40bee086e6532e023ed72483e6eda54b465c",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/erocarrera/pefile",
+  "name": "pefile",
+  "original_url": "https://github.com/erocarrera/pefile",
+  "canonical_url": "https://github.com/erocarrera/pefile",
+  "owner": "erocarrera",
+  "host": "github.com",
+  "categories": [
+   "malware_re"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "master",
+  "pinned_commit": "f99b40bee086e6532e023ed72483e6eda54b465c",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository ~1240 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

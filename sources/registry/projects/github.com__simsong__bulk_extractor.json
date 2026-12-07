@@ -1,0 +1,91 @@
+{
+ "id": "github.com/simsong/bulk_extractor",
+ "name": "bulk_extractor",
+ "original_url": "https://github.com/simsong/bulk_extractor",
+ "owner": "simsong",
+ "repo": "bulk_extractor",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:02:22Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T06:02:22Z",
+   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
+  }
+ ],
+ "canonical_url": "https://github.com/simsong/bulk_extractor",
+ "pinned_commit": "219700b76598dd26b9f7ec3491381ed88f4e2c44",
+ "default_branch": "main",
+ "categories": [
+  "darkweb_tor",
+  "documents_data",
+  "dfir"
+ ],
+ "validation": {
+  "id": "github.com/simsong/bulk_extractor",
+  "checked_at": "2026-12-07T05:33:14Z",
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/simsong/bulk_extractor",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "219700b76598dd26b9f7ec3491381ed88f4e2c44",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.md",
+    "spdx": null
+   },
+   {
+    "file": "COPYING",
+    "spdx": null
+   }
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized"
+ },
+ "summary": {
+  "id": "github.com/simsong/bulk_extractor",
+  "name": "bulk_extractor",
+  "original_url": "https://github.com/simsong/bulk_extractor",
+  "canonical_url": "https://github.com/simsong/bulk_extractor",
+  "owner": "simsong",
+  "host": "github.com",
+  "categories": [
+   "darkweb_tor",
+   "documents_data",
+   "dfir"
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "main",
+  "pinned_commit": "219700b76598dd26b9f7ec3491381ed88f4e2c44",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review",
+   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
+  ]
+ }
+}

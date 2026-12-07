@@ -1,0 +1,126 @@
+{
+ "id": "github.com/arachni/arachni",
+ "name": "Arachni",
+ "original_url": "https://github.com/Arachni/arachni",
+ "owner": "Arachni",
+ "repo": "arachni",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:39:56Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:39:58Z",
+   "note": "mirror 39.4 MB, 46 tags, fsck=ok"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:39:58Z",
+   "note": "license status unrecognized: not confirmed open source"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:39:58Z",
+   "note": "ecosystems=['ruby'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/Arachni/arachni",
+ "pinned_commit": "9cd73f2541ef57814312b0aefe079ad428722b84",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/Arachni/arachni.git",
+ "store_size_mb": 39.4,
+ "tags": 46,
+ "integrity": "ok",
+ "file_count": 1245,
+ "legal_files": [
+  "LICENSE.md"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "ruby": [
+   "Gemfile"
+  ]
+ },
+ "ecosystems": [
+  "ruby"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "0ee0fd68e598d701ba5033aa39e0ecd89d03e4f8"
+ ],
+ "license_spdx": [],
+ "review_reasons": [
+  "license: unrecognized"
+ ],
+ "categories": [
+  "offensive_security"
+ ],
+ "validation": {
+  "id": "github.com/arachni/arachni",
+  "checked_at": "2026-12-07T05:32:52Z",
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/Arachni/arachni",
+  "archived": true,
+  "default_branch": "master",
+  "head_commit": "9cd73f2541ef57814312b0aefe079ad428722b84",
+  "repo_status": "archived",
+  "license_files": [
+   {
+    "file": "LICENSE.md",
+    "spdx": null
+   }
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized"
+ },
+ "summary": {
+  "id": "github.com/arachni/arachni",
+  "name": "Arachni",
+  "original_url": "https://github.com/Arachni/arachni",
+  "canonical_url": "https://github.com/Arachni/arachni",
+  "owner": "Arachni",
+  "host": "github.com",
+  "categories": [
+   "offensive_security"
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized",
+  "language": null,
+  "ecosystems": [
+   "ruby"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "9cd73f2541ef57814312b0aefe079ad428722b84",
+  "repo_status": "archived",
+  "import_state": "needs_review",
+  "verification": "ok",
+  "uip_compatibility": "candidate:ruby",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 39.4,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review",
+   "license: unrecognized",
+   "ecosystems=['ruby'] hooks=0 secrets=0"
+  ]
+ }
+}

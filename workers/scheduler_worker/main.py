@@ -20,7 +20,9 @@ from sqlalchemy import or_, select
 from app.contracts.tasks import TaskState
 from app.core import event_management
 from app.orchestration.execution_state_manager import transition
+from app.orchestration.retry_manager import decide as retry_decide
 from app.storage.models import TaskRun
+from app.tools.tool_registry import get_tool
 from workers.common import WorkerContext, heartbeat, install_stop_signals, make_context
 
 log = logging.getLogger("uip.scheduler")
@@ -43,15 +45,17 @@ async def tick(ctx: WorkerContext) -> dict:
         for t in stale:
             await event_management.record_task_event(db, t, "task.lease_expired", actor="scheduler",
                                                      payload={"lease_owner": t.lease_owner})
-            retry_on = (t.result or {}).get("retry_on")  # unused; policy read below from manifest snapshot
-            if t.attempt < t.max_attempts:
+            try:
+                policy = (await get_tool(db, t.tool_id)).retry
+            except Exception:  # noqa: BLE001 - unknown/removed tool: no retry
+                policy = {}
+            if retry_decide(policy, "worker_lost", t.attempt, t.max_attempts):
                 await transition(db, t, TaskState.RETRYING, actor="scheduler", lease_owner=None, lease_expires_at=None,
                                  next_attempt_at=now, error_code="worker_lost", error_message="worker lease expired")
             else:
                 await transition(db, t, TaskState.FAILED, actor="scheduler", error_code="worker_lost",
-                                 error_message="worker lease expired; no attempts left")
+                                 error_message="worker lease expired; not retried (attempts exhausted or worker_lost not in retry_on)")
             stats["lease_expired"] += 1
-            del retry_on
         cutoff = now - timedelta(seconds=ctx.settings.pending_requeue_seconds)
         lost = (await db.execute(select(TaskRun).where(or_(
             (TaskRun.state == "pending") & (TaskRun.created_at < cutoff),

@@ -1,0 +1,90 @@
+{
+ "id": "github.com/cacti/cacti",
+ "name": "Cacti",
+ "original_url": "https://github.com/Cacti/cacti",
+ "owner": "Cacti",
+ "repo": "cacti",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 409607,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:05Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:42:05Z",
+   "note": "repository ~400 MB exceeds this host's per-repo cap 300 MB; deferred"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:47:25Z",
+   "note": "repository ~400 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/Cacti/cacti",
+ "pinned_commit": "401cddd1f244227ee997cc7935e9683ec9b3aa07",
+ "default_branch": "develop",
+ "categories": [
+  "network_infra"
+ ],
+ "validation": {
+  "id": "github.com/cacti/cacti",
+  "checked_at": "2026-12-07T05:32:55Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/Cacti/cacti",
+  "archived": false,
+  "default_branch": "develop",
+  "head_commit": "401cddd1f244227ee997cc7935e9683ec9b3aa07",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "GPL-2.0"
+   }
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/cacti/cacti",
+  "name": "Cacti",
+  "original_url": "https://github.com/Cacti/cacti",
+  "canonical_url": "https://github.com/Cacti/cacti",
+  "owner": "Cacti",
+  "host": "github.com",
+  "categories": [
+   "network_infra"
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "develop",
+  "pinned_commit": "401cddd1f244227ee997cc7935e9683ec9b3aa07",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository ~400 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

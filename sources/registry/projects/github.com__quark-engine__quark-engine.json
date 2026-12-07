@@ -1,0 +1,144 @@
+{
+ "id": "github.com/quark-engine/quark-engine",
+ "name": "Quark Engine",
+ "original_url": "https://github.com/quark-engine/quark-engine",
+ "owner": "quark-engine",
+ "repo": "quark-engine",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:00:22Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T06:00:23Z",
+   "note": "mirror 18.9 MB, 92 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T06:00:23Z",
+   "note": "AGPL-3.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T06:00:23Z",
+   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/ev-flow/quark-engine",
+ "pinned_commit": "f35eefb7f95a7fd508460fe93a89e37bc998ccb6",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/ev-flow/quark-engine.git",
+ "store_size_mb": 18.9,
+ "tags": 92,
+ "integrity": "ok",
+ "file_count": 248,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "python": [
+   "Pipfile",
+   "docs/requirements.txt",
+   "setup.py"
+  ],
+  "c_cpp": [
+   "docs/Makefile"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "setup.py"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "736957e88264cdfb7d278ef295b7c49792645c4a"
+ ],
+ "license_spdx": [
+  "AGPL-3.0"
+ ],
+ "categories": [
+  "mobile_devices"
+ ],
+ "validation": {
+  "id": "github.com/quark-engine/quark-engine",
+  "checked_at": "2026-12-07T05:33:11Z",
+  "issues": [
+   "repository moved/renamed to github.com/ev-flow/quark-engine"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "renamed_to": "github.com/ev-flow/quark-engine",
+  "resolved_url": "https://github.com/ev-flow/quark-engine",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "f35eefb7f95a7fd508460fe93a89e37bc998ccb6",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "AGPL-3.0"
+   }
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/quark-engine/quark-engine",
+  "name": "Quark Engine",
+  "original_url": "https://github.com/quark-engine/quark-engine",
+  "canonical_url": "https://github.com/ev-flow/quark-engine",
+  "owner": "quark-engine",
+  "host": "github.com",
+  "categories": [
+   "mobile_devices"
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "f35eefb7f95a7fd508460fe93a89e37bc998ccb6",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 18.9,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "setup.py"
+  ],
+  "secret_hits": 0,
+  "issues": [
+   "repository moved/renamed to github.com/ev-flow/quark-engine"
+  ]
+ }
+}

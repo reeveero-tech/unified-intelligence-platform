@@ -1,0 +1,136 @@
+{
+ "id": "github.com/leakix/leakix-mcp",
+ "name": "LeakIX MCP",
+ "original_url": "https://github.com/LeakIX/leakix-mcp",
+ "owner": "LeakIX",
+ "repo": "leakix-mcp",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:46:51Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:46:52Z",
+   "note": "mirror 1.7 MB, 0 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:46:52Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:46:52Z",
+   "note": "ecosystems=['c_cpp', 'python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/LeakIX/leakix-mcp",
+ "pinned_commit": "a3abd5ad15c0fedcc190328f18a7e324ca9c2d1c",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/LeakIX/leakix-mcp.git",
+ "store_size_mb": 1.7,
+ "tags": 0,
+ "integrity": "ok",
+ "file_count": 50,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "Makefile"
+  ],
+  "python": [
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "20a569eabc716fcb94e0cc716aaca7900c1a11b4"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "mcp_servers",
+  "osint",
+  "threat_intel"
+ ],
+ "validation": {
+  "id": "github.com/leakix/leakix-mcp",
+  "checked_at": "2026-12-07T05:33:02Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/LeakIX/leakix-mcp",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "a3abd5ad15c0fedcc190328f18a7e324ca9c2d1c",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/leakix/leakix-mcp",
+  "name": "LeakIX MCP",
+  "original_url": "https://github.com/LeakIX/leakix-mcp",
+  "canonical_url": "https://github.com/LeakIX/leakix-mcp",
+  "owner": "LeakIX",
+  "host": "github.com",
+  "categories": [
+   "mcp_servers",
+   "osint",
+   "threat_intel"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "a3abd5ad15c0fedcc190328f18a7e324ca9c2d1c",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 1.7,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

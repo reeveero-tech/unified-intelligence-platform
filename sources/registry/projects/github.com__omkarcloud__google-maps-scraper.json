@@ -1,0 +1,115 @@
+{
+ "id": "github.com/omkarcloud/google-maps-scraper",
+ "name": "Google Maps Scraper by omkarcloud",
+ "original_url": "https://github.com/omkarcloud/google-maps-scraper",
+ "owner": "omkarcloud",
+ "repo": "google-maps-scraper",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:51:07Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:51:09Z",
+   "note": "mirror 69.2 MB, 0 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:51:09Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:51:09Z",
+   "note": "ecosystems=[] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/omkarcloud/google-maps-scraper",
+ "pinned_commit": "7eae385588a0320e51bb7a5193f53a7d30e896d8",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/omkarcloud/google-maps-scraper.git",
+ "store_size_mb": 69.2,
+ "tags": 0,
+ "integrity": "ok",
+ "file_count": 97,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {},
+ "ecosystems": [],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "88fb2010b92992264a7dfc0a1e161e5af27f5b66"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "web_intel"
+ ],
+ "validation": {
+  "id": "github.com/omkarcloud/google-maps-scraper",
+  "checked_at": "2026-12-07T05:33:07Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/omkarcloud/google-maps-scraper",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "7eae385588a0320e51bb7a5193f53a7d30e896d8",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/omkarcloud/google-maps-scraper",
+  "name": "Google Maps Scraper by omkarcloud",
+  "original_url": "https://github.com/omkarcloud/google-maps-scraper",
+  "canonical_url": "https://github.com/omkarcloud/google-maps-scraper",
+  "owner": "omkarcloud",
+  "host": "github.com",
+  "categories": [
+   "web_intel"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "master",
+  "pinned_commit": "7eae385588a0320e51bb7a5193f53a7d30e896d8",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 69.2,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

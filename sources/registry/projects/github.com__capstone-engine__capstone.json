@@ -1,0 +1,144 @@
+{
+ "id": "github.com/capstone-engine/capstone",
+ "name": "Capstone",
+ "original_url": "https://github.com/capstone-engine/capstone",
+ "owner": "capstone-engine",
+ "repo": "capstone",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:39Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:43:00Z",
+   "note": "mirror 116.9 MB, 56 tags, fsck=ok"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:43:02Z",
+   "note": "license status no_license_file: not confirmed open source"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:43:02Z",
+   "note": "ecosystems=['c_cpp', 'dotnet', 'python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/capstone-engine/capstone",
+ "pinned_commit": "3fac3cfada378a610c23c39cc027df449c27f5be",
+ "default_branch": "next",
+ "store_path": "collection/_store/github.com/capstone-engine/capstone.git",
+ "store_size_mb": 116.9,
+ "tags": 56,
+ "integrity": "ok",
+ "file_count": 3988,
+ "legal_files": [],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "CMakeLists.txt",
+   "Makefile",
+   "bindings/java/Makefile",
+   "bindings/ocaml/Makefile",
+   "contrib/m68k_instruction_tbl_gen/Makefile",
+   "cstool/Makefile",
+   "ext_patches/libcyaml/CMakeLists.txt",
+   "suite/cstest/CMakeLists.txt",
+   "suite/fuzz/Makefile"
+  ],
+  "python": [
+   "bindings/python/pyproject.toml",
+   "bindings/python/setup.py",
+   "suite/auto-sync/pyproject.toml"
+  ],
+  "dotnet": [
+   "bindings/vb6/vbCapstone.sln",
+   "contrib/cs_driver/cs_driver.sln"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "dotnet",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "0c91f8f0e7c0ed1f1b97911d52fa5504af5c60df"
+ ],
+ "license_spdx": [],
+ "review_reasons": [
+  "license: no_license_file"
+ ],
+ "categories": [
+  "malware_re"
+ ],
+ "validation": {
+  "id": "github.com/capstone-engine/capstone",
+  "checked_at": "2026-12-07T05:32:55Z",
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/capstone-engine/capstone",
+  "archived": false,
+  "default_branch": "next",
+  "head_commit": "3fac3cfada378a610c23c39cc027df449c27f5be",
+  "repo_status": "active",
+  "license_files": [],
+  "license_spdx": [],
+  "license_status": "no_license_file"
+ },
+ "summary": {
+  "id": "github.com/capstone-engine/capstone",
+  "name": "Capstone",
+  "original_url": "https://github.com/capstone-engine/capstone",
+  "canonical_url": "https://github.com/capstone-engine/capstone",
+  "owner": "capstone-engine",
+  "host": "github.com",
+  "categories": [
+   "malware_re"
+  ],
+  "license_spdx": [],
+  "license_status": "no_license_file",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "dotnet",
+   "python"
+  ],
+  "default_branch": "next",
+  "pinned_commit": "3fac3cfada378a610c23c39cc027df449c27f5be",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,dotnet,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 116.9,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 0,
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source",
+   "license: no_license_file",
+   "ecosystems=['c_cpp', 'dotnet', 'python'] hooks=1 secrets=0"
+  ]
+ }
+}

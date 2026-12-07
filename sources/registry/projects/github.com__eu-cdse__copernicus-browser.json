@@ -1,0 +1,145 @@
+{
+ "id": "github.com/eu-cdse/copernicus-browser",
+ "name": "Copernicus Browser",
+ "original_url": "https://github.com/eu-cdse/copernicus-browser",
+ "owner": "eu-cdse",
+ "repo": "copernicus-browser",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:10Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:44:19Z",
+   "note": "mirror 58.8 MB, 174 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:44:21Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:44:21Z",
+   "note": "ecosystems=['c_cpp', 'node'] hooks=1 secrets=1"
+  }
+ ],
+ "canonical_url": "https://github.com/eu-cdse/copernicus-browser",
+ "pinned_commit": "ed9311ce39ff148aa86a0b3f09efe5db1af2125c",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/eu-cdse/copernicus-browser.git",
+ "store_size_mb": 58.8,
+ "tags": 174,
+ "integrity": "ok",
+ "file_count": 2877,
+ "legal_files": [
+  "LICENSE.md"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "node": [
+   "package-lock.json",
+   "package.json"
+  ],
+  "c_cpp": [
+   "public/ffmpeg.js/Makefile"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "node"
+ ],
+ "install_hooks_flagged": [
+  "package.json#prepare"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "aws_access_key",
+    "file": "public/ffmpeg.js/ffmpeg-worker-mp4.js"
+   }
+  ]
+ },
+ "root_commits": [
+  "6df503d6a4f0cdfb8f40b9a27a1c1e2db44bc421"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "web_intel",
+  "satellite_air"
+ ],
+ "validation": {
+  "id": "github.com/eu-cdse/copernicus-browser",
+  "checked_at": "2026-12-07T05:32:58Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/eu-cdse/copernicus-browser",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "ed9311ce39ff148aa86a0b3f09efe5db1af2125c",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.md",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/eu-cdse/copernicus-browser",
+  "name": "Copernicus Browser",
+  "original_url": "https://github.com/eu-cdse/copernicus-browser",
+  "canonical_url": "https://github.com/eu-cdse/copernicus-browser",
+  "owner": "eu-cdse",
+  "host": "github.com",
+  "categories": [
+   "web_intel",
+   "satellite_air"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "node"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "ed9311ce39ff148aa86a0b3f09efe5db1af2125c",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,node",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 58.8,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "package.json#prepare"
+  ],
+  "secret_hits": 1,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

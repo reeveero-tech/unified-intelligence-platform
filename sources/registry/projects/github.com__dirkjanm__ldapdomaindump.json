@@ -1,0 +1,133 @@
+{
+ "id": "github.com/dirkjanm/ldapdomaindump",
+ "name": "ldapdomaindump",
+ "original_url": "https://github.com/dirkjanm/ldapdomaindump",
+ "owner": "dirkjanm",
+ "repo": "ldapdomaindump",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:43:13Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:43:13Z",
+   "note": "mirror 0.3 MB, 10 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:43:13Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:43:13Z",
+   "note": "ecosystems=['python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/dirkjanm/ldapdomaindump",
+ "pinned_commit": "d559463eb29857f2660bf3867bfb9f8610d1ddb1",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/dirkjanm/ldapdomaindump.git",
+ "store_size_mb": 0.3,
+ "tags": 10,
+ "integrity": "ok",
+ "file_count": 14,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "pyproject.toml",
+   "requirements.txt",
+   "setup.py"
+  ]
+ },
+ "ecosystems": [
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "setup.py"
+ ],
+ "python_requirements": [
+  "ldap3",
+  "dnspython"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "fa7c9cbe68d598f15e67ba5042f1ee7757fa7bc6"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "offensive_security"
+ ],
+ "validation": {
+  "id": "github.com/dirkjanm/ldapdomaindump",
+  "checked_at": "2026-12-07T05:32:57Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/dirkjanm/ldapdomaindump",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "d559463eb29857f2660bf3867bfb9f8610d1ddb1",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/dirkjanm/ldapdomaindump",
+  "name": "ldapdomaindump",
+  "original_url": "https://github.com/dirkjanm/ldapdomaindump",
+  "canonical_url": "https://github.com/dirkjanm/ldapdomaindump",
+  "owner": "dirkjanm",
+  "host": "github.com",
+  "categories": [
+   "offensive_security"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "d559463eb29857f2660bf3867bfb9f8610d1ddb1",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 0.3,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "setup.py"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

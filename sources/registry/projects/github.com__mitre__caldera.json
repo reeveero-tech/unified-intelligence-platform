@@ -1,0 +1,265 @@
+{
+ "id": "github.com/mitre/caldera",
+ "name": "MITRE Caldera",
+ "original_url": "https://github.com/mitre/caldera",
+ "owner": "mitre",
+ "repo": "caldera",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:48:46Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:48:51Z",
+   "note": "mirror 104.2 MB, 34 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:49:44Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:49:44Z",
+   "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/apache/caldera",
+ "pinned_commit": "4596ce2158ebab554dd3daffc3dac6f90fffcc32",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/apache/caldera.git",
+ "store_size_mb": 104.2,
+ "tags": 34,
+ "integrity": "ok",
+ "file_count": 424,
+ "legal_files": [
+  "LICENSE",
+  "NOTICE"
+ ],
+ "submodules": [
+  {
+   "path": "plugins/sandcat",
+   "url": "https://github.com/mitre/sandcat.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/stockpile",
+   "url": "https://github.com/mitre/stockpile.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/ssl",
+   "url": "https://github.com/mitre/ssl.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/compass",
+   "url": "https://github.com/mitre/compass.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/access",
+   "url": "https://github.com/mitre/access.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/atomic",
+   "url": "https://github.com/mitre/atomic.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/response",
+   "url": "https://github.com/mitre/response.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/gameboard",
+   "url": "https://github.com/mitre/gameboard.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/manx",
+   "url": "https://github.com/mitre/manx.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/training",
+   "url": "https://github.com/mitre/training.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/builder",
+   "url": "https://github.com/mitre/builder.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/human",
+   "url": "https://github.com/mitre/human.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/fieldmanual",
+   "url": "https://github.com/mitre/fieldmanual.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/debrief",
+   "url": "https://github.com/mitre/debrief.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/emu",
+   "url": "https://github.com/mitre/emu.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "plugins/magma",
+   "url": "https://github.com/mitre/magma.git",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile",
+   "docker-compose.yml"
+  ],
+  "node": [
+   "package-lock.json",
+   "package.json"
+  ],
+  "python": [
+   "requirements.txt"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "node",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "python_requirements": [
+  "aiohttp-jinja2==1.5.1",
+  "aiohttp==3.14.4",
+  "aiohttp_session==2.12.0",
+  "aiohttp-security==0.4.0",
+  "aiohttp-apispec==3.0.0b2",
+  "argon2-cffi==25.1.0",
+  "jinja2==3.1.6",
+  "pyyaml==6.0.1",
+  "cryptography==50.0.1",
+  "websockets==15.0",
+  "Sphinx==7.1.2",
+  "sphinx_rtd_theme==1.3.0",
+  "myst-parser==2.0.0",
+  "marshmallow==3.26.2",
+  "dirhash==0.2.1",
+  "marshmallow-enum==1.5.1",
+  "reportlab==4.5.1  # training",
+  "rich==13.7.0",
+  "Markdown==3.8.1  # training",
+  "dnspython==2.9.2",
+  "asyncssh==2.24.1",
+  "aioftp==0.27.2",
+  "packaging==26.3",
+  "croniter~=3.0.3",
+  "setuptools==84.2.1"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "65084276694bd297fdb4d880ed9b39f3a93a52ee"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "offensive_security"
+ ],
+ "validation": {
+  "id": "github.com/mitre/caldera",
+  "checked_at": "2026-12-07T05:33:05Z",
+  "issues": [
+   "repository moved/renamed to github.com/apache/caldera"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "renamed_to": "github.com/apache/caldera",
+  "resolved_url": "https://github.com/apache/caldera",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "4596ce2158ebab554dd3daffc3dac6f90fffcc32",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/mitre/caldera",
+  "name": "MITRE Caldera",
+  "original_url": "https://github.com/mitre/caldera",
+  "canonical_url": "https://github.com/apache/caldera",
+  "owner": "mitre",
+  "host": "github.com",
+  "categories": [
+   "offensive_security"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "node",
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "4596ce2158ebab554dd3daffc3dac6f90fffcc32",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,node,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 104.2,
+  "submodules": 16,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository moved/renamed to github.com/apache/caldera"
+  ]
+ }
+}

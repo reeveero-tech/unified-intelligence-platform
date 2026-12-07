@@ -1,0 +1,132 @@
+{
+ "id": "github.com/openalpr/openalpr",
+ "name": "OpenALPR",
+ "original_url": "https://github.com/openalpr/openalpr",
+ "owner": "openalpr",
+ "repo": "openalpr",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:51:08Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:51:13Z",
+   "note": "mirror 85.7 MB, 8 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:51:13Z",
+   "note": "AGPL-3.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:51:13Z",
+   "note": "ecosystems=['c_cpp', 'container'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/openalpr/openalpr",
+ "pinned_commit": "736ab0e608cf9b20d92f36a873bb1152240daa98",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/openalpr/openalpr.git",
+ "store_size_mb": 85.7,
+ "tags": 8,
+ "integrity": "ok",
+ "file_count": 441,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "c_cpp": [
+   "src/CMakeLists.txt",
+   "src/misc_utilities/CMakeLists.txt",
+   "src/openalpr/CMakeLists.txt",
+   "src/statedetection/CMakeLists.txt",
+   "src/video/CMakeLists.txt"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "b9ab379a2b2f4bdc9d99d508cf9e61da357d47f2"
+ ],
+ "license_spdx": [
+  "AGPL-3.0"
+ ],
+ "categories": [
+  "media_analysis"
+ ],
+ "validation": {
+  "id": "github.com/openalpr/openalpr",
+  "checked_at": "2026-12-07T05:33:08Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/openalpr/openalpr",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "736ab0e608cf9b20d92f36a873bb1152240daa98",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "AGPL-3.0"
+   }
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/openalpr/openalpr",
+  "name": "OpenALPR",
+  "original_url": "https://github.com/openalpr/openalpr",
+  "canonical_url": "https://github.com/openalpr/openalpr",
+  "owner": "openalpr",
+  "host": "github.com",
+  "categories": [
+   "media_analysis"
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "736ab0e608cf9b20d92f36a873bb1152240daa98",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 85.7,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

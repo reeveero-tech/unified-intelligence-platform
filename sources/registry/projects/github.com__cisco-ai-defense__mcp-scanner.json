@@ -1,0 +1,130 @@
+{
+ "id": "github.com/cisco-ai-defense/mcp-scanner",
+ "name": "MCP Scanner",
+ "original_url": "https://github.com/cisco-ai-defense/mcp-scanner",
+ "owner": "cisco-ai-defense",
+ "repo": "mcp-scanner",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:39Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:42:40Z",
+   "note": "mirror 11.2 MB, 53 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:42:41Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:42:41Z",
+   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/cisco-ai-defense/mcp-scanner",
+ "pinned_commit": "d755830b5c1d707ab8cec01322f0f42819278a34",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/cisco-ai-defense/mcp-scanner.git",
+ "store_size_mb": 11.2,
+ "tags": 53,
+ "integrity": "ok",
+ "file_count": 478,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "mcpscanner/docker/Dockerfile"
+  ],
+  "python": [
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "f0e0a09575698b6ed1ee05231206c736a1fa1e04"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "mcp_servers",
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/cisco-ai-defense/mcp-scanner",
+  "checked_at": "2026-12-07T05:32:55Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/cisco-ai-defense/mcp-scanner",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "d755830b5c1d707ab8cec01322f0f42819278a34",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/cisco-ai-defense/mcp-scanner",
+  "name": "MCP Scanner",
+  "original_url": "https://github.com/cisco-ai-defense/mcp-scanner",
+  "canonical_url": "https://github.com/cisco-ai-defense/mcp-scanner",
+  "owner": "cisco-ai-defense",
+  "host": "github.com",
+  "categories": [
+   "mcp_servers",
+   "defensive_monitoring"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "d755830b5c1d707ab8cec01322f0f42819278a34",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 11.2,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

@@ -10,7 +10,7 @@ import pathlib
 import re
 
 R = pathlib.Path(__file__).resolve().parents[1]
-SKIP = {"node_modules", "dist", ".pytest_cache", "__pycache__", "data"}
+SKIP = {"node_modules", "dist", ".pytest_cache", "__pycache__", "data", "_store", "licenses", "projects"}
 
 
 def desc(p: pathlib.Path) -> str:

@@ -1,0 +1,182 @@
+{
+ "id": "github.com/kaldi-asr/kaldi",
+ "name": "Kaldi",
+ "original_url": "https://github.com/kaldi-asr/kaldi",
+ "owner": "kaldi-asr",
+ "repo": "kaldi",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:46:07Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:46:35Z",
+   "note": "mirror 410.7 MB, 0 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:46:37Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:46:37Z",
+   "note": "ecosystems=['c_cpp', 'container'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/kaldi-asr/kaldi",
+ "pinned_commit": "e02e35f0254bb033fab73d1df99fc34123e31d56",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/kaldi-asr/kaldi.git",
+ "store_size_mb": 410.7,
+ "tags": 0,
+ "integrity": "ok",
+ "file_count": 8295,
+ "legal_files": [
+  "COPYING"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "CMakeLists.txt",
+   "src/Makefile",
+   "src/base/Makefile",
+   "src/bin/Makefile",
+   "src/chain/Makefile",
+   "src/chainbin/Makefile",
+   "src/cudadecoder/Makefile",
+   "src/cudadecoderbin/Makefile",
+   "src/cudafeat/Makefile",
+   "src/cudafeatbin/Makefile",
+   "src/cudamatrix/Makefile",
+   "src/decoder/Makefile",
+   "src/feat/Makefile",
+   "src/featbin/Makefile",
+   "src/fgmmbin/Makefile",
+   "src/fstbin/Makefile",
+   "src/fstext/Makefile",
+   "src/gmm/Makefile",
+   "src/gmmbin/Makefile",
+   "src/gst-plugin/Makefile",
+   "src/hmm/Makefile",
+   "src/ivector/Makefile",
+   "src/ivectorbin/Makefile",
+   "src/kws/Makefile",
+   "src/kwsbin/Makefile",
+   "src/lat/Makefile",
+   "src/latbin/Makefile",
+   "src/lm/Makefile",
+   "src/lmbin/Makefile",
+   "src/matrix/Makefile",
+   "src/nnet/Makefile",
+   "src/nnet2/Makefile",
+   "src/nnet2bin/Makefile",
+   "src/nnet3/Makefile",
+   "src/nnet3bin/Makefile",
+   "src/nnetbin/Makefile",
+   "src/online/Makefile",
+   "src/online2/Makefile",
+   "src/online2bin/Makefile",
+   "src/onlinebin/Makefile",
+   "src/rnnlm/Makefile",
+   "src/rnnlmbin/Makefile",
+   "src/sgmm2/Makefile",
+   "src/sgmm2bin/Makefile",
+   "src/tfrnnlm/CMakeLists.txt",
+   "src/tfrnnlm/Makefile",
+   "src/tfrnnlmbin/CMakeLists.txt",
+   "src/tfrnnlmbin/Makefile",
+   "src/transform/Makefile",
+   "src/tree/Makefile",
+   "src/util/Makefile",
+   "tools/Makefile"
+  ],
+  "container": [
+   "docker/debian12-cpu-mkl/Dockerfile",
+   "docker/debian12-cpu/Dockerfile",
+   "docker/ubuntu20.04-cuda11/Dockerfile",
+   "docker/ubuntu22.04-cuda12/Dockerfile"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "10e9002c8800dbde67592b2232cc06e37620564e"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "media_analysis"
+ ],
+ "validation": {
+  "id": "github.com/kaldi-asr/kaldi",
+  "checked_at": "2026-12-07T05:33:02Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/kaldi-asr/kaldi",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "e02e35f0254bb033fab73d1df99fc34123e31d56",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "COPYING",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/kaldi-asr/kaldi",
+  "name": "Kaldi",
+  "original_url": "https://github.com/kaldi-asr/kaldi",
+  "canonical_url": "https://github.com/kaldi-asr/kaldi",
+  "owner": "kaldi-asr",
+  "host": "github.com",
+  "categories": [
+   "media_analysis"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "e02e35f0254bb033fab73d1df99fc34123e31d56",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 410.7,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "github.com/abelcheung/rifiuti2",
+ "name": "rifiuti2",
+ "original_url": "https://github.com/abelcheung/rifiuti2",
+ "owner": "abelcheung",
+ "repo": "rifiuti2",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:36:29Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:36:29Z",
+   "note": "mirror 5.3 MB, 9 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:36:29Z",
+   "note": "BSD-2-Clause"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:36:29Z",
+   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/abelcheung/rifiuti2",
+ "pinned_commit": "40f185bb7535355c07d9fdef736b87af6b239c63",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/abelcheung/rifiuti2.git",
+ "store_size_mb": 5.3,
+ "tags": 9,
+ "integrity": "ok",
+ "file_count": 135,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "CMakeLists.txt"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "bc55dba2ef23fb03b3e907e0f04e4cf92ffc0f80"
+ ],
+ "license_spdx": [
+  "BSD-2-Clause"
+ ],
+ "categories": [
+  "dfir"
+ ],
+ "validation": {
+  "id": "github.com/abelcheung/rifiuti2",
+  "checked_at": "2026-12-07T05:32:41Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/abelcheung/rifiuti2",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "40f185bb7535355c07d9fdef736b87af6b239c63",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "BSD-2-Clause"
+   }
+  ],
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/abelcheung/rifiuti2",
+  "name": "rifiuti2",
+  "original_url": "https://github.com/abelcheung/rifiuti2",
+  "canonical_url": "https://github.com/abelcheung/rifiuti2",
+  "owner": "abelcheung",
+  "host": "github.com",
+  "categories": [
+   "dfir"
+  ],
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "40f185bb7535355c07d9fdef736b87af6b239c63",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 5.3,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

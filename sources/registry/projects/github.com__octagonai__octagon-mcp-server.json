@@ -1,0 +1,135 @@
+{
+ "id": "github.com/octagonai/octagon-mcp-server",
+ "name": "Octagon MCP Server",
+ "original_url": "https://github.com/OctagonAI/octagon-mcp-server",
+ "owner": "OctagonAI",
+ "repo": "octagon-mcp-server",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:50:34Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:50:35Z",
+   "note": "mirror 0.3 MB, 0 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:50:35Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:50:35Z",
+   "note": "ecosystems=['container', 'node'] hooks=2 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/OctagonAI/octagon-mcp-server",
+ "pinned_commit": "4b0db52621bd79cd43136a97f9405142d71d3bcd",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/OctagonAI/octagon-mcp-server.git",
+ "store_size_mb": 0.3,
+ "tags": 0,
+ "integrity": "ok",
+ "file_count": 57,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "node": [
+   "package-lock.json",
+   "package.json"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "node"
+ ],
+ "install_hooks_flagged": [
+  "install.sh",
+  "package.json#prepare"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "fa111a94f7bfa9937309da151b76b54310d26eca"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "mcp_servers"
+ ],
+ "validation": {
+  "id": "github.com/octagonai/octagon-mcp-server",
+  "checked_at": "2026-12-07T05:33:07Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/OctagonAI/octagon-mcp-server",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "4b0db52621bd79cd43136a97f9405142d71d3bcd",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/octagonai/octagon-mcp-server",
+  "name": "Octagon MCP Server",
+  "original_url": "https://github.com/OctagonAI/octagon-mcp-server",
+  "canonical_url": "https://github.com/OctagonAI/octagon-mcp-server",
+  "owner": "OctagonAI",
+  "host": "github.com",
+  "categories": [
+   "mcp_servers"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "node"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "4b0db52621bd79cd43136a97f9405142d71d3bcd",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,node",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 0.3,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "install.sh",
+   "package.json#prepare"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

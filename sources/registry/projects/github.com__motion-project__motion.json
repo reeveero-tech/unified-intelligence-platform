@@ -1,0 +1,123 @@
+{
+ "id": "github.com/motion-project/motion",
+ "name": "Motion",
+ "original_url": "https://github.com/Motion-Project/motion",
+ "owner": "Motion-Project",
+ "repo": "motion",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:49:03Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:49:08Z",
+   "note": "mirror 26.4 MB, 23 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:49:08Z",
+   "note": "AGPL-3.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:49:08Z",
+   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/Motion-Project/motion",
+ "pinned_commit": "8d5c5dc0c988d27a3f409a6221cb3c2c8c3ef660",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/Motion-Project/motion.git",
+ "store_size_mb": 26.4,
+ "tags": 23,
+ "integrity": "ok",
+ "file_count": 110,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "configure.ac"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "5221670f092ea0c13863d32412c52ed53808f26b"
+ ],
+ "license_spdx": [
+  "AGPL-3.0"
+ ],
+ "categories": [
+  "cctv_nvr"
+ ],
+ "validation": {
+  "id": "github.com/motion-project/motion",
+  "checked_at": "2026-12-07T05:33:06Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/Motion-Project/motion",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "8d5c5dc0c988d27a3f409a6221cb3c2c8c3ef660",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "AGPL-3.0"
+   }
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/motion-project/motion",
+  "name": "Motion",
+  "original_url": "https://github.com/Motion-Project/motion",
+  "canonical_url": "https://github.com/Motion-Project/motion",
+  "owner": "Motion-Project",
+  "host": "github.com",
+  "categories": [
+   "cctv_nvr"
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "8d5c5dc0c988d27a3f409a6221cb3c2c8c3ef660",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 26.4,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

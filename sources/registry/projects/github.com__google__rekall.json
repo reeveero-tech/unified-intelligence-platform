@@ -1,0 +1,154 @@
+{
+ "id": "github.com/google/rekall",
+ "name": "Rekall",
+ "original_url": "https://github.com/google/rekall",
+ "owner": "google",
+ "repo": "rekall",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:46Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:44:58Z",
+   "note": "mirror 150.6 MB, 19 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:45:02Z",
+   "note": "GPL-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:45:02Z",
+   "note": "ecosystems=['c_cpp', 'python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/google/rekall",
+ "pinned_commit": "55d1925f2df9759a989b35271b4fa48fc54a1c86",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/google/rekall.git",
+ "store_size_mb": 150.6,
+ "tags": 19,
+ "integrity": "ok",
+ "file_count": 2063,
+ "legal_files": [
+  "AUTHORS.md",
+  "LICENSE.txt"
+ ],
+ "submodules": [
+  {
+   "path": "third_party/python-yara/yara",
+   "url": "https://github.com/plusvic/yara.git",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "contrib/pyxpress/setup.py",
+   "rekall-agent/setup.py",
+   "rekall-core/setup.py",
+   "rekall-gui/setup.py",
+   "rekall-lib/setup.py",
+   "requirements.txt",
+   "setup.py",
+   "src/setup.py",
+   "tools/layout_expert/setup.py"
+  ],
+  "c_cpp": [
+   "tools/linux/Makefile",
+   "tools/pmem/configure.ac"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "setup.py"
+ ],
+ "python_requirements": [
+  "./rekall-lib",
+  "./rekall-core",
+  "./rekall-agent"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "dfe57d3292f9caa066ba658529314ed62a041b3f"
+ ],
+ "license_spdx": [
+  "GPL-2.0"
+ ],
+ "categories": [
+  "dfir"
+ ],
+ "validation": {
+  "id": "github.com/google/rekall",
+  "checked_at": "2026-12-07T05:32:59Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/google/rekall",
+  "archived": true,
+  "default_branch": "master",
+  "head_commit": "55d1925f2df9759a989b35271b4fa48fc54a1c86",
+  "repo_status": "archived",
+  "license_files": [
+   {
+    "file": "LICENSE.txt",
+    "spdx": "GPL-2.0"
+   }
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/google/rekall",
+  "name": "Rekall",
+  "original_url": "https://github.com/google/rekall",
+  "canonical_url": "https://github.com/google/rekall",
+  "owner": "google",
+  "host": "github.com",
+  "categories": [
+   "dfir"
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "55d1925f2df9759a989b35271b4fa48fc54a1c86",
+  "repo_status": "archived",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 150.6,
+  "submodules": 1,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "setup.py"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

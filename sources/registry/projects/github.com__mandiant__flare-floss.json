@@ -1,0 +1,202 @@
+{
+ "id": "github.com/mandiant/flare-floss",
+ "name": "FLOSS",
+ "original_url": "https://github.com/mandiant/flare-floss",
+ "owner": "mandiant",
+ "repo": "flare-floss",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:48:08Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:48:27Z",
+   "note": "mirror 288.2 MB, 36 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:48:36Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:48:36Z",
+   "note": "ecosystems=['node', 'python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/mandiant/flare-floss",
+ "pinned_commit": "9486dbc98173cf5900f1f4801064630f7df3817a",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/mandiant/flare-floss.git",
+ "store_size_mb": 288.2,
+ "tags": 36,
+ "integrity": "ok",
+ "file_count": 277,
+ "legal_files": [
+  "LICENSE.txt"
+ ],
+ "submodules": [
+  {
+   "path": "tests/data",
+   "url": "../flare-floss-testfiles.git",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": true,
+ "dependency_manifests": {
+  "python": [
+   "pyproject.toml",
+   "requirements.txt"
+  ],
+  "node": [
+   "viewer/package-lock.json",
+   "viewer/package.json"
+  ]
+ },
+ "ecosystems": [
+  "node",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "python_requirements": [
+  "annotated-types==0.8.0",
+  "binary2strings==0.1.13",
+  "black==26.10.1",
+  "cfgv==3.5.0",
+  "click==8.5.0",
+  "colorama==0.4.6",
+  "coverage==7.18.0",
+  "cxxfilt==0.3.0",
+  "distlib==0.4.4",
+  "dncil==1.0.2",
+  "dnfile==0.18.0",
+  "filelock==4.2.4",
+  "funcy==2.1",
+  "google-re2==1.1.20251105",
+  "halo==0.0.31",
+  "identify==2.6.1",
+  "iniconfig==2.3.0",
+  "intervaltree==3.2.1",
+  "isort==9.0.1",
+  "log-symbols==0.0.14",
+  "markdown-it-py==4.2.0",
+  "mdurl==0.1.2",
+  "msgpack==1.2.3",
+  "msgspec==0.22.0",
+  "mypy==2.4.0",
+  "networkx==3.7",
+  "nodeenv==1.11.0",
+  "packaging==26.3",
+  "pathspec==1.1.0",
+  "pefile==2024.8.26",
+  "pip==26.2.1",
+  "platformdirs==4.13.0",
+  "pluggy==1.7.0",
+  "pre-commit==4.7.0",
+  "pyasn1==0.6.5",
+  "pyasn1-modules==0.4.2",
+  "pycodestyle==2.15.0",
+  "pycparser==3.11",
+  "pydantic==2.14.1",
+  "pyelftools==0.33",
+  "pygments==2.21.0",
+  "pytest==9.2.0",
+  "pytest-cov==7.1.0",
+  "pytest-instafail==0.5.0",
+  "pytest-sugar==1.1.1",
+  "python-flirt==0.10.1",
+  "python-lancelot==0.10.1",
+  "pyyaml==6.0.1",
+  "rich==15.0.0",
+  "setuptools==84.1.0",
+  "shtab==1.14.0",
+  "six==1.17.0",
+  "sortedcontainers==2.4.0",
+  "spinners==0.0.24",
+  "tabulate==0.10.0",
+  "termcolor==3.3.0",
+  "tqdm==4.70.0",
+  "types-pyyaml==6.0.10",
+  "types-tabulate==0.10.0.20260408",
+  "virtualenv==21.14.13",
+  "viv-utils==0.8.0",
+  "vivisect==1.3.1"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "3692b8e20be9cf43bd2d1256c7cf39f67fbdfc37"
+ ],
+ "lfs_fetch": "ok",
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "malware_re"
+ ],
+ "validation": {
+  "id": "github.com/mandiant/flare-floss",
+  "checked_at": "2026-12-07T05:33:04Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/mandiant/flare-floss",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "9486dbc98173cf5900f1f4801064630f7df3817a",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.txt",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/mandiant/flare-floss",
+  "name": "FLOSS",
+  "original_url": "https://github.com/mandiant/flare-floss",
+  "canonical_url": "https://github.com/mandiant/flare-floss",
+  "owner": "mandiant",
+  "host": "github.com",
+  "categories": [
+   "malware_re"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "node",
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "9486dbc98173cf5900f1f4801064630f7df3817a",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:node,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 288.2,
+  "submodules": 1,
+  "uses_lfs": true,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

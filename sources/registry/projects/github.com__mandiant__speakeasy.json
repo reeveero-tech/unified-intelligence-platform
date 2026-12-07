@@ -1,0 +1,147 @@
+{
+ "id": "github.com/mandiant/speakeasy",
+ "name": "Speakeasy",
+ "original_url": "https://github.com/mandiant/speakeasy",
+ "owner": "mandiant",
+ "repo": "speakeasy",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:48:08Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:48:11Z",
+   "note": "mirror 12.3 MB, 33 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:48:45Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:48:45Z",
+   "note": "ecosystems=['python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/mandiant/speakeasy",
+ "pinned_commit": "b266d38a8be8f8978579e26bde820587c657298a",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/mandiant/speakeasy.git",
+ "store_size_mb": 12.3,
+ "tags": 33,
+ "integrity": "ok",
+ "file_count": 690,
+ "legal_files": [
+  "LICENSE.txt"
+ ],
+ "submodules": [
+  {
+   "path": "tests/capa-testfiles",
+   "url": "https://github.com/mandiant/capa-testfiles",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "deps/win32json",
+   "url": "https://github.com/marlersoft/win32json.git",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "deps/phnt",
+   "url": "https://github.com/winsiderss/phnt.git",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "pyproject.toml",
+   "setup.py"
+  ]
+ },
+ "ecosystems": [
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "setup.py"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "ce08c78714eb651e39be94bd946a20b2ef488166"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "malware_re"
+ ],
+ "validation": {
+  "id": "github.com/mandiant/speakeasy",
+  "checked_at": "2026-12-07T05:33:04Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/mandiant/speakeasy",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "b266d38a8be8f8978579e26bde820587c657298a",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.txt",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/mandiant/speakeasy",
+  "name": "Speakeasy",
+  "original_url": "https://github.com/mandiant/speakeasy",
+  "canonical_url": "https://github.com/mandiant/speakeasy",
+  "owner": "mandiant",
+  "host": "github.com",
+  "categories": [
+   "malware_re"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "b266d38a8be8f8978579e26bde820587c657298a",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 12.3,
+  "submodules": 3,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "setup.py"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

@@ -1,0 +1,6 @@
+# ONLY for hosts whose cgroup v2 hierarchy cannot be delegated (nested CI sandboxes). Removes container-level
+# pids/memory caps of the tool worker; per-process rlimits (CPU, AS, NPROC, FSIZE, NOFILE) still apply.
+services:
+  tool-worker:
+    mem_limit: 0
+    pids_limit: 0

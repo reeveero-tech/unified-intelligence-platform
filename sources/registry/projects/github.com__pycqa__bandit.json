@@ -1,0 +1,141 @@
+{
+ "id": "github.com/pycqa/bandit",
+ "name": "Bandit",
+ "original_url": "https://github.com/PyCQA/bandit",
+ "owner": "PyCQA",
+ "repo": "bandit",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:59:35Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:59:35Z",
+   "note": "mirror 9.0 MB, 56 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:59:35Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:59:35Z",
+   "note": "ecosystems=['container', 'python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/PyCQA/bandit",
+ "pinned_commit": "cc4f8e86a50b6c9b7ca45d94125830e2d8432633",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/PyCQA/bandit.git",
+ "store_size_mb": 9.0,
+ "tags": 56,
+ "integrity": "ok",
+ "file_count": 298,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "doc/requirements.txt",
+   "requirements.txt",
+   "setup.cfg",
+   "setup.py"
+  ],
+  "container": [
+   "docker/Dockerfile"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "setup.py"
+ ],
+ "python_requirements": [
+  "PyYAML>=5.3.1 # MIT",
+  "stevedore>=1.20.0 # Apache-2.0",
+  "colorama>=0.3.9;platform_system==\"Windows\" # BSD License (3 clause)",
+  "rich # MIT"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "c796659aea9bfb00088281bb2b6c1ef051839c18"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/pycqa/bandit",
+  "checked_at": "2026-12-07T05:33:11Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/PyCQA/bandit",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "cc4f8e86a50b6c9b7ca45d94125830e2d8432633",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/pycqa/bandit",
+  "name": "Bandit",
+  "original_url": "https://github.com/PyCQA/bandit",
+  "canonical_url": "https://github.com/PyCQA/bandit",
+  "owner": "PyCQA",
+  "host": "github.com",
+  "categories": [
+   "defensive_monitoring"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "cc4f8e86a50b6c9b7ca45d94125830e2d8432633",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 9.0,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "setup.py"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

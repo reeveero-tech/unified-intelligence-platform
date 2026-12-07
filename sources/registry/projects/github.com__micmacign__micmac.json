@@ -1,0 +1,88 @@
+{
+ "id": "github.com/micmacign/micmac",
+ "name": "MicMac",
+ "original_url": "https://github.com/micmacIGN/micmac",
+ "owner": "micmacIGN",
+ "repo": "micmac",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 1233784,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:48:15Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:48:15Z",
+   "note": "repository ~1205 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/micmacIGN/micmac",
+ "pinned_commit": "f8fe432101fb1852f8c4d8546504a5278f6ef57f",
+ "default_branch": "master",
+ "categories": [
+  "satellite_air"
+ ],
+ "validation": {
+  "id": "github.com/micmacign/micmac",
+  "checked_at": "2026-12-07T05:33:04Z",
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/micmacIGN/micmac",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "f8fe432101fb1852f8c4d8546504a5278f6ef57f",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.md",
+    "spdx": null
+   },
+   {
+    "file": "COPYING",
+    "spdx": null
+   }
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized"
+ },
+ "summary": {
+  "id": "github.com/micmacign/micmac",
+  "name": "MicMac",
+  "original_url": "https://github.com/micmacIGN/micmac",
+  "canonical_url": "https://github.com/micmacIGN/micmac",
+  "owner": "micmacIGN",
+  "host": "github.com",
+  "categories": [
+   "satellite_air"
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "master",
+  "pinned_commit": "f8fe432101fb1852f8c4d8546504a5278f6ef57f",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review",
+   "repository ~1205 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

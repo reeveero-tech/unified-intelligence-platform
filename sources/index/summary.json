@@ -1,0 +1,14 @@
+{
+ "lists": [
+  "list-600-projects.md"
+ ],
+ "occurrences": 600,
+ "unique": 600,
+ "duplicate_keys": 0,
+ "by_host": {
+  "codeberg.org": 2,
+  "github.com": 594,
+  "gitlab.com": 3,
+  "gnu.org": 1
+ }
+}

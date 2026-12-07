@@ -1,0 +1,85 @@
+{
+ "id": "github.com/run-llama/llama_index",
+ "name": "LlamaIndex",
+ "original_url": "https://github.com/run-llama/llama_index",
+ "owner": "run-llama",
+ "repo": "llama_index",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 564191,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:00:57Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T06:00:57Z",
+   "note": "repository ~551 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/run-llama/llama_index",
+ "pinned_commit": "abf5e30743f8c2c46fce69c9a935091e10423fb9",
+ "default_branch": "main",
+ "categories": [
+  "ai_agents"
+ ],
+ "validation": {
+  "id": "github.com/run-llama/llama_index",
+  "checked_at": "2026-12-07T05:33:12Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/run-llama/llama_index",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "abf5e30743f8c2c46fce69c9a935091e10423fb9",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/run-llama/llama_index",
+  "name": "LlamaIndex",
+  "original_url": "https://github.com/run-llama/llama_index",
+  "canonical_url": "https://github.com/run-llama/llama_index",
+  "owner": "run-llama",
+  "host": "github.com",
+  "categories": [
+   "ai_agents"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "main",
+  "pinned_commit": "abf5e30743f8c2c46fce69c9a935091e10423fb9",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository ~551 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

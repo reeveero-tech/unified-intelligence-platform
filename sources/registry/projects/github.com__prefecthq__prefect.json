@@ -1,0 +1,171 @@
+{
+ "id": "github.com/prefecthq/prefect",
+ "name": "Prefect",
+ "original_url": "https://github.com/PrefectHQ/prefect",
+ "owner": "PrefectHQ",
+ "repo": "prefect",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:59:32Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T06:00:00Z",
+   "note": "mirror 381.3 MB, 1369 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T06:00:01Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T06:00:01Z",
+   "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=4"
+  }
+ ],
+ "canonical_url": "https://github.com/PrefectHQ/prefect",
+ "pinned_commit": "42dc77457ad1f12b6bb55524c696ab8eda27be82",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/PrefectHQ/prefect.git",
+ "store_size_mb": 381.3,
+ "tags": 1369,
+ "integrity": "ok",
+ "file_count": 5562,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [
+  {
+   "path": "compat-tests",
+   "url": "https://github.com/PrefectHQ/compat-tests.git",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile",
+   "client/Dockerfile",
+   "load_testing/local-telemetry/docker-compose.yml",
+   "scripts/proxy-test/Dockerfile",
+   "scripts/proxy-test/docker-compose.yml"
+  ],
+  "python": [
+   "client/pyproject.toml",
+   "pyproject.toml",
+   "scripts/proxy-test/requirements.txt"
+  ],
+  "node": [
+   "ui-v2/package-lock.json",
+   "ui-v2/package.json",
+   "ui/package-lock.json",
+   "ui/package.json"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "node",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "aws_access_key",
+    "file": "docs/v3/advanced/custom-blocks.mdx"
+   },
+   {
+    "rule": "slack_token",
+    "file": "docs/integrations/prefect-slack/index.mdx"
+   },
+   {
+    "rule": "slack_token",
+    "file": "src/integrations/prefect-slack/README.md"
+   },
+   {
+    "rule": "slack_token",
+    "file": "src/integrations/prefect-slack/prefect_slack/messages.py"
+   }
+  ]
+ },
+ "root_commits": [
+  "5d64e2da1bd11f31d16993ae1730599e13de4016"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "automation_orchestration"
+ ],
+ "validation": {
+  "id": "github.com/prefecthq/prefect",
+  "checked_at": "2026-12-07T05:33:10Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/PrefectHQ/prefect",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "42dc77457ad1f12b6bb55524c696ab8eda27be82",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/prefecthq/prefect",
+  "name": "Prefect",
+  "original_url": "https://github.com/PrefectHQ/prefect",
+  "canonical_url": "https://github.com/PrefectHQ/prefect",
+  "owner": "PrefectHQ",
+  "host": "github.com",
+  "categories": [
+   "automation_orchestration"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "node",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "42dc77457ad1f12b6bb55524c696ab8eda27be82",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,node,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 381.3,
+  "submodules": 1,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 4,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

@@ -2,7 +2,7 @@
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-SKIP = {"node_modules", "collection", "dist", ".pytest_cache", "__pycache__", "data"}
+SKIP = {"node_modules", "collection", "_store", "licenses", "projects", "dist", ".pytest_cache", "__pycache__", "data"}
 
 
 def files(ext):

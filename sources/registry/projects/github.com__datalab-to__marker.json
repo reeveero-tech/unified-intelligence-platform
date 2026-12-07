@@ -1,0 +1,123 @@
+{
+ "id": "github.com/datalab-to/marker",
+ "name": "Marker",
+ "original_url": "https://github.com/datalab-to/marker",
+ "owner": "datalab-to",
+ "repo": "marker",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:43:11Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:43:13Z",
+   "note": "mirror 49.9 MB, 75 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:43:14Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:43:14Z",
+   "note": "ecosystems=['python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/datalab-to/marker",
+ "pinned_commit": "c4423cee5e8c94f804845dff6669d90dc302de36",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/datalab-to/marker.git",
+ "store_size_mb": 49.9,
+ "tags": 75,
+ "integrity": "ok",
+ "file_count": 278,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "a5c1c2e2c5a6e4ba8f7f589c97d29c6d7c20e064"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "documents_data"
+ ],
+ "validation": {
+  "id": "github.com/datalab-to/marker",
+  "checked_at": "2026-12-07T05:32:56Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/datalab-to/marker",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "c4423cee5e8c94f804845dff6669d90dc302de36",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/datalab-to/marker",
+  "name": "Marker",
+  "original_url": "https://github.com/datalab-to/marker",
+  "canonical_url": "https://github.com/datalab-to/marker",
+  "owner": "datalab-to",
+  "host": "github.com",
+  "categories": [
+   "documents_data"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "c4423cee5e8c94f804845dff6669d90dc302de36",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 49.9,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "id": "github.com/bellingcat/osm-search",
+ "name": "Bellingcat OSM Search",
+ "original_url": "https://github.com/bellingcat/osm-search",
+ "owner": "bellingcat",
+ "repo": "osm-search",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:01Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:42:01Z",
+   "note": "mirror 1.7 MB, 0 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:42:01Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:42:01Z",
+   "note": "ecosystems=['node', 'python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/bellingcat/osm-search",
+ "pinned_commit": "87876caf5ec14795addeacca9255fea7700c16a2",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/bellingcat/osm-search.git",
+ "store_size_mb": 1.7,
+ "tags": 0,
+ "integrity": "ok",
+ "file_count": 47,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "api/Pipfile"
+  ],
+  "node": [
+   "frontend/package-lock.json",
+   "frontend/package.json",
+   "frontend/yarn.lock"
+  ]
+ },
+ "ecosystems": [
+  "node",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "39c0d9824b1b93938bd2514eebe6aee67501acc3"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "osint",
+  "geoint"
+ ],
+ "validation": {
+  "id": "github.com/bellingcat/osm-search",
+  "checked_at": "2026-12-07T05:32:53Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/bellingcat/osm-search",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "87876caf5ec14795addeacca9255fea7700c16a2",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/bellingcat/osm-search",
+  "name": "Bellingcat OSM Search",
+  "original_url": "https://github.com/bellingcat/osm-search",
+  "canonical_url": "https://github.com/bellingcat/osm-search",
+  "owner": "bellingcat",
+  "host": "github.com",
+  "categories": [
+   "osint",
+   "geoint"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "node",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "87876caf5ec14795addeacca9255fea7700c16a2",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:node,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 1.7,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

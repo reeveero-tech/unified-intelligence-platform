@@ -1,0 +1,84 @@
+{
+ "id": "github.com/yogsoth-ai/de-anthropocentric-research-engine",
+ "name": "De-Anthropocentric Research Engine",
+ "original_url": "https://github.com/yogsoth-ai/de-anthropocentric-research-engine",
+ "owner": "yogsoth-ai",
+ "repo": "de-anthropocentric-research-engine",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:02:23Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T06:02:23Z",
+   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
+  }
+ ],
+ "canonical_url": "https://github.com/yogsoth-ai/de-anthropocentric-research-engine",
+ "pinned_commit": "41f752b8444ed9030dd9dc223c302ce874e51f83",
+ "default_branch": "main",
+ "categories": [
+  "osint"
+ ],
+ "validation": {
+  "id": "github.com/yogsoth-ai/de-anthropocentric-research-engine",
+  "checked_at": "2026-12-07T05:33:18Z",
+  "issues": [],
+  "http_status": 429,
+  "reachable": false,
+  "resolved_url": "https://github.com/yogsoth-ai/de-anthropocentric-research-engine",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "41f752b8444ed9030dd9dc223c302ce874e51f83",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/yogsoth-ai/de-anthropocentric-research-engine",
+  "name": "De-Anthropocentric Research Engine",
+  "original_url": "https://github.com/yogsoth-ai/de-anthropocentric-research-engine",
+  "canonical_url": "https://github.com/yogsoth-ai/de-anthropocentric-research-engine",
+  "owner": "yogsoth-ai",
+  "host": "github.com",
+  "categories": [
+   "osint"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "main",
+  "pinned_commit": "41f752b8444ed9030dd9dc223c302ce874e51f83",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
+  ]
+ }
+}

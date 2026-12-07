@@ -1,0 +1,129 @@
+{
+ "id": "github.com/bellingcat/sugartrail",
+ "name": "Bellingcat Sugartrail",
+ "original_url": "https://github.com/bellingcat/sugartrail",
+ "owner": "bellingcat",
+ "repo": "sugartrail",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:01Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:42:04Z",
+   "note": "mirror 97.8 MB, 0 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:42:05Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:42:05Z",
+   "note": "ecosystems=['python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/bellingcat/sugartrail",
+ "pinned_commit": "acbb957c140c8a056699547fbf53a7cd65c0e769",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/bellingcat/sugartrail.git",
+ "store_size_mb": 97.8,
+ "tags": 0,
+ "integrity": "ok",
+ "file_count": 85,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "config/requirements.txt",
+   "pyproject.toml",
+   "setup.py"
+  ]
+ },
+ "ecosystems": [
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "setup.py"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "26d09645694082782b1d6a085c45c2b6ce425b94"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "osint"
+ ],
+ "validation": {
+  "id": "github.com/bellingcat/sugartrail",
+  "checked_at": "2026-12-07T05:32:53Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/bellingcat/sugartrail",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "acbb957c140c8a056699547fbf53a7cd65c0e769",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/bellingcat/sugartrail",
+  "name": "Bellingcat Sugartrail",
+  "original_url": "https://github.com/bellingcat/sugartrail",
+  "canonical_url": "https://github.com/bellingcat/sugartrail",
+  "owner": "bellingcat",
+  "host": "github.com",
+  "categories": [
+   "osint"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "acbb957c140c8a056699547fbf53a7cd65c0e769",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 97.8,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "setup.py"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

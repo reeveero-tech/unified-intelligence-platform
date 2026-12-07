@@ -1,0 +1,68 @@
+{
+ "id": "github.com/keydet89/regripper",
+ "name": "RegRipper",
+ "original_url": "https://github.com/keydet89/RegRipper",
+ "owner": "keydet89",
+ "repo": "RegRipper",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "rejected",
+ "history": [
+  {
+   "state": "rejected",
+   "at": "2026-12-07T05:46:22Z",
+   "note": "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  }
+ ],
+ "categories": [
+  "dfir"
+ ],
+ "validation": {
+  "id": "github.com/keydet89/regripper",
+  "checked_at": "2026-12-07T05:33:02Z",
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  ],
+  "http_status": 404,
+  "reachable": false,
+  "resolved_url": "https://github.com/keydet89/RegRipper",
+  "archived": false,
+  "default_branch": null,
+  "head_commit": null,
+  "repo_status": "unavailable",
+  "license_status": "unknown"
+ },
+ "summary": {
+  "id": "github.com/keydet89/regripper",
+  "name": "RegRipper",
+  "original_url": "https://github.com/keydet89/RegRipper",
+  "canonical_url": "https://github.com/keydet89/RegRipper",
+  "owner": "keydet89",
+  "host": "github.com",
+  "categories": [
+   "dfir"
+  ],
+  "license_spdx": [],
+  "license_status": "unknown",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": null,
+  "pinned_commit": null,
+  "repo_status": "unavailable",
+  "import_state": "rejected",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+   "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  ]
+ }
+}

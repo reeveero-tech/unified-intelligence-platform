@@ -1,0 +1,229 @@
+{
+ "id": "github.com/bytedance/deer-flow",
+ "name": "DeerFlow",
+ "original_url": "https://github.com/bytedance/deer-flow",
+ "owner": "bytedance",
+ "repo": "deer-flow",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:04Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:42:39Z",
+   "note": "mirror 521.5 MB, 12 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:42:39Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:42:39Z",
+   "note": "ecosystems=['c_cpp', 'container', 'node', 'python'] hooks=1 secrets=18"
+  }
+ ],
+ "canonical_url": "https://github.com/bytedance/deer-flow",
+ "pinned_commit": "c94f2c4814d7ba1eb63f9b26146a9ba1785a95c6",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/bytedance/deer-flow.git",
+ "store_size_mb": 521.5,
+ "tags": 12,
+ "integrity": "ok",
+ "file_count": 4921,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "Makefile",
+   "backend/Makefile",
+   "frontend/Makefile"
+  ],
+  "container": [
+   "backend/Dockerfile",
+   "docker/lark-cli-broker/Dockerfile",
+   "docker/lark-cli-init/Dockerfile",
+   "docker/provisioner/Dockerfile",
+   "docker/sandbox-network-proxy/Dockerfile",
+   "frontend/Dockerfile"
+  ],
+  "python": [
+   "backend/pyproject.toml"
+  ],
+  "node": [
+   "frontend/package.json",
+   "frontend/pnpm-lock.yaml"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "node",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": [
+   {
+    "rule": "aws_access_key",
+    "file": "backend/tests/test_notification_text.py"
+   },
+   {
+    "rule": "aws_access_key",
+    "file": "backend/tests/test_pii_redaction_middleware.py"
+   },
+   {
+    "rule": "aws_access_key",
+    "file": "backend/tests/test_support_bundle.py"
+   },
+   {
+    "rule": "slack_token",
+    "file": "backend/tests/test_channel_connections_repository.py"
+   },
+   {
+    "rule": "slack_token",
+    "file": "backend/tests/test_channel_credentials_wiring.py"
+   },
+   {
+    "rule": "slack_token",
+    "file": "backend/tests/test_channel_runtime_config_db_store.py"
+   },
+   {
+    "rule": "slack_token",
+    "file": "backend/tests/test_slack_channel_connections.py"
+   },
+   {
+    "rule": "google_api_key",
+    "file": "backend/.test_durations"
+   },
+   {
+    "rule": "openai_key",
+    "file": "backend/.test_durations"
+   },
+   {
+    "rule": "openai_key",
+    "file": "backend/tests/test_pii_redaction_middleware.py"
+   },
+   {
+    "rule": "openai_key",
+    "file": "frontend/tests/e2e/fixtures/scheduled/live-minute.json"
+   },
+   {
+    "rule": "openai_key",
+    "file": "frontend/tests/e2e/fixtures/scheduled/live-weekday.json"
+   },
+   {
+    "rule": "openai_key",
+    "file": "frontend/tests/e2e/scheduled-task-chat-events.spec.ts"
+   },
+   {
+    "rule": "openai_key",
+    "file": "frontend/tests/unit/components/workspace/messages/message-list-scheduled.dom.test.tsx"
+   },
+   {
+    "rule": "openai_key",
+    "file": "frontend/tests/unit/components/workspace/messages/scheduled-task-card.dom.test.tsx"
+   },
+   {
+    "rule": "openai_key",
+    "file": "frontend/tests/unit/components/workspace/messages/scheduled-task-event-line.dom.test.tsx"
+   },
+   {
+    "rule": "openai_key",
+    "file": "frontend/tests/unit/components/workspace/thread-scheduled-tasks-button.dom.test.tsx"
+   },
+   {
+    "rule": "openai_key",
+    "file": "frontend/tests/unit/core/scheduled-tasks/tool-result.test.ts"
+   }
+  ]
+ },
+ "root_commits": [
+  "dd545cfb9729563995469e0c596d451440472b9b",
+  "03798ded08d4885e3377918f60abf66ae1ac7156"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "review_reasons": [
+  "secret-like strings in tree"
+ ],
+ "categories": [
+  "ai_agents"
+ ],
+ "validation": {
+  "id": "github.com/bytedance/deer-flow",
+  "checked_at": "2026-12-07T05:32:55Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/bytedance/deer-flow",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "c94f2c4814d7ba1eb63f9b26146a9ba1785a95c6",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/bytedance/deer-flow",
+  "name": "DeerFlow",
+  "original_url": "https://github.com/bytedance/deer-flow",
+  "canonical_url": "https://github.com/bytedance/deer-flow",
+  "owner": "bytedance",
+  "host": "github.com",
+  "categories": [
+   "ai_agents"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "node",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "c94f2c4814d7ba1eb63f9b26146a9ba1785a95c6",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,node,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 521.5,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 18,
+  "issues": [
+   "secret-like strings in tree"
+  ]
+ }
+}

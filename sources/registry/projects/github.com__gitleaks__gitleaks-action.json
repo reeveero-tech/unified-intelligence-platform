@@ -1,0 +1,129 @@
+{
+ "id": "github.com/gitleaks/gitleaks-action",
+ "name": "GitLeaks Action",
+ "original_url": "https://github.com/gitleaks/gitleaks-action",
+ "owner": "gitleaks",
+ "repo": "gitleaks-action",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:45Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:44:48Z",
+   "note": "mirror 5.9 MB, 43 tags, fsck=ok"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:44:48Z",
+   "note": "license status unrecognized: not confirmed open source"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:44:48Z",
+   "note": "ecosystems=['node'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/gitleaks/gitleaks-action",
+ "pinned_commit": "bcfb9cce635345aac9996cedc19b2de8e01b894f",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/gitleaks/gitleaks-action.git",
+ "store_size_mb": 5.9,
+ "tags": 43,
+ "integrity": "ok",
+ "file_count": 23,
+ "legal_files": [
+  "LICENSE.txt"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "node": [
+   "package-lock.json",
+   "package.json"
+  ]
+ },
+ "ecosystems": [
+  "node"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "69476604d0392c1a1cc3c12870eab16af70e9f06"
+ ],
+ "license_spdx": [],
+ "review_reasons": [
+  "license: unrecognized"
+ ],
+ "categories": [
+  "osint",
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/gitleaks/gitleaks-action",
+  "checked_at": "2026-12-07T05:32:59Z",
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/gitleaks/gitleaks-action",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "bcfb9cce635345aac9996cedc19b2de8e01b894f",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.txt",
+    "spdx": null
+   }
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized"
+ },
+ "summary": {
+  "id": "github.com/gitleaks/gitleaks-action",
+  "name": "GitLeaks Action",
+  "original_url": "https://github.com/gitleaks/gitleaks-action",
+  "canonical_url": "https://github.com/gitleaks/gitleaks-action",
+  "owner": "gitleaks",
+  "host": "github.com",
+  "categories": [
+   "osint",
+   "defensive_monitoring"
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized",
+  "language": null,
+  "ecosystems": [
+   "node"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "bcfb9cce635345aac9996cedc19b2de8e01b894f",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "ok",
+  "uip_compatibility": "candidate:node",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 5.9,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review",
+   "license: unrecognized",
+   "ecosystems=['node'] hooks=0 secrets=0"
+  ]
+ }
+}

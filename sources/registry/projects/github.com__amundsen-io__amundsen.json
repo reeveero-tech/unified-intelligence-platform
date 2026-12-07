@@ -1,0 +1,169 @@
+{
+ "id": "github.com/amundsen-io/amundsen",
+ "name": "Amundsen",
+ "original_url": "https://github.com/amundsen-io/amundsen",
+ "owner": "amundsen-io",
+ "repo": "amundsen",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:37:12Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:37:16Z",
+   "note": "mirror 106.8 MB, 137 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:37:17Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:37:17Z",
+   "note": "ecosystems=['c_cpp', 'python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/amundsen-io/amundsen",
+ "pinned_commit": "469c1b778340655d1967d1589355acb4f35c65a7",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/amundsen-io/amundsen.git",
+ "store_size_mb": 106.8,
+ "tags": 137,
+ "integrity": "ok",
+ "file_count": 1883,
+ "legal_files": [
+  "LICENSE",
+  "NOTICE"
+ ],
+ "submodules": [
+  {
+   "path": "amundsengremlin",
+   "url": "https://github.com/amundsen-io/amundsengremlin",
+   "mirrored": true,
+   "error": null
+  },
+  {
+   "path": "amundsenrds",
+   "url": "https://github.com/amundsen-io/amundsenrds.git",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "common/Makefile",
+   "databuilder/Makefile",
+   "frontend/Makefile",
+   "metadata/Makefile",
+   "search/Makefile"
+  ],
+  "python": [
+   "common/setup.cfg",
+   "common/setup.py",
+   "databuilder/requirements.txt",
+   "databuilder/setup.cfg",
+   "databuilder/setup.py",
+   "frontend/requirements.txt",
+   "frontend/setup.cfg",
+   "frontend/setup.py",
+   "metadata/requirements.txt",
+   "metadata/setup.cfg",
+   "metadata/setup.py",
+   "requirements.txt",
+   "search/requirements.txt",
+   "search/setup.cfg",
+   "search/setup.py"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "python_requirements": [
+  "mkdocs>=1.2.1",
+  "mkdocs-material>=7.1.8",
+  "mkdocs-redirects>=1.0.3"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "9b3bfdaf15d219f7fed904cc22ba11a45a4385a5",
+  "ca246afd8538307d986e28b5507ea730768009cf",
+  "30f05004e9554b7f52c54ae2de15280c982bf1d5",
+  "6865d801e8759dbb910fe67cdb370041561df9a1",
+  "ecacb05969cf25f99e84338e96a45462cd130ff4"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "data_platform"
+ ],
+ "validation": {
+  "id": "github.com/amundsen-io/amundsen",
+  "checked_at": "2026-12-07T05:32:51Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/amundsen-io/amundsen",
+  "archived": true,
+  "default_branch": "main",
+  "head_commit": "469c1b778340655d1967d1589355acb4f35c65a7",
+  "repo_status": "archived",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/amundsen-io/amundsen",
+  "name": "Amundsen",
+  "original_url": "https://github.com/amundsen-io/amundsen",
+  "canonical_url": "https://github.com/amundsen-io/amundsen",
+  "owner": "amundsen-io",
+  "host": "github.com",
+  "categories": [
+   "data_platform"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "469c1b778340655d1967d1589355acb4f35c65a7",
+  "repo_status": "archived",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 106.8,
+  "submodules": 2,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

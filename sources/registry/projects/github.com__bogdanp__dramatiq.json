@@ -1,0 +1,135 @@
+{
+ "id": "github.com/bogdanp/dramatiq",
+ "name": "Dramatiq",
+ "original_url": "https://github.com/Bogdanp/dramatiq",
+ "owner": "Bogdanp",
+ "repo": "dramatiq",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:01Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:42:02Z",
+   "note": "mirror 4.6 MB, 73 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:42:02Z",
+   "note": "AGPL-3.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:42:02Z",
+   "note": "ecosystems=['c_cpp', 'python'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/Bogdanp/dramatiq",
+ "pinned_commit": "f9fa7da726262619e7d9d4569c5275d555ef5912",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/Bogdanp/dramatiq.git",
+ "store_size_mb": 4.6,
+ "tags": 73,
+ "integrity": "ok",
+ "file_count": 182,
+ "legal_files": [
+  "COPYING",
+  "COPYING.LESSER"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "python": [
+   "benchmarks/requirements.txt",
+   "pyproject.toml",
+   "setup.py"
+  ],
+  "c_cpp": [
+   "docs/Makefile"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "setup.py"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "937bd3c3c3a6630519cf3d49d4e991c8e63ce889"
+ ],
+ "license_spdx": [
+  "AGPL-3.0"
+ ],
+ "categories": [
+  "automation_orchestration"
+ ],
+ "validation": {
+  "id": "github.com/bogdanp/dramatiq",
+  "checked_at": "2026-12-07T05:32:54Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/Bogdanp/dramatiq",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "f9fa7da726262619e7d9d4569c5275d555ef5912",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "COPYING",
+    "spdx": "AGPL-3.0"
+   }
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/bogdanp/dramatiq",
+  "name": "Dramatiq",
+  "original_url": "https://github.com/Bogdanp/dramatiq",
+  "canonical_url": "https://github.com/Bogdanp/dramatiq",
+  "owner": "Bogdanp",
+  "host": "github.com",
+  "categories": [
+   "automation_orchestration"
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "f9fa7da726262619e7d9d4569c5275d555ef5912",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 4.6,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "setup.py"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

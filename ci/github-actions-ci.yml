@@ -1,0 +1,33 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres: { image: "postgres:16", env: { POSTGRES_PASSWORD: pg }, ports: ["5432:5432"], options: "--health-cmd pg_isready --health-interval 3s --health-retries 20" }
+      redis: { image: "redis:7", ports: ["6379:6379"] }
+    env:
+      UIP_TEST_PG_ADMIN_URL: postgresql+asyncpg://postgres:pg@localhost:5432/postgres
+      UIP_TEST_REDIS_URL: redis://localhost:6379/15
+      PYTHONPATH: backend:.
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e backend pytest pytest-asyncio
+      - run: python -m pytest tests/structural tests/unit tests/integration -q
+      - run: python scripts/index_sources.py
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: npm ci && npm run build && npx vitest run
+  compose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: printf "POSTGRES_PASSWORD=ci\nUIP_MASTER_KEY=$(python3 -c 'import os,base64;print(base64.b64encode(os.urandom(32)).decode())')\n" > .env
+      - run: docker compose build && docker compose up -d && sleep 30 && curl -fsS http://127.0.0.1:8080/api/ready

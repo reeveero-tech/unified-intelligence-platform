@@ -1,0 +1,143 @@
+{
+ "id": "github.com/linkwarden/linkwarden",
+ "name": "Linkwarden",
+ "original_url": "https://github.com/linkwarden/linkwarden",
+ "owner": "linkwarden",
+ "repo": "linkwarden",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:46:55Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:46:59Z",
+   "note": "mirror 50.8 MB, 72 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:46:59Z",
+   "note": "AGPL-3.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:46:59Z",
+   "note": "ecosystems=['container', 'node'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/linkwarden/linkwarden",
+ "pinned_commit": "a244b74bc31e9fdba3ec5c9c760d7fb05d732292",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/linkwarden/linkwarden.git",
+ "store_size_mb": 50.8,
+ "tags": 72,
+ "integrity": "ok",
+ "file_count": 956,
+ "legal_files": [
+  "LICENSE.md"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile",
+   "docker-compose.yml"
+  ],
+  "node": [
+   "apps/extension/package.json",
+   "apps/mobile/package.json",
+   "apps/web/package.json",
+   "apps/worker/package.json",
+   "package.json",
+   "packages/filesystem/package.json",
+   "packages/lib/package.json",
+   "packages/prisma/package.json",
+   "packages/router/package.json",
+   "packages/types/package.json",
+   "yarn.lock"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "node"
+ ],
+ "install_hooks_flagged": [
+  "package.json#postinstall"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "4ff5750ed9644239a7516a53ac663fa4ada46518"
+ ],
+ "license_spdx": [
+  "AGPL-3.0"
+ ],
+ "categories": [
+  "web_archiving"
+ ],
+ "validation": {
+  "id": "github.com/linkwarden/linkwarden",
+  "checked_at": "2026-12-07T05:33:03Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/linkwarden/linkwarden",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "a244b74bc31e9fdba3ec5c9c760d7fb05d732292",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.md",
+    "spdx": "AGPL-3.0"
+   }
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/linkwarden/linkwarden",
+  "name": "Linkwarden",
+  "original_url": "https://github.com/linkwarden/linkwarden",
+  "canonical_url": "https://github.com/linkwarden/linkwarden",
+  "owner": "linkwarden",
+  "host": "github.com",
+  "categories": [
+   "web_archiving"
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "node"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "a244b74bc31e9fdba3ec5c9c760d7fb05d732292",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,node",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 50.8,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "package.json#postinstall"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

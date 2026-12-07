@@ -1,0 +1,85 @@
+{
+ "id": "github.com/prowler-cloud/prowler",
+ "name": "Prowler",
+ "original_url": "https://github.com/prowler-cloud/prowler",
+ "owner": "prowler-cloud",
+ "repo": "prowler",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "disk_kb": 348865,
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:59:34Z",
+   "note": null
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:59:34Z",
+   "note": "repository ~341 MB exceeds this host's per-repo cap 300 MB; deferred"
+  }
+ ],
+ "canonical_url": "https://github.com/prowler-cloud/prowler",
+ "pinned_commit": "a38d6d62a563ff88646ccc102f682120ea10e72b",
+ "default_branch": "master",
+ "categories": [
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/prowler-cloud/prowler",
+  "checked_at": "2026-12-07T05:33:10Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/prowler-cloud/prowler",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "a38d6d62a563ff88646ccc102f682120ea10e72b",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/prowler-cloud/prowler",
+  "name": "Prowler",
+  "original_url": "https://github.com/prowler-cloud/prowler",
+  "canonical_url": "https://github.com/prowler-cloud/prowler",
+  "owner": "prowler-cloud",
+  "host": "github.com",
+  "categories": [
+   "defensive_monitoring"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [],
+  "default_branch": "master",
+  "pinned_commit": "a38d6d62a563ff88646ccc102f682120ea10e72b",
+  "repo_status": "active",
+  "import_state": "needs_review",
+  "verification": "not_imported",
+  "uip_compatibility": "unknown",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": null,
+  "submodules": 0,
+  "uses_lfs": null,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "repository ~341 MB exceeds this host's per-repo cap 300 MB; deferred"
+  ]
+ }
+}

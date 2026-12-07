@@ -1,0 +1,131 @@
+{
+ "id": "github.com/genymobile/scrcpy",
+ "name": "scrcpy",
+ "original_url": "https://github.com/Genymobile/scrcpy",
+ "owner": "Genymobile",
+ "repo": "scrcpy",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:44:36Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:44:42Z",
+   "note": "mirror 75.7 MB, 64 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:44:42Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:44:42Z",
+   "note": "ecosystems=['c_cpp', 'java'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/Genymobile/scrcpy",
+ "pinned_commit": "c939183a7cdca4599cee337e60bc0e147b6c9828",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/Genymobile/scrcpy.git",
+ "store_size_mb": 75.7,
+ "tags": 64,
+ "integrity": "ok",
+ "file_count": 387,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "app/meson.build",
+   "meson.build",
+   "server/meson.build"
+  ],
+  "java": [
+   "build.gradle",
+   "server/build.gradle"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "java"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "54d9148a36decdf0dcc412560ae50870a7790fde"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "mobile_devices"
+ ],
+ "validation": {
+  "id": "github.com/genymobile/scrcpy",
+  "checked_at": "2026-12-07T05:32:59Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/Genymobile/scrcpy",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "c939183a7cdca4599cee337e60bc0e147b6c9828",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/genymobile/scrcpy",
+  "name": "scrcpy",
+  "original_url": "https://github.com/Genymobile/scrcpy",
+  "canonical_url": "https://github.com/Genymobile/scrcpy",
+  "owner": "Genymobile",
+  "host": "github.com",
+  "categories": [
+   "mobile_devices"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "java"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "c939183a7cdca4599cee337e60bc0e147b6c9828",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,java",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 75.7,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

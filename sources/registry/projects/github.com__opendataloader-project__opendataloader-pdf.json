@@ -1,0 +1,139 @@
+{
+ "id": "github.com/opendataloader-project/opendataloader-pdf",
+ "name": "OpenDataLoader PDF",
+ "original_url": "https://github.com/opendataloader-project/opendataloader-pdf",
+ "owner": "opendataloader-project",
+ "repo": "opendataloader-pdf",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:51:14Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:51:22Z",
+   "note": "mirror 108.0 MB, 94 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:51:23Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:51:23Z",
+   "note": "ecosystems=['java', 'node', 'python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/opendataloader-project/opendataloader-pdf",
+ "pinned_commit": "87bb1a5ef333916726085716af9234dd142c33fb",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/opendataloader-project/opendataloader-pdf.git",
+ "store_size_mb": 108.0,
+ "tags": 94,
+ "integrity": "ok",
+ "file_count": 486,
+ "legal_files": [
+  "LICENSE",
+  "NOTICE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "java": [
+   "java/opendataloader-pdf-cli/pom.xml",
+   "java/opendataloader-pdf-core/pom.xml",
+   "java/pom.xml"
+  ],
+  "node": [
+   "node/opendataloader-pdf/package.json",
+   "node/opendataloader-pdf/pnpm-lock.yaml",
+   "package.json"
+  ],
+  "python": [
+   "python/opendataloader-pdf-mcp/pyproject.toml",
+   "python/opendataloader-pdf/pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "java",
+  "node",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "cd8fb9545ce5f9886d286b40251122d1a4d912bf"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "documents_data"
+ ],
+ "validation": {
+  "id": "github.com/opendataloader-project/opendataloader-pdf",
+  "checked_at": "2026-12-07T05:33:08Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/opendataloader-project/opendataloader-pdf",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "87bb1a5ef333916726085716af9234dd142c33fb",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/opendataloader-project/opendataloader-pdf",
+  "name": "OpenDataLoader PDF",
+  "original_url": "https://github.com/opendataloader-project/opendataloader-pdf",
+  "canonical_url": "https://github.com/opendataloader-project/opendataloader-pdf",
+  "owner": "opendataloader-project",
+  "host": "github.com",
+  "categories": [
+   "documents_data"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "java",
+   "node",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "87bb1a5ef333916726085716af9234dd142c33fb",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:java,node,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 108.0,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

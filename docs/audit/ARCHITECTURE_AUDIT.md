@@ -1,3 +1,5 @@
+> **HISTORICAL BASELINE (pre-Phase-1 skeleton).** This audit describes the 240-file skeleton before any implementation. It is kept as a record and does NOT describe the current state. Current state: `docs/audit/INDEPENDENT_REVIEW_2026-12-07.md` (external review) and `docs/implementation/PHASE_2_REMEDIATION_AND_IMPORT_REPORT.md` (remediation + import evidence).
+
 # Architecture Audit — Unified Intelligence Platform (phase 1 skeleton)
 
 Date: 2026-12-07 · Scope: every file under `uip/` (240 files at audit time) · Method: reading the files plus read-only checks (grep, listing, JSON schema property extraction).

@@ -1,0 +1,132 @@
+{
+ "id": "github.com/bluenviron/mediamtx",
+ "name": "MediaMTX",
+ "original_url": "https://github.com/bluenviron/mediamtx",
+ "owner": "bluenviron",
+ "repo": "mediamtx",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:42:01Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:42:16Z",
+   "note": "mirror 276.0 MB, 202 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:42:16Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:42:16Z",
+   "note": "ecosystems=['c_cpp', 'go'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/bluenviron/mediamtx",
+ "pinned_commit": "822b91dcf2dadd528cb19a276655af0f5cbc91a0",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/bluenviron/mediamtx.git",
+ "store_size_mb": 276.0,
+ "tags": 202,
+ "integrity": "ok",
+ "file_count": 698,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "Makefile"
+  ],
+  "go": [
+   "go.mod"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "go"
+ ],
+ "install_hooks_flagged": [
+  "Makefile"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "e9edb622492eafeb5c3b9c5983d102f56563cf9a"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "cctv_nvr"
+ ],
+ "validation": {
+  "id": "github.com/bluenviron/mediamtx",
+  "checked_at": "2026-12-07T05:32:54Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/bluenviron/mediamtx",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "822b91dcf2dadd528cb19a276655af0f5cbc91a0",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/bluenviron/mediamtx",
+  "name": "MediaMTX",
+  "original_url": "https://github.com/bluenviron/mediamtx",
+  "canonical_url": "https://github.com/bluenviron/mediamtx",
+  "owner": "bluenviron",
+  "host": "github.com",
+  "categories": [
+   "cctv_nvr"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "go"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "822b91dcf2dadd528cb19a276655af0f5cbc91a0",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,go",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 276.0,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

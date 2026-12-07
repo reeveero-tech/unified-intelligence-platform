@@ -1,0 +1,124 @@
+{
+ "id": "github.com/arcmira/arcmira",
+ "name": "Arcmira",
+ "original_url": "https://github.com/arcmira/arcmira",
+ "owner": "arcmira",
+ "repo": "arcmira",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:40:06Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:40:06Z",
+   "note": "mirror 1.1 MB, 11 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:40:06Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:40:06Z",
+   "note": "ecosystems=['node'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/arcmira/arcmira",
+ "pinned_commit": "dcb5c8754c6eeda37a64c862ef4d1cf823ee9e09",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/arcmira/arcmira.git",
+ "store_size_mb": 1.1,
+ "tags": 11,
+ "integrity": "ok",
+ "file_count": 351,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "node": [
+   "package-lock.json",
+   "package.json"
+  ]
+ },
+ "ecosystems": [
+  "node"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "beb9c12e92bc8ff6a9cc386d8feb6f2f7bee279b"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "uncategorized"
+ ],
+ "validation": {
+  "id": "github.com/arcmira/arcmira",
+  "checked_at": "2026-12-07T05:32:53Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/arcmira/arcmira",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "dcb5c8754c6eeda37a64c862ef4d1cf823ee9e09",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/arcmira/arcmira",
+  "name": "Arcmira",
+  "original_url": "https://github.com/arcmira/arcmira",
+  "canonical_url": "https://github.com/arcmira/arcmira",
+  "owner": "arcmira",
+  "host": "github.com",
+  "categories": [
+   "uncategorized"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "node"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "dcb5c8754c6eeda37a64c862ef4d1cf823ee9e09",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:node",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 1.1,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

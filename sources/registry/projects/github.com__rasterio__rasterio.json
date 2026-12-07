@@ -1,0 +1,154 @@
+{
+ "id": "github.com/rasterio/rasterio",
+ "name": "Rasterio",
+ "original_url": "https://github.com/rasterio/rasterio",
+ "owner": "rasterio",
+ "repo": "rasterio",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T06:00:22Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T06:00:24Z",
+   "note": "mirror 32.5 MB, 193 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T06:00:25Z",
+   "note": "BSD-3-Clause"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T06:00:25Z",
+   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=2 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/rasterio/rasterio",
+ "pinned_commit": "2f0b8e2400358f12132d0674000a6d216a292bfd",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/rasterio/rasterio.git",
+ "store_size_mb": 32.5,
+ "tags": 193,
+ "integrity": "ok",
+ "file_count": 418,
+ "legal_files": [
+  "AUTHORS.txt",
+  "LICENSE.txt"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "c_cpp": [
+   "Makefile",
+   "docs/Makefile"
+  ],
+  "python": [
+   "docs/environment.yml",
+   "pyproject.toml",
+   "requirements.txt",
+   "setup.py"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "Makefile",
+  "setup.py"
+ ],
+ "python_requirements": [
+  "affine>=3.0.0",
+  "attrs>=21.3.0",
+  "boto3>=1.3.1",
+  "click~=8.0,!=8.2.*",
+  "matplotlib",
+  "numpy>=2",
+  "setuptools>=77.0.3",
+  "pyparsing~=3.1"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "e37439668b143b201912f4f316e91c36b212e640"
+ ],
+ "license_spdx": [
+  "BSD-3-Clause"
+ ],
+ "categories": [
+  "geoint"
+ ],
+ "validation": {
+  "id": "github.com/rasterio/rasterio",
+  "checked_at": "2026-12-07T05:33:11Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/rasterio/rasterio",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "2f0b8e2400358f12132d0674000a6d216a292bfd",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.txt",
+    "spdx": "BSD-3-Clause"
+   }
+  ],
+  "license_spdx": [
+   "BSD-3-Clause"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/rasterio/rasterio",
+  "name": "Rasterio",
+  "original_url": "https://github.com/rasterio/rasterio",
+  "canonical_url": "https://github.com/rasterio/rasterio",
+  "owner": "rasterio",
+  "host": "github.com",
+  "categories": [
+   "geoint"
+  ],
+  "license_spdx": [
+   "BSD-3-Clause"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "2f0b8e2400358f12132d0674000a6d216a292bfd",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 32.5,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile",
+   "setup.py"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

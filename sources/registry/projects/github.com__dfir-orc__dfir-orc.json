@@ -1,0 +1,143 @@
+{
+ "id": "github.com/dfir-orc/dfir-orc",
+ "name": "DFIR-ORC",
+ "original_url": "https://github.com/DFIR-ORC/dfir-orc",
+ "owner": "DFIR-ORC",
+ "repo": "dfir-orc",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:43:12Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:43:15Z",
+   "note": "mirror 28.3 MB, 59 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:44:10Z",
+   "note": "LGPL-2.1"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:44:10Z",
+   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/DFIR-ORC/dfir-orc",
+ "pinned_commit": "e31841b56d1d82fb425f92bbb471457301c15687",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/DFIR-ORC/dfir-orc.git",
+ "store_size_mb": 28.3,
+ "tags": 59,
+ "integrity": "ok",
+ "file_count": 1735,
+ "legal_files": [
+  "AUTHORS.txt",
+  "LICENSE.txt"
+ ],
+ "submodules": [
+  {
+   "path": "external/vcpkg",
+   "url": "https://github.com/microsoft/vcpkg.git",
+   "mirrored": true,
+   "error": null
+  }
+ ],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "CMakeLists.txt",
+   "src/CMakeLists.txt",
+   "src/FastFind/CMakeLists.txt",
+   "src/Orc/CMakeLists.txt",
+   "src/OrcApacheOrc/CMakeLists.txt",
+   "src/OrcApacheOrcLib/CMakeLists.txt",
+   "src/OrcCapsule/CMakeLists.txt",
+   "src/OrcCommand/CMakeLists.txt",
+   "src/OrcLib/CMakeLists.txt",
+   "src/OrcParquet/CMakeLists.txt",
+   "src/OrcParquetLib/CMakeLists.txt",
+   "tools/CMakeLists.txt",
+   "tools/rcedit/CMakeLists.txt"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "4ba1fa737ea590188b506d1845bc70453ba90071"
+ ],
+ "license_spdx": [
+  "LGPL-2.1"
+ ],
+ "categories": [
+  "dfir"
+ ],
+ "validation": {
+  "id": "github.com/dfir-orc/dfir-orc",
+  "checked_at": "2026-12-07T05:32:57Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/DFIR-ORC/dfir-orc",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "e31841b56d1d82fb425f92bbb471457301c15687",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE.txt",
+    "spdx": "LGPL-2.1"
+   }
+  ],
+  "license_spdx": [
+   "LGPL-2.1"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/dfir-orc/dfir-orc",
+  "name": "DFIR-ORC",
+  "original_url": "https://github.com/DFIR-ORC/dfir-orc",
+  "canonical_url": "https://github.com/DFIR-ORC/dfir-orc",
+  "owner": "DFIR-ORC",
+  "host": "github.com",
+  "categories": [
+   "dfir"
+  ],
+  "license_spdx": [
+   "LGPL-2.1"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "e31841b56d1d82fb425f92bbb471457301c15687",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 28.3,
+  "submodules": 1,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "github.com/oj/gobuster",
+ "name": "Gobuster",
+ "original_url": "https://github.com/OJ/gobuster",
+ "owner": "OJ",
+ "repo": "gobuster",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:51:07Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:51:08Z",
+   "note": "mirror 7.9 MB, 24 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:51:08Z",
+   "note": "Apache-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:51:08Z",
+   "note": "ecosystems=['container', 'go'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/OJ/gobuster",
+ "pinned_commit": "c77583fbb8824058d74d38240896eff610683c8e",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/OJ/gobuster.git",
+ "store_size_mb": 7.9,
+ "tags": 24,
+ "integrity": "ok",
+ "file_count": 80,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile"
+  ],
+  "go": [
+   "go.mod"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "go"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "0987d21fbeee399be5d959aae1b11cab4f4eb513",
+  "8adc387394e2e1ef61bce888ae8a97e54e633700"
+ ],
+ "license_spdx": [
+  "Apache-2.0"
+ ],
+ "categories": [
+  "offensive_security"
+ ],
+ "validation": {
+  "id": "github.com/oj/gobuster",
+  "checked_at": "2026-12-07T05:33:07Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/OJ/gobuster",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "c77583fbb8824058d74d38240896eff610683c8e",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "Apache-2.0"
+   }
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/oj/gobuster",
+  "name": "Gobuster",
+  "original_url": "https://github.com/OJ/gobuster",
+  "canonical_url": "https://github.com/OJ/gobuster",
+  "owner": "OJ",
+  "host": "github.com",
+  "categories": [
+   "offensive_security"
+  ],
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "go"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "c77583fbb8824058d74d38240896eff610683c8e",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,go",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 7.9,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

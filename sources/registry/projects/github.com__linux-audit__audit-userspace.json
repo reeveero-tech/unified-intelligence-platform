@@ -1,0 +1,127 @@
+{
+ "id": "github.com/linux-audit/audit-userspace",
+ "name": "Auditd",
+ "original_url": "https://github.com/linux-audit/audit-userspace",
+ "owner": "linux-audit",
+ "repo": "audit-userspace",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:46:55Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:46:57Z",
+   "note": "mirror 8.9 MB, 42 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:46:57Z",
+   "note": "GPL-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:46:57Z",
+   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/linux-audit/audit-userspace",
+ "pinned_commit": "31fb9ae5392f4f5a61784fc684f99eabc66d719e",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/linux-audit/audit-userspace.git",
+ "store_size_mb": 8.9,
+ "tags": 42,
+ "integrity": "ok",
+ "file_count": 580,
+ "legal_files": [
+  "AUTHORS",
+  "COPYING",
+  "COPYING.LIB"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "c_cpp": [
+   "configure.ac",
+   "contrib/libauplugin/Makefile",
+   "contrib/plugin/Makefile"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "088347305a77c263fdc997875ea7f6928edb0bea"
+ ],
+ "license_spdx": [
+  "GPL-2.0"
+ ],
+ "categories": [
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/linux-audit/audit-userspace",
+  "checked_at": "2026-12-07T05:33:03Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/linux-audit/audit-userspace",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "31fb9ae5392f4f5a61784fc684f99eabc66d719e",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "COPYING",
+    "spdx": "GPL-2.0"
+   }
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/linux-audit/audit-userspace",
+  "name": "Auditd",
+  "original_url": "https://github.com/linux-audit/audit-userspace",
+  "canonical_url": "https://github.com/linux-audit/audit-userspace",
+  "owner": "linux-audit",
+  "host": "github.com",
+  "categories": [
+   "defensive_monitoring"
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "31fb9ae5392f4f5a61784fc684f99eabc66d719e",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 8.9,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

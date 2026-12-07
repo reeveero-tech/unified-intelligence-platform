@@ -1,5 +1,38 @@
-# Unified Intelligence Platform
+# Unified Intelligence Platform (UIP)
 
-Phase 1: architectural skeleton. No functional features are implemented; each file states what will be built in it.
-Start with `docs/architecture/SYSTEM_ARCHITECTURE.md` and `docs/architecture/FILE_MAP.md`.
-Structural checks: `python3 -m pytest tests/structural`.
+Self-hosted platform for running intelligence / investigation / DFIR tools under one API, with provenance,
+audit, isolation and network control. **Status is stated per component; nothing is "implemented" without a test.**
+
+## What works today (verified by tests that were actually run)
+| Area | State | Evidence |
+|---|---|---|
+| Auth, users, projects, permissions, cases, investigations (FastAPI) | working | `tests/integration/test_api.py` |
+| PostgreSQL ORM + Alembic (24 tables) | working | `tests/integration/*` |
+| Redis Streams queue, tool worker, scheduler, leases, retry, worker-loss recovery | working | `tests/integration/test_recovery.py` |
+| Bounded-memory streaming of tool output | working | `tests/unit/test_runtime_hardening.py` |
+| Refusal of non-builtin Python tools without their own venv | working | `tests/unit/test_runtime_hardening.py` |
+| Manifest-driven retry (`retry_on` incl. `worker_lost`) in one place | working | `tests/unit/test_runtime_hardening.py` |
+| Workflow engine: DAG, parallel, fan-out/fan-in, conditions, approvals, checkpoints, resume | working (engine) | `tests/unit/test_workflow_engine.py` |
+| Egress proxy: deny-by-default allowlist per task, decisions logged with task/tool/project/user | working (component) | `tests/unit/test_egress_proxy.py` |
+| Compose: no Docker socket, `cap_drop: ALL`, `no-new-privileges`, default seccomp everywhere, custom seccomp only for tool-worker | working | `docs/implementation/PHASE_2_REMEDIATION_AND_IMPORT_REPORT.md` |
+| Source import pipeline (index → validate → mirror → license → deps → secret scan) | working, resumable | `sources/reports/import_summary.json` |
+
+## Not done yet (see the report for details)
+Hardened runner for untrusted/imported tools (so **no imported external project is runnable yet**), egress proxy wired
+into the tool worker's network namespace, scoped secrets API + key rotation, workflow persistence in PostgreSQL + API/UI,
+per-project dependency installation, vulnerability scanning of dependencies, 12 of 16 UI pages.
+
+## Run
+```
+cp .env.example .env   # set POSTGRES_PASSWORD and UIP_MASTER_KEY (python -m app.cli gen-master-key)
+docker compose up -d --build
+PYTHONPATH=backend:. python -m pytest tests/structural tests/unit tests/integration -q   # needs UIP_TEST_PG_ADMIN_URL, UIP_TEST_REDIS_URL
+```
+## Importing projects
+```
+python scripts/index_sources.py           # merge sources/lists/*.md -> sources/index/source_index.json (dedup)
+python scripts/validate_sources.py        # reachability, rename, archived, branch/commit, license (resumable)
+python scripts/import_tool.py --max-batches 40 --batch-size 25 --workers 8   # mirrors + analysis (resumable)
+python scripts/classify_projects.py && python scripts/import_report.py
+```
+Add new projects by appending `N. [Name](url)` lines to any file in `sources/lists/` and re-running the four commands.

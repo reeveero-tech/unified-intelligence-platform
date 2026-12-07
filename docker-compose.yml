@@ -13,8 +13,8 @@ x-backend: &backend
     postgres: { condition: service_healthy }
     redis: { condition: service_healthy }
   restart: unless-stopped
-  # unshare -rn (empty network namespace for no-egress tools) needs user namespaces inside the container.
-  security_opt: ["seccomp=unconfined"]
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: [ALL]
 
 services:
   postgres:
@@ -33,6 +33,10 @@ services:
     healthcheck: { test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/health')"], interval: 5s, retries: 20 }
   tool-worker:
     <<: *backend
+    # Only the tool worker needs user namespaces (unshare -rn). Custom profile = Docker default + unshare/clone(NEWUSER|NEWNET).
+    security_opt: ["no-new-privileges:true", "seccomp=./config/seccomp/tool-worker.json"]
+    pids_limit: 512
+    mem_limit: 4g
     command: ["python", "-m", "workers.tool_worker.main"]
     working_dir: /app
     depends_on: { api: { condition: service_healthy } }

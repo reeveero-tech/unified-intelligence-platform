@@ -1,0 +1,157 @@
+{
+ "id": "github.com/ageitgey/face_recognition",
+ "name": "face_recognition",
+ "original_url": "https://github.com/ageitgey/face_recognition",
+ "owner": "ageitgey",
+ "repo": "face_recognition",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:36:39Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:36:42Z",
+   "note": "mirror 229.2 MB, 2 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:36:42Z",
+   "note": "MIT"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:36:42Z",
+   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=2 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/ageitgey/face_recognition",
+ "pinned_commit": "9f3061aaeed9a8756d2c970f5dfe066617a8281d",
+ "default_branch": "master",
+ "store_path": "collection/_store/github.com/ageitgey/face_recognition.git",
+ "store_size_mb": 229.2,
+ "tags": 2,
+ "integrity": "ok",
+ "file_count": 106,
+ "legal_files": [
+  "AUTHORS.rst",
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   "Dockerfile",
+   "docker-compose.yml",
+   "docker/cpu-jupyter-kubeflow/Dockerfile",
+   "docker/cpu/Dockerfile",
+   "docker/gpu-jupyter-kubeflow/Dockerfile",
+   "docker/gpu/Dockerfile"
+  ],
+  "c_cpp": [
+   "Makefile",
+   "docs/Makefile"
+  ],
+  "python": [
+   "pyproject.toml",
+   "requirements.txt",
+   "setup.cfg",
+   "setup.py"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container",
+  "python"
+ ],
+ "install_hooks_flagged": [
+  "Makefile",
+  "setup.py"
+ ],
+ "python_requirements": [
+  "face_recognition_models",
+  "Click>=6.0",
+  "dlib>=19.3.0",
+  "numpy",
+  "Pillow",
+  "scipy>=0.17.0"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "e15120e6ba08cde1216607d2eb27e0eb0f0ea37c"
+ ],
+ "license_spdx": [
+  "MIT"
+ ],
+ "categories": [
+  "media_analysis"
+ ],
+ "validation": {
+  "id": "github.com/ageitgey/face_recognition",
+  "checked_at": "2026-12-07T05:32:51Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/ageitgey/face_recognition",
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "9f3061aaeed9a8756d2c970f5dfe066617a8281d",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "MIT"
+   }
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/ageitgey/face_recognition",
+  "name": "face_recognition",
+  "original_url": "https://github.com/ageitgey/face_recognition",
+  "canonical_url": "https://github.com/ageitgey/face_recognition",
+  "owner": "ageitgey",
+  "host": "github.com",
+  "categories": [
+   "media_analysis"
+  ],
+  "license_spdx": [
+   "MIT"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "python"
+  ],
+  "default_branch": "master",
+  "pinned_commit": "9f3061aaeed9a8756d2c970f5dfe066617a8281d",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 229.2,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "Makefile",
+   "setup.py"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

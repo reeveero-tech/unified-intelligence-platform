@@ -1,0 +1,132 @@
+{
+ "id": "github.com/ossec/ossec-hids",
+ "name": "OSSEC",
+ "original_url": "https://github.com/ossec/ossec-hids",
+ "owner": "ossec",
+ "repo": "ossec-hids",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "dependencies_analyzed",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:52:15Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:52:20Z",
+   "note": "mirror 33.4 MB, 56 tags, fsck=ok"
+  },
+  {
+   "state": "license_verified",
+   "at": "2026-12-07T05:52:21Z",
+   "note": "GPL-2.0"
+  },
+  {
+   "state": "dependencies_analyzed",
+   "at": "2026-12-07T05:52:21Z",
+   "note": "ecosystems=['c_cpp', 'container'] hooks=1 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/ossec/ossec-hids",
+ "pinned_commit": "d1fd6301377ad3b77f719907c85b2a616aa63c2f",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/ossec/ossec-hids.git",
+ "store_size_mb": 33.4,
+ "tags": 56,
+ "integrity": "ok",
+ "file_count": 1793,
+ "legal_files": [
+  "LICENSE"
+ ],
+ "submodules": [],
+ "uses_lfs": false,
+ "dependency_manifests": {
+  "container": [
+   ".oss-scanner/Dockerfile"
+  ],
+  "c_cpp": [
+   "src/Makefile"
+  ]
+ },
+ "ecosystems": [
+  "c_cpp",
+  "container"
+ ],
+ "install_hooks_flagged": [
+  "install.sh"
+ ],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "6632bac3cfbec91244bbab9b3d2e5434ed09fa7d"
+ ],
+ "license_spdx": [
+  "GPL-2.0"
+ ],
+ "categories": [
+  "defensive_monitoring"
+ ],
+ "validation": {
+  "id": "github.com/ossec/ossec-hids",
+  "checked_at": "2026-12-07T05:33:09Z",
+  "issues": [],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/ossec/ossec-hids",
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "d1fd6301377ad3b77f719907c85b2a616aa63c2f",
+  "repo_status": "active",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": "GPL-2.0"
+   }
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified"
+ },
+ "summary": {
+  "id": "github.com/ossec/ossec-hids",
+  "name": "OSSEC",
+  "original_url": "https://github.com/ossec/ossec-hids",
+  "canonical_url": "https://github.com/ossec/ossec-hids",
+  "owner": "ossec",
+  "host": "github.com",
+  "categories": [
+   "defensive_monitoring"
+  ],
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "license_status": "verified",
+  "language": null,
+  "ecosystems": [
+   "c_cpp",
+   "container"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "d1fd6301377ad3b77f719907c85b2a616aa63c2f",
+  "repo_status": "active",
+  "import_state": "dependencies_analyzed",
+  "verification": "ok",
+  "uip_compatibility": "candidate:c_cpp,container",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 33.4,
+  "submodules": 0,
+  "uses_lfs": false,
+  "install_hooks_flagged": [
+   "install.sh"
+  ],
+  "secret_hits": 0,
+  "issues": []
+ }
+}

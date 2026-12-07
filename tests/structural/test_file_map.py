@@ -3,7 +3,7 @@ import json
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-SKIP = {"node_modules", "dist", ".pytest_cache", "__pycache__", "data"}
+SKIP = {"node_modules", "dist", ".pytest_cache", "__pycache__", "data", "_store", "licenses", "projects"}
 
 
 def tracked():

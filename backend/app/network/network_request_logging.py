@@ -1,28 +1,17 @@
 """
-Component: NetworkRequestLogging  (network/network_request_logging)
-Status: SPECIFICATION ONLY - no functional implementation yet (phase 1).
-
-Purpose:
-  Logs every outbound request: tool, destination, bytes, status.
-
-To be developed in this file:
-  - Request log table
-  - Container traffic capture hooks (declared vs observed)
-
-Inputs:  Request events
-Outputs: network_requests rows
-Connects to: monitoring
-Dependencies: httpx, app.security, app.monitoring
-
-Tests required (tests/unit/network/test_network_request_logging.py):
-  - test_network_request_logging: request log table
-  - test_network_request_logging: container traffic capture hooks (declared vs observed)
+Component: NetworkRequestLogging (network/network_request_logging)
+Status: IMPLEMENTED. Sink for EgressProxy decisions -> network_requests table, linked to task/tool/project/user.
+Tests: tests/unit/test_egress_proxy.py (sink contract), integration via DB session factory.
 """
 from __future__ import annotations
 
+from typing import Any, Callable
 
-class NetworkRequestLogging:
-    """Implementation target for network/network_request_logging. Public methods will be added in phase 2 per spec above."""
 
-    def __init__(self) -> None:
-        raise NotImplementedError("network/network_request_logging is not implemented yet (phase 1 skeleton)")
+def db_sink(session_factory: Callable[[], Any], model: Any):
+    async def sink(ev: dict) -> None:
+        async with session_factory() as db:
+            cols = {c.name for c in model.__table__.columns}
+            db.add(model(**{k: v for k, v in ev.items() if k in cols and k != "at"}))
+            await db.commit()
+    return sink

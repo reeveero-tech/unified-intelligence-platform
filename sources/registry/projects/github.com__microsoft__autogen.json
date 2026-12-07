@@ -1,0 +1,142 @@
+{
+ "id": "github.com/microsoft/autogen",
+ "name": "AutoGen",
+ "original_url": "https://github.com/microsoft/autogen",
+ "owner": "microsoft",
+ "repo": "autogen",
+ "host": "github.com",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "import_state": "needs_review",
+ "history": [
+  {
+   "state": "validated",
+   "at": "2026-12-07T05:48:15Z",
+   "note": null
+  },
+  {
+   "state": "imported",
+   "at": "2026-12-07T05:48:33Z",
+   "note": "mirror 325.1 MB, 128 tags, fsck=ok"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:48:41Z",
+   "note": "license status unrecognized: not confirmed open source"
+  },
+  {
+   "state": "needs_review",
+   "at": "2026-12-07T05:48:41Z",
+   "note": "ecosystems=['container', 'dotnet', 'python'] hooks=0 secrets=0"
+  }
+ ],
+ "canonical_url": "https://github.com/microsoft/autogen",
+ "pinned_commit": "8390985108cb1e3881f5f7297765758d8ad2540c",
+ "default_branch": "main",
+ "store_path": "collection/_store/github.com/microsoft/autogen.git",
+ "store_size_mb": 325.1,
+ "tags": 128,
+ "integrity": "ok",
+ "file_count": 1837,
+ "legal_files": [
+  "LICENSE",
+  "LICENSE-CODE"
+ ],
+ "submodules": [],
+ "uses_lfs": true,
+ "dependency_manifests": {
+  "container": [
+   ".devcontainer/Dockerfile",
+   ".devcontainer/docker-compose.yml"
+  ],
+  "dotnet": [
+   "dotnet/AutoGen.sln"
+  ],
+  "python": [
+   "python/pyproject.toml"
+  ]
+ },
+ "ecosystems": [
+  "container",
+  "dotnet",
+  "python"
+ ],
+ "install_hooks_flagged": [],
+ "secret_scan": {
+  "engine": "uip-regex-v1",
+  "hits": []
+ },
+ "root_commits": [
+  "edfb95257f41cc5326299d06f76982c7f8309192",
+  "6feef45b00561063a82497b7e9a11ab77f1ac413",
+  "c0cb3665cbad379cd0186d42de78382947d95e20",
+  "492990655d09a144d99e91de4dedda761a70302e"
+ ],
+ "lfs_fetch": "ok",
+ "license_spdx": [],
+ "review_reasons": [
+  "license: unrecognized"
+ ],
+ "categories": [
+  "ai_agents"
+ ],
+ "validation": {
+  "id": "github.com/microsoft/autogen",
+  "checked_at": "2026-12-07T05:33:05Z",
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ],
+  "http_status": 200,
+  "reachable": true,
+  "resolved_url": "https://github.com/microsoft/autogen",
+  "archived": true,
+  "default_branch": "main",
+  "head_commit": "8390985108cb1e3881f5f7297765758d8ad2540c",
+  "repo_status": "archived",
+  "license_files": [
+   {
+    "file": "LICENSE",
+    "spdx": null
+   }
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized"
+ },
+ "summary": {
+  "id": "github.com/microsoft/autogen",
+  "name": "AutoGen",
+  "original_url": "https://github.com/microsoft/autogen",
+  "canonical_url": "https://github.com/microsoft/autogen",
+  "owner": "microsoft",
+  "host": "github.com",
+  "categories": [
+   "ai_agents"
+  ],
+  "license_spdx": [],
+  "license_status": "unrecognized",
+  "language": null,
+  "ecosystems": [
+   "container",
+   "dotnet",
+   "python"
+  ],
+  "default_branch": "main",
+  "pinned_commit": "8390985108cb1e3881f5f7297765758d8ad2540c",
+  "repo_status": "archived",
+  "import_state": "needs_review",
+  "verification": "ok",
+  "uip_compatibility": "candidate:container,dotnet,python",
+  "integration_state": "not_integrated (untrusted runner required)",
+  "store_size_mb": 325.1,
+  "submodules": 0,
+  "uses_lfs": true,
+  "install_hooks_flagged": [],
+  "secret_hits": 0,
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review",
+   "license: unrecognized",
+   "ecosystems=['container', 'dotnet', 'python'] hooks=0 secrets=0"
+  ]
+ }
+}
