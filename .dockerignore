@@ -1,0 +1,9 @@
+# Keep build context small and secret-free
+.env
+**/node_modules
+**/dist
+**/__pycache__
+.pytest_cache
+data
+collection
+backups

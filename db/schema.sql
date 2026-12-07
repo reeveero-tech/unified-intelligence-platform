@@ -1,3 +1,4 @@
+-- SUPERSEDED by backend/app/storage/models.py + backend/alembic (ADR-0016). Kept as phase-0 reference only.
 -- Initial logical schema (design reference; Alembic migrations generated from it in phase 2). PostgreSQL 16.
 CREATE TABLE users (id uuid PRIMARY KEY, email text UNIQUE NOT NULL, password_hash text NOT NULL, created_at timestamptz NOT NULL DEFAULT now());
 CREATE TABLE sessions (id uuid PRIMARY KEY, user_id uuid REFERENCES users(id), token_hash text NOT NULL, expires_at timestamptz NOT NULL);

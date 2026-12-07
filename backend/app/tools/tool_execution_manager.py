@@ -1,30 +1,55 @@
 """
-Component: ToolExecutionManager  (tools/tool_execution_manager)
-Status: SPECIFICATION ONLY - no functional implementation yet (phase 1).
-
-Purpose:
-  Turns a TaskEnvelope into a runtime invocation through the bound adapter.
-
-To be developed in this file:
-  - Adapter selection
-  - Runtime handoff
-  - Result normalization
-
-Inputs:  TaskEnvelope
-Outputs: ToolResult
-Connects to: runtime, integrations
-Dependencies: pydantic, jsonschema, packaging (versions), app.contracts.manifest
-
-Tests required (tests/unit/tools/test_tool_execution_manager.py):
-  - test_tool_execution_manager: adapter selection
-  - test_tool_execution_manager: runtime handoff
-  - test_tool_execution_manager: result normalization
+Component: ToolExecutionManager (tools/tool_execution_manager)
+Status: IMPLEMENTED (phase 1).
+TaskEnvelope + ToolManifest -> (ProcessOutcome | None, ResultEnvelope):
+  isolation check -> network policy -> adapter.build_args -> runtime driver.execute -> adapter.parse_output.
+Policy refusals become failed ResultEnvelopes (not exceptions) so the state machine records them.
+Tests: tests/integration/test_runtime.py, tests/integration/test_e2e.py
 """
 from __future__ import annotations
 
+from app.contracts.adapter import ProcessOutcome, ResourceLimits, RuntimeSpec
+from app.contracts.manifest import ToolManifest
+from app.contracts.results import ResultEnvelope
+from app.contracts.tasks import ErrorInfo, TaskEnvelope
+from app.core.config_manager import REPO_ROOT, Settings
+from app.integrations.integration_registry import get_adapter
+from app.runtime import DRIVERS
+from app.runtime.base import NetworkIsolationUnavailable
+from app.security import network_access_policies, tool_isolation
 
-class ToolExecutionManager:
-    """Implementation target for tools/tool_execution_manager. Public methods will be added in phase 2 per spec above."""
 
-    def __init__(self) -> None:
-        raise NotImplementedError("tools/tool_execution_manager is not implemented yet (phase 1 skeleton)")
+def _refused(task: TaskEnvelope, code: str, msg: str) -> ResultEnvelope:
+    return ResultEnvelope(task_id=task.task_id, tool_id=task.tool_id, tool_version=task.tool_version,
+                          attempt=task.attempt, status="failed", error=ErrorInfo(code, msg, False))
+
+
+async def execute(settings: Settings, task: TaskEnvelope, manifest: ToolManifest, secret_env: dict[str, str],
+                  should_cancel) -> tuple[ProcessOutcome | None, ResultEnvelope]:
+    try:
+        tool_isolation.check(manifest)
+        policy = network_access_policies.decide(manifest, settings.network_mode)
+        adapter = get_adapter(manifest.adapter.get("type", ""))
+        driver_cls = DRIVERS.get(manifest.runtime)
+        if driver_cls is None:
+            raise LookupError(f"runtime {manifest.runtime!r} not implemented")
+    except (tool_isolation.IsolationRefused, network_access_policies.NetworkBlocked) as e:
+        return None, _refused(task, e.code, str(e))
+    except LookupError as e:
+        return None, _refused(task, "unsupported_tool", str(e))
+    res = manifest.resources
+    entry = manifest.data["run"].get("entrypoint")
+    spec = RuntimeSpec(tool_id=manifest.id, entrypoint=str(REPO_ROOT / entry) if entry else None,
+                       args=adapter.build_args(task, manifest.data),
+                       env=secret_env, workdir=str(settings.data_dir / "work" / task.task_id / str(task.attempt)),
+                       timeout_seconds=task.timeout_seconds,
+                       limits=ResourceLimits(cpu_seconds=res.get("cpu_seconds", 300), memory_mb=res.get("memory_mb", 1024)),
+                       network=policy)
+    driver = driver_cls(allow_without_netns=manifest.trust == "builtin")
+    try:
+        outcome = await driver.execute(spec, should_cancel)
+    except NetworkIsolationUnavailable as e:
+        return None, _refused(task, e.code, str(e))
+    except FileNotFoundError as e:
+        return None, _refused(task, "entrypoint_missing", str(e))
+    return outcome, adapter.parse_output(task, manifest.data, outcome)

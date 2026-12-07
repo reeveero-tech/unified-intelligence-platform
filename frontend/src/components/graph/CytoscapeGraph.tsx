@@ -1,6 +1,5 @@
 /**
- * Component: CytoscapeGraph - renders nodes/edges from intelligence.graph_engine (Cytoscape JSON).
- * Develop: layouts (cose, breadthfirst), expand-neighborhood on click, styling per entity type.
- * Dependencies: cytoscape. Tests: renders given elements; click emits node id.
+ * Component: CytoscapeGraph - data contract for the Interactive Graph (phase 5). Status: CONTRACT ONLY.
+ * Will render nodes/edges serialized by intelligence.graph_engine with Cytoscape.js (dependency added then).
  */
 export interface GraphElements { nodes: { data: { id: string; label: string; type: string } }[]; edges: { data: { id: string; source: string; target: string; type: string } }[] }

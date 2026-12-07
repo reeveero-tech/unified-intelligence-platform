@@ -1,8 +1,16 @@
-"""Structural test: every file listed in ARCHITECTURE_INDEX.json exists, and every repo file is listed."""
-import json, pathlib
+"""Structural test: ARCHITECTURE_INDEX.json lists exactly the tracked repository files (generated dirs excluded)."""
+import json
+import pathlib
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+SKIP = {"node_modules", "dist", ".pytest_cache", "__pycache__", "data"}
+
+
+def tracked():
+    return {str(p.relative_to(ROOT)) for p in ROOT.rglob("*")
+            if p.is_file() and not SKIP & set(p.relative_to(ROOT).parts) and p.name != ".env" and not p.name.endswith(".tsbuildinfo")}
+
 
 def test_index_matches_tree():
     idx = {e["path"] for e in json.loads((ROOT / "ARCHITECTURE_INDEX.json").read_text())["files"]}
-    tree = {str(p.relative_to(ROOT)) for p in ROOT.rglob("*") if p.is_file() and "__pycache__" not in p.parts}
-    assert idx == tree, (idx ^ tree)
+    assert idx == tracked(), idx ^ tracked()

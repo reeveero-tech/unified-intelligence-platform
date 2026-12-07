@@ -1,22 +1,71 @@
 """
-Contract: ToolAdapter and RuntimeDriver protocols.
-Develop: concrete adapters in app/integrations, drivers in app/runtime.
-Connects: tools.adapter_framework, tools.tool_execution_manager
-Tests: protocol conformance test for each registered adapter/driver.
+Contract: RuntimeDriver and ToolAdapter protocols plus the data they exchange.
+Status: IMPLEMENTED (phase 1) - fixes audit finding F-01 (ProcessOutcome/RuntimeSpec were undefined).
+
+Flow: ToolAdapter.build_args(task, manifest) -> list[str] (never a shell string)
+      RuntimeDriver.execute(RuntimeSpec, should_cancel) -> ProcessOutcome
+      ToolAdapter.parse_output(task, manifest, outcome) -> ResultEnvelope
+Connects: tools.tool_execution_manager, runtime.*, integrations.*
+Tests: tests/integration/test_contracts.py, tests/integration/test_runtime.py
 """
 from __future__ import annotations
-from typing import Protocol
-from .tasks import TaskEnvelope
+
+from dataclasses import dataclass, field
+from typing import Awaitable, Callable, Protocol
+
 from .results import ResultEnvelope
+from .tasks import TaskEnvelope
+
+
+@dataclass
+class ResourceLimits:
+    cpu_seconds: int = 300
+    memory_mb: int = 1024
+    max_output_bytes: int = 1_000_000
+
+
+@dataclass
+class NetworkPolicy:
+    allow_egress: bool
+    declared_destinations: list[str] = field(default_factory=list)
+
+
+@dataclass
+class RuntimeSpec:
+    tool_id: str
+    entrypoint: str | None          # absolute path resolved by registry (None for pure binaries)
+    args: list[str]                 # argument vector, never interpreted by a shell
+    env: dict[str, str]
+    workdir: str
+    timeout_seconds: int
+    limits: ResourceLimits
+    network: NetworkPolicy
+
+
+@dataclass
+class ProcessOutcome:
+    exit_code: int | None
+    stdout: str
+    stderr: str
+    duration_ms: int
+    timed_out: bool = False
+    cancelled: bool = False
+    truncated: bool = False
+    network_isolation: str = "unknown"
+
+
+CancelCheck = Callable[[], Awaitable[bool]]
+
 
 class RuntimeDriver(Protocol):
     runtime_id: str
-    async def prepare(self, manifest: dict) -> None: ...
-    async def execute(self, command: list[str], env: dict, workdir: str, timeout: int) -> dict: ...
-    async def cancel(self, task_id: str) -> None: ...
+
+    async def execute(self, spec: RuntimeSpec, should_cancel: CancelCheck) -> ProcessOutcome: ...
+
 
 class ToolAdapter(Protocol):
     adapter_type: str
-    async def build_invocation(self, task: TaskEnvelope, manifest: dict) -> dict: ...
-    async def parse_output(self, task: TaskEnvelope, outcome: dict) -> ResultEnvelope: ...
-    async def health_check(self, manifest: dict) -> bool: ...
+
+    def build_args(self, task: TaskEnvelope, manifest: dict) -> list[str]: ...
+
+    def parse_output(self, task: TaskEnvelope, manifest: dict, outcome: ProcessOutcome) -> ResultEnvelope: ...

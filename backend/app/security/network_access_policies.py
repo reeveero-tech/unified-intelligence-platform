@@ -1,26 +1,26 @@
 """
-Component: NetworkAccessPolicies  (security/network_access_policies)
-Status: SPECIFICATION ONLY - no functional implementation yet (phase 1).
-
-Purpose:
-  Per-tool egress allowlists derived from manifest network section.
-
-To be developed in this file:
-  - Policy compile to docker networks/proxy rules
-
-Inputs:  Manifest
-Outputs: Policies
-Connects to: network_manager
-Dependencies: cryptography (AES-GCM / Fernet), argon2-cffi, app.storage.database
-
-Tests required (tests/unit/security/test_network_access_policies.py):
-  - test_network_access_policies: policy compile to docker networks/proxy rules
+Component: NetworkAccessPolicies (security/network_access_policies)
+Status: IMPLEMENTED (phase 1).
+Derives a NetworkPolicy from the manifest + platform mode and decides at execution time:
+  - offline mode + tool requires internet  -> blocked (NetworkBlocked) and logged in network_requests
+  - tool does not require internet          -> allow_egress=False; runtime runs it in an empty network namespace
+  - tool requires internet (online/local_first) -> allow_egress=True, destinations = declared list (enforcement of
+    the allowlist itself needs the egress proxy, phase 6; the decision and destinations are logged now)
+Tests: tests/integration/test_runtime.py
 """
 from __future__ import annotations
 
+from app.contracts.adapter import NetworkPolicy
+from app.contracts.manifest import ToolManifest
 
-class NetworkAccessPolicies:
-    """Implementation target for security/network_access_policies. Public methods will be added in phase 2 per spec above."""
 
-    def __init__(self) -> None:
-        raise NotImplementedError("security/network_access_policies is not implemented yet (phase 1 skeleton)")
+class NetworkBlocked(RuntimeError):
+    code = "network_blocked"
+
+
+def decide(manifest: ToolManifest, mode: str) -> NetworkPolicy:
+    net = manifest.data["network"]
+    needs = bool(net.get("requires_internet"))
+    if needs and mode == "offline":
+        raise NetworkBlocked(f"{manifest.id} requires internet but platform is in offline mode")
+    return NetworkPolicy(allow_egress=needs, declared_destinations=list(net.get("declared_destinations", [])))

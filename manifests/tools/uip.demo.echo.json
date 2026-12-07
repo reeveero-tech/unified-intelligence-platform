@@ -1,0 +1,35 @@
+{
+  "id": "uip.demo.echo",
+  "name": "UIP Demo Echo",
+  "trust": "builtin",
+  "capabilities": ["diagnostics.echo", "entity.emit"],
+  "source": {"origin": "uip-internal", "repository_url": null, "type": "internal", "commit": null, "category": "other"},
+  "license": {"spdx": null, "verified": false, "file": null},
+  "version": {"installed": "1.0.0", "upstream_latest": null},
+  "language": ["python"],
+  "install": {"method": "none", "steps": []},
+  "run": {"runtime": "python", "entrypoint": "backend/builtin_tools/uip_demo_echo/echo.py", "isolation": "process", "long_running": false},
+  "dependencies": {},
+  "system_requirements": {"os": ["linux"], "min_memory_mb": 32, "gpu": false},
+  "interface": "cli",
+  "inputs": [
+    {"name": "message", "type": "string", "required": true, "max_length": 2000},
+    {"name": "mode", "type": "string", "required": false, "enum": ["ok", "fail", "sleep"]},
+    {"name": "seconds", "type": "number", "required": false},
+    {"name": "entity_type", "type": "string", "required": false}
+  ],
+  "outputs": [{"name": "echo", "type": "text", "format": "json"}, {"name": "entities", "type": "entities", "format": "json"}],
+  "adapter": {
+    "type": "cli",
+    "args": [{"flag": "--message", "input": "message"}, {"flag": "--mode", "input": "mode"}, {"flag": "--seconds", "input": "seconds"}, {"flag": "--entity-type", "input": "entity_type"}],
+    "output": {"parser": "json_stdout", "artifacts": [{"path": "echo", "type": "text"}, {"path": "entities", "type": "entities"}]}
+  },
+  "resources": {"cpu_seconds": 30, "memory_mb": 256, "timeout_seconds": 60, "max_parallel": 4},
+  "retry": {"max_attempts": 2, "retry_on": ["nonzero_exit", "timeout", "worker_lost"], "backoff_seconds": 0.5},
+  "health_check": {"args": ["--message", "health"], "expect_exit_code": 0},
+  "network": {"declared_destinations": [], "evidence": "code_review", "requires_internet": false, "telemetry": "none_found"},
+  "api_requirements": [],
+  "secrets": [],
+  "status": {"integration": "integrated", "runtime": "installed", "verification": "verified"},
+  "last_updated": "2026-12-07"
+}

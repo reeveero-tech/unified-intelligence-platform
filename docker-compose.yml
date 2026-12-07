@@ -1,34 +1,53 @@
-# Local deployment (single host, no Kubernetes - ADR-0004). Services: api, tool-worker, scheduler-worker, frontend, postgres, redis.
+# Local deployment (single host, ADR-0004). All published ports bind to 127.0.0.1 only.
+# Required in .env (no defaults, compose refuses to start without them): POSTGRES_PASSWORD, UIP_MASTER_KEY.
+# The Docker socket is NOT mounted into any container (ADR-0015): container-isolated tools wait for the phase-3 runner.
+x-backend: &backend
+  build: { context: ., dockerfile: backend/Dockerfile }
+  environment:
+    UIP_DATABASE_URL: postgresql+asyncpg://uip:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@postgres:5432/uip
+    UIP_REDIS_URL: redis://redis:6379/0
+    UIP_MASTER_KEY: ${UIP_MASTER_KEY:?set UIP_MASTER_KEY in .env (python -m app.cli gen-master-key)}
+    UIP_NETWORK_MODE: ${UIP_NETWORK_MODE:-local_first}
+  volumes: ["uipdata:/data"]
+  depends_on:
+    postgres: { condition: service_healthy }
+    redis: { condition: service_healthy }
+  restart: unless-stopped
+  # unshare -rn (empty network namespace for no-egress tools) needs user namespaces inside the container.
+  security_opt: ["seccomp=unconfined"]
+
 services:
   postgres:
     image: postgres:16
-    environment: { POSTGRES_USER: uip, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-change-me}", POSTGRES_DB: uip }
+    environment: { POSTGRES_USER: uip, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}", POSTGRES_DB: uip }
     volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U uip -d uip"], interval: 3s, retries: 20 }
   redis:
     image: redis:7
     command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redisdata:/data]
+    healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 3s, retries: 20 }
   api:
-    build: ./backend
-    env_file: .env
-    depends_on: [postgres, redis]
-    ports: ["8000:8000"]
-    volumes: ["./data:/data", "./config:/app/config:ro"]
+    <<: *backend
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck: { test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/health')"], interval: 5s, retries: 20 }
   tool-worker:
-    build: ./backend
+    <<: *backend
     command: ["python", "-m", "workers.tool_worker.main"]
-    env_file: .env
-    depends_on: [postgres, redis]
-    volumes: ["/var/run/docker.sock:/var/run/docker.sock", "./collection:/collection:ro", "./data:/data"]
-  scheduler-worker:
-    build: ./backend
-    command: ["python", "-m", "workers.scheduler_worker.main"]
-    env_file: .env
-    depends_on: [postgres, redis]
-  frontend:
-    image: node:22
     working_dir: /app
-    command: ["npm", "run", "dev", "--", "--host"]
-    volumes: ["./frontend:/app"]
-    ports: ["5173:5173"]
-volumes:
-  pgdata: {}
+    depends_on: { api: { condition: service_healthy } }
+  scheduler-worker:
+    <<: *backend
+    command: ["python", "-m", "workers.scheduler_worker.main"]
+    working_dir: /app
+    depends_on: { api: { condition: service_healthy } }
+  service-worker:
+    <<: *backend
+    command: ["python", "-m", "workers.service_worker.main"]
+    working_dir: /app
+    depends_on: { api: { condition: service_healthy } }
+  frontend:
+    build: ./frontend
+    ports: ["127.0.0.1:8080:80"]
+    depends_on: { api: { condition: service_healthy } }
+volumes: { pgdata: {}, redisdata: {}, uipdata: {} }

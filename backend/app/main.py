@@ -1,5 +1,7 @@
 """
-Entry point: `uvicorn app.main:app`. Will call core.application.create_app() in phase 2.
-Tests: tests/integration/test_app_boot.py (app starts, /health responds).
-Status: SPECIFICATION ONLY.
+Entry point: `uvicorn app.main:app`. Builds the app from validated settings (fails fast on bad config).
+Status: IMPLEMENTED (phase 1). Tests: tests/integration/test_api.py
 """
+from app.core.application import create_app
+
+app = create_app()

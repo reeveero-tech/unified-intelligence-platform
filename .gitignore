@@ -1,8 +1,11 @@
-# Ignore runtime data, envs and secrets
+# Ignore runtime data, envs, build output and secrets
 .env
 data/
 runtime/envs/
 backups/
 node_modules/
+dist/
 __pycache__/
 *.pyc
+.pytest_cache/
+*.tsbuildinfo

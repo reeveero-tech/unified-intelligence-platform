@@ -1,1 +1,7 @@
-"""Package: runtime. See docs/architecture/COMPONENTS_OVERVIEW.md#runtime. Modules: base, python_runtime, node_runtime, typescript_runtime, go_runtime, rust_runtime, java_runtime, dotnet_runtime, php_runtime, shell_runtime, docker_runtime, cli_runtime, webapp_runtime, external_api_runtime."""
+"""Runtime drivers. Implemented in phase 1: base (ProcessRuntime), python_runtime, cli_runtime.
+Other drivers (node, go, rust, java, dotnet, php, shell, docker, webapp, external_api) remain specifications.
+DRIVERS maps manifest run.runtime -> driver class."""
+from app.runtime.cli_runtime import CliRuntime
+from app.runtime.python_runtime import PythonRuntime
+
+DRIVERS = {"python": PythonRuntime, "cli": CliRuntime}

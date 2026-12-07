@@ -1,28 +1,16 @@
 """
-Component: RetryManager  (orchestration/retry_manager)
-Status: SPECIFICATION ONLY - no functional implementation yet (phase 1).
-
-Purpose:
-  Retry policies (max attempts, backoff, retryable error classes).
-
-To be developed in this file:
-  - Policy model
-  - Backoff calculation
-
-Inputs:  Failed TaskResult
-Outputs: Retry decision
-Connects to: execution_state_manager
-Dependencies: redis (streams), sqlalchemy, app.contracts.tasks, app.contracts.events
-
-Tests required (tests/unit/orchestration/test_retry_manager.py):
-  - test_retry_manager: policy model
-  - test_retry_manager: backoff calculation
+Component: RetryManager (orchestration/retry_manager)
+Status: IMPLEMENTED (phase 1): decides retry from ErrorInfo.retryable + remaining attempts; linear backoff from
+manifest retry.backoff_seconds.  Tests: tests/integration/test_e2e.py::test_failure_retries_then_fails
 """
 from __future__ import annotations
 
+from datetime import datetime, timedelta, timezone
 
-class RetryManager:
-    """Implementation target for orchestration/retry_manager. Public methods will be added in phase 2 per spec above."""
 
-    def __init__(self) -> None:
-        raise NotImplementedError("orchestration/retry_manager is not implemented yet (phase 1 skeleton)")
+def should_retry(retryable: bool, attempt: int, max_attempts: int) -> bool:
+    return retryable and attempt < max_attempts
+
+
+def next_attempt_at(backoff_seconds: float, attempt: int) -> datetime:
+    return datetime.now(timezone.utc) + timedelta(seconds=backoff_seconds * attempt)

@@ -1,8 +1,12 @@
-"""Structural test: all JSON files parse."""
-import json, pathlib
+"""Structural test: all repository JSON files parse."""
+import json
+import pathlib
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+SKIP = {"node_modules", "dist", ".pytest_cache"}
+
 
 def test_json_parses():
     for p in ROOT.rglob("*.json"):
-        if "node_modules" not in p.parts:
+        if not SKIP & set(p.relative_to(ROOT).parts):
             json.loads(p.read_text())

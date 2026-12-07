@@ -1,0 +1,3 @@
+# Frontend build context exclusions
+node_modules
+dist

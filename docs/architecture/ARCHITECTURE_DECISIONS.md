@@ -13,6 +13,9 @@
 - **ADR-0011 Envelope encryption for secrets** - AES-256-GCM data keys wrapped by master key from env/file; secrets referenced, never inlined. (`docs/adr/`)
 - **ADR-0012 Cytoscape.js for graphs** - Graph UI uses Cytoscape.js fed by graph_engine JSON. (`docs/adr/`)
 - **ADR-0013 Network transparency** - Every tool declares destinations with evidence level (default unknown); all egress logged; offline mode blocks egress. (`docs/adr/`)
+- **ADR-0014 Terminal task states and retry path** (`docs/adr/0014-...`)
+- **ADR-0015 Tool isolation without Docker socket** - refines ADR-0008
+- **ADR-0016 ORM models + Alembic as executable schema** - supersedes db/schema.sql
 
 ## Open (not yet decided)
 - Sandbox hardening beyond Docker (gVisor/Firecracker)

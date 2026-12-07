@@ -1,28 +1,39 @@
 """
-Component: OutputMapping  (integrations/output_mapping)
-Status: SPECIFICATION ONLY - no functional implementation yet (phase 1).
-
-Purpose:
-  Maps tool-native outputs into ResultEnvelope artifacts and entity candidates.
-
-To be developed in this file:
-  - Mapping DSL
-  - Artifact typing
-
-Inputs:  Raw output
-Outputs: ResultEnvelope
-Connects to: data.normalization
-Dependencies: httpx, docker SDK, app.contracts.adapter, app.contracts.results
-
-Tests required (tests/unit/integrations/test_output_mapping.py):
-  - test_output_mapping: mapping dsl
-  - test_output_mapping: artifact typing
+Component: OutputMapping (integrations/output_mapping)
+Status: IMPLEMENTED (phase 1): parses stdout (json_stdout | text_stdout) and maps declared paths to Artifacts.
+Artifact type "entities" expands a list of {type, value} into `entity.<type>` artifacts (types validated against
+contracts.entities.ENTITY_TYPES; unknown types are rejected, not silently stored).
+Tests: tests/integration/test_contracts.py
 """
 from __future__ import annotations
 
+import json
 
-class OutputMapping:
-    """Implementation target for integrations/output_mapping. Public methods will be added in phase 2 per spec above."""
+from app.contracts.entities import ENTITY_TYPES
+from app.contracts.results import Artifact
 
-    def __init__(self) -> None:
-        raise NotImplementedError("integrations/output_mapping is not implemented yet (phase 1 skeleton)")
+
+class OutputError(ValueError):
+    pass
+
+
+def map_output(output_spec: dict, stdout: str) -> list[Artifact]:
+    if output_spec["parser"] == "text_stdout":
+        return [Artifact(type="text", value=stdout)]
+    try:
+        data = json.loads(stdout)
+    except json.JSONDecodeError as e:
+        raise OutputError(f"stdout is not valid JSON: {e.msg}") from e
+    arts = [Artifact(type="json", value=data)]
+    for m in output_spec.get("artifacts", []):
+        val = data.get(m["path"]) if isinstance(data, dict) else None
+        if val is None:
+            continue
+        if m["type"] == "entities":
+            for ent in val:
+                if ent.get("type") not in ENTITY_TYPES:
+                    raise OutputError(f"unknown entity type {ent.get('type')!r}")
+                arts.append(Artifact(type=f"entity.{ent['type']}", value=str(ent["value"])))
+        else:
+            arts.append(Artifact(type=m["type"], value=val))
+    return arts

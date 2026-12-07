@@ -26,7 +26,7 @@
   "properties": {
     "id": {
       "type": "string",
-      "pattern": "^[a-z0-9][a-z0-9-]*$"
+      "pattern": "^[a-z0-9][a-z0-9.-]*$"
     },
     "name": {
       "type": "string"
@@ -57,7 +57,8 @@
             "browser_extension",
             "mobile_application",
             "curated_list",
-            "unavailable_source"
+            "unavailable_source",
+            "internal"
           ]
         },
         "commit": {
@@ -178,12 +179,17 @@
         "isolation": {
           "enum": [
             "container",
+            "process",
             "venv",
             "none"
           ]
         },
         "long_running": {
           "type": "boolean"
+        },
+        "entrypoint": {
+          "type": "string",
+          "description": "Path relative to repository root"
         }
       }
     },
@@ -229,10 +235,24 @@
             "type": "string"
           },
           "type": {
-            "type": "string"
+            "enum": [
+              "string",
+              "integer",
+              "number",
+              "boolean"
+            ]
           },
           "required": {
             "type": "boolean"
+          },
+          "enum": {
+            "type": "array"
+          },
+          "max_length": {
+            "type": "integer"
+          },
+          "description": {
+            "type": "string"
           }
         }
       }
@@ -364,6 +384,151 @@
     },
     "last_updated": {
       "type": "string"
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9_.:-]+$"
+      }
+    },
+    "trust": {
+      "enum": [
+        "builtin",
+        "verified",
+        "untrusted"
+      ]
+    },
+    "resources": {
+      "type": "object",
+      "properties": {
+        "cpu_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "memory_mb": {
+          "type": "integer",
+          "minimum": 16
+        },
+        "timeout_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_parallel": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "retry": {
+      "type": "object",
+      "properties": {
+        "max_attempts": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "retry_on": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "nonzero_exit",
+              "timeout",
+              "worker_lost"
+            ]
+          }
+        },
+        "backoff_seconds": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "health_check": {
+      "type": "object",
+      "properties": {
+        "args": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "expect_exit_code": {
+          "type": "integer"
+        }
+      }
+    },
+    "adapter": {
+      "type": "object",
+      "required": [
+        "type",
+        "args",
+        "output"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "cli"
+          ]
+        },
+        "args": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "input"
+                ],
+                "properties": {
+                  "flag": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "output": {
+          "type": "object",
+          "required": [
+            "parser"
+          ],
+          "properties": {
+            "parser": {
+              "enum": [
+                "json_stdout",
+                "text_stdout"
+              ]
+            },
+            "artifacts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "path",
+                  "type"
+                ],
+                "properties": {
+                  "path": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
     }
   }
 }

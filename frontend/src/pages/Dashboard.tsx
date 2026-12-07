@@ -1,10 +1,24 @@
 /**
- * Page: Dashboard
- * Purpose: System overview: runs, health, recent investigations.
- * Status: SPECIFICATION ONLY - renders a placeholder stating the page is not implemented.
- * Data: frontend/src/api/client.ts (backend /api/v1).
- * Tests: frontend/src/pages/__tests__/Dashboard.test.tsx (renders, loading/error states).
+ * Page: Dashboard - live readiness of the platform (/ready: database, migrations, Redis, active workers).
+ * Data: GET /ready every 5s.
  */
+import { api } from '../api/client';
+import { usePoll } from '../hooks';
+
 export default function Dashboard() {
-  return <section><h1>Dashboard</h1><p>Not implemented yet (phase 1 skeleton).</p></section>;
+  const { data, error } = usePoll(api.ready, 5000);
+  return (
+    <section>
+      <h1>Dashboard</h1>
+      {error && <div className="error">{error}</div>}
+      {data && (
+        <div className="grid">
+          <div className="card"><div className="muted">Platform</div><div className="big">{data.ready ? 'Ready' : 'Not ready'}</div></div>
+          {Object.entries(data.checks).map(([k, v]) => (
+            <div className="card" key={k}><div className="muted">{k}</div><div className="mono">{Array.isArray(v) ? (v.length ? v.join(', ') : 'none') : String(v)}</div></div>
+          ))}
+        </div>
+      )}
+    </section>
+  );
 }

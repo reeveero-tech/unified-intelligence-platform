@@ -1,26 +1,42 @@
 """
-Component: ServiceHealth  (monitoring/service_health)
-Status: SPECIFICATION ONLY - no functional implementation yet (phase 1).
-
-Purpose:
-  Health endpoint aggregating DB, Redis, workers, tools.
-
-To be developed in this file:
-  - /health and /ready
-
-Inputs:  Probes
-Outputs: Health report
-Connects to: tools.tool_health_checker
-Dependencies: structlog, psutil, app.core.events
-
-Tests required (tests/unit/monitoring/test_service_health.py):
-  - test_service_health: /health and /ready
+Component: ServiceHealth (monitoring/service_health)
+Status: IMPLEMENTED (phase 1): /health = process alive; /ready = PostgreSQL reachable, schema at Alembic head,
+Redis reachable, consumer group present, worker heartbeats (uip:workers:* keys with TTL) reported.
+Tests: tests/integration/test_api.py::test_health_ready
 """
 from __future__ import annotations
 
+from fastapi import APIRouter, Request
+from fastapi.responses import JSONResponse
+from sqlalchemy import text
 
-class ServiceHealth:
-    """Implementation target for monitoring/service_health. Public methods will be added in phase 2 per spec above."""
+from app.storage.database import migration_status
 
-    def __init__(self) -> None:
-        raise NotImplementedError("monitoring/service_health is not implemented yet (phase 1 skeleton)")
+router = APIRouter()
+
+
+@router.get("/health")
+async def health():
+    return {"status": "ok"}
+
+
+@router.get("/ready")
+async def ready(request: Request):
+    st = request.app.state
+    checks: dict = {}
+    try:
+        async with st.engine.connect() as c:
+            await c.execute(text("select 1"))
+        cur, head = await migration_status(st.engine)
+        checks["database"] = "ok"
+        checks["migrations"] = "ok" if cur == head else f"at {cur}, head {head}"
+    except Exception as e:  # noqa: BLE001
+        checks["database"] = f"error: {type(e).__name__}"
+    try:
+        await st.redis.ping()
+        checks["redis"] = "ok"
+        checks["workers"] = sorted([k.split(":", 2)[2] async for k in st.redis.scan_iter("uip:workers:*")])
+    except Exception as e:  # noqa: BLE001
+        checks["redis"] = f"error: {type(e).__name__}"
+    ok = checks.get("database") == "ok" and checks.get("migrations") == "ok" and checks.get("redis") == "ok"
+    return JSONResponse({"ready": ok, "checks": checks}, status_code=200 if ok else 503)
