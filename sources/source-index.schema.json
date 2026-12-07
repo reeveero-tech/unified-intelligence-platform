@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source Index",
+  "type": "object",
+  "required": [
+    "generated_at",
+    "entries"
+  ],
+  "properties": {
+    "generated_at": {
+      "type": "string"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "normalized_url",
+          "source_type",
+          "category",
+          "duplicate_of",
+          "verified"
+        ],
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "normalized_url": {
+            "type": "string"
+          },
+          "source_type": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "duplicate_of": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "duplicate_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "verified": {
+            "type": "boolean"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

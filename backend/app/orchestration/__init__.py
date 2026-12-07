@@ -1,0 +1,1 @@
+"""Package: orchestration. See docs/architecture/COMPONENTS_OVERVIEW.md#orchestration. Modules: orchestrator, workflow_engine, workflow_designer, task_scheduler, task_queue_manager, job_dispatcher, parallel_execution_manager, execution_state_manager, dependency_execution, retry_manager, timeout_manager, cancellation_manager, result_routing, inter_tool_communication."""

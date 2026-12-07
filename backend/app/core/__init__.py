@@ -1,0 +1,1 @@
+"""Package: core. See docs/architecture/COMPONENTS_OVERVIEW.md#core. Modules: application, api_gateway, authentication, authorization, user_management, config_manager, project_management, case_management, investigation_management, audit_logging, event_management."""

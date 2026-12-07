@@ -1,0 +1,20 @@
+# Default platform configuration (lowest precedence; overridden by env vars UIP_*). Loaded by core/config_manager.
+app:
+  env: development
+  api_prefix: /api/v1
+database:
+  url_env: UIP_DATABASE_URL
+redis:
+  url_env: UIP_REDIS_URL
+network:
+  mode: local_first   # offline | online | local_first
+  log_all_requests: true
+security:
+  master_key_env: UIP_MASTER_KEY
+  default_tool_isolation: container
+storage:
+  files_root: ./data/files
+  evidence_root: ./data/evidence
+orchestration:
+  default_timeout_seconds: 600
+  max_parallel_tasks: 8

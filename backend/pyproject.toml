@@ -1,0 +1,10 @@
+# Backend package definition (Python 3.12, FastAPI). Dependencies pinned in phase 2.
+[project]
+name = "uip-backend"
+version = "0.0.1"
+requires-python = ">=3.12"
+dependencies = ["fastapi", "uvicorn[standard]", "sqlalchemy[asyncio]", "asyncpg", "alembic", "redis",
+  "httpx", "pydantic", "pydantic-settings", "structlog", "psutil", "docker", "cryptography", "argon2-cffi", "jsonschema"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio", "ruff", "mypy"]

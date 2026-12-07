@@ -1,0 +1,1 @@
+"""Package: storage. See docs/architecture/COMPONENTS_OVERVIEW.md#storage. Modules: database, file_storage, evidence_storage, investigation_storage, tool_results_storage, cache, search_index, backup_system, recovery_system."""

@@ -1,0 +1,369 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "uip/tool-manifest.schema.json",
+  "title": "Tool Manifest",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "source",
+    "license",
+    "version",
+    "language",
+    "install",
+    "run",
+    "dependencies",
+    "system_requirements",
+    "interface",
+    "inputs",
+    "outputs",
+    "network",
+    "api_requirements",
+    "secrets",
+    "status",
+    "last_updated"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "origin",
+        "type"
+      ],
+      "properties": {
+        "origin": {
+          "type": "string"
+        },
+        "repository_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "type": {
+          "enum": [
+            "git_repository",
+            "python_package",
+            "npm_package",
+            "commercial_platform",
+            "external_api",
+            "browser_extension",
+            "mobile_application",
+            "curated_list",
+            "unavailable_source"
+          ]
+        },
+        "commit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category": {
+          "type": "string"
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "required": [
+        "spdx",
+        "verified"
+      ],
+      "properties": {
+        "spdx": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "file": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "version": {
+      "type": "object",
+      "properties": {
+        "installed": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "upstream_latest": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "language": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "install": {
+      "type": "object",
+      "required": [
+        "method"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "pip",
+            "pipx",
+            "npm",
+            "docker_pull",
+            "docker_build",
+            "binary",
+            "git_build",
+            "go_install",
+            "cargo",
+            "none"
+          ]
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "run": {
+      "type": "object",
+      "required": [
+        "runtime"
+      ],
+      "properties": {
+        "runtime": {
+          "enum": [
+            "python",
+            "node",
+            "typescript",
+            "go",
+            "rust",
+            "java",
+            "dotnet",
+            "php",
+            "shell",
+            "docker",
+            "cli",
+            "webapp",
+            "external_api"
+          ]
+        },
+        "command": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "isolation": {
+          "enum": [
+            "container",
+            "venv",
+            "none"
+          ]
+        },
+        "long_running": {
+          "type": "boolean"
+        }
+      }
+    },
+    "dependencies": {
+      "type": "object"
+    },
+    "system_requirements": {
+      "type": "object",
+      "properties": {
+        "os": {
+          "type": "array"
+        },
+        "min_memory_mb": {
+          "type": "integer"
+        },
+        "gpu": {
+          "type": "boolean"
+        }
+      }
+    },
+    "interface": {
+      "enum": [
+        "cli",
+        "http_api",
+        "python_package",
+        "docker",
+        "service",
+        "mcp",
+        "browser_extension",
+        "external_api"
+      ]
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "type"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "type"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "format": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "network": {
+      "type": "object",
+      "required": [
+        "declared_destinations",
+        "evidence"
+      ],
+      "properties": {
+        "declared_destinations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence": {
+          "enum": [
+            "unknown",
+            "code_review",
+            "observed_traffic",
+            "documentation"
+          ]
+        },
+        "requires_internet": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "telemetry": {
+          "enum": [
+            "unknown",
+            "none_found",
+            "present"
+          ]
+        }
+      }
+    },
+    "api_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "service": {
+            "type": "string"
+          },
+          "paid": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "secrets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "status": {
+      "type": "object",
+      "required": [
+        "integration",
+        "runtime",
+        "verification"
+      ],
+      "properties": {
+        "integration": {
+          "enum": [
+            "not_started",
+            "manifest_only",
+            "adapter_draft",
+            "integrated"
+          ]
+        },
+        "runtime": {
+          "enum": [
+            "not_installed",
+            "installed",
+            "healthy",
+            "unhealthy",
+            "disabled"
+          ]
+        },
+        "verification": {
+          "enum": [
+            "unverified",
+            "partially_verified",
+            "verified"
+          ]
+        }
+      }
+    },
+    "last_updated": {
+      "type": "string"
+    }
+  }
+}

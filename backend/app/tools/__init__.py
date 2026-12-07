@@ -1,0 +1,1 @@
+"""Package: tools. See docs/architecture/COMPONENTS_OVERVIEW.md#tools. Modules: tool_registry, tool_catalog, plugin_manager, adapter_framework, tool_lifecycle_manager, tool_installation_manager, tool_update_manager, tool_health_checker, tool_dependency_resolver, tool_configuration_manager, tool_execution_manager, tool_version_manager."""

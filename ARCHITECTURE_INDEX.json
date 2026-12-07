@@ -1,0 +1,964 @@
+{
+ "files": [
+  {
+   "path": ".env.example",
+   "description": "Copy to .env. Never commit real values."
+  },
+  {
+   "path": ".gitignore",
+   "description": "Ignore runtime data, envs and secrets"
+  },
+  {
+   "path": "ARCHITECTURE_INDEX.json",
+   "description": "Machine-readable index of every file (this file)."
+  },
+  {
+   "path": "ARCHITECTURE_INDEX.json.md",
+   "description": "placeholder"
+  },
+  {
+   "path": "Makefile",
+   "description": "Developer shortcuts"
+  },
+  {
+   "path": "README.md",
+   "description": "Unified Intelligence Platform"
+  },
+  {
+   "path": "backend/Dockerfile",
+   "description": "Backend image: FastAPI core (modular monolith). Phase 2: multi-stage build, non-root user."
+  },
+  {
+   "path": "backend/alembic/README.md",
+   "description": "Migrations"
+  },
+  {
+   "path": "backend/app/contracts/__init__.py",
+   "description": "Shared technical contracts between components. Every cross-component call uses these types.\"\"\""
+  },
+  {
+   "path": "backend/app/contracts/adapter.py",
+   "description": "Develop: concrete adapters in app/integrations, drivers in app/runtime."
+  },
+  {
+   "path": "backend/app/contracts/entities.py",
+   "description": "Tests: type catalog uniqueness."
+  },
+  {
+   "path": "backend/app/contracts/events.py",
+   "description": "Connects: core.event_management, monitoring.system_notifications, core.audit_logging"
+  },
+  {
+   "path": "backend/app/contracts/manifest.py",
+   "description": "Develop: pydantic model generation from the JSON schema; validation helper."
+  },
+  {
+   "path": "backend/app/contracts/results.py",
+   "description": "Develop: artifact typing registry; size limits; large artifacts by FileRef."
+  },
+  {
+   "path": "backend/app/contracts/tasks.py",
+   "description": "Develop: serialization to/from Redis Streams; schema versioning."
+  },
+  {
+   "path": "backend/app/core/__init__.py",
+   "description": "Package: core. See docs/architecture/COMPONENTS_OVERVIEW.md#core. Modules: application, api_gateway, authentication, authorization, user_management, config_mana"
+  },
+  {
+   "path": "backend/app/core/api_gateway.py",
+   "description": "Single HTTP entry: versioned routing (/api/v1), request IDs, rate limits, error envelopes."
+  },
+  {
+   "path": "backend/app/core/application.py",
+   "description": "Assembles the FastAPI app: lifespan, router mounting, dependency container wiring."
+  },
+  {
+   "path": "backend/app/core/audit_logging.py",
+   "description": "Append-only audit trail of security-relevant and data-changing actions."
+  },
+  {
+   "path": "backend/app/core/authentication.py",
+   "description": "Verifies identity: local accounts (argon2 passwords) and session tokens."
+  },
+  {
+   "path": "backend/app/core/authorization.py",
+   "description": "Role/permission checks (RBAC) scoped per project/case."
+  },
+  {
+   "path": "backend/app/core/case_management.py",
+   "description": "Cases inside projects; status, assignees, tags."
+  },
+  {
+   "path": "backend/app/core/config_manager.py",
+   "description": "Layered configuration: defaults < config/*.yaml < env vars; typed settings."
+  },
+  {
+   "path": "backend/app/core/event_management.py",
+   "description": "In-process event bus + Redis Streams bridge for cross-process events."
+  },
+  {
+   "path": "backend/app/core/investigation_management.py",
+   "description": "Investigations: the analytic unit linking tasks, entities, evidence, notes."
+  },
+  {
+   "path": "backend/app/core/project_management.py",
+   "description": "Projects = top-level workspace grouping cases, tools and workflows."
+  },
+  {
+   "path": "backend/app/core/user_management.py",
+   "description": "CRUD for users, roles and memberships."
+  },
+  {
+   "path": "backend/app/data/__init__.py",
+   "description": "Package: data. See docs/architecture/COMPONENTS_OVERVIEW.md#data. Modules: ingestion, normalization, validation, transformation, entity_extraction, entity_resol"
+  },
+  {
+   "path": "backend/app/data/deduplication.py",
+   "description": "Exact and fuzzy dedup of records and artifacts (content hashes)."
+  },
+  {
+   "path": "backend/app/data/entity_extraction.py",
+   "description": "Extracts typed entities (person, username, email, phone, domain, IP, location, image) from records."
+  },
+  {
+   "path": "backend/app/data/entity_resolution.py",
+   "description": "Merges candidates into canonical entities with confidence scores."
+  },
+  {
+   "path": "backend/app/data/ingestion.py",
+   "description": "Entry point for all data entering the analytic store (tool results, uploads, extension pushes)."
+  },
+  {
+   "path": "backend/app/data/normalization.py",
+   "description": "Normalizes values (emails, phones E.164, URLs, usernames, timestamps UTC)."
+  },
+  {
+   "path": "backend/app/data/provenance.py",
+   "description": "Tracks origin of every datum: tool, version, run, input, timestamp."
+  },
+  {
+   "path": "backend/app/data/relationship_detection.py",
+   "description": "Derives relationships between entities from co-occurrence and tool semantics."
+  },
+  {
+   "path": "backend/app/data/transformation.py",
+   "description": "Declarative transforms between record shapes."
+  },
+  {
+   "path": "backend/app/data/validation.py",
+   "description": "Schema validation of normalized records; quarantines invalid data."
+  },
+  {
+   "path": "backend/app/data/versioning.py",
+   "description": "Versioned entity/record history (append-only revisions)."
+  },
+  {
+   "path": "backend/app/integrations/__init__.py",
+   "description": "Package: integrations. See docs/architecture/COMPONENTS_OVERVIEW.md#integrations. Modules: cli_adapter, http_api_adapter, python_package_adapter, docker_adapter"
+  },
+  {
+   "path": "backend/app/integrations/browser_extension_integration.py",
+   "description": "Receives data pushed from companion browser extensions via authenticated endpoint."
+  },
+  {
+   "path": "backend/app/integrations/cli_adapter.py",
+   "description": "Maps tool inputs to CLI arguments and parses stdout/files into outputs."
+  },
+  {
+   "path": "backend/app/integrations/docker_adapter.py",
+   "description": "Adapter for container-packaged tools (mounts, args, output volume)."
+  },
+  {
+   "path": "backend/app/integrations/external_service_connectors.py",
+   "description": "Connectors for third-party APIs declared in manifests (auth, quotas)."
+  },
+  {
+   "path": "backend/app/integrations/http_api_adapter.py",
+   "description": "Adapter for tools exposing HTTP APIs (local services or remote)."
+  },
+  {
+   "path": "backend/app/integrations/input_mapping.py",
+   "description": "Maps platform-typed inputs (entity types) to tool-native inputs."
+  },
+  {
+   "path": "backend/app/integrations/integration_registry.py",
+   "description": "Registry of adapter types and their capabilities."
+  },
+  {
+   "path": "backend/app/integrations/mcp_integration.py",
+   "description": "Model Context Protocol client: exposes MCP servers' tools as platform tools."
+  },
+  {
+   "path": "backend/app/integrations/output_mapping.py",
+   "description": "Maps tool-native outputs into ResultEnvelope artifacts and entity candidates."
+  },
+  {
+   "path": "backend/app/integrations/python_package_adapter.py",
+   "description": "Calls Python-library tools in their venv through a JSON stdin/stdout shim."
+  },
+  {
+   "path": "backend/app/integrations/service_adapter.py",
+   "description": "Adapter for continuously running services (submit job, poll status)."
+  },
+  {
+   "path": "backend/app/intelligence/__init__.py",
+   "description": "Package: intelligence. See docs/architecture/COMPONENTS_OVERVIEW.md#intelligence. Modules: search_engine, entity_management, identity_analysis, relationship_ana"
+  },
+  {
+   "path": "backend/app/intelligence/entity_management.py",
+   "description": "Entity CRUD, tagging, notes, analyst overrides."
+  },
+  {
+   "path": "backend/app/intelligence/evidence_management.py",
+   "description": "Evidence items with hashes, chain of custody, and attachments."
+  },
+  {
+   "path": "backend/app/intelligence/geospatial_analysis.py",
+   "description": "Location entities, bounding-box/radius queries (PostGIS deferred until needed)."
+  },
+  {
+   "path": "backend/app/intelligence/graph_engine.py",
+   "description": "Graph projection over PostgreSQL relationship tables, serialized for Cytoscape.js."
+  },
+  {
+   "path": "backend/app/intelligence/identity_analysis.py",
+   "description": "Groups identifiers (usernames, emails, phones) into identity clusters."
+  },
+  {
+   "path": "backend/app/intelligence/image_metadata_analysis.py",
+   "description": "Extracts EXIF/XMP metadata and hashes from images."
+  },
+  {
+   "path": "backend/app/intelligence/relationship_analysis.py",
+   "description": "Queries over relationships: paths, neighborhoods, centrality."
+  },
+  {
+   "path": "backend/app/intelligence/report_generation.py",
+   "description": "Generates investigation reports (HTML/PDF/JSON) from templates."
+  },
+  {
+   "path": "backend/app/intelligence/search_engine.py",
+   "description": "Unified search across entities, results, evidence using PostgreSQL full-text + trigram."
+  },
+  {
+   "path": "backend/app/intelligence/timeline_engine.py",
+   "description": "Builds chronological event timelines from timestamped records."
+  },
+  {
+   "path": "backend/app/main.py",
+   "description": "Entry point: `uvicorn app.main:app`. Will call core.application.create_app() in phase 2."
+  },
+  {
+   "path": "backend/app/monitoring/__init__.py",
+   "description": "Package: monitoring. See docs/architecture/COMPONENTS_OVERVIEW.md#monitoring. Modules: application_logging, tool_logging, task_monitoring, resource_monitoring, "
+  },
+  {
+   "path": "backend/app/monitoring/application_logging.py",
+   "description": "Structured JSON logging configuration."
+  },
+  {
+   "path": "backend/app/monitoring/cpu_monitoring.py",
+   "description": "Host and per-container CPU usage."
+  },
+  {
+   "path": "backend/app/monitoring/disk_monitoring.py",
+   "description": "Disk usage of data/, collection/, runtime/envs; quota alerts."
+  },
+  {
+   "path": "backend/app/monitoring/error_tracking.py",
+   "description": "Error aggregation and grouping (local, no external SaaS by default)."
+  },
+  {
+   "path": "backend/app/monitoring/memory_monitoring.py",
+   "description": "Host and per-container memory usage."
+  },
+  {
+   "path": "backend/app/monitoring/performance_monitoring.py",
+   "description": "Request/task latency metrics."
+  },
+  {
+   "path": "backend/app/monitoring/resource_monitoring.py",
+   "description": "Aggregates CPU, memory and disk metrics."
+  },
+  {
+   "path": "backend/app/monitoring/service_health.py",
+   "description": "Health endpoint aggregating DB, Redis, workers, tools."
+  },
+  {
+   "path": "backend/app/monitoring/system_notifications.py",
+   "description": "In-app notifications (task finished, health alerts)."
+  },
+  {
+   "path": "backend/app/monitoring/task_monitoring.py",
+   "description": "Live task state feed for UI (SSE/WebSocket)."
+  },
+  {
+   "path": "backend/app/monitoring/tool_logging.py",
+   "description": "Captures and stores tool stdout/stderr per task run."
+  },
+  {
+   "path": "backend/app/network/__init__.py",
+   "description": "Package: network. See docs/architecture/COMPONENTS_OVERVIEW.md#network. Modules: network_manager, http_client_manager, proxy_configuration, dns_configuration, e"
+  },
+  {
+   "path": "backend/app/network/connection_monitoring.py",
+   "description": "Monitors reachability of declared external destinations."
+  },
+  {
+   "path": "backend/app/network/connectivity_modes.py",
+   "description": "Offline / Online / Local-first modes; offline blocks all egress."
+  },
+  {
+   "path": "backend/app/network/dns_configuration.py",
+   "description": "DNS resolver settings for platform and containers."
+  },
+  {
+   "path": "backend/app/network/external_api_manager.py",
+   "description": "Registry of external APIs, keys (secret refs), quotas."
+  },
+  {
+   "path": "backend/app/network/external_service_authentication.py",
+   "description": "Auth flows for external services (API keys, OAuth tokens) via secret refs."
+  },
+  {
+   "path": "backend/app/network/http_client_manager.py",
+   "description": "Shared httpx clients with proxies, timeouts and logging hooks."
+  },
+  {
+   "path": "backend/app/network/network_manager.py",
+   "description": "Central policy point for all outbound traffic from platform and tools."
+  },
+  {
+   "path": "backend/app/network/network_request_logging.py",
+   "description": "Logs every outbound request: tool, destination, bytes, status."
+  },
+  {
+   "path": "backend/app/network/proxy_configuration.py",
+   "description": "Proxy profiles (HTTP/SOCKS, per-tool assignment)."
+  },
+  {
+   "path": "backend/app/orchestration/__init__.py",
+   "description": "Package: orchestration. See docs/architecture/COMPONENTS_OVERVIEW.md#orchestration. Modules: orchestrator, workflow_engine, workflow_designer, task_scheduler, t"
+  },
+  {
+   "path": "backend/app/orchestration/cancellation_manager.py",
+   "description": "User/system cancellation of runs and tasks, propagated to workers."
+  },
+  {
+   "path": "backend/app/orchestration/dependency_execution.py",
+   "description": "Dependency-aware readiness: a step runs only when its upstream outputs exist."
+  },
+  {
+   "path": "backend/app/orchestration/execution_state_manager.py",
+   "description": "Authoritative task/run state machine persisted in PostgreSQL."
+  },
+  {
+   "path": "backend/app/orchestration/inter_tool_communication.py",
+   "description": "Typed data handoff between tools via ResultEnvelope artifacts (no direct tool-to-tool calls)."
+  },
+  {
+   "path": "backend/app/orchestration/job_dispatcher.py",
+   "description": "Picks ready tasks and routes them to the right queue/worker pool."
+  },
+  {
+   "path": "backend/app/orchestration/orchestrator.py",
+   "description": "Central coordinator: accepts run requests, expands workflows into task graphs, drives them to completion."
+  },
+  {
+   "path": "backend/app/orchestration/parallel_execution_manager.py",
+   "description": "Concurrency limits globally, per tool and per run."
+  },
+  {
+   "path": "backend/app/orchestration/result_routing.py",
+   "description": "Routes ToolResult outputs to storage, data pipeline and downstream step inputs."
+  },
+  {
+   "path": "backend/app/orchestration/retry_manager.py",
+   "description": "Retry policies (max attempts, backoff, retryable error classes)."
+  },
+  {
+   "path": "backend/app/orchestration/task_queue_manager.py",
+   "description": "Redis Streams queues per runtime class with consumer groups."
+  },
+  {
+   "path": "backend/app/orchestration/task_scheduler.py",
+   "description": "Time-based triggers (cron/one-off) that submit runs."
+  },
+  {
+   "path": "backend/app/orchestration/timeout_manager.py",
+   "description": "Enforces per-task deadlines; signals workers to kill."
+  },
+  {
+   "path": "backend/app/orchestration/workflow_designer.py",
+   "description": "Backend for the UI designer: validate/save/version workflow definitions."
+  },
+  {
+   "path": "backend/app/orchestration/workflow_engine.py",
+   "description": "Interprets workflow definitions (DAG of steps with input bindings)."
+  },
+  {
+   "path": "backend/app/runtime/__init__.py",
+   "description": "Package: runtime. See docs/architecture/COMPONENTS_OVERVIEW.md#runtime. Modules: base, python_runtime, node_runtime, typescript_runtime, go_runtime, rust_runtim"
+  },
+  {
+   "path": "backend/app/runtime/base.py",
+   "description": "Abstract runtime driver contract implementation helpers (process spawn, IO capture, limits)."
+  },
+  {
+   "path": "backend/app/runtime/cli_runtime.py",
+   "description": "Generic binary CLI execution for prebuilt tools."
+  },
+  {
+   "path": "backend/app/runtime/docker_runtime.py",
+   "description": "Runs tools as containers (default isolation boundary)."
+  },
+  {
+   "path": "backend/app/runtime/dotnet_runtime.py",
+   "description": "Runs .NET tools (dotnet run / published binaries)."
+  },
+  {
+   "path": "backend/app/runtime/external_api_runtime.py",
+   "description": "Executes calls against external APIs (no local process)."
+  },
+  {
+   "path": "backend/app/runtime/go_runtime.py",
+   "description": "Builds/runs Go tools (go build into per-tool bin)."
+  },
+  {
+   "path": "backend/app/runtime/java_runtime.py",
+   "description": "Runs Java tools (JAR / Maven / Gradle builds)."
+  },
+  {
+   "path": "backend/app/runtime/node_runtime.py",
+   "description": "Runs Node.js tools with per-tool node_modules."
+  },
+  {
+   "path": "backend/app/runtime/php_runtime.py",
+   "description": "Runs PHP CLI tools with composer deps."
+  },
+  {
+   "path": "backend/app/runtime/python_runtime.py",
+   "description": "Runs Python tools inside per-tool virtualenvs."
+  },
+  {
+   "path": "backend/app/runtime/rust_runtime.py",
+   "description": "Builds/runs Rust tools (cargo build --release)."
+  },
+  {
+   "path": "backend/app/runtime/shell_runtime.py",
+   "description": "Runs shell scripts with restricted environment."
+  },
+  {
+   "path": "backend/app/runtime/typescript_runtime.py",
+   "description": "Runs TypeScript tools via compiled output or tsx."
+  },
+  {
+   "path": "backend/app/runtime/webapp_runtime.py",
+   "description": "Manages long-running web tools (start, port allocation, proxy link)."
+  },
+  {
+   "path": "backend/app/security/__init__.py",
+   "description": "Package: security. See docs/architecture/COMPONENTS_OVERVIEW.md#security. Modules: secrets_manager, encryption_manager, credential_storage, key_management, acce"
+  },
+  {
+   "path": "backend/app/security/access_control.py",
+   "description": "Permission catalog and role definitions."
+  },
+  {
+   "path": "backend/app/security/credential_storage.py",
+   "description": "Encrypted storage table for credentials."
+  },
+  {
+   "path": "backend/app/security/encryption_manager.py",
+   "description": "Envelope encryption (AES-256-GCM data keys wrapped by master key)."
+  },
+  {
+   "path": "backend/app/security/execution_permissions.py",
+   "description": "Who may run which tools with which inputs/secrets."
+  },
+  {
+   "path": "backend/app/security/key_management.py",
+   "description": "Master key loading (env/file), rotation, backup escrow."
+  },
+  {
+   "path": "backend/app/security/network_access_policies.py",
+   "description": "Per-tool egress allowlists derived from manifest network section."
+  },
+  {
+   "path": "backend/app/security/secrets_manager.py",
+   "description": "Secret references and resolution; secrets never stored in plaintext or in repo."
+  },
+  {
+   "path": "backend/app/security/security_audit.py",
+   "description": "Security-specific audit (logins, secret access, policy changes)."
+  },
+  {
+   "path": "backend/app/security/session_management.py",
+   "description": "Session tokens (opaque, hashed in DB), expiry, revocation."
+  },
+  {
+   "path": "backend/app/security/tool_isolation.py",
+   "description": "Isolation levels: container (default), venv+restricted env, none (trusted)."
+  },
+  {
+   "path": "backend/app/storage/__init__.py",
+   "description": "Package: storage. See docs/architecture/COMPONENTS_OVERVIEW.md#storage. Modules: database, file_storage, evidence_storage, investigation_storage, tool_results_s"
+  },
+  {
+   "path": "backend/app/storage/backup_system.py",
+   "description": "pg_dump + file store snapshot + encrypted secrets export."
+  },
+  {
+   "path": "backend/app/storage/cache.py",
+   "description": "Redis cache helpers with namespaced keys and TTLs."
+  },
+  {
+   "path": "backend/app/storage/database.py",
+   "description": "Async SQLAlchemy engine/session factory for PostgreSQL; migrations via Alembic."
+  },
+  {
+   "path": "backend/app/storage/evidence_storage.py",
+   "description": "Write-once evidence store with hash verification."
+  },
+  {
+   "path": "backend/app/storage/file_storage.py",
+   "description": "Content-addressed local file store (sha256 paths) under data/files."
+  },
+  {
+   "path": "backend/app/storage/investigation_storage.py",
+   "description": "Repositories for projects/cases/investigations tables."
+  },
+  {
+   "path": "backend/app/storage/recovery_system.py",
+   "description": "Restore from backup archives with verification."
+  },
+  {
+   "path": "backend/app/storage/search_index.py",
+   "description": "Maintains PostgreSQL FTS columns/indexes; external engine deferred (ADR-0007)."
+  },
+  {
+   "path": "backend/app/storage/tool_results_storage.py",
+   "description": "Stores raw tool outputs (stdout, files) linked to task_runs."
+  },
+  {
+   "path": "backend/app/tools/__init__.py",
+   "description": "Package: tools. See docs/architecture/COMPONENTS_OVERVIEW.md#tools. Modules: tool_registry, tool_catalog, plugin_manager, adapter_framework, tool_lifecycle_mana"
+  },
+  {
+   "path": "backend/app/tools/adapter_framework.py",
+   "description": "Base classes and lifecycle for adapters implementing contracts.adapter.ToolAdapter."
+  },
+  {
+   "path": "backend/app/tools/plugin_manager.py",
+   "description": "Discovers adapter plugins (Python entry points) and binds them to tools."
+  },
+  {
+   "path": "backend/app/tools/tool_catalog.py",
+   "description": "Searchable catalog for UI: categories, capabilities, status."
+  },
+  {
+   "path": "backend/app/tools/tool_configuration_manager.py",
+   "description": "Per-tool configuration and secret bindings (references, never plaintext)."
+  },
+  {
+   "path": "backend/app/tools/tool_dependency_resolver.py",
+   "description": "Resolves system/runtime dependencies and detects conflicts."
+  },
+  {
+   "path": "backend/app/tools/tool_execution_manager.py",
+   "description": "Turns a TaskEnvelope into a runtime invocation through the bound adapter."
+  },
+  {
+   "path": "backend/app/tools/tool_health_checker.py",
+   "description": "Runs manifest-declared health checks (version cmd, HTTP ping, container status)."
+  },
+  {
+   "path": "backend/app/tools/tool_installation_manager.py",
+   "description": "Installs a tool per manifest install method (pip/venv, npm, docker build/pull, binary, git)."
+  },
+  {
+   "path": "backend/app/tools/tool_lifecycle_manager.py",
+   "description": "Lifecycle states: registered→installed→verified→enabled→disabled→removed."
+  },
+  {
+   "path": "backend/app/tools/tool_registry.py",
+   "description": "Authoritative registry of installed tools loaded from manifests/."
+  },
+  {
+   "path": "backend/app/tools/tool_update_manager.py",
+   "description": "Checks upstream for new versions and performs controlled updates with rollback."
+  },
+  {
+   "path": "backend/app/tools/tool_version_manager.py",
+   "description": "Tracks installed versions, pins, and source provenance (commit/tag)."
+  },
+  {
+   "path": "backend/pyproject.toml",
+   "description": "Backend package definition (Python 3.12, FastAPI). Dependencies pinned in phase 2."
+  },
+  {
+   "path": "collection/README.md",
+   "description": "collection/"
+  },
+  {
+   "path": "collection/artificial-intelligence/README.md",
+   "description": "collection/artificial-intelligence"
+  },
+  {
+   "path": "collection/automation/README.md",
+   "description": "collection/automation"
+  },
+  {
+   "path": "collection/cameras/README.md",
+   "description": "collection/cameras"
+  },
+  {
+   "path": "collection/darknet/README.md",
+   "description": "collection/darknet"
+  },
+  {
+   "path": "collection/device-security/README.md",
+   "description": "collection/device-security"
+  },
+  {
+   "path": "collection/email/README.md",
+   "description": "collection/email"
+  },
+  {
+   "path": "collection/identity/README.md",
+   "description": "collection/identity"
+  },
+  {
+   "path": "collection/image-analysis/README.md",
+   "description": "collection/image-analysis"
+  },
+  {
+   "path": "collection/intelligence-platforms/README.md",
+   "description": "collection/intelligence-platforms"
+  },
+  {
+   "path": "collection/mcp/README.md",
+   "description": "collection/mcp"
+  },
+  {
+   "path": "collection/network-security/README.md",
+   "description": "collection/network-security"
+  },
+  {
+   "path": "collection/osint/README.md",
+   "description": "collection/osint"
+  },
+  {
+   "path": "collection/other/README.md",
+   "description": "collection/other"
+  },
+  {
+   "path": "collection/phones/README.md",
+   "description": "collection/phones"
+  },
+  {
+   "path": "collection/social/README.md",
+   "description": "collection/social"
+  },
+  {
+   "path": "collection/usernames/README.md",
+   "description": "collection/usernames"
+  },
+  {
+   "path": "collection/video-streaming/README.md",
+   "description": "collection/video-streaming"
+  },
+  {
+   "path": "collection/web-crawling/README.md",
+   "description": "collection/web-crawling"
+  },
+  {
+   "path": "config/default.yaml",
+   "description": "Default platform configuration (lowest precedence; overridden by env vars UIP_*). Loaded by core/config_manager."
+  },
+  {
+   "path": "db/schema.sql",
+   "description": "Initial logical schema (design reference; Alembic migrations generated from it in phase 2). PostgreSQL 16."
+  },
+  {
+   "path": "docker-compose.yml",
+   "description": "Local deployment (single host, no Kubernetes - ADR-0004). Services: api, tool-worker, scheduler-worker, frontend, postgres, redis."
+  },
+  {
+   "path": "docs/adr/0001-monorepo.md",
+   "description": "ADR-0001: Monorepo"
+  },
+  {
+   "path": "docs/adr/0002-modular-monolith-core.md",
+   "description": "ADR-0002: Modular monolith core"
+  },
+  {
+   "path": "docs/adr/0003-separate-worker-processes.md",
+   "description": "ADR-0003: Separate worker processes"
+  },
+  {
+   "path": "docs/adr/0004-docker-compose-no-kubernetes-in-phase-1.md",
+   "description": "ADR-0004: Docker Compose, no Kubernetes in phase 1"
+  },
+  {
+   "path": "docs/adr/0005-postgresql-as-the-single-primary-store.md",
+   "description": "ADR-0005: PostgreSQL as the single primary store"
+  },
+  {
+   "path": "docs/adr/0006-redis-for-queues-and-cache.md",
+   "description": "ADR-0006: Redis for queues and cache"
+  },
+  {
+   "path": "docs/adr/0007-no-dedicated-search-graph-db-yet.md",
+   "description": "ADR-0007: No dedicated search/graph DB yet"
+  },
+  {
+   "path": "docs/adr/0008-docker-as-default-tool-isolation.md",
+   "description": "ADR-0008: Docker as default tool isolation"
+  },
+  {
+   "path": "docs/adr/0009-adapters-never-rewrites.md",
+   "description": "ADR-0009: Adapters, never rewrites"
+  },
+  {
+   "path": "docs/adr/0010-unified-resultenvelope.md",
+   "description": "ADR-0010: Unified ResultEnvelope"
+  },
+  {
+   "path": "docs/adr/0011-envelope-encryption-for-secrets.md",
+   "description": "ADR-0011: Envelope encryption for secrets"
+  },
+  {
+   "path": "docs/adr/0012-cytoscape.js-for-graphs.md",
+   "description": "ADR-0012: Cytoscape.js for graphs"
+  },
+  {
+   "path": "docs/adr/0013-network-transparency.md",
+   "description": "ADR-0013: Network transparency"
+  },
+  {
+   "path": "docs/architecture/ARCHITECTURE_DECISIONS.md",
+   "description": "Architecture Decisions"
+  },
+  {
+   "path": "docs/architecture/BACKUP_AND_RECOVERY.md",
+   "description": "Backup and Recovery"
+  },
+  {
+   "path": "docs/architecture/COMPONENTS_OVERVIEW.md",
+   "description": "One section per package in `backend/app/`. Each module file contains its full spec header."
+  },
+  {
+   "path": "docs/architecture/COMPONENT_INTERACTIONS.md",
+   "description": "| From | To | Via |"
+  },
+  {
+   "path": "docs/architecture/DATABASE_DESIGN.md",
+   "description": "Database Design"
+  },
+  {
+   "path": "docs/architecture/DATA_FLOW.md",
+   "description": "Data Flow"
+  },
+  {
+   "path": "docs/architecture/DEPLOYMENT_DESIGN.md",
+   "description": "Deployment Design"
+  },
+  {
+   "path": "docs/architecture/FILE_MAP.md",
+   "description": "Human-readable map of every file."
+  },
+  {
+   "path": "docs/architecture/IMPLEMENTATION_ROADMAP.md",
+   "description": "Implementation Roadmap"
+  },
+  {
+   "path": "docs/architecture/NETWORK_DESIGN.md",
+   "description": "Network Design"
+  },
+  {
+   "path": "docs/architecture/ORCHESTRATION_DESIGN.md",
+   "description": "Orchestration Design"
+  },
+  {
+   "path": "docs/architecture/SECURITY_DESIGN.md",
+   "description": "Security Design"
+  },
+  {
+   "path": "docs/architecture/SYSTEM_ARCHITECTURE.md",
+   "description": "System Architecture"
+  },
+  {
+   "path": "docs/architecture/TOOL_INTEGRATION_DESIGN.md",
+   "description": "Tool Integration Design"
+  },
+  {
+   "path": "docs/architecture/TOOL_RUNTIME_DESIGN.md",
+   "description": "Tool Runtime Design"
+  },
+  {
+   "path": "frontend/package.json",
+   "description": "name\": \"uip-frontend\","
+  },
+  {
+   "path": "frontend/package.json.md",
+   "description": "frontend/package.json (sidecar)"
+  },
+  {
+   "path": "frontend/src/App.tsx",
+   "description": "App shell: router + navigation for all pages in src/pages. Develop: react-router routes, layout, auth guard."
+  },
+  {
+   "path": "frontend/src/api/client.ts",
+   "description": "API client: typed fetch wrapper for /api/v1 with ApiEnvelope unwrapping and auth session cookie."
+  },
+  {
+   "path": "frontend/src/components/graph/CytoscapeGraph.tsx",
+   "description": "Develop: layouts (cose, breadthfirst), expand-neighborhood on click, styling per entity type."
+  },
+  {
+   "path": "frontend/src/pages/Dashboard.tsx",
+   "description": "System overview: runs, health, recent investigations."
+  },
+  {
+   "path": "frontend/src/pages/EntityExplorer.tsx",
+   "description": "Search/filter entities, merge/split."
+  },
+  {
+   "path": "frontend/src/pages/EvidenceViewer.tsx",
+   "description": "Evidence items with hashes and custody log."
+  },
+  {
+   "path": "frontend/src/pages/IntegrationSettings.tsx",
+   "description": "Adapters, MCP servers, external APIs."
+  },
+  {
+   "path": "frontend/src/pages/InteractiveGraph.tsx",
+   "description": "Cytoscape.js relationship graph."
+  },
+  {
+   "path": "frontend/src/pages/InvestigationWorkspace.tsx",
+   "description": "Investigation home: tasks, entities, evidence, notes."
+  },
+  {
+   "path": "frontend/src/pages/LogsViewer.tsx",
+   "description": "Application, tool and network logs."
+  },
+  {
+   "path": "frontend/src/pages/ProjectCatalog.tsx",
+   "description": "Browse the collection/ catalog by category and source type."
+  },
+  {
+   "path": "frontend/src/pages/ReportsCenter.tsx",
+   "description": "Generate and download reports."
+  },
+  {
+   "path": "frontend/src/pages/ResultsViewer.tsx",
+   "description": "View ResultEnvelopes and raw outputs."
+  },
+  {
+   "path": "frontend/src/pages/SecuritySettings.tsx",
+   "description": "Users, roles, secrets (refs), network policies."
+  },
+  {
+   "path": "frontend/src/pages/SystemSettings.tsx",
+   "description": "General settings, connectivity mode."
+  },
+  {
+   "path": "frontend/src/pages/TaskMonitor.tsx",
+   "description": "Live task/run states via SSE."
+  },
+  {
+   "path": "frontend/src/pages/TimelineViewer.tsx",
+   "description": "Chronological events of an investigation."
+  },
+  {
+   "path": "frontend/src/pages/ToolCenter.tsx",
+   "description": "Install/enable/configure tools; health and versions."
+  },
+  {
+   "path": "frontend/src/pages/WorkflowDesigner.tsx",
+   "description": "Visual DAG editor for workflows (step palette from catalog)."
+  },
+  {
+   "path": "manifests/schema/tool-manifest.schema.json",
+   "description": "$id\": \"uip/tool-manifest.schema.json\","
+  },
+  {
+   "path": "manifests/schema/tool-manifest.schema.json.md",
+   "description": "tool-manifest.schema.json (sidecar)"
+  },
+  {
+   "path": "manifests/tools/README.md",
+   "description": "manifests/tools/"
+  },
+  {
+   "path": "patches/README.md",
+   "description": "patches/"
+  },
+  {
+   "path": "scripts/generate_file_map.py",
+   "description": "Regenerate docs/architecture/FILE_MAP.md and ARCHITECTURE_INDEX.json from the file tree and header docstrings."
+  },
+  {
+   "path": "scripts/import_tool.py",
+   "description": "Import one tool: git clone --mirror (history, tags), git lfs fetch --all, submodule update --recursive, checkout into collection/<category>/<id>, create draft manifest."
+  },
+  {
+   "path": "scripts/index_sources.py",
+   "description": "Parse sources/input-sources.md, normalize URLs (lowercase host, strip .git/trailing slash), classify source type by URL pattern + registry lookups, detect duplicates, write sources/source-index.json. Unverifiable facts left null."
+  },
+  {
+   "path": "scripts/scan_secrets.py",
+   "description": "Scan imported sources for exposed credentials (gitleaks-style patterns); report findings, store any needed secrets encrypted via security.secrets_manager, never commit plaintext."
+  },
+  {
+   "path": "scripts/validate_manifests.py",
+   "description": "Validate all manifests/tools/*.json against the schema; used in CI."
+  },
+  {
+   "path": "sources/README.md",
+   "description": "sources/"
+  },
+  {
+   "path": "sources/input-sources.md",
+   "description": "Input sources"
+  },
+  {
+   "path": "sources/source-index.schema.json",
+   "description": "title\": \"Source Index\","
+  },
+  {
+   "path": "sources/source-index.schema.json.md",
+   "description": "source-index.schema.json (sidecar)"
+  },
+  {
+   "path": "tests/structural/test_file_map.py",
+   "description": "Structural test: every file listed in ARCHITECTURE_INDEX.json exists, and every repo file is listed.\"\"\""
+  },
+  {
+   "path": "tests/structural/test_headers.py",
+   "description": "Structural test: every source file starts with a descriptive header (docstring/comment). Every JSON file has a .md sidecar.\"\"\""
+  },
+  {
+   "path": "tests/structural/test_json_valid.py",
+   "description": "Structural test: all JSON files parse.\"\"\""
+  },
+  {
+   "path": "tests/structural/test_manifest_schema.py",
+   "description": "Structural test: manifest JSON schema required fields == contracts.manifest.REQUIRED_FIELDS.\"\"\""
+  },
+  {
+   "path": "workers/scheduler_worker/main.py",
+   "description": "Evaluates schedules (orchestration.task_scheduler) and submits runs; runs timeout sweeper."
+  },
+  {
+   "path": "workers/service_worker/main.py",
+   "description": "Supervises long-running tool services (webapp_runtime), restarts on failure, reports health."
+  },
+  {
+   "path": "workers/tool_worker/main.py",
+   "description": "Consumes TaskEnvelopes from Redis Streams, runs tools via tool_execution_manager, writes ResultEnvelopes, emits state events. Separate process for isolation."
+  }
+ ]
+}

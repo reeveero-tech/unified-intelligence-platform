@@ -1,0 +1,1 @@
+"""Package: intelligence. See docs/architecture/COMPONENTS_OVERVIEW.md#intelligence. Modules: search_engine, entity_management, identity_analysis, relationship_analysis, graph_engine, timeline_engine, geospatial_analysis, image_metadata_analysis, report_generation, evidence_management."""

@@ -1,0 +1,1 @@
+"""Package: security. See docs/architecture/COMPONENTS_OVERVIEW.md#security. Modules: secrets_manager, encryption_manager, credential_storage, key_management, access_control, session_management, security_audit, network_access_policies, tool_isolation, execution_permissions."""

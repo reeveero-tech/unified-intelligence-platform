@@ -1,0 +1,1 @@
+"""Package: integrations. See docs/architecture/COMPONENTS_OVERVIEW.md#integrations. Modules: cli_adapter, http_api_adapter, python_package_adapter, docker_adapter, service_adapter, mcp_integration, browser_extension_integration, external_service_connectors, integration_registry, input_mapping, output_mapping."""

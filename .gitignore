@@ -1,0 +1,8 @@
+# Ignore runtime data, envs and secrets
+.env
+data/
+runtime/envs/
+backups/
+node_modules/
+__pycache__/
+*.pyc

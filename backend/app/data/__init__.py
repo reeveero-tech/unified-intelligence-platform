@@ -1,0 +1,1 @@
+"""Package: data. See docs/architecture/COMPONENTS_OVERVIEW.md#data. Modules: ingestion, normalization, validation, transformation, entity_extraction, entity_resolution, relationship_detection, deduplication, provenance, versioning."""
