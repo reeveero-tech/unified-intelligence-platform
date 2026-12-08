@@ -179,11 +179,24 @@ def import_state(imp: dict) -> tuple[str, str]:
     state = imp.get("import_state") or "discovered"
     subs = imp.get("submodules") or []
     failed = [s for s in subs if not s.get("mirrored")]
-    if state in ("dependencies_analyzed", "imported", "partial_submodules", "partial_lfs") and failed:
+    claims_completion = state in ("dependencies_analyzed", "imported")
+    if (claims_completion or state in ("partial_submodules", "partial_lfs", "lfs_unverified")) and failed:
         return "partial_submodules", f"{len(failed)}/{len(subs)} submodules not mirrored"
-    if state in ("dependencies_analyzed", "imported") and imp.get("uses_lfs") \
-            and str(imp.get("lfs_fetch") or "").startswith("failed"):
-        return "partial_lfs", "git lfs fetch failed"
+    if imp.get("uses_lfs") and (claims_completion or state in ("lfs_unverified", "partial_lfs")):
+        fetch = str(imp.get("lfs_fetch") or "")
+        fsck = str(imp.get("lfs_fsck") or "")
+        # a fetch says the objects were downloaded; only the integrity check says they are intact
+        if fetch.startswith("failed"):
+            return "partial_lfs", f"git lfs fetch failed: {fetch[8:][:120]}"
+        if not fsck:
+            return "lfs_unverified", ("this record predates the LFS integrity check: no `git lfs fsck` evidence "
+                                      "was ever recorded for this mirror")
+        if fsck.startswith("failed"):
+            return "partial_lfs", f"LFS integrity check failed: {fsck[8:][:120]}"
+        if fsck.startswith("not_verified"):
+            return "lfs_unverified", f"LFS integrity not proven: {fsck[14:][:140]}"
+        if fsck != "ok":
+            return "lfs_unverified", f"unrecognised LFS integrity result: {fsck[:80]}"
     return state, ""
 
 
@@ -272,6 +285,17 @@ def build() -> dict:
                 "submodules_total": len(imp.get("submodules") or []),
                 "submodules_failed": sum(1 for s in (imp.get("submodules") or []) if not s.get("mirrored")),
                 "uses_lfs": imp.get("uses_lfs", False),
+                "lfs": {
+                    "fetch": imp.get("lfs_fetch"),
+                    "fetch_command": imp.get("lfs_fetch_command"),
+                    "integrity": imp.get("lfs_fsck"),
+                    "integrity_command": imp.get("lfs_fsck_command"),
+                    "integrity_status": imp.get("lfs_integrity")
+                    or ("verified" if imp.get("lfs_fsck") == "ok" else
+                        "not_verified" if imp.get("lfs_fsck") else "not_recorded"),
+                    "bytes": imp.get("lfs_bytes"),
+                    "bytes_source": imp.get("lfs_bytes_source"),
+                },
                 "store_in_git": False,  # collection/_store is gitignored: recorded, never delivered
             },
             "legacy_alias": None,
@@ -561,6 +585,21 @@ def render_report(result: dict) -> str:
         "but not the command that produced it, so it is labelled `legacy_not_recorded` and the mirror is `not_rechecked`",
         "under the current standard (`git fsck --full --strict --no-reflogs`). No mirror is shown as having passed a",
         "check that was never run on it.",
+        "",
+        "## Git LFS sources",
+        "",
+        "| Source | Git LFS integrity | Import state |",
+        "|---|---|---|",
+    ]
+    for inv in result["inventory"]:
+        lfs = inv["import"].get("lfs") or {}
+        if inv["import"].get("uses_lfs"):
+            lines.append(f"| `{inv['id']}` | `{lfs.get('integrity_status')}` | `{inv['import']['state']}` |")
+    lines += [
+        "",
+        "`verified` means `git lfs fsck` ran and passed. `not_verified` means the objects were fetched but the check",
+        "could not run or was never recorded — that is not evidence that the objects are good, and not evidence that",
+        "they are corrupt. `bytes` is measured from `lfs/objects` only, never the mirror size.",
         "",
         "## What is still at zero",
         "",

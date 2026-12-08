@@ -142,36 +142,80 @@ def normalize_submodule_url(parent_url: str, raw: str) -> tuple[str | None, str 
     return f"https://{parts.netloc}/{'/'.join(path)}".removesuffix(".git"), None
 
 
-def fetch_lfs(rec: dict, repo: Path) -> str:
-    """Fetch LFS objects and verify them, recording the command and the result. Never a bare "ok"."""
+def lfs_fetch(rec: dict, repo: Path) -> str:
+    """Fetch LFS objects. Returns "ok" or "failed: reason". A fetch result says nothing about integrity."""
     rec["lfs_fetch_command"] = "git lfs fetch --all"
     r = subprocess.run(["git", "lfs", "fetch", "--all"], cwd=repo, env=ENV, capture_output=True, text=True,
                        timeout=1800)
     if r.returncode != 0:
-        rec["lfs_fetch"] = f"failed: {r.stderr[-200:]}"
-        rec["lfs_fsck"] = "not_run"
-        return "failed"
-    chk = subprocess.run(["git", "lfs", "fsck"], cwd=repo, env=ENV, capture_output=True, text=True, timeout=1800)
+        rec["lfs_fetch"] = f"failed: {(r.stderr or r.stdout or '').strip()[-200:]}"
+        return rec["lfs_fetch"]
+    rec["lfs_fetch"] = "ok"
+    return "ok"
+
+
+LFS_FSCK_MISSING = ("unknown command", "not a git-lfs command", "no such command", "is not a git-lfs",
+                    "unknown subcommand", "invalid command")
+
+
+def lfs_verify(rec: dict, repo: Path) -> str:
+    """Verify fetched LFS objects with `git lfs fsck`.
+
+    Returns "ok", "failed: reason" (objects are broken) or "not_verified: reason" (the check could not run).
+    A non-zero exit is only read as "command missing" when the message says so; otherwise it is a failure.
+    """
     rec["lfs_fsck_command"] = "git lfs fsck"
-    if chk.returncode == 0:
+    try:
+        r = subprocess.run(["git", "lfs", "fsck"], cwd=repo, env=ENV, capture_output=True, text=True, timeout=1800)
+    except FileNotFoundError as exc:
+        rec["lfs_fsck"] = f"not_verified: {exc}"[:220]
+        return "not_verified"
+    except subprocess.TimeoutExpired:
+        rec["lfs_fsck"] = "not_verified: git lfs fsck timed out"
+        return "not_verified"
+    out = ((r.stderr or "") + (r.stdout or "")).strip()
+    if r.returncode == 0:
         rec["lfs_fsck"] = "ok"
-        rec["lfs_fetch"] = "ok"
         return "ok"
-    err = (chk.stderr or "")[-160:]
-    if chk.returncode == 2 or "unknown command" in err or "not a git-lfs command" in err:
-        rec["lfs_fsck"] = f"unavailable: this git-lfs has no fsck subcommand ({err.strip()[:80]})"
-        rec["lfs_fetch"] = "ok"
-        return "ok"
-    rec["lfs_fsck"] = "failed"
-    rec["lfs_fetch"] = f"failed: lfs fsck: {err}"
+    low = out.lower()
+    if any(marker in low for marker in LFS_FSCK_MISSING):
+        rec["lfs_fsck"] = f"not_verified: {out[-180:]}"
+        return "not_verified"
+    rec["lfs_fsck"] = f"failed: {out[-180:]}"
     return "failed"
 
 
+def measure_lfs_bytes(repo: Path) -> tuple[int | None, str]:
+    """Bytes of LFS objects actually held by this mirror — never the whole mirror size under an LFS label."""
+    obj = repo / "lfs" / "objects"
+    if obj.is_dir():
+        return sum(f.stat().st_size for f in obj.rglob("*") if f.is_file()), "sum of files under lfs/objects"
+    return None, "no lfs/objects directory in the mirror: LFS object bytes were not measured"
+
+
 def lfs_gate(rec: dict, repo: Path) -> str | None:
-    """The state a project must take when its LFS objects are missing, or None when LFS is not a blocker."""
+    """The state a project must take because of LFS, or None when LFS proves complete.
+
+    Three distinct outcomes, never collapsed into one:
+      * fetch failed                -> `partial_lfs`    (required objects are missing)
+      * fetch ok, fsck failed       -> `partial_lfs`    (objects are present but integrity is broken)
+      * fetch ok, fsck unavailable  -> `lfs_unverified` (objects are there; integrity is simply not proven)
+    """
     if not rec.get("uses_lfs"):
+        rec["lfs_integrity"] = "not_used"
         return None
-    return None if fetch_lfs(rec, repo) == "ok" else "partial_lfs"
+    if lfs_fetch(rec, repo) != "ok":
+        rec["lfs_integrity"] = "fetch_failed"
+        return "partial_lfs"
+    verdict = lfs_verify(rec, repo)
+    if verdict == "ok":
+        rec["lfs_integrity"] = "verified"
+        return None
+    if verdict == "failed":
+        rec["lfs_integrity"] = "check_failed"
+        return "partial_lfs"
+    rec["lfs_integrity"] = "not_verified"
+    return "lfs_unverified"
 
 
 def tree_files(repo: Path, commit: str) -> list[str]:
@@ -344,7 +388,10 @@ def process(rec: dict, val: dict, max_mb: int) -> None:
     subs_ok, subs_note = submodule_gate(subs, declared=declared)
     # size must reflect what was actually fetched, i.e. after LFS objects and submodule mirrors land
     rec["store_size_mb"] = round(sum(p.stat().st_size for p in dest.rglob("*") if p.is_file()) / 1e6, 1)
-    rec["lfs_bytes"] = rec["store_size_mb"] if rec.get("uses_lfs") else 0
+    if rec.get("uses_lfs"):
+        rec["lfs_bytes"], rec["lfs_bytes_source"] = measure_lfs_bytes(dest)
+    else:
+        rec["lfs_bytes"], rec["lfs_bytes_source"] = 0, "project does not use LFS"
     lic = val.get("license_status")
     rec["license_spdx"] = val.get("license_spdx", [])
     if lic == "verified":

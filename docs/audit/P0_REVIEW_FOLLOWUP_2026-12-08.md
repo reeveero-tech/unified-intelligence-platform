@@ -65,16 +65,42 @@ that has submodules.
 Tests: six normalisation cases, four rejection cases, `test_an_unresolved_submodule_blocks_the_gate`,
 `test_gate_fails_when_fewer_submodules_were_evaluated_than_declared`.
 
-## 4. R04-C — a failed LFS fetch blocks completion
+## 4. R04-C — LFS: fetch, integrity and size are three different facts
 
-`git lfs fetch --all` runs before the completion decision, and `lfs_gate()` returns `partial_lfs` when it fails;
-the record keeps the command, the result and the reason, and the project does not reach `dependencies_analyzed`.
-`git lfs fsck` is run after a successful fetch; a failure of the check is also blocking, and a git-lfs build
-without the `fsck` subcommand is recorded as `lfs_fsck: unavailable` rather than as a pass. A project without LFS
-is recorded as such and never blocks.
+`git lfs fetch --all` and `git lfs fsck` are now separate results, and only the second one says anything about the
+objects being intact:
 
-Tests: `test_lfs_failure_returns_the_partial_state`, `test_no_lfs_is_not_a_blocker`,
-`test_fetch_lfs_records_the_command_and_the_failure`.
+| What happened | Recorded | Project state |
+|---|---|---|
+| fetch ok, `git lfs fsck` ok | `lfs_fetch: ok`, `lfs_fsck: ok`, `lfs_integrity: verified` | may stay `dependencies_analyzed` |
+| fetch failed | `lfs_fetch: failed: …`, no integrity claim | `partial_lfs` |
+| fetch ok, check failed | `lfs_fetch: ok`, `lfs_fsck: failed: …` | `partial_lfs` (objects present, integrity broken) |
+| fetch ok, check cannot run | `lfs_fsck: not_verified: <message>` | `lfs_unverified` (not proven — not corrupt, not complete) |
+
+A non-zero exit is read as "the command is missing" only when the output actually says so
+(`unknown command`, `not a git-lfs command`, `no such command`, …); any other non-zero exit is a **failure**. A
+git-lfs without `fsck` therefore produces `lfs_unverified`, never a pass.
+
+Size: `lfs_bytes` is measured from `lfs/objects` only and is `null` with a reason when that directory is absent; the
+mirror total stays in `store_size_mb`. The old `lfs_bytes = store_size_mb` line is gone.
+
+The five Git LFS sources after reclassification (from `sources/index/registry.json`):
+
+| Source | Git LFS integrity | State |
+|---|---|---|
+| `github.com/browser-use/browser-use` | `not_verified` (no fsck recorded) | `lfs_unverified` |
+| `github.com/jarryshaw/darc` | `not_verified` (no fsck recorded) | `lfs_unverified` |
+| `github.com/mandiant/flare-floss` | `not_verified` (no fsck recorded) | `lfs_unverified` |
+| `github.com/microsoft/autogen` | `not_verified` (no fsck recorded) | `needs_review` (unchanged reason) |
+| `github.com/muckrock/documentcloud` | `not_verified` (no fsck recorded) | `needs_review` (unchanged reason) |
+
+The three reclassified records keep a `state_reconciliation` block with the previous state, the reason and the
+date. Re-checking them needs the mirror store; the data now says "not verified" instead of implying it.
+
+Tests: the six required cases — fetch ok + check ok, fetch failed, fetch ok + check failed, check unavailable,
+non-zero exit with a message that does not mean "missing command", and a legacy record with no check evidence —
+plus `test_measure_lfs_bytes_never_falls_back_to_the_mirror_size` and
+`test_lfs_bytes_are_null_when_unmeasured`.
 
 ## 5. The file-map test tests the generator
 

@@ -23,8 +23,8 @@
   "issues": []
  },
  "import": {
-  "state": "dependencies_analyzed",
-  "state_reason": "",
+  "state": "lfs_unverified",
+  "state_reason": "this record predates the LFS integrity check: no `git lfs fsck` evidence was ever recorded for this mirror",
   "pinned_commit": "51b3cf3062e88fb3aec5223ef8ec6e47bf58dac9",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/browser-use/browser-use.git",
@@ -35,6 +35,15 @@
   "submodules_total": 0,
   "submodules_failed": 0,
   "uses_lfs": true,
+  "lfs": {
+   "fetch": "ok",
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_verified",
+   "bytes": null,
+   "bytes_source": null
+  },
   "store_in_git": false
  },
  "legacy_alias": null

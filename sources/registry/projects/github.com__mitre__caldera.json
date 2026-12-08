@@ -37,6 +37,15 @@
   "submodules_total": 16,
   "submodules_failed": 0,
   "uses_lfs": false,
+  "lfs": {
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": null
+  },
   "store_in_git": false
  },
  "legacy_alias": null

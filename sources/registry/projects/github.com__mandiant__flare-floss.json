@@ -23,8 +23,8 @@
   "issues": []
  },
  "import": {
-  "state": "dependencies_analyzed",
-  "state_reason": "",
+  "state": "lfs_unverified",
+  "state_reason": "this record predates the LFS integrity check: no `git lfs fsck` evidence was ever recorded for this mirror",
   "pinned_commit": "9486dbc98173cf5900f1f4801064630f7df3817a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/mandiant/flare-floss.git",
@@ -35,6 +35,15 @@
   "submodules_total": 1,
   "submodules_failed": 0,
   "uses_lfs": true,
+  "lfs": {
+   "fetch": "ok",
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_verified",
+   "bytes": null,
+   "bytes_source": null
+  },
   "store_in_git": false
  },
  "legacy_alias": null

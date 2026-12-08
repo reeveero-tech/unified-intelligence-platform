@@ -7832,7 +7832,7 @@
   "source_lists": [
    "list-600-projects.md"
   ],
-  "import_state": "dependencies_analyzed",
+  "import_state": "lfs_unverified",
   "history": [
    {
     "state": "validated",
@@ -7902,7 +7902,18 @@
   ],
   "categories": [
    "web_intel"
-  ]
+  ],
+  "lfs_integrity": "not_verified",
+  "lfs_fsck": null,
+  "state_reconciliation": {
+   "previous_state": "dependencies_analyzed",
+   "new_state": "lfs_unverified",
+   "reason": "project uses Git LFS and the mirror records lfs_fetch=ok, but no `git lfs fsck` result: object integrity was never verified, so analysis cannot be called complete",
+   "basis": "registry record has uses_lfs=true, lfs_fetch=ok, lfs_fsck absent",
+   "changed_at": "2026-12-08",
+   "changed_by": "uip-agent",
+   "note": "state corrected during the P0 review; re-checking needs the mirror store, not a data edit"
+  }
  },
  "github.com/browserbase/stagehand": {
   "id": "github.com/browserbase/stagehand",
@@ -18016,7 +18027,7 @@
   "source_lists": [
    "list-600-projects.md"
   ],
-  "import_state": "dependencies_analyzed",
+  "import_state": "lfs_unverified",
   "history": [
    {
     "state": "validated",
@@ -18127,7 +18138,18 @@
   ],
   "categories": [
    "darkweb_tor"
-  ]
+  ],
+  "lfs_integrity": "not_verified",
+  "lfs_fsck": null,
+  "state_reconciliation": {
+   "previous_state": "dependencies_analyzed",
+   "new_state": "lfs_unverified",
+   "reason": "project uses Git LFS and the mirror records lfs_fetch=ok, but no `git lfs fsck` result: object integrity was never verified, so analysis cannot be called complete",
+   "basis": "registry record has uses_lfs=true, lfs_fetch=ok, lfs_fsck absent",
+   "changed_at": "2026-12-08",
+   "changed_by": "uip-agent",
+   "note": "state corrected during the P0 review; re-checking needs the mirror store, not a data edit"
+  }
  },
  "github.com/jgm/pandoc": {
   "id": "github.com/jgm/pandoc",
@@ -22690,7 +22712,7 @@
   "source_lists": [
    "list-600-projects.md"
   ],
-  "import_state": "dependencies_analyzed",
+  "import_state": "lfs_unverified",
   "history": [
    {
     "state": "validated",
@@ -22825,7 +22847,18 @@
   ],
   "categories": [
    "malware_re"
-  ]
+  ],
+  "lfs_integrity": "not_verified",
+  "lfs_fsck": null,
+  "state_reconciliation": {
+   "previous_state": "dependencies_analyzed",
+   "new_state": "lfs_unverified",
+   "reason": "project uses Git LFS and the mirror records lfs_fetch=ok, but no `git lfs fsck` result: object integrity was never verified, so analysis cannot be called complete",
+   "basis": "registry record has uses_lfs=true, lfs_fetch=ok, lfs_fsck absent",
+   "changed_at": "2026-12-08",
+   "changed_by": "uip-agent",
+   "note": "state corrected during the P0 review; re-checking needs the mirror store, not a data edit"
+  }
  },
  "github.com/mandiant/speakeasy": {
   "id": "github.com/mandiant/speakeasy",
@@ -23735,7 +23768,9 @@
   ],
   "categories": [
    "ai_agents"
-  ]
+  ],
+  "lfs_integrity": "not_verified",
+  "lfs_fsck": null
  },
  "github.com/microsoft/avml": {
   "id": "github.com/microsoft/avml",
@@ -25874,7 +25909,9 @@
   ],
   "categories": [
    "documents_data"
-  ]
+  ],
+  "lfs_integrity": "not_verified",
+  "lfs_fsck": null
  },
  "github.com/mukul975/cve-mcp-server": {
   "id": "github.com/mukul975/cve-mcp-server",

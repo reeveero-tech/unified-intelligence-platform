@@ -246,9 +246,38 @@ def test_failed_lfs_fetch_forces_partial_state():
                             "lfs_fetch": "failed: smudge"})[0] == "partial_lfs"
 
 
-def test_lfs_success_and_no_submodules_stay_analyzed():
-    ok = {"import_state": "dependencies_analyzed", "uses_lfs": True, "lfs_fetch": "ok", "submodules": []}
+def test_lfs_verified_and_no_submodules_stay_analyzed():
+    ok = {"import_state": "dependencies_analyzed", "uses_lfs": True, "lfs_fetch": "ok", "lfs_fsck": "ok",
+          "submodules": []}
     assert ri.import_state(ok)[0] == "dependencies_analyzed"
+
+
+def test_old_lfs_record_without_a_check_is_unverified_not_complete():
+    old = {"import_state": "dependencies_analyzed", "uses_lfs": True, "lfs_fetch": "ok"}  # pre-fsck record
+    state, why = ri.import_state(old)
+    assert state == "lfs_unverified" and "fsck" in why
+
+
+def test_fetched_but_unchecked_lfs_is_unverified_not_corrupt():
+    rec = {"import_state": "dependencies_analyzed", "uses_lfs": True, "lfs_fetch": "ok",
+           "lfs_fsck": "not_verified: unknown command fsck"}
+    assert ri.import_state(rec)[0] == "lfs_unverified"
+
+
+def test_failed_lfs_check_blocks_completion():
+    rec = {"import_state": "dependencies_analyzed", "uses_lfs": True, "lfs_fetch": "ok",
+           "lfs_fsck": "failed: corrupt object"}
+    assert ri.import_state(rec)[0] == "partial_lfs"
+
+
+def test_lfs_bytes_are_null_when_unmeasured():
+    root = pathlib.Path(__file__).resolve().parents[2]
+    reg = json.loads((root / "sources/index/registry.json").read_text())
+    lfs = {k: r for k, r in reg.items() if r.get("uses_lfs")}
+    assert len(lfs) == 5
+    for rid, r in lfs.items():
+        assert r.get("lfs_bytes") in (None, 0), rid
+        assert r.get("lfs_bytes") != r.get("store_size_mb"), rid
 
 
 def test_no_published_project_with_failed_submodules_is_analyzed():
