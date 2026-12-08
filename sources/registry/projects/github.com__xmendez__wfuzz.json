@@ -1,84 +1,39 @@
 {
  "id": "github.com/xmendez/wfuzz",
  "name": "WFuzz",
- "original_url": "https://github.com/xmendez/wfuzz",
- "owner": "xmendez",
- "repo": "wfuzz",
+ "canonical_url": "https://github.com/xmendez/wfuzz",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:23Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:23Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/xmendez/wfuzz",
- "pinned_commit": "2263cd0932fef333118cd197656f709141bab615",
- "default_branch": "master",
- "categories": [
-  "offensive_security"
- ],
+ "description": "Web application fuzzer. Contribute to xmendez/wfuzz development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/xmendez/wfuzz",
-  "checked_at": "2026-12-07T05:33:18Z",
-  "issues": [],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/xmendez/wfuzz",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "2263cd0932fef333118cd197656f709141bab615",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/xmendez/wfuzz",
-  "name": "WFuzz",
-  "original_url": "https://github.com/xmendez/wfuzz",
-  "canonical_url": "https://github.com/xmendez/wfuzz",
-  "owner": "xmendez",
-  "host": "github.com",
-  "categories": [
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-08T00:53:50Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "2263cd0932fef333118cd197656f709141bab615",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

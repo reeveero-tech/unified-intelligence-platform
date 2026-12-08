@@ -1,90 +1,39 @@
 {
  "id": "github.com/ffmpeg/ffmpeg",
  "name": "FFmpeg",
- "original_url": "https://github.com/FFmpeg/FFmpeg",
- "owner": "FFmpeg",
- "repo": "FFmpeg",
+ "canonical_url": "https://github.com/ffmpeg/ffmpeg",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 523586,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:11Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:44:11Z",
-   "note": "repository ~511 MB exceeds this host's per-repo cap 300 MB; deferred"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:47:35Z",
-   "note": "repository ~511 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/FFmpeg/FFmpeg",
- "pinned_commit": "8f9c584491dd31de0fdeb457f5ff60fdaa3aac9a",
- "default_branch": "master",
- "categories": [
-  "media_analysis"
- ],
+ "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git. Contribute to FFmpeg/FFmpeg development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/ffmpeg/ffmpeg",
-  "checked_at": "2026-12-07T05:32:58Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/FFmpeg/FFmpeg",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "8f9c584491dd31de0fdeb457f5ff60fdaa3aac9a",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": "LGPL-2.1"
-   }
-  ],
-  "license_spdx": [
-   "LGPL-2.1"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/ffmpeg/ffmpeg",
-  "name": "FFmpeg",
-  "original_url": "https://github.com/FFmpeg/FFmpeg",
-  "canonical_url": "https://github.com/FFmpeg/FFmpeg",
-  "owner": "FFmpeg",
-  "host": "github.com",
-  "categories": [
-   "media_analysis"
-  ],
-  "license_spdx": [
-   "LGPL-2.1"
-  ],
+  "checked_at": "2026-12-07T05:32:58Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "LGPL-2.1"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "8f9c584491dd31de0fdeb457f5ff60fdaa3aac9a",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~511 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

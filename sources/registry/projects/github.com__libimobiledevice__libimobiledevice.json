@@ -1,125 +1,39 @@
 {
  "id": "github.com/libimobiledevice/libimobiledevice",
  "name": "libimobiledevice",
- "original_url": "https://github.com/libimobiledevice/libimobiledevice",
- "owner": "libimobiledevice",
- "repo": "libimobiledevice",
+ "canonical_url": "https://github.com/libimobiledevice/libimobiledevice",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:51Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:52Z",
-   "note": "mirror 5.3 MB, 27 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:52Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:52Z",
-   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/libimobiledevice/libimobiledevice",
- "pinned_commit": "a7c6a134fec64be56bf689032d0487f728e22d84",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/libimobiledevice/libimobiledevice.git",
- "store_size_mb": 5.3,
- "tags": 27,
- "integrity": "ok",
- "file_count": 229,
- "legal_files": [
-  "AUTHORS",
-  "COPYING",
-  "COPYING.LESSER"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "configure.ac"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "e2ff1128351d75eafd5426af7f96f9719c1af3e6"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "mobile_devices"
- ],
+ "description": "A cross-platform protocol library to communicate with iOS devices - libimobiledevice/libimobiledevice",
  "validation": {
-  "id": "github.com/libimobiledevice/libimobiledevice",
-  "checked_at": "2026-12-07T05:33:03Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/libimobiledevice/libimobiledevice",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "a7c6a134fec64be56bf689032d0487f728e22d84",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/libimobiledevice/libimobiledevice",
-  "name": "libimobiledevice",
-  "original_url": "https://github.com/libimobiledevice/libimobiledevice",
-  "canonical_url": "https://github.com/libimobiledevice/libimobiledevice",
-  "owner": "libimobiledevice",
-  "host": "github.com",
-  "categories": [
-   "mobile_devices"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:03Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "a7c6a134fec64be56bf689032d0487f728e22d84",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 5.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "a7c6a134fec64be56bf689032d0487f728e22d84",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/libimobiledevice/libimobiledevice.git",
+  "store_size_mb": 5.3,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,0 +1,39 @@
+{
+ "id": "github.com/tesseract-ocr/tessdata",
+ "name": "tessdata",
+ "canonical_url": "https://github.com/tesseract-ocr/tessdata",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Trained models with fast variant of the &quot;best&quot; LSTM models + legacy models - tesseract-ocr/tessdata",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "ced78752cc61322fb554c280d13360b35b8684e4",
+  "checked_at": "2026-12-08T00:52:15Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

@@ -1,0 +1,39 @@
+{
+ "id": "github.com/devploit/nomore403",
+ "name": "nomore403",
+ "canonical_url": "https://github.com/devploit/nomore403",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "403/401 bypass tool: finds HTTP access-control bypasses via path, method, header and raw-request mutations. Baseline diff, auto-calibration, replayable curl evidence. - devploit/nomore403",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "57e0a39f1458feefaed4b2bfd1d3f8edc2c5bc76",
+  "checked_at": "2026-12-08T00:51:17Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

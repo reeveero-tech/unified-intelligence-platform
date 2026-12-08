@@ -1,115 +1,39 @@
 {
  "id": "github.com/misp/misp-taxonomies",
  "name": "MISP Taxonomies",
- "original_url": "https://github.com/MISP/misp-taxonomies",
- "owner": "MISP",
- "repo": "misp-taxonomies",
+ "canonical_url": "https://github.com/misp/misp-taxonomies",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:46Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:46Z",
-   "note": "mirror 7.4 MB, 33 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:48:46Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:48:46Z",
-   "note": "ecosystems=[] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/MISP/misp-taxonomies",
- "pinned_commit": "14c6f017243d77cb1e7617a93fd903c59727d305",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/MISP/misp-taxonomies.git",
- "store_size_mb": 7.4,
- "tags": 33,
- "integrity": "ok",
- "file_count": 230,
- "legal_files": [
-  "LICENSE.md"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {},
- "ecosystems": [],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "69d2e84a6e05ef60c86854107805ffd7fc107dd6"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "threat_intel"
- ],
+ "description": "Taxonomies used in MISP taxonomy system and can be used by other information sharing tool. - MISP/misp-taxonomies",
  "validation": {
-  "id": "github.com/misp/misp-taxonomies",
-  "checked_at": "2026-12-07T05:33:05Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/MISP/misp-taxonomies",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "14c6f017243d77cb1e7617a93fd903c59727d305",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/misp/misp-taxonomies",
-  "name": "MISP Taxonomies",
-  "original_url": "https://github.com/MISP/misp-taxonomies",
-  "canonical_url": "https://github.com/MISP/misp-taxonomies",
-  "owner": "MISP",
-  "host": "github.com",
-  "categories": [
-   "threat_intel"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:33:05Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
-  "pinned_commit": "14c6f017243d77cb1e7617a93fd903c59727d305",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 7.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "14c6f017243d77cb1e7617a93fd903c59727d305",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/MISP/misp-taxonomies.git",
+  "store_size_mb": 7.4,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

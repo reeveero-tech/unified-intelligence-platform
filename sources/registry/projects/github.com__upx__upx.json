@@ -1,88 +1,39 @@
 {
  "id": "github.com/upx/upx",
  "name": "UPX",
- "original_url": "https://github.com/upx/upx",
- "owner": "upx",
- "repo": "upx",
+ "canonical_url": "https://github.com/upx/upx",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/upx/upx",
- "pinned_commit": "813dd66e7f1c8d144b427299d00bddcc26239616",
- "default_branch": "devel",
- "categories": [
-  "malware_re"
- ],
+ "description": "UPX - the Ultimate Packer for eXecutables. Contribute to upx/upx development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/upx/upx",
-  "checked_at": "2026-12-07T05:33:16Z",
-  "issues": [],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/upx/upx",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "devel",
-  "head_commit": "813dd66e7f1c8d144b427299d00bddcc26239616",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": null
-   },
-   {
-    "file": "COPYING",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/upx/upx",
-  "name": "UPX",
-  "original_url": "https://github.com/upx/upx",
-  "canonical_url": "https://github.com/upx/upx",
-  "owner": "upx",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "head_commit": "1b3e6a2ba5f18a8107e307e232eee4d5262fdd2e",
+  "checked_at": "2026-12-08T00:53:37Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "devel",
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "813dd66e7f1c8d144b427299d00bddcc26239616",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

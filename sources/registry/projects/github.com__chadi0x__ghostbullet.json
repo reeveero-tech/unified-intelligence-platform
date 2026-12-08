@@ -1,0 +1,39 @@
+{
+ "id": "github.com/chadi0x/ghostbullet",
+ "name": "GhostBullet",
+ "canonical_url": "https://github.com/chadi0x/ghostbullet",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "The Ultimate Tor Hidden Service Manager &amp;amp; Dark Net Intelligence Dashboard. Deploy entirely self-hosted, secure .onion sites in seconds with automated multi-threading, dynamic Nginx routing, and...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "3d1d5cf7c400d1413f14e75f15cb694d2b5d42dd",
+  "checked_at": "2026-12-08T00:51:10Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

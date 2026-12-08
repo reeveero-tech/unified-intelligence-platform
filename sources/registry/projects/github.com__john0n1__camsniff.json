@@ -1,0 +1,39 @@
+{
+ "id": "github.com/john0n1/camsniff",
+ "name": "CamSniff",
+ "canonical_url": "https://github.com/john0n1/camsniff",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Automated IP Camera &amp; Network Video Stream Reconnaissance Toolkit - John0n1/CamSniff",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "f01ca6547397ce6651a13cfb903e69e8e6fbf021",
+  "checked_at": "2026-12-08T00:51:34Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

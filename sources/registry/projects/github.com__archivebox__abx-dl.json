@@ -1,133 +1,39 @@
 {
  "id": "github.com/archivebox/abx-dl",
  "name": "abx-dl",
- "original_url": "https://github.com/ArchiveBox/abx-dl",
- "owner": "ArchiveBox",
- "repo": "abx-dl",
+ "canonical_url": "https://github.com/archivebox/abx-dl",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:39:58Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:39:59Z",
-   "note": "mirror 16.3 MB, 1426 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:39:59Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:39:59Z",
-   "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/ArchiveBox/abx-dl",
- "pinned_commit": "54fe2b066faca5626eeea9baa04715db52ddf21e",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/ArchiveBox/abx-dl.git",
- "store_size_mb": 16.3,
- "tags": 1426,
- "integrity": "ok",
- "file_count": 94,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "node": [
-   "abx_dl/package.json"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "aeb6c1bd9b48eef44b48aaecbff85c2dd6e6e79d"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "web_archiving"
- ],
+ "description": "⬇️ A simple all-in-one CLI tool to download EVERYTHING from a URL (like youtube-dl/yt-dlp, forum-dl, gallery-dl, simpler ArchiveBox). 🎭 Uses headless Chrome to get HTML, JS, CSS, images/video/audio...",
  "validation": {
-  "id": "github.com/archivebox/abx-dl",
-  "checked_at": "2026-12-07T05:32:52Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ArchiveBox/abx-dl",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "54fe2b066faca5626eeea9baa04715db52ddf21e",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/archivebox/abx-dl",
-  "name": "abx-dl",
-  "original_url": "https://github.com/ArchiveBox/abx-dl",
-  "canonical_url": "https://github.com/ArchiveBox/abx-dl",
-  "owner": "ArchiveBox",
-  "host": "github.com",
-  "categories": [
-   "web_archiving"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:52Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "54fe2b066faca5626eeea9baa04715db52ddf21e",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 16.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "54fe2b066faca5626eeea9baa04715db52ddf21e",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ArchiveBox/abx-dl.git",
+  "store_size_mb": 16.3,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

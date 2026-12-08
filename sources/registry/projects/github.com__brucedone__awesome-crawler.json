@@ -1,0 +1,39 @@
+{
+ "id": "github.com/brucedone/awesome-crawler",
+ "name": "awesome-crawler",
+ "canonical_url": "https://github.com/brucedone/awesome-crawler",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A collection of awesome web crawler,spider in different languages - BruceDone/awesome-crawler",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "832efd3e8f8af1350be3450d9b7636a8523fc4b2",
+  "checked_at": "2026-12-08T00:51:10Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

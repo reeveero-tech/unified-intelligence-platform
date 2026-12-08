@@ -1,141 +1,39 @@
 {
  "id": "github.com/google/grr",
  "name": "GRR Rapid Response",
- "original_url": "https://github.com/google/grr",
- "owner": "google",
- "repo": "grr",
+ "canonical_url": "https://github.com/google/grr",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:45Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:45:05Z",
-   "note": "mirror 365.7 MB, 32 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:45:06Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:45:06Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/google/grr",
- "pinned_commit": "4054999a5eff57ecfbcde95dfd7f2aa4787704ce",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/google/grr.git",
- "store_size_mb": 365.7,
- "tags": 32,
- "integrity": "ok",
- "file_count": 2220,
- "legal_files": [
-  "AUTHORS",
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "compose.yaml",
-   "docker/centos7-python39/Dockerfile",
-   "docker/centos7/Dockerfile",
-   "docker/rockylinux8/Dockerfile",
-   "docker/ubuntu18/Dockerfile"
-  ],
-  "python": [
-   "api_client/python/pyproject.toml",
-   "colab/pyproject.toml",
-   "grr/client/pyproject.toml",
-   "grr/client_builder/pyproject.toml",
-   "grr/core/pyproject.toml",
-   "grr/proto/pyproject.toml",
-   "grr/server/pyproject.toml",
-   "monitoring/grafana/setup.py"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "917ef3ee2dea2447417639d398eece022eb16fad"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "GRR Rapid Response: remote live forensics for incident response - google/grr",
  "validation": {
-  "id": "github.com/google/grr",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/google/grr",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "4054999a5eff57ecfbcde95dfd7f2aa4787704ce",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/google/grr",
-  "name": "GRR Rapid Response",
-  "original_url": "https://github.com/google/grr",
-  "canonical_url": "https://github.com/google/grr",
-  "owner": "google",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "4054999a5eff57ecfbcde95dfd7f2aa4787704ce",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 365.7,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "4054999a5eff57ecfbcde95dfd7f2aa4787704ce",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/google/grr.git",
+  "store_size_mb": 365.7,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

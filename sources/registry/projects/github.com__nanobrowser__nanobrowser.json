@@ -1,0 +1,39 @@
+{
+ "id": "github.com/nanobrowser/nanobrowser",
+ "name": "nanobrowser",
+ "canonical_url": "https://github.com/nanobrowser/nanobrowser",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks. - nanobrowser/nanobrowser",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "09ffdf47e53b1f2b35ccc815fbc83c56f266965f",
+  "checked_at": "2026-12-08T00:51:52Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

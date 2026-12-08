@@ -1,0 +1,39 @@
+{
+ "id": "github.com/sjdirect/abot",
+ "name": "abot",
+ "canonical_url": "https://github.com/sjdirect/abot",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Cross Platform C# web crawler framework built for speed and flexibility. Please star this project! +1. - sjdirect/abot",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "0363d0195d739ecff5360b07ecfdfe885f51a125",
+  "checked_at": "2026-12-08T00:52:06Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

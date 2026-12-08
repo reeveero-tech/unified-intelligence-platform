@@ -1,123 +1,39 @@
 {
  "id": "github.com/ffuf/ffuf",
  "name": "ffuf",
- "original_url": "https://github.com/ffuf/ffuf",
- "owner": "ffuf",
- "repo": "ffuf",
+ "canonical_url": "https://github.com/ffuf/ffuf",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:11Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:11Z",
-   "note": "mirror 2.5 MB, 30 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:11Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:11Z",
-   "note": "ecosystems=['go'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/ffuf/ffuf",
- "pinned_commit": "8d65e0373e5f223530174e5694285af849770078",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/ffuf/ffuf.git",
- "store_size_mb": 2.5,
- "tags": 30,
- "integrity": "ok",
- "file_count": 150,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "go": [
-   "go.mod"
-  ]
- },
- "ecosystems": [
-  "go"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "ad2296f55b6cd5b5c854148b0ea9affcda39685e"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "offensive_security"
- ],
+ "description": "Fast web fuzzer written in Go. Contribute to ffuf/ffuf development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/ffuf/ffuf",
-  "checked_at": "2026-12-07T05:32:58Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ffuf/ffuf",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "8d65e0373e5f223530174e5694285af849770078",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/ffuf/ffuf",
-  "name": "ffuf",
-  "original_url": "https://github.com/ffuf/ffuf",
-  "canonical_url": "https://github.com/ffuf/ffuf",
-  "owner": "ffuf",
-  "host": "github.com",
-  "categories": [
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:58Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "go"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "8d65e0373e5f223530174e5694285af849770078",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:go",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 2.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "8d65e0373e5f223530174e5694285af849770078",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ffuf/ffuf.git",
+  "store_size_mb": 2.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,138 +1,39 @@
 {
  "id": "github.com/meltano/meltano",
  "name": "Meltano",
- "original_url": "https://github.com/meltano/meltano",
- "owner": "meltano",
- "repo": "meltano",
+ "canonical_url": "https://github.com/meltano/meltano",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:15Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:28Z",
-   "note": "mirror 194.6 MB, 346 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:48:29Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:48:29Z",
-   "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/meltano/meltano",
- "pinned_commit": "c08d9570fef6a1738402eb3ee8da46001bd3c507",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/meltano/meltano.git",
- "store_size_mb": 194.6,
- "tags": 346,
- "integrity": "ok",
- "file_count": 1198,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "docker/meltano/Dockerfile"
-  ],
-  "node": [
-   "docs/package-lock.json",
-   "docs/package.json"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "646336a6141b03354103a2643923a578cb3ee46e",
-  "000153832d70ba072be7646d4ca5bec97bd97c57",
-  "79a7026d7854bf82d3cb3457ed581c82e2fe4672",
-  "96d6000c4baba4a15400ba249927b2fffc5207e2",
-  "afd6101b8ad826315a92f2c994c0cfa4f5e1ba85"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "data_platform"
- ],
+ "description": "Meltano: the declarative code-first data integration engine that powers your wildest data and ML-powered product ideas. Say goodbye to writing, maintaining, and scaling your own API integrations. -...",
  "validation": {
-  "id": "github.com/meltano/meltano",
-  "checked_at": "2026-12-07T05:33:04Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/meltano/meltano",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "c08d9570fef6a1738402eb3ee8da46001bd3c507",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/meltano/meltano",
-  "name": "Meltano",
-  "original_url": "https://github.com/meltano/meltano",
-  "canonical_url": "https://github.com/meltano/meltano",
-  "owner": "meltano",
-  "host": "github.com",
-  "categories": [
-   "data_platform"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:04Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "c08d9570fef6a1738402eb3ee8da46001bd3c507",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 194.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "c08d9570fef6a1738402eb3ee8da46001bd3c507",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/meltano/meltano.git",
+  "store_size_mb": 194.6,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

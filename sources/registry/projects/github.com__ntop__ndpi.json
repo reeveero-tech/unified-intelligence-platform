@@ -1,144 +1,39 @@
 {
  "id": "github.com/ntop/ndpi",
  "name": "nDPI",
- "original_url": "https://github.com/ntop/nDPI",
- "owner": "ntop",
- "repo": "nDPI",
+ "canonical_url": "https://github.com/ntop/ndpi",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:50:25Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:50:55Z",
-   "note": "mirror 418.6 MB, 22 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:50:58Z",
-   "note": "LGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:50:58Z",
-   "note": "ecosystems=['c_cpp', 'dotnet', 'node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/ntop/nDPI",
- "pinned_commit": "90ce1c9add5d58989784a3cd0835ac40c9a0f6db",
- "default_branch": "dev",
- "store_path": "collection/_store/github.com/ntop/nDPI.git",
- "store_size_mb": 418.6,
- "tags": 22,
- "integrity": "ok",
- "file_count": 3251,
- "legal_files": [
-  "COPYING"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "configure.ac",
-   "doc/Makefile",
-   "packages/openwrt/Makefile"
-  ],
-  "python": [
-   "dga/requirements.txt",
-   "doc/requirements.txt",
-   "python/requirements.txt",
-   "python/setup.py"
-  ],
-  "node": [
-   "doc/package-lock.json",
-   "doc/package.json"
-  ],
-  "dotnet": [
-   "windows/nDPI.sln"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "dotnet",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "7fa4694dadf869d1de2baa99383308a163902f8f"
- ],
- "license_spdx": [
-  "LGPL-3.0"
- ],
- "categories": [
-  "network_infra"
- ],
+ "description": "Open Source Deep Packet Inspection Software Toolkit - ntop/nDPI",
  "validation": {
-  "id": "github.com/ntop/ndpi",
-  "checked_at": "2026-12-07T05:33:07Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ntop/nDPI",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "dev",
   "head_commit": "90ce1c9add5d58989784a3cd0835ac40c9a0f6db",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "LGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "LGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/ntop/ndpi",
-  "name": "nDPI",
-  "original_url": "https://github.com/ntop/nDPI",
-  "canonical_url": "https://github.com/ntop/nDPI",
-  "owner": "ntop",
-  "host": "github.com",
-  "categories": [
-   "network_infra"
-  ],
-  "license_spdx": [
-   "LGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:07Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "dotnet",
-   "node",
-   "python"
+  "license_spdx": [
+   "LGPL-3.0"
   ],
-  "default_branch": "dev",
-  "pinned_commit": "90ce1c9add5d58989784a3cd0835ac40c9a0f6db",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,dotnet,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 418.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "90ce1c9add5d58989784a3cd0835ac40c9a0f6db",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ntop/nDPI.git",
+  "store_size_mb": 418.6,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,0 +1,39 @@
+{
+ "id": "github.com/dmmaze/ballonstranslator",
+ "name": "BallonsTranslator",
+ "canonical_url": "https://github.com/dmmaze/ballonstranslator",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "深度学习辅助漫画翻译工具, 支持一键机翻和简单的图像/文本编辑 | Yet another computer-aided comic/manga translation tool powered by deeplearning - dmMaze/BallonsTranslator",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "dev",
+  "head_commit": "e17066333cd23bf3f09e2434143befa112d89074",
+  "checked_at": "2026-12-08T00:51:23Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

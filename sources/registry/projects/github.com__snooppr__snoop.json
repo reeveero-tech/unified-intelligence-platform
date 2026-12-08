@@ -1,0 +1,41 @@
+{
+ "id": "github.com/snooppr/snoop",
+ "name": "snoop",
+ "canonical_url": "https://github.com/snooppr/snoop",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Snoop — инструмент разведки на основе открытых данных (OSINT world) - snooppr/snoop",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "3f75a8bc853dc28611f90174a9ee0f1a13860e76",
+  "checked_at": "2026-12-08T00:52:06Z",
+  "license_status": "no_license_file",
+  "license_spdx": [
+   "NOASSERTION"
+  ],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

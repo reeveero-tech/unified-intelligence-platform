@@ -1,0 +1,39 @@
+{
+ "id": "github.com/cyberdefenders/detectionlabelk",
+ "name": "DetectionLabELK",
+ "canonical_url": "https://github.com/cyberdefenders/detectionlabelk",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "DetectionLabELK is a fork from DetectionLab with ELK stack instead of Splunk. - cyberdefenders/DetectionLabELK",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "d3e22053f737883b0c8c42224967e976bb988863",
+  "checked_at": "2026-12-08T00:51:15Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

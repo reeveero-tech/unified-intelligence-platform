@@ -1,130 +1,39 @@
 {
  "id": "github.com/libyal/libfsntfs",
  "name": "libfsntfs",
- "original_url": "https://github.com/libyal/libfsntfs",
- "owner": "libyal",
- "repo": "libfsntfs",
+ "canonical_url": "https://github.com/libyal/libfsntfs",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:53Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:54Z",
-   "note": "mirror 6.8 MB, 2 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:54Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:54Z",
-   "note": "ecosystems=['c_cpp', 'dotnet'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/libyal/libfsntfs",
- "pinned_commit": "89644c602ba6e0de801579adda19e6a6f993cbc4",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/libyal/libfsntfs.git",
- "store_size_mb": 6.8,
- "tags": 2,
- "integrity": "ok",
- "file_count": 615,
- "legal_files": [
-  "AUTHORS",
-  "COPYING",
-  "COPYING.LESSER"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "configure.ac"
-  ],
-  "dotnet": [
-   "msvscpp/libfsntfs.sln"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "dotnet"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "312081051e498e2db828fbbfcbcc6ceb9a9b6087"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "Library and tools to access the Windows New Technology File System (NTFS) - libyal/libfsntfs",
  "validation": {
-  "id": "github.com/libyal/libfsntfs",
-  "checked_at": "2026-12-07T05:33:03Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/libyal/libfsntfs",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "89644c602ba6e0de801579adda19e6a6f993cbc4",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/libyal/libfsntfs",
-  "name": "libfsntfs",
-  "original_url": "https://github.com/libyal/libfsntfs",
-  "canonical_url": "https://github.com/libyal/libfsntfs",
-  "owner": "libyal",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:03Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "dotnet"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "89644c602ba6e0de801579adda19e6a6f993cbc4",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,dotnet",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 6.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "89644c602ba6e0de801579adda19e6a6f993cbc4",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/libyal/libfsntfs.git",
+  "store_size_mb": 6.8,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

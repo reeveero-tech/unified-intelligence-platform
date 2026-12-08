@@ -1,84 +1,39 @@
 {
  "id": "github.com/threatrecall/zettelforge",
  "name": "ZettelForge",
- "original_url": "https://github.com/ThreatRecall/zettelforge",
- "owner": "ThreatRecall",
- "repo": "zettelforge",
+ "canonical_url": "https://github.com/threatrecall/zettelforge",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/ThreatRecall/zettelforge",
- "pinned_commit": "91ec0929b7d87517cd666ee2831818c98a3dfc0d",
- "default_branch": "master",
- "categories": [
-  "threat_intel"
- ],
+ "description": "Agentic memory for CTI in Python — STIX knowledge graphs, threat-actor alias resolution, offline-first RAG, MCP server for Claude Code and LangChain agents - ThreatRecall/zettelforge",
  "validation": {
-  "id": "github.com/threatrecall/zettelforge",
-  "checked_at": "2026-12-07T05:33:16Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ThreatRecall/zettelforge",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "91ec0929b7d87517cd666ee2831818c98a3dfc0d",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/threatrecall/zettelforge",
-  "name": "ZettelForge",
-  "original_url": "https://github.com/ThreatRecall/zettelforge",
-  "canonical_url": "https://github.com/ThreatRecall/zettelforge",
-  "owner": "ThreatRecall",
-  "host": "github.com",
-  "categories": [
-   "threat_intel"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:16Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "91ec0929b7d87517cd666ee2831818c98a3dfc0d",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,0 +1,39 @@
+{
+ "id": "github.com/danieleperera/onioningestor",
+ "name": "OnionIngestor",
+ "canonical_url": "https://github.com/danieleperera/onioningestor",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "An extendable tool to Collect, Crawl and Monitor onion sites on tor network and index collected information on Elasticsearch - danieleperera/OnionIngestor",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "archived",
+  "rate_limited": false,
+  "archived": true,
+  "default_branch": "master",
+  "head_commit": "b05599b38939968b87b94bab2a1dbaad4d9151f3",
+  "checked_at": "2026-12-08T00:51:15Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

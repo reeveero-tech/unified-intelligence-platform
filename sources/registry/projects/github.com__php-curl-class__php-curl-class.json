@@ -1,0 +1,39 @@
+{
+ "id": "github.com/php-curl-class/php-curl-class",
+ "name": "php-curl-class",
+ "canonical_url": "https://github.com/php-curl-class/php-curl-class",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "PHP Curl Class makes it easy to send HTTP requests and integrate with web APIs - php-curl-class/php-curl-class",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "4998601c8f8f7680cfd837a0213919875f0c8762",
+  "checked_at": "2026-12-08T00:51:59Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Unlicense"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

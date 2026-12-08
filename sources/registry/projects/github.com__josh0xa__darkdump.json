@@ -1,0 +1,39 @@
+{
+ "id": "github.com/josh0xa/darkdump",
+ "name": "Darkdump",
+ "canonical_url": "https://github.com/josh0xa/darkdump",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Open Source Intelligence Interface for Deep Web Scraping - josh0xA/darkdump",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "59912f64af8173993d827710a9e2b8b4de174365",
+  "checked_at": "2026-12-08T00:51:35Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

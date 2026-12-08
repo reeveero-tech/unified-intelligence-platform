@@ -1,0 +1,39 @@
+{
+ "id": "github.com/lit26/finvizfinance",
+ "name": "finvizfinance",
+ "canonical_url": "https://github.com/lit26/finvizfinance",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Finviz analysis python library. Contribute to lit26/finvizfinance development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "881674582fd8a61bb688e2eb5fa90bac9803a285",
+  "checked_at": "2026-12-08T00:51:38Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

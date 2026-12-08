@@ -1,187 +1,41 @@
 {
  "id": "github.com/opendronemap/webodm",
  "name": "WebODM",
- "original_url": "https://github.com/OpenDroneMap/WebODM",
- "owner": "OpenDroneMap",
- "repo": "WebODM",
+ "canonical_url": "https://github.com/opendronemap/webodm",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:51:22Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:51:38Z",
-   "note": "mirror 251.2 MB, 78 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:51:47Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:51:47Z",
-   "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/WebODM/WebODM",
- "pinned_commit": "7ea1ba3f39b3e83267e4481e14fa5af6a88f0689",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/WebODM/WebODM.git",
- "store_size_mb": 251.2,
- "tags": 78,
- "integrity": "ok",
- "file_count": 1139,
- "legal_files": [
-  "LICENSE.md"
- ],
- "submodules": [
-  {
-   "path": "nodeodm/external/NodeODM",
-   "url": "https://github.com/WebODM/NodeODX",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "locale",
-   "url": "https://github.com/WebODM/WebODM-Locale",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "db/Dockerfile",
-   "docker-compose.yml"
-  ],
-  "node": [
-   "package.json"
-  ],
-  "python": [
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "attrs==26.1.0",
-  "celery==5.6.3",
-  "Django==5.2.18",
-  "django-colorfield==0.14.0",
-  "django-cors-headers==4.9.0",
-  "django-filter==26.2",
-  "django-guardian==3.5.2",
-  "django-imagekit==6.1.1",
-  "django-redis==7.0.0",
-  "djangorestframework==3.18.3",
-  "djangorestframework-guardian==0.4.0",
-  "dnspython==2.9.1",
-  "drf-nested-routers==0.95.3",
-  "drf-yasg==1.21.18",
-  "geodeep==0.9.13",
-  "gunicorn==26.2.0",
-  "numexpr==2.14.2",
-  "numpy==2.5.4",
-  "pillow==13.0.0",
-  "psycopg[binary]==3.3.6",
-  "PyJWT==2.15.1",
-  "pyodx==1.5.14",
-  "pyproj==3.8.0",
-  "rasterio==1.5.2",
-  "redis==8.1.0",
-  "requests>=2.21.0",
-  "scipy==1.18.1",
-  "zipstream-ng==1.9.3",
-  "whitenoise==6.12.0 ; sys_platform == \"win32\"",
-  "https://github.com/WebODM/WebODM/releases/download/v3.3.2/gdal-3.13.3-cp314-cp314-win_amd64.whl ; sys_platform == \"win32\"",
-  "waitress==3.0.2 ; sys_platform == \"win32\"",
-  "eventlet==0.41.3 ; sys_platform == \"win32\""
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "8364622dd5cfe5e0e733c2eeec1785cbeb24d56f"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "satellite_air"
- ],
+ "description": "User-friendly, commercial-grade software for processing aerial imagery. ✈️ Download it for free! - WebODM/WebODM",
  "validation": {
-  "id": "github.com/opendronemap/webodm",
-  "checked_at": "2026-12-07T05:33:08Z",
-  "issues": [
-   "repository moved/renamed to github.com/WebODM/WebODM"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "renamed_to": "github.com/WebODM/WebODM",
-  "resolved_url": "https://github.com/WebODM/WebODM",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "7ea1ba3f39b3e83267e4481e14fa5af6a88f0689",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/opendronemap/webodm",
-  "name": "WebODM",
-  "original_url": "https://github.com/OpenDroneMap/WebODM",
-  "canonical_url": "https://github.com/WebODM/WebODM",
-  "owner": "OpenDroneMap",
-  "host": "github.com",
-  "categories": [
-   "satellite_air"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:08Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "7ea1ba3f39b3e83267e4481e14fa5af6a88f0689",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 251.2,
-  "submodules": 2,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": [
    "repository moved/renamed to github.com/WebODM/WebODM"
   ]
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "7ea1ba3f39b3e83267e4481e14fa5af6a88f0689",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/WebODM/WebODM.git",
+  "store_size_mb": 251.2,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 2,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

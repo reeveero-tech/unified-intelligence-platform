@@ -1,0 +1,39 @@
+{
+ "id": "github.com/securityjoes/masterparser",
+ "name": "MasterParser",
+ "canonical_url": "https://github.com/securityjoes/masterparser",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "MasterParser is a powerful DFIR tool designed for analyzing and parsing Linux logs - securityjoes/MasterParser",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "4f0647677fc521ca55afa457049a4bb183c034a3",
+  "checked_at": "2026-12-08T00:52:04Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

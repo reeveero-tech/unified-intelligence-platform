@@ -1,0 +1,39 @@
+{
+ "id": "github.com/x1n-q/osint-hub",
+ "name": "OSINT Hub (x1n-Q)",
+ "canonical_url": "https://github.com/x1n-q/osint-hub",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "All-in-One OSINT Framework with modern GUI and powerful CLI. Username search across 300+ sites, email/domain/IP intel, social media recon, and more. - x1n-Q/OSINT-Hub",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "6777ef1218f580f2bb3b628ace7bde6f375c6a36",
+  "checked_at": "2026-12-08T00:52:20Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

@@ -1,85 +1,39 @@
 {
  "id": "github.com/prowler-cloud/prowler",
  "name": "Prowler",
- "original_url": "https://github.com/prowler-cloud/prowler",
- "owner": "prowler-cloud",
- "repo": "prowler",
+ "canonical_url": "https://github.com/prowler-cloud/prowler",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 348865,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:59:34Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:59:34Z",
-   "note": "repository ~341 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/prowler-cloud/prowler",
- "pinned_commit": "a38d6d62a563ff88646ccc102f682120ea10e72b",
- "default_branch": "master",
- "categories": [
-  "defensive_monitoring"
- ],
+ "description": "Prowler is the world’s most widely used open-source cloud security platform that automates security and compliance across any cloud environment. - prowler-cloud/prowler",
  "validation": {
-  "id": "github.com/prowler-cloud/prowler",
-  "checked_at": "2026-12-07T05:33:10Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/prowler-cloud/prowler",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "a38d6d62a563ff88646ccc102f682120ea10e72b",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/prowler-cloud/prowler",
-  "name": "Prowler",
-  "original_url": "https://github.com/prowler-cloud/prowler",
-  "canonical_url": "https://github.com/prowler-cloud/prowler",
-  "owner": "prowler-cloud",
-  "host": "github.com",
-  "categories": [
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:10Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "a38d6d62a563ff88646ccc102f682120ea10e72b",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~341 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

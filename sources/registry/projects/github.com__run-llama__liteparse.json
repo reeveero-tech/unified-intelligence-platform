@@ -1,0 +1,39 @@
+{
+ "id": "github.com/run-llama/liteparse",
+ "name": "liteparse",
+ "canonical_url": "https://github.com/run-llama/liteparse",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A fast, helpful, and open-source document parser. Contribute to run-llama/liteparse development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "ec3411a1cc5358d4abdad856fa6f01518cce7f14",
+  "checked_at": "2026-12-08T00:52:02Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

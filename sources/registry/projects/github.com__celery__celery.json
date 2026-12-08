@@ -1,146 +1,39 @@
 {
  "id": "github.com/celery/celery",
  "name": "Celery",
- "original_url": "https://github.com/celery/celery",
- "owner": "celery",
- "repo": "celery",
+ "canonical_url": "https://github.com/celery/celery",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:39Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:50Z",
-   "note": "mirror 84.0 MB, 265 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:51Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:51Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=2 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/celery/celery",
- "pinned_commit": "e9239d3de3e5523d1e75e93cf2fab9b2e5b65e32",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/celery/celery.git",
- "store_size_mb": 84.0,
- "tags": 265,
- "integrity": "ok",
- "file_count": 868,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "Makefile",
-   "docs/Makefile"
-  ],
-  "container": [
-   "docker/Dockerfile",
-   "docker/docker-compose.yml",
-   "docker/docs/Dockerfile"
-  ],
-  "python": [
-   "pyproject.toml",
-   "setup.cfg",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile",
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "716ccb79c2063f1c22cca2e25566db1b98cbde4d",
-  "68b3be6b48089368e0a2f944d6d8274e5d62745d",
-  "dd5db41a55cd49f387dc9c5351ec8923b3cb1a19"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "automation_orchestration"
- ],
+ "description": "Distributed Task Queue (development branch). Contribute to celery/celery development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/celery/celery",
-  "checked_at": "2026-12-07T05:32:55Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/celery/celery",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "e9239d3de3e5523d1e75e93cf2fab9b2e5b65e32",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/celery/celery",
-  "name": "Celery",
-  "original_url": "https://github.com/celery/celery",
-  "canonical_url": "https://github.com/celery/celery",
-  "owner": "celery",
-  "host": "github.com",
-  "categories": [
-   "automation_orchestration"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:32:55Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "main",
-  "pinned_commit": "e9239d3de3e5523d1e75e93cf2fab9b2e5b65e32",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 84.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile",
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "e9239d3de3e5523d1e75e93cf2fab9b2e5b65e32",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/celery/celery.git",
+  "store_size_mb": 84.0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

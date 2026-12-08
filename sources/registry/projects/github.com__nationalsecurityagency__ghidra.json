@@ -1,85 +1,39 @@
 {
  "id": "github.com/nationalsecurityagency/ghidra",
  "name": "Ghidra",
- "original_url": "https://github.com/NationalSecurityAgency/ghidra",
- "owner": "NationalSecurityAgency",
- "repo": "ghidra",
+ "canonical_url": "https://github.com/nationalsecurityagency/ghidra",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 418735,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:50:19Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:50:19Z",
-   "note": "repository ~409 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/NationalSecurityAgency/ghidra",
- "pinned_commit": "2cd632d165458b778557647ad81bd0b3ac93b68e",
- "default_branch": "master",
- "categories": [
-  "malware_re"
- ],
+ "description": "Ghidra is a software reverse engineering (SRE) framework - NationalSecurityAgency/ghidra",
  "validation": {
-  "id": "github.com/nationalsecurityagency/ghidra",
-  "checked_at": "2026-12-07T05:33:06Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/NationalSecurityAgency/ghidra",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "2cd632d165458b778557647ad81bd0b3ac93b68e",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/nationalsecurityagency/ghidra",
-  "name": "Ghidra",
-  "original_url": "https://github.com/NationalSecurityAgency/ghidra",
-  "canonical_url": "https://github.com/NationalSecurityAgency/ghidra",
-  "owner": "NationalSecurityAgency",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:06Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "2cd632d165458b778557647ad81bd0b3ac93b68e",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~409 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

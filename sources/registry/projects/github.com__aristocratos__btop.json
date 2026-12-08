@@ -1,130 +1,39 @@
 {
  "id": "github.com/aristocratos/btop",
  "name": "btop",
- "original_url": "https://github.com/aristocratos/btop",
- "owner": "aristocratos",
- "repo": "btop",
+ "canonical_url": "https://github.com/aristocratos/btop",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:41:40Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:41:41Z",
-   "note": "mirror 19.1 MB, 56 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:41:41Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:41:41Z",
-   "note": "ecosystems=['c_cpp'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/aristocratos/btop",
- "pinned_commit": "81e59d7b183c2fafc0b692b6c65b075279986a31",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/aristocratos/btop.git",
- "store_size_mb": 19.1,
- "tags": 56,
- "integrity": "ok",
- "file_count": 153,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "CMakeLists.txt",
-   "Makefile"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "f4b6bff4ec0974315e7aa62f3b6d9687c560f66b"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "documents_data",
-  "network_infra"
- ],
+ "description": "A monitor of resources. Contribute to aristocratos/btop development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/aristocratos/btop",
-  "checked_at": "2026-12-07T05:32:53Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/aristocratos/btop",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "81e59d7b183c2fafc0b692b6c65b075279986a31",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/aristocratos/btop",
-  "name": "btop",
-  "original_url": "https://github.com/aristocratos/btop",
-  "canonical_url": "https://github.com/aristocratos/btop",
-  "owner": "aristocratos",
-  "host": "github.com",
-  "categories": [
-   "documents_data",
-   "network_infra"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:53Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "81e59d7b183c2fafc0b692b6c65b075279986a31",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 19.1,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "81e59d7b183c2fafc0b692b6c65b075279986a31",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/aristocratos/btop.git",
+  "store_size_mb": 19.1,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

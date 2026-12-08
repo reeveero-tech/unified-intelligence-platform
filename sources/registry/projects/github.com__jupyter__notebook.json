@@ -1,160 +1,39 @@
 {
  "id": "github.com/jupyter/notebook",
  "name": "Jupyter Notebook",
- "original_url": "https://github.com/jupyter/notebook",
- "owner": "jupyter",
- "repo": "notebook",
+ "canonical_url": "https://github.com/jupyter/notebook",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:06Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:18Z",
-   "note": "mirror 82.2 MB, 1803 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:19Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:19Z",
-   "note": "ecosystems=['c_cpp', 'node', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/jupyter/notebook",
- "pinned_commit": "1fab26550e1cb59f30e16876c0dc9c3003af5eeb",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/jupyter/notebook.git",
- "store_size_mb": 82.2,
- "tags": 1803,
- "integrity": "ok",
- "file_count": 387,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "node": [
-   "app/package.json",
-   "buildutils/package.json",
-   "package.json",
-   "packages/_metapackage/package.json",
-   "packages/application-extension/package.json",
-   "packages/application/package.json",
-   "packages/console-extension/package.json",
-   "packages/docmanager-extension/package.json",
-   "packages/documentsearch-extension/package.json",
-   "packages/help-extension/package.json",
-   "packages/lab-extension/package.json",
-   "packages/notebook-extension/package.json",
-   "packages/terminal-extension/package.json",
-   "packages/tree-extension/package.json",
-   "packages/tree/package.json",
-   "packages/ui-components/package.json",
-   "ui-tests/package.json",
-   "ui-tests/yarn.lock",
-   "yarn.lock"
-  ],
-  "python": [
-   "binder/environment.yml",
-   "pyproject.toml",
-   "setup.py"
-  ],
-  "c_cpp": [
-   "docs/Makefile"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "ddcf687a78cad2bb6988a435ff9173bcddeb8d3f",
-  "84b2dd132646d5b80ee6d1d121c2452bc3bfce86",
-  "e0f395f6a1cc360532fbbe4636f6dd9218b37c65",
-  "ad18848364e5e4073f80b03c64b6fa4bc1dcfbda"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "data_platform"
- ],
+ "description": "Jupyter Interactive Notebook. Contribute to jupyter/notebook development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/jupyter/notebook",
-  "checked_at": "2026-12-07T05:33:02Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/jupyter/notebook",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "1fab26550e1cb59f30e16876c0dc9c3003af5eeb",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/jupyter/notebook",
-  "name": "Jupyter Notebook",
-  "original_url": "https://github.com/jupyter/notebook",
-  "canonical_url": "https://github.com/jupyter/notebook",
-  "owner": "jupyter",
-  "host": "github.com",
-  "categories": [
-   "data_platform"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:33:02Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "node",
-   "python"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "main",
-  "pinned_commit": "1fab26550e1cb59f30e16876c0dc9c3003af5eeb",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 82.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "1fab26550e1cb59f30e16876c0dc9c3003af5eeb",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/jupyter/notebook.git",
+  "store_size_mb": 82.2,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

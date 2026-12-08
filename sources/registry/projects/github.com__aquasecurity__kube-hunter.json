@@ -1,150 +1,39 @@
 {
  "id": "github.com/aquasecurity/kube-hunter",
  "name": "kube-hunter",
- "original_url": "https://github.com/aquasecurity/kube-hunter",
- "owner": "aquasecurity",
- "repo": "kube-hunter",
+ "canonical_url": "https://github.com/aquasecurity/kube-hunter",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:39:28Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:39:28Z",
-   "note": "mirror 3.0 MB, 19 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:39:28Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:39:28Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python', 'ruby'] hooks=2 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/aquasecurity/kube-hunter",
- "pinned_commit": "bc47f08e88ea2a5fb059bf3b8a8edb1aefb4c6cc",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/aquasecurity/kube-hunter.git",
- "store_size_mb": 3.0,
- "tags": 19,
- "integrity": "ok",
- "file_count": 141,
- "legal_files": [
-  "LICENSE",
-  "NOTICE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "ruby": [
-   "docs/Gemfile"
-  ],
-  "python": [
-   "pyproject.toml",
-   "requirements.txt",
-   "setup.cfg",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python",
-  "ruby"
- ],
- "install_hooks_flagged": [
-  "Makefile",
-  "setup.py"
- ],
- "python_requirements": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "8b80e5d376c33293cc4cf2e3c58cfd6710a6e198",
-  "1a91ac63daa55ffff8f3ad52795b89f937158fae"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "defensive_monitoring"
- ],
+ "description": "Hunt for security weaknesses in Kubernetes clusters - aquasecurity/kube-hunter",
  "validation": {
-  "id": "github.com/aquasecurity/kube-hunter",
-  "checked_at": "2026-12-07T05:32:52Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/aquasecurity/kube-hunter",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "bc47f08e88ea2a5fb059bf3b8a8edb1aefb4c6cc",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/aquasecurity/kube-hunter",
-  "name": "kube-hunter",
-  "original_url": "https://github.com/aquasecurity/kube-hunter",
-  "canonical_url": "https://github.com/aquasecurity/kube-hunter",
-  "owner": "aquasecurity",
-  "host": "github.com",
-  "categories": [
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:52Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python",
-   "ruby"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "bc47f08e88ea2a5fb059bf3b8a8edb1aefb4c6cc",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python,ruby",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 3.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile",
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "bc47f08e88ea2a5fb059bf3b8a8edb1aefb4c6cc",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/aquasecurity/kube-hunter.git",
+  "store_size_mb": 3.0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

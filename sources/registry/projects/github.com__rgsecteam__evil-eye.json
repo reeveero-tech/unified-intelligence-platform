@@ -1,0 +1,39 @@
+{
+ "id": "github.com/rgsecteam/evil-eye",
+ "name": "Evil-Eye",
+ "canonical_url": "https://github.com/rgsecteam/evil-eye",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Evel-Eye is a modular, Bash-based camera phishing tool designed for security awareness and educational purposes. It automates the deployment of a local PHP server and utilizes secure tunneling via ...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "d15fdb78bc0b634a08d065fd9178f472a3825eda",
+  "checked_at": "2026-12-08T00:52:02Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

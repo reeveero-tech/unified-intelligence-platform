@@ -1,0 +1,39 @@
+{
+ "id": "github.com/idefasoft/emora-project",
+ "name": "Emora-Project",
+ "canonical_url": "https://github.com/idefasoft/emora-project",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Emora is an OSINT tool like sherlock but with a GUI, which search for accounts by username across social networks - idefasoft/Emora-Project",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "769c22a9b1112f4256c5cc87cf328bfb463495b0",
+  "checked_at": "2026-12-08T00:51:31Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

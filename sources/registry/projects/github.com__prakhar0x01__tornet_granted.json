@@ -1,0 +1,39 @@
+{
+ "id": "github.com/prakhar0x01/tornet_granted",
+ "name": "Tornet_Granted",
+ "canonical_url": "https://github.com/prakhar0x01/tornet_granted",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Python-based web application project for exploring and analyzing the dark web within the TOR (The Onion Router) network. With a focus on threat intelligence and cybersecurity, our software provides...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "c313e60452adc903a4858accef79d3c4cffbca74",
+  "checked_at": "2026-12-08T00:51:59Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

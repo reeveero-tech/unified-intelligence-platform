@@ -1,132 +1,39 @@
 {
  "id": "github.com/andybrandt/mcp-simple-pubmed",
  "name": "Simple PubMed MCP",
- "original_url": "https://github.com/andybrandt/mcp-simple-pubmed",
- "owner": "andybrandt",
- "repo": "mcp-simple-pubmed",
+ "canonical_url": "https://github.com/andybrandt/mcp-simple-pubmed",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:37:39Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:37:39Z",
-   "note": "mirror 0.2 MB, 1 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:37:39Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:37:39Z",
-   "note": "ecosystems=['container', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/andybrandt/mcp-simple-pubmed",
- "pinned_commit": "18cb28b802ea7ab7a2adff649296668314b34755",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/andybrandt/mcp-simple-pubmed.git",
- "store_size_mb": 0.2,
- "tags": 1,
- "integrity": "ok",
- "file_count": 22,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "build.sh"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "e66061bd116645ce0535a3a0f4adca4f07c9ef62"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "mcp_servers"
- ],
+ "description": "MCP server for searching and querying PubMed medical papers/research database - andybrandt/mcp-simple-pubmed",
  "validation": {
-  "id": "github.com/andybrandt/mcp-simple-pubmed",
-  "checked_at": "2026-12-07T05:32:51Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/andybrandt/mcp-simple-pubmed",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "18cb28b802ea7ab7a2adff649296668314b34755",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/andybrandt/mcp-simple-pubmed",
-  "name": "Simple PubMed MCP",
-  "original_url": "https://github.com/andybrandt/mcp-simple-pubmed",
-  "canonical_url": "https://github.com/andybrandt/mcp-simple-pubmed",
-  "owner": "andybrandt",
-  "host": "github.com",
-  "categories": [
-   "mcp_servers"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:51Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "18cb28b802ea7ab7a2adff649296668314b34755",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "build.sh"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "18cb28b802ea7ab7a2adff649296668314b34755",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/andybrandt/mcp-simple-pubmed.git",
+  "store_size_mb": 0.2,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

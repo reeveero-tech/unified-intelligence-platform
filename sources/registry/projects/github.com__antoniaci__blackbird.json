@@ -1,0 +1,39 @@
+{
+ "id": "github.com/antoniaci/blackbird",
+ "name": "Blackbird",
+ "canonical_url": "https://github.com/antoniaci/blackbird",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "An OSINT tool to search for accounts by username and email in social networks. - antoniaci/blackbird",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "471ef970b4cd45378de1270c1b2b06687aa158b7",
+  "checked_at": "2026-12-08T00:51:05Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

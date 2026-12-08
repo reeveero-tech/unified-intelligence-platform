@@ -1,84 +1,39 @@
 {
  "id": "github.com/x64dbg/x64dbg",
  "name": "x64dbg",
- "original_url": "https://github.com/x64dbg/x64dbg",
- "owner": "x64dbg",
- "repo": "x64dbg",
+ "canonical_url": "https://github.com/x64dbg/x64dbg",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:23Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:23Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/x64dbg/x64dbg",
- "pinned_commit": "e77968e1d34efdda59ca50260a4d1dcfdfbca5fa",
- "default_branch": "development",
- "categories": [
-  "malware_re"
- ],
+ "description": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis. - x64dbg/x64dbg",
  "validation": {
-  "id": "github.com/x64dbg/x64dbg",
-  "checked_at": "2026-12-07T05:33:18Z",
-  "issues": [],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/x64dbg/x64dbg",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "development",
   "head_commit": "e77968e1d34efdda59ca50260a4d1dcfdfbca5fa",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/x64dbg/x64dbg",
-  "name": "x64dbg",
-  "original_url": "https://github.com/x64dbg/x64dbg",
-  "canonical_url": "https://github.com/x64dbg/x64dbg",
-  "owner": "x64dbg",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-08T00:53:50Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "development",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "e77968e1d34efdda59ca50260a4d1dcfdfbca5fa",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

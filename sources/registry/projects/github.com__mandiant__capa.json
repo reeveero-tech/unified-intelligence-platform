@@ -1,189 +1,39 @@
 {
  "id": "github.com/mandiant/capa",
  "name": "Capa",
- "original_url": "https://github.com/mandiant/capa",
- "owner": "mandiant",
- "repo": "capa",
+ "canonical_url": "https://github.com/mandiant/capa",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:07Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:13Z",
-   "note": "mirror 57.5 MB, 50 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:48:26Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:48:26Z",
-   "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/mandiant/capa",
- "pinned_commit": "4ce4cbd14379fc5f8ec68a816cb3254724c9858c",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/mandiant/capa.git",
- "store_size_mb": 57.5,
- "tags": 50,
- "integrity": "ok",
- "file_count": 374,
- "legal_files": [
-  "LICENSE.txt"
- ],
- "submodules": [
-  {
-   "path": "rules",
-   "url": "../../mandiant/capa-rules.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "tests/data",
-   "url": "../../mandiant/capa-testfiles.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   ".devcontainer/Dockerfile"
-  ],
-  "python": [
-   "pyproject.toml",
-   "requirements.txt",
-   "web/rules/requirements.txt"
-  ],
-  "node": [
-   "web/explorer/package-lock.json",
-   "web/explorer/package.json"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "annotated-types==0.8.0",
-  "colorama==0.4.6",
-  "cxxfilt==0.3.0",
-  "dncil==1.0.2",
-  "dnfile==0.18.0",
-  "funcy==2.1",
-  "humanize==4.16.0",
-  "ida-netnode==3.0",
-  "ida-settings==3.5.1",
-  "intervaltree==3.2.1",
-  "markdown-it-py==4.2.0",
-  "mdurl==0.1.2",
-  "msgpack==1.2.1",
-  "networkx==3.4.2",
-  "pefile==2024.8.26",
-  "pip==26.2",
-  "protobuf==7.36.0",
-  "pyasn1==0.6.5",
-  "pyasn1-modules==0.4.2",
-  "pycparser==3.0",
-  "pydantic==2.13.0",
-  "xmltodict==1.0.2",
-  "pyelftools==0.32",
-  "pygments==2.21.0",
-  "pyghidra==3.1.0",
-  "python-flirt==0.10.0",
-  "pyyaml==6.0.2",
-  "rich==15.0.0",
-  "ruamel-yaml==0.19.1",
-  "ruamel-yaml-clib==0.2.14",
-  "setuptools==84.1.0",
-  "six==1.17.0",
-  "sortedcontainers==2.4.0",
-  "viv-utils==0.8.0",
-  "vivisect==1.3.2",
-  "msgspec==0.22.0",
-  "pyahocorasick==2.3.1",
-  "bump-my-version==1.5.0"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "632e5b23f6cb832f600933e1b74eb809210f56f1"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "The FLARE team&#39;s open-source tool to identify capabilities in executable files. - mandiant/capa",
  "validation": {
-  "id": "github.com/mandiant/capa",
-  "checked_at": "2026-12-07T05:33:04Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/mandiant/capa",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "4ce4cbd14379fc5f8ec68a816cb3254724c9858c",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.txt",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/mandiant/capa",
-  "name": "Capa",
-  "original_url": "https://github.com/mandiant/capa",
-  "canonical_url": "https://github.com/mandiant/capa",
-  "owner": "mandiant",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:04Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "4ce4cbd14379fc5f8ec68a816cb3254724c9858c",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 57.5,
-  "submodules": 2,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "4ce4cbd14379fc5f8ec68a816cb3254724c9858c",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/mandiant/capa.git",
+  "store_size_mb": 57.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 2,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

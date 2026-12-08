@@ -1,133 +1,39 @@
 {
  "id": "github.com/rbsec/sslscan",
  "name": "sslscan",
- "original_url": "https://github.com/rbsec/sslscan",
- "owner": "rbsec",
- "repo": "sslscan",
+ "canonical_url": "https://github.com/rbsec/sslscan",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:22Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:00:22Z",
-   "note": "mirror 1.5 MB, 71 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:00:22Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:00:22Z",
-   "note": "ecosystems=['c_cpp', 'container'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/rbsec/sslscan",
- "pinned_commit": "27a166306f0b0a4fd6a1038df4e715b590782795",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/rbsec/sslscan.git",
- "store_size_mb": 1.5,
- "tags": 71,
- "integrity": "ok",
- "file_count": 61,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "docker_test/Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "fbabd5f2bf5faab0ac714583ceef0601bc50dcd0"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "offensive_security"
- ],
+ "description": "sslscan tests SSL/TLS enabled services to discover supported cipher suites - rbsec/sslscan",
  "validation": {
-  "id": "github.com/rbsec/sslscan",
-  "checked_at": "2026-12-07T05:33:11Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/rbsec/sslscan",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "27a166306f0b0a4fd6a1038df4e715b590782795",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/rbsec/sslscan",
-  "name": "sslscan",
-  "original_url": "https://github.com/rbsec/sslscan",
-  "canonical_url": "https://github.com/rbsec/sslscan",
-  "owner": "rbsec",
-  "host": "github.com",
-  "categories": [
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:11Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "27a166306f0b0a4fd6a1038df4e715b590782795",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 1.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "27a166306f0b0a4fd6a1038df4e715b590782795",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/rbsec/sslscan.git",
+  "store_size_mb": 1.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

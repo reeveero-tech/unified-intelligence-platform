@@ -1,0 +1,39 @@
+{
+ "id": "github.com/go-rod/rod",
+ "name": "rod",
+ "canonical_url": "https://github.com/go-rod/rod",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A Chrome DevTools Protocol driver for web automation and scraping. - go-rod/rod",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "d38c75327872c72a1cf2010dad7527f9e52eebf3",
+  "checked_at": "2026-12-08T00:51:28Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

@@ -1,0 +1,39 @@
+{
+ "id": "github.com/ryze-ai-adgent/open-seo-mcp-claude-skills",
+ "name": "open-seo-mcp-claude-skills",
+ "canonical_url": "https://github.com/ryze-ai-adgent/open-seo-mcp-claude-skills",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector. - Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "8a417253da24e8378b609f71fd68411e42d7da7f",
+  "checked_at": "2026-12-08T00:52:04Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

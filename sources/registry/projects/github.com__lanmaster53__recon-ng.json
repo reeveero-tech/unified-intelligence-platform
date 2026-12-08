@@ -1,0 +1,39 @@
+{
+ "id": "github.com/lanmaster53/recon-ng",
+ "name": "Recon-ng",
+ "canonical_url": "https://github.com/lanmaster53/recon-ng",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Open Source Intelligence gathering tool aimed at reducing the time spent harvesting information from open sources. - lanmaster53/recon-ng",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "32b08fe7b6993ca1f2d8f76ba8f5d23c7f34a11d",
+  "checked_at": "2026-12-08T00:51:38Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

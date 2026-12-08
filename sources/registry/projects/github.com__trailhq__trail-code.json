@@ -1,0 +1,39 @@
+{
+ "id": "github.com/trailhq/trail-code",
+ "name": "Trail-Code",
+ "canonical_url": "https://github.com/trailhq/trail-code",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team&#39;s past decisions, so they pick up where you left off. - trailhq/Trail-Code",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "d8a59c17cf58abdbbaa2ba310c103b2fb38ca802",
+  "checked_at": "2026-12-08T00:52:17Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

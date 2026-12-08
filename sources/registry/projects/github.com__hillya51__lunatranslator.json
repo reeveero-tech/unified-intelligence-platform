@@ -1,0 +1,39 @@
+{
+ "id": "github.com/hillya51/lunatranslator",
+ "name": "LunaTranslator",
+ "canonical_url": "https://github.com/hillya51/lunatranslator",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "视觉小说翻译器 / Visual Novel Translator. Contribute to HIllya51/LunaTranslator development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "297f97fef3654f35568abe4d400b10ff1db7d757",
+  "checked_at": "2026-12-08T00:51:29Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

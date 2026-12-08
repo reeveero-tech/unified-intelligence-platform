@@ -1,0 +1,39 @@
+{
+ "id": "github.com/eragonruan/text-detection-ctpn",
+ "name": "text-detection-ctpn",
+ "canonical_url": "https://github.com/eragonruan/text-detection-ctpn",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "text detection mainly based on ctpn model in tensorflow, id card detect, connectionist text proposal network - eragonruan/text-detection-ctpn",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "c04a571e2593fc361c1aff3127e58dc13fdc4e5a",
+  "checked_at": "2026-12-08T00:51:26Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

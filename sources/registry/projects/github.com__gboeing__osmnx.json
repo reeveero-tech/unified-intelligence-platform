@@ -1,133 +1,39 @@
 {
  "id": "github.com/gboeing/osmnx",
  "name": "OSMnx",
- "original_url": "https://github.com/gboeing/osmnx",
- "owner": "gboeing",
- "repo": "osmnx",
+ "canonical_url": "https://github.com/gboeing/osmnx",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:36Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:50Z",
-   "note": "mirror 269.0 MB, 84 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:50Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:50Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/gboeing/osmnx",
- "pinned_commit": "af346c03401c3f6960ae84617061fa5108533183",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/gboeing/osmnx.git",
- "store_size_mb": 269.0,
- "tags": 84,
- "integrity": "ok",
- "file_count": 76,
- "legal_files": [
-  "LICENSE.txt"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "docs/Makefile"
-  ],
-  "container": [
-   "environments/docker/Dockerfile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "aec1f4a0f9f012a4a265d3c12017eb6dc305045a"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "geoint"
- ],
+ "description": "Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap. - gboeing/osmnx",
  "validation": {
-  "id": "github.com/gboeing/osmnx",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/gboeing/osmnx",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "af346c03401c3f6960ae84617061fa5108533183",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.txt",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/gboeing/osmnx",
-  "name": "OSMnx",
-  "original_url": "https://github.com/gboeing/osmnx",
-  "canonical_url": "https://github.com/gboeing/osmnx",
-  "owner": "gboeing",
-  "host": "github.com",
-  "categories": [
-   "geoint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "af346c03401c3f6960ae84617061fa5108533183",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 269.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "af346c03401c3f6960ae84617061fa5108533183",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/gboeing/osmnx.git",
+  "store_size_mb": 269.0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

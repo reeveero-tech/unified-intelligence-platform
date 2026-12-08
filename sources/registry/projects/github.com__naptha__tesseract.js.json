@@ -1,0 +1,39 @@
+{
+ "id": "github.com/naptha/tesseract.js",
+ "name": "tesseract.js",
+ "canonical_url": "https://github.com/naptha/tesseract.js",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Pure Javascript OCR for more than 100 Languages 📖🎉🖥 - naptha/tesseract.js",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "a1ca80d9e31c34512d0ded75ff8821ddcf3f2f91",
+  "checked_at": "2026-12-08T00:51:52Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

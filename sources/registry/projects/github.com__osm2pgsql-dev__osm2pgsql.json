@@ -1,126 +1,39 @@
 {
  "id": "github.com/osm2pgsql-dev/osm2pgsql",
  "name": "osm2pgsql",
- "original_url": "https://github.com/osm2pgsql-dev/osm2pgsql",
- "owner": "osm2pgsql-dev",
- "repo": "osm2pgsql",
+ "canonical_url": "https://github.com/osm2pgsql-dev/osm2pgsql",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:52:15Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:52:20Z",
-   "note": "mirror 56.5 MB, 76 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:52:21Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:52:21Z",
-   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/osm2pgsql-dev/osm2pgsql",
- "pinned_commit": "5c55f4cb43ba379445418529067a122188a032b2",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/osm2pgsql-dev/osm2pgsql.git",
- "store_size_mb": 56.5,
- "tags": 76,
- "integrity": "ok",
- "file_count": 694,
- "legal_files": [
-  "AUTHORS",
-  "COPYING"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "CMakeLists.txt",
-   "man/CMakeLists.txt",
-   "src/CMakeLists.txt"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "dda6dd72573b481476d044e008e505399581a632"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "geoint"
- ],
+ "description": "Import OpenStreetMap data into a PostgreSQL/PostGIS database - osm2pgsql-dev/osm2pgsql",
  "validation": {
-  "id": "github.com/osm2pgsql-dev/osm2pgsql",
-  "checked_at": "2026-12-07T05:33:09Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/osm2pgsql-dev/osm2pgsql",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "5c55f4cb43ba379445418529067a122188a032b2",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/osm2pgsql-dev/osm2pgsql",
-  "name": "osm2pgsql",
-  "original_url": "https://github.com/osm2pgsql-dev/osm2pgsql",
-  "canonical_url": "https://github.com/osm2pgsql-dev/osm2pgsql",
-  "owner": "osm2pgsql-dev",
-  "host": "github.com",
-  "categories": [
-   "geoint"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:09Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "5c55f4cb43ba379445418529067a122188a032b2",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 56.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "5c55f4cb43ba379445418529067a122188a032b2",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/osm2pgsql-dev/osm2pgsql.git",
+  "store_size_mb": 56.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

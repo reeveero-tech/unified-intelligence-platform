@@ -1,0 +1,39 @@
+{
+ "id": "github.com/nmac427/swiftocr",
+ "name": "SwiftOCR",
+ "canonical_url": "https://github.com/nmac427/swiftocr",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Fast and simple OCR library written in Swift. Contribute to NMAC427/SwiftOCR development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "99a1d90a5f3ddef51492bca8f6606f2a60e18ffe",
+  "checked_at": "2026-12-08T00:51:54Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

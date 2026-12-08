@@ -1,84 +1,39 @@
 {
  "id": "github.com/thumpersecure/telespotter",
  "name": "Telespotter",
- "original_url": "https://github.com/thumpersecure/Telespotter",
- "owner": "thumpersecure",
- "repo": "Telespotter",
+ "canonical_url": "https://github.com/thumpersecure/telespotter",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/thumpersecure/Telespotter",
- "pinned_commit": "f16b0e2a3a52d8f7c82717343ba7c33ba60b740d",
- "default_branch": "main",
- "categories": [
-  "osint"
- ],
+ "description": "🦀 A version of Telespot in RUST - a tool that searches telephone numbers across Google, Bing, DuckDuckGo, and Dehashed for phone numbers and focuses on identifying names, locations, and usernames i...",
  "validation": {
-  "id": "github.com/thumpersecure/telespotter",
-  "checked_at": "2026-12-07T05:33:16Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/thumpersecure/Telespotter",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "f16b0e2a3a52d8f7c82717343ba7c33ba60b740d",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/thumpersecure/telespotter",
-  "name": "Telespotter",
-  "original_url": "https://github.com/thumpersecure/Telespotter",
-  "canonical_url": "https://github.com/thumpersecure/Telespotter",
-  "owner": "thumpersecure",
-  "host": "github.com",
-  "categories": [
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:16Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "f16b0e2a3a52d8f7c82717343ba7c33ba60b740d",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

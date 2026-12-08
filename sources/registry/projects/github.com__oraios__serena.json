@@ -1,0 +1,41 @@
+{
+ "id": "github.com/oraios/serena",
+ "name": "serena",
+ "canonical_url": "https://github.com/oraios/serena",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent - oraios/serena",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "ea2578fd3a9e4c6e4ecd6ecabca5b303a5621950",
+  "checked_at": "2026-12-08T00:51:56Z",
+  "license_status": "unrecognized",
+  "license_spdx": [
+   "NOASSERTION"
+  ],
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

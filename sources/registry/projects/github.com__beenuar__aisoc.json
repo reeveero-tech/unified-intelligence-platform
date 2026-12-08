@@ -1,0 +1,39 @@
+{
+ "id": "github.com/beenuar/aisoc",
+ "name": "AiSOC",
+ "canonical_url": "https://github.com/beenuar/aisoc",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API key...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "26d3cede402ae7def47315a716ce0ba7b931a73f",
+  "checked_at": "2026-12-08T00:51:08Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

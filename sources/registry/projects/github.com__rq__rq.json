@@ -1,137 +1,39 @@
 {
  "id": "github.com/rq/rq",
  "name": "RQ",
- "original_url": "https://github.com/rq/rq",
- "owner": "rq",
- "repo": "rq",
+ "canonical_url": "https://github.com/rq/rq",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:57Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:00:59Z",
-   "note": "mirror 10.3 MB, 100 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:00:59Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:00:59Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/rq/rq",
- "pinned_commit": "3f40809deccf8de9968a791dc22d0bebc10ee3ce",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/rq/rq.git",
- "store_size_mb": 10.3,
- "tags": 100,
- "integrity": "ok",
- "file_count": 164,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "3aae096ac28efc18a12b2a7bb8cb37aef42f9c62"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "automation_orchestration"
- ],
+ "description": "Simple job queues for Python. Contribute to rq/rq development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/rq/rq",
-  "checked_at": "2026-12-07T05:33:12Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/rq/rq",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "3f40809deccf8de9968a791dc22d0bebc10ee3ce",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/rq/rq",
-  "name": "RQ",
-  "original_url": "https://github.com/rq/rq",
-  "canonical_url": "https://github.com/rq/rq",
-  "owner": "rq",
-  "host": "github.com",
-  "categories": [
-   "automation_orchestration"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:33:12Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "master",
-  "pinned_commit": "3f40809deccf8de9968a791dc22d0bebc10ee3ce",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 10.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "3f40809deccf8de9968a791dc22d0bebc10ee3ce",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/rq/rq.git",
+  "store_size_mb": 10.3,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

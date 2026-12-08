@@ -1,0 +1,39 @@
+{
+ "id": "github.com/matanolabs/matano",
+ "name": "matano",
+ "canonical_url": "https://github.com/matanolabs/matano",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Open source security data lake for threat hunting, detection &amp; response, and cybersecurity analytics at petabyte scale on AWS - matanolabs/matano",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "84133693769ece362822c3bf423fb9956d32fe92",
+  "checked_at": "2026-12-08T00:51:41Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

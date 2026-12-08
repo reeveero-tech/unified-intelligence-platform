@@ -1,132 +1,39 @@
 {
  "id": "github.com/bellingcat/octosuite",
  "name": "Bellingcat Octosuite",
- "original_url": "https://github.com/bellingcat/octosuite",
- "owner": "bellingcat",
- "repo": "octosuite",
+ "canonical_url": "https://github.com/bellingcat/octosuite",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:01Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:01Z",
-   "note": "mirror 5.4 MB, 38 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:01Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:01Z",
-   "note": "ecosystems=['c_cpp', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/bellingcat/octosuite",
- "pinned_commit": "2dc408da1d2250c63d2147a7d6ac22c912decc0e",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/bellingcat/octosuite.git",
- "store_size_mb": 5.4,
- "tags": 38,
- "integrity": "ok",
- "file_count": 29,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "Makefile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "b0e98fe38667991e9f385d1aa11cb40c32f122be"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "osint"
- ],
+ "description": "Terminal-based toolkit for GitHub data analysis. Contribute to bellingcat/octosuite development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/bellingcat/octosuite",
-  "checked_at": "2026-12-07T05:32:53Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/bellingcat/octosuite",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "2dc408da1d2250c63d2147a7d6ac22c912decc0e",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/bellingcat/octosuite",
-  "name": "Bellingcat Octosuite",
-  "original_url": "https://github.com/bellingcat/octosuite",
-  "canonical_url": "https://github.com/bellingcat/octosuite",
-  "owner": "bellingcat",
-  "host": "github.com",
-  "categories": [
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:53Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "2dc408da1d2250c63d2147a7d6ac22c912decc0e",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 5.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "2dc408da1d2250c63d2147a7d6ac22c912decc0e",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/bellingcat/octosuite.git",
+  "store_size_mb": 5.4,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

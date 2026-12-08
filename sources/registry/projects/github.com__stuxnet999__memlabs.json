@@ -1,0 +1,39 @@
+{
+ "id": "github.com/stuxnet999/memlabs",
+ "name": "MemLabs",
+ "canonical_url": "https://github.com/stuxnet999/memlabs",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Educational, CTF-styled labs for individuals interested in Memory Forensics - stuxnet999/MemLabs",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "adfd85510103730b427d0a2d3b9c3b555fe0d2de",
+  "checked_at": "2026-12-08T00:52:13Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

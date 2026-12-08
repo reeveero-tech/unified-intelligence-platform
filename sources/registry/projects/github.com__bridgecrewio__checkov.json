@@ -1,234 +1,39 @@
 {
  "id": "github.com/bridgecrewio/checkov",
  "name": "Checkov",
- "original_url": "https://github.com/bridgecrewio/checkov",
- "owner": "bridgecrewio",
- "repo": "checkov",
+ "canonical_url": "https://github.com/bridgecrewio/checkov",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:02Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:20Z",
-   "note": "mirror 151.1 MB, 3923 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:22Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:22Z",
-   "note": "ecosystems=['container', 'python', 'ruby'] hooks=1 secrets=20"
-  }
- ],
- "canonical_url": "https://github.com/bridgecrewio/checkov",
- "pinned_commit": "375ed1dc5ea2cf679e6fa60fd4777d62d18ca1cf",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/bridgecrewio/checkov.git",
- "store_size_mb": 151.1,
- "tags": 3923,
- "integrity": "ok",
- "file_count": 9973,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [
-  {
-   "path": "checkov/sast/sast_core",
-   "url": "git@github.com:bridgecrewio/SAST-Core.git",
-   "mirrored": false,
-   "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled\n"
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "kubernetes/Dockerfile"
-  ],
-  "python": [
-   "Pipfile",
-   "kubernetes/requirements.txt",
-   "pyproject.toml",
-   "setup.py"
-  ],
-  "ruby": [
-   "docs/Gemfile"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python",
-  "ruby"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "docs/2.Basics/Scanning Credentials and Secrets.md"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/cloudformation/checks/resource/aws/example_EC2Credentials/EC2Credentials-FAILED.yaml"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/cloudformation/checks/resource/aws/example_LambdaEnvironmentCredentials/FAIL.yaml"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/cloudformation/checks/resource/aws/example_LambdaEnvironmentCredentials/sam.yaml"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/cloudformation/graph/checks/resources/LambdaFunction/template.yaml"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/common/suppressions_resources/suppressions.tf"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/common/utils/conftest.py"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/aws_csv_pair/aws_keys.txt"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/build_log_prefix/build_log_with_mixed_secrets.log"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/git_history/test_utils.py"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/masking_secrets/assets_report_with_pass.json"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/masking_secrets/findings_report_with_pass.json"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/omit_multiple_secrets/test/multiple_secrets_one_line.txt"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/resources/cfn/secret.yml"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/resources/file_type/Dockerfile"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/resources/file_type/Dockerfile.simple"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/resources/file_type/test.py"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/resources/file_type/test.ts"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/resources/terraform_failed/main.tf"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/secrets/resources/terraform_skip/main.tf"
-   }
-  ]
- },
- "root_commits": [
-  "d6dd1dfe19dd4a3fab7eba7a6ce51ff05fef711e"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "defensive_monitoring"
- ],
+ "description": "Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages with Checkov by Bridgecrew. - bridgecrewio/checkov",
  "validation": {
-  "id": "github.com/bridgecrewio/checkov",
-  "checked_at": "2026-12-07T05:32:55Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/bridgecrewio/checkov",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "375ed1dc5ea2cf679e6fa60fd4777d62d18ca1cf",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/bridgecrewio/checkov",
-  "name": "Checkov",
-  "original_url": "https://github.com/bridgecrewio/checkov",
-  "canonical_url": "https://github.com/bridgecrewio/checkov",
-  "owner": "bridgecrewio",
-  "host": "github.com",
-  "categories": [
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:55Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python",
-   "ruby"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
   "pinned_commit": "375ed1dc5ea2cf679e6fa60fd4777d62d18ca1cf",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python,ruby",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/bridgecrewio/checkov.git",
   "store_size_mb": 151.1,
-  "submodules": 1,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 1,
+  "submodules_failed": 1,
   "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 20,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

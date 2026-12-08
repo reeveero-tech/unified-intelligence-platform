@@ -1,0 +1,39 @@
+{
+ "id": "github.com/cyanfish/naps2",
+ "name": "naps2",
+ "canonical_url": "https://github.com/cyanfish/naps2",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Scan documents to PDF and more, as simply as possible. - cyanfish/naps2",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "db7a65f452ac20fd2551ace720c45fe9e3f42f09",
+  "checked_at": "2026-12-08T00:51:13Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

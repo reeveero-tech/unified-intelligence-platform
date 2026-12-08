@@ -1,130 +1,39 @@
 {
  "id": "github.com/lookyloo/lookyloo",
  "name": "Lookyloo",
- "original_url": "https://github.com/Lookyloo/lookyloo",
- "owner": "Lookyloo",
- "repo": "lookyloo",
+ "canonical_url": "https://github.com/lookyloo/lookyloo",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:07Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:13Z",
-   "note": "mirror 21.3 MB, 64 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:48:13Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:48:13Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/Lookyloo/lookyloo",
- "pinned_commit": "4cab94590869f81263ea320ea2cd3ecfb9de199c",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/Lookyloo/lookyloo.git",
- "store_size_mb": 21.3,
- "tags": 64,
- "integrity": "ok",
- "file_count": 319,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "docker-compose.yml"
-  ],
-  "python": [
-   "poetry.lock",
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "eb71d7a3eb0b37c7db562d3c0b93cd15d9dcca5f"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "threat_intel"
- ],
+ "description": "Lookyloo is a web interface that allows users to capture a website page and then display a tree of domains that call each other. - Lookyloo/lookyloo",
  "validation": {
-  "id": "github.com/lookyloo/lookyloo",
-  "checked_at": "2026-12-07T05:33:03Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/Lookyloo/lookyloo",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "4cab94590869f81263ea320ea2cd3ecfb9de199c",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/lookyloo/lookyloo",
-  "name": "Lookyloo",
-  "original_url": "https://github.com/Lookyloo/lookyloo",
-  "canonical_url": "https://github.com/Lookyloo/lookyloo",
-  "owner": "Lookyloo",
-  "host": "github.com",
-  "categories": [
-   "threat_intel"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:33:03Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "main",
-  "pinned_commit": "4cab94590869f81263ea320ea2cd3ecfb9de199c",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 21.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "4cab94590869f81263ea320ea2cd3ecfb9de199c",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/Lookyloo/lookyloo.git",
+  "store_size_mb": 21.3,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

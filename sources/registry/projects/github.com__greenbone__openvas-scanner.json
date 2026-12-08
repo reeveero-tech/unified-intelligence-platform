@@ -1,142 +1,39 @@
 {
  "id": "github.com/greenbone/openvas-scanner",
  "name": "OpenVAS Scanner",
- "original_url": "https://github.com/greenbone/openvas-scanner",
- "owner": "greenbone",
- "repo": "openvas-scanner",
+ "canonical_url": "https://github.com/greenbone/openvas-scanner",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:45:17Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:45:27Z",
-   "note": "mirror 56.9 MB, 326 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:45:28Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:45:28Z",
-   "note": "ecosystems=['c_cpp', 'container', 'rust'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/greenbone/openvas-scanner",
- "pinned_commit": "c305dc45c9e78f75b69b5e55bacbd75c0decafa9",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/greenbone/openvas-scanner.git",
- "store_size_mb": 56.9,
- "tags": 326,
- "integrity": "ok",
- "file_count": 3796,
- "legal_files": [
-  "COPYING",
-  "license-details.md"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   ".devcontainer/Dockerfile"
-  ],
-  "c_cpp": [
-   ".devcontainer/Makefile",
-   ".docker/Makefile",
-   "CMakeLists.txt",
-   "compose/Makefile",
-   "doc/CMakeLists.txt",
-   "misc/CMakeLists.txt",
-   "nasl/CMakeLists.txt",
-   "rust/Makefile",
-   "src/CMakeLists.txt"
-  ],
-  "rust": [
-   "rust/Cargo.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "rust"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "366905e40bfe94314580d76a24c2ab0d79f8e6b4"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "offensive_security"
- ],
+ "description": "This repository contains the scanner component for Greenbone Community Edition. - greenbone/openvas-scanner",
  "validation": {
-  "id": "github.com/greenbone/openvas-scanner",
-  "checked_at": "2026-12-07T05:33:00Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/greenbone/openvas-scanner",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "c305dc45c9e78f75b69b5e55bacbd75c0decafa9",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/greenbone/openvas-scanner",
-  "name": "OpenVAS Scanner",
-  "original_url": "https://github.com/greenbone/openvas-scanner",
-  "canonical_url": "https://github.com/greenbone/openvas-scanner",
-  "owner": "greenbone",
-  "host": "github.com",
-  "categories": [
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:00Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "rust"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "c305dc45c9e78f75b69b5e55bacbd75c0decafa9",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,rust",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 56.9,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "c305dc45c9e78f75b69b5e55bacbd75c0decafa9",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/greenbone/openvas-scanner.git",
+  "store_size_mb": 56.9,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

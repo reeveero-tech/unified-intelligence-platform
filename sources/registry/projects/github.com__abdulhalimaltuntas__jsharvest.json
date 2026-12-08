@@ -1,134 +1,39 @@
 {
  "id": "github.com/abdulhalimaltuntas/jsharvest",
  "name": "JSHarvest",
- "original_url": "https://github.com/abdulhalimaltuntas/JSHarvest",
- "owner": "abdulhalimaltuntas",
- "repo": "JSHarvest",
+ "canonical_url": "https://github.com/abdulhalimaltuntas/jsharvest",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:36:29Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:36:29Z",
-   "note": "mirror 1.0 MB, 2 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:36:29Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:36:29Z",
-   "note": "ecosystems=['node'] hooks=0 secrets=1"
-  }
- ],
- "canonical_url": "https://github.com/abdulhalimaltuntas/JSHarvest",
- "pinned_commit": "be89fc3084de57a7e908c5e91d059a3d5756c1f8",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/abdulhalimaltuntas/JSHarvest.git",
- "store_size_mb": 1.0,
- "tags": 2,
- "integrity": "ok",
- "file_count": 54,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "node": [
-   "package-lock.json",
-   "package.json"
-  ]
- },
- "ecosystems": [
-  "node"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "test/run.mjs"
-   }
-  ]
- },
- "root_commits": [
-  "c7095c790dc9f979bab724d89f9ea628a6661d68"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "web_intel"
- ],
+ "description": "Browser extension that inventories every JavaScript a page loads — deduplicated, classified first- vs third-party, with hidden-chunk discovery, source-map recovery and risk flags. - abdulhalimaltun...",
  "validation": {
-  "id": "github.com/abdulhalimaltuntas/jsharvest",
-  "checked_at": "2026-12-07T05:32:41Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/abdulhalimaltuntas/JSHarvest",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "be89fc3084de57a7e908c5e91d059a3d5756c1f8",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/abdulhalimaltuntas/jsharvest",
-  "name": "JSHarvest",
-  "original_url": "https://github.com/abdulhalimaltuntas/JSHarvest",
-  "canonical_url": "https://github.com/abdulhalimaltuntas/JSHarvest",
-  "owner": "abdulhalimaltuntas",
-  "host": "github.com",
-  "categories": [
-   "web_intel"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:41Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "node"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
   "pinned_commit": "be89fc3084de57a7e908c5e91d059a3d5756c1f8",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:node",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/abdulhalimaltuntas/JSHarvest.git",
   "store_size_mb": 1.0,
-  "submodules": 0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 1,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

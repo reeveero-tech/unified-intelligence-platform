@@ -1,0 +1,39 @@
+{
+ "id": "github.com/yampelo/beagle",
+ "name": "beagle",
+ "canonical_url": "https://github.com/yampelo/beagle",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Beagle is an incident response and digital forensics tool which transforms security logs and data into graphs. - yampelo/beagle",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "8bb2b615fd5968e07af42d41a173d98541fc1e85",
+  "checked_at": "2026-12-08T00:52:22Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

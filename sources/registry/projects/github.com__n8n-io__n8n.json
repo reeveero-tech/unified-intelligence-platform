@@ -1,0 +1,41 @@
+{
+ "id": "github.com/n8n-io/n8n",
+ "name": "n8n",
+ "canonical_url": "https://github.com/n8n-io/n8n",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. - n8n-io/n8n",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "75883c633778f30f3426d80d27bda6e73724ff73",
+  "checked_at": "2026-12-08T00:51:52Z",
+  "license_status": "unrecognized",
+  "license_spdx": [
+   "NOASSERTION"
+  ],
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

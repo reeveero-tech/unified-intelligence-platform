@@ -1,0 +1,39 @@
+{
+ "id": "github.com/iknowjason/purplecloud",
+ "name": "PurpleCloud",
+ "canonical_url": "https://github.com/iknowjason/purplecloud",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A little tool to play with Azure Identity - Azure and Entra ID lab creation tool.  Blog:  https://medium.com/@iknowjason/sentinel-for-purple-teaming-183b7df7a2f4 - iknowjason/PurpleCloud",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "81a5b69c637e461db8a31c969cf6a369ec0ae185",
+  "checked_at": "2026-12-08T00:51:31Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

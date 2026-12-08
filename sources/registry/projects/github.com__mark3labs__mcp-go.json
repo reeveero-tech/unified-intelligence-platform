@@ -1,131 +1,39 @@
 {
  "id": "github.com/mark3labs/mcp-go",
  "name": "MCP Go SDK",
- "original_url": "https://github.com/mark3labs/mcp-go",
- "owner": "mark3labs",
- "repo": "mcp-go",
+ "canonical_url": "https://github.com/mark3labs/mcp-go",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:09Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:37Z",
-   "note": "mirror 293.2 MB, 130 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:48:37Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:48:37Z",
-   "note": "ecosystems=['go', 'node'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/mark3labs/mcp-go",
- "pinned_commit": "655425f9a438770d61f6666d43948ef4fcc84705",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/mark3labs/mcp-go.git",
- "store_size_mb": 293.2,
- "tags": 130,
- "integrity": "ok",
- "file_count": 476,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "go": [
-   "go.mod",
-   "otel/go.mod"
-  ],
-  "node": [
-   "www/package.json"
-  ]
- },
- "ecosystems": [
-  "go",
-  "node"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "4a45431dd1a8df43d213925675675e2cee621be4"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "mcp_servers",
-  "offensive_security"
- ],
+ "description": "A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools. - mark3labs/mcp-go",
  "validation": {
-  "id": "github.com/mark3labs/mcp-go",
-  "checked_at": "2026-12-07T05:33:04Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/mark3labs/mcp-go",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "655425f9a438770d61f6666d43948ef4fcc84705",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/mark3labs/mcp-go",
-  "name": "MCP Go SDK",
-  "original_url": "https://github.com/mark3labs/mcp-go",
-  "canonical_url": "https://github.com/mark3labs/mcp-go",
-  "owner": "mark3labs",
-  "host": "github.com",
-  "categories": [
-   "mcp_servers",
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:04Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "go",
-   "node"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "655425f9a438770d61f6666d43948ef4fcc84705",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:go,node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 293.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "655425f9a438770d61f6666d43948ef4fcc84705",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/mark3labs/mcp-go.git",
+  "store_size_mb": 293.2,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

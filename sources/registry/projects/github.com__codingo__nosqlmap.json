@@ -1,134 +1,39 @@
 {
  "id": "github.com/codingo/nosqlmap",
  "name": "NoSQLMap",
- "original_url": "https://github.com/codingo/NoSQLMap",
- "owner": "codingo",
- "repo": "NoSQLMap",
+ "canonical_url": "https://github.com/codingo/nosqlmap",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:40Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:41Z",
-   "note": "mirror 1.3 MB, 1 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:41Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:41Z",
-   "note": "ecosystems=['container', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/codingo/NoSQLMap",
- "pinned_commit": "5a6dc7a0477345a424bc66f76cb7a2634c61a3af",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/codingo/NoSQLMap.git",
- "store_size_mb": 1.3,
- "tags": 1,
- "integrity": "ok",
- "file_count": 33,
- "legal_files": [
-  "COPYING"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "docker-compose.yml",
-   "vuln_apps/docker-compose.yml"
-  ],
-  "python": [
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "d75e1b10035e7e35d7cc336f97c3822c9ddb518b"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "offensive_security"
- ],
+ "description": "Automated NoSQL database enumeration and web application exploitation tool. - codingo/NoSQLMap",
  "validation": {
-  "id": "github.com/codingo/nosqlmap",
-  "checked_at": "2026-12-07T05:32:56Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/codingo/NoSQLMap",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "5a6dc7a0477345a424bc66f76cb7a2634c61a3af",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/codingo/nosqlmap",
-  "name": "NoSQLMap",
-  "original_url": "https://github.com/codingo/NoSQLMap",
-  "canonical_url": "https://github.com/codingo/NoSQLMap",
-  "owner": "codingo",
-  "host": "github.com",
-  "categories": [
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:32:56Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "5a6dc7a0477345a424bc66f76cb7a2634c61a3af",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 1.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "5a6dc7a0477345a424bc66f76cb7a2634c61a3af",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/codingo/NoSQLMap.git",
+  "store_size_mb": 1.3,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

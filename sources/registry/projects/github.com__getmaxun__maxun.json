@@ -1,131 +1,39 @@
 {
  "id": "github.com/getmaxun/maxun",
  "name": "Maxun",
- "original_url": "https://github.com/getmaxun/maxun",
- "owner": "getmaxun",
- "repo": "maxun",
+ "canonical_url": "https://github.com/getmaxun/maxun",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:37Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:40Z",
-   "note": "mirror 13.5 MB, 51 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:40Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:40Z",
-   "note": "ecosystems=['container', 'node'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/getmaxun/maxun",
- "pinned_commit": "6f52d13f9b3aed0d45a4e1b3cdb848ac23329387",
- "default_branch": "develop",
- "store_path": "collection/_store/github.com/getmaxun/maxun.git",
- "store_size_mb": 13.5,
- "tags": 51,
- "integrity": "ok",
- "file_count": 283,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "browser/Dockerfile",
-   "docker-compose.yml"
-  ],
-  "node": [
-   "browser/package.json",
-   "maxun-core/package.json",
-   "package.json"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "3c078fbc8cf34a0604151343b1c544762d7bc230"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "web_intel"
- ],
+ "description": "Turn any website into a structured API. Extract, automate, search and monitor the web. - getmaxun/maxun",
  "validation": {
-  "id": "github.com/getmaxun/maxun",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/getmaxun/maxun",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "develop",
   "head_commit": "6f52d13f9b3aed0d45a4e1b3cdb848ac23329387",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/getmaxun/maxun",
-  "name": "Maxun",
-  "original_url": "https://github.com/getmaxun/maxun",
-  "canonical_url": "https://github.com/getmaxun/maxun",
-  "owner": "getmaxun",
-  "host": "github.com",
-  "categories": [
-   "web_intel"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "develop",
-  "pinned_commit": "6f52d13f9b3aed0d45a4e1b3cdb848ac23329387",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 13.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "6f52d13f9b3aed0d45a4e1b3cdb848ac23329387",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/getmaxun/maxun.git",
+  "store_size_mb": 13.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

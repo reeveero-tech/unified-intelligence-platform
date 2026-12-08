@@ -1,0 +1,39 @@
+{
+ "id": "github.com/ripperhe/bob",
+ "name": "Bob",
+ "canonical_url": "https://github.com/ripperhe/bob",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Bob 是一款 macOS 平台的翻译和 OCR 软件。. Contribute to ripperhe/Bob development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "3e51986a299ce2845b6180c30f259bc9c0af7f46",
+  "checked_at": "2026-12-08T00:52:02Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

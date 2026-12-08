@@ -1,132 +1,39 @@
 {
  "id": "github.com/sg4dylan/efficientir",
  "name": "EfficientIR",
- "original_url": "https://github.com/Sg4Dylan/EfficientIR",
- "owner": "Sg4Dylan",
- "repo": "EfficientIR",
+ "canonical_url": "https://github.com/sg4dylan/efficientir",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:01:06Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:01:12Z",
-   "note": "mirror 121.4 MB, 13 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:01:15Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:01:15Z",
-   "note": "ecosystems=['python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/Sg4Dylan/EfficientIR",
- "pinned_commit": "4d99851e7473136ea5f86648393ba910df2d2351",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/Sg4Dylan/EfficientIR.git",
- "store_size_mb": 121.4,
- "tags": 13,
- "integrity": "ok",
- "file_count": 12,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "numpy==1.23.0",
-  "onnx>=1.12.0",
-  "onnxruntime>=1.11.1",
-  "Pillow>=9.1.1",
-  "tqdm>=4.64.0",
-  "hnswlib>=0.6.2",
-  "PyQt5>=5.15.7"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "50f51e2ae448b6b8f03251ee9a2b0092e3de621f"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "media_analysis"
- ],
+ "description": "人工智障本地图片检索工具，支持以图搜图、图片去重 | An EfficientNet based image retrieval tool - Sg4Dylan/EfficientIR",
  "validation": {
-  "id": "github.com/sg4dylan/efficientir",
-  "checked_at": "2026-12-07T05:33:13Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/Sg4Dylan/EfficientIR",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "4d99851e7473136ea5f86648393ba910df2d2351",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/sg4dylan/efficientir",
-  "name": "EfficientIR",
-  "original_url": "https://github.com/Sg4Dylan/EfficientIR",
-  "canonical_url": "https://github.com/Sg4Dylan/EfficientIR",
-  "owner": "Sg4Dylan",
-  "host": "github.com",
-  "categories": [
-   "media_analysis"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:13Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "4d99851e7473136ea5f86648393ba910df2d2351",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 121.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "4d99851e7473136ea5f86648393ba910df2d2351",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/Sg4Dylan/EfficientIR.git",
+  "store_size_mb": 121.4,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

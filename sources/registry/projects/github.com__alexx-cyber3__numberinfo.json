@@ -1,0 +1,39 @@
+{
+ "id": "github.com/alexx-cyber3/numberinfo",
+ "name": "numberinfo",
+ "canonical_url": "https://github.com/alexx-cyber3/numberinfo",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "#This tool only provide basic info of a number. Contribute to Alexx-cyber3/numberinfo development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "d35468d9c8ac7f22501ee72ac62729cadf1aafed",
+  "checked_at": "2026-12-08T00:51:03Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "LGPL-2.1"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

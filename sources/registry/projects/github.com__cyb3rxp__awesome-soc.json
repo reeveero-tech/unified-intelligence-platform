@@ -1,0 +1,39 @@
+{
+ "id": "github.com/cyb3rxp/awesome-soc",
+ "name": "awesome-soc",
+ "canonical_url": "https://github.com/cyb3rxp/awesome-soc",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A curated knowledge base to build, run and mature a SOC (including CSIRT). - cyb3rxp/awesome-soc",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "5b44a99ebfc6c62862e55f0ee1195dab44978e29",
+  "checked_at": "2026-12-08T00:51:15Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "CC0-1.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

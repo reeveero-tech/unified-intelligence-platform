@@ -1,123 +1,39 @@
 {
  "id": "github.com/scaso01/monster-search",
  "name": "monster-search",
- "original_url": "https://github.com/scaso01/monster-search",
- "owner": "scaso01",
- "repo": "monster-search",
+ "canonical_url": "https://github.com/scaso01/monster-search",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:57Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:00:57Z",
-   "note": "mirror 0.7 MB, 1 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:00:57Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:00:57Z",
-   "note": "ecosystems=['python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/scaso01/monster-search",
- "pinned_commit": "ee0df57d852e22aafce72a94ca5fa3a455d1f759",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/scaso01/monster-search.git",
- "store_size_mb": 0.7,
- "tags": 1,
- "integrity": "ok",
- "file_count": 138,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "930af0c8678b08f68ac5c7d57510a5d900598fdc"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "osint"
- ],
+ "description": "Ask one question, get answers from 34 search engines at once: web, academic, code, security, packages, WHOIS, news, video, AI, community, archive and shopping. Smart tiered, RRF-fused, free and sel...",
  "validation": {
-  "id": "github.com/scaso01/monster-search",
-  "checked_at": "2026-12-07T05:33:12Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/scaso01/monster-search",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "ee0df57d852e22aafce72a94ca5fa3a455d1f759",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/scaso01/monster-search",
-  "name": "monster-search",
-  "original_url": "https://github.com/scaso01/monster-search",
-  "canonical_url": "https://github.com/scaso01/monster-search",
-  "owner": "scaso01",
-  "host": "github.com",
-  "categories": [
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:12Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "ee0df57d852e22aafce72a94ca5fa3a455d1f759",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.7,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "ee0df57d852e22aafce72a94ca5fa3a455d1f759",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/scaso01/monster-search.git",
+  "store_size_mb": 0.7,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

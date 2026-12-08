@@ -1,134 +1,39 @@
 {
  "id": "github.com/cs-si/eodag",
  "name": "EODAG",
- "original_url": "https://github.com/CS-SI/eodag",
- "owner": "CS-SI",
- "repo": "eodag",
+ "canonical_url": "https://github.com/cs-si/eodag",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:42Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:43:10Z",
-   "note": "mirror 155.4 MB, 135 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:43:10Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:43:10Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/CS-SI/eodag",
- "pinned_commit": "0e10e0636c2d8303299dcb8719f66fa8c6ee7034",
- "default_branch": "develop",
- "store_path": "collection/_store/github.com/CS-SI/eodag.git",
- "store_size_mb": 155.4,
- "tags": 135,
- "integrity": "ok",
- "file_count": 382,
- "legal_files": [
-  "LICENSE",
-  "NOTICE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "docs/Makefile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "a0599f1aec29ca643c43e87b89729e4815b1bb42"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "satellite_air"
- ],
+ "description": "Earth Observation Data Access Gateway. Contribute to CS-SI/eodag development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/cs-si/eodag",
-  "checked_at": "2026-12-07T05:32:56Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/CS-SI/eodag",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "develop",
   "head_commit": "0e10e0636c2d8303299dcb8719f66fa8c6ee7034",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/cs-si/eodag",
-  "name": "EODAG",
-  "original_url": "https://github.com/CS-SI/eodag",
-  "canonical_url": "https://github.com/CS-SI/eodag",
-  "owner": "CS-SI",
-  "host": "github.com",
-  "categories": [
-   "satellite_air"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:56Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "develop",
-  "pinned_commit": "0e10e0636c2d8303299dcb8719f66fa8c6ee7034",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 155.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "0e10e0636c2d8303299dcb8719f66fa8c6ee7034",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/CS-SI/eodag.git",
+  "store_size_mb": 155.4,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

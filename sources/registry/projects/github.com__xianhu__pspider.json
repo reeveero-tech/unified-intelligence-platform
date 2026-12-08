@@ -1,0 +1,39 @@
+{
+ "id": "github.com/xianhu/pspider",
+ "name": "PSpider",
+ "canonical_url": "https://github.com/xianhu/pspider",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "简单易用的Python爬虫框架，QQ交流群：597510560. Contribute to xianhu/PSpider development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "19c3af7a3ec340137c22b8c27b66673f42feccbd",
+  "checked_at": "2026-12-08T00:52:20Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

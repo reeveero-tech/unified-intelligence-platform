@@ -1,0 +1,39 @@
+{
+ "id": "github.com/s-rah/onionscan",
+ "name": "Onionscan",
+ "canonical_url": "https://github.com/s-rah/onionscan",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "OnionScan is a free and open source tool for investigating the Dark Web. - s-rah/onionscan",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "da42865bb5b1a77df6d7a6fa212a86eeff814b61",
+  "checked_at": "2026-12-08T00:52:04Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

@@ -1,0 +1,39 @@
+{
+ "id": "github.com/ultrasecurity/webkiller",
+ "name": "webkiller",
+ "canonical_url": "https://github.com/ultrasecurity/webkiller",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "agentic recon &amp; exploitation engine for bug bounty &amp; pentest. - ultrasecurity/webkiller",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "d680598ded2232383c1d7a7419344df329946a91",
+  "checked_at": "2026-12-08T00:52:18Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

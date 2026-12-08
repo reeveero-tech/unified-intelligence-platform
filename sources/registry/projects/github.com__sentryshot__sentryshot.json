@@ -1,161 +1,39 @@
 {
  "id": "github.com/sentryshot/sentryshot",
  "name": "SentryShot",
- "original_url": "https://github.com/SentryShot/sentryshot",
- "owner": "SentryShot",
- "repo": "sentryshot",
+ "canonical_url": "https://github.com/sentryshot/sentryshot",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:01:00Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:01:00Z",
-   "note": "mirror 6.1 MB, 43 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:01:00Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:01:00Z",
-   "note": "ecosystems=['container', 'node', 'rust'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/SentryShot/sentryshot",
- "pinned_commit": "11d46073e7ae283b129fed07facc05fb1a94b307",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/SentryShot/sentryshot.git",
- "store_size_mb": 6.1,
- "tags": 43,
- "integrity": "ok",
- "file_count": 287,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "rust": [
-   "Cargo.toml",
-   "plugins/auth_basic/Cargo.toml",
-   "plugins/auth_none/Cargo.toml",
-   "plugins/motion/Cargo.toml",
-   "plugins/mqtt/Cargo.toml",
-   "plugins/object_detection/Cargo.toml",
-   "plugins/object_detection_tflite/Cargo.toml",
-   "plugins/thumb_scale/Cargo.toml",
-   "src/common/Cargo.toml",
-   "src/csv/Cargo.toml",
-   "src/env/Cargo.toml",
-   "src/eventdb/Cargo.toml",
-   "src/fs/Cargo.toml",
-   "src/handler/Cargo.toml",
-   "src/hls/Cargo.toml",
-   "src/log/Cargo.toml",
-   "src/make/Cargo.toml",
-   "src/monitor/Cargo.toml",
-   "src/monitor_groups/Cargo.toml",
-   "src/mp4/Cargo.toml",
-   "src/plugin/Cargo.toml",
-   "src/recdb/Cargo.toml",
-   "src/recording/Cargo.toml",
-   "src/rust-embed/Cargo.toml",
-   "src/sentryshot/Cargo.toml",
-   "src/streamer/Cargo.toml",
-   "src/vod/Cargo.toml",
-   "src/web/Cargo.toml"
-  ],
-  "container": [
-   "misc/Dockerfile"
-  ],
-  "node": [
-   "package-lock.json",
-   "package.json"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node",
-  "rust"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "354f94b6c276d8ecae7f666ca704e26fda070b36"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "cctv_nvr"
- ],
+ "description": "Video Management System. Mirror of Codeberg. Contribute to SentryShot/sentryshot development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/sentryshot/sentryshot",
-  "checked_at": "2026-12-07T05:33:13Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/SentryShot/sentryshot",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "11d46073e7ae283b129fed07facc05fb1a94b307",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/sentryshot/sentryshot",
-  "name": "SentryShot",
-  "original_url": "https://github.com/SentryShot/sentryshot",
-  "canonical_url": "https://github.com/SentryShot/sentryshot",
-  "owner": "SentryShot",
-  "host": "github.com",
-  "categories": [
-   "cctv_nvr"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:13Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node",
-   "rust"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "11d46073e7ae283b129fed07facc05fb1a94b307",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node,rust",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 6.1,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "11d46073e7ae283b129fed07facc05fb1a94b307",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/SentryShot/sentryshot.git",
+  "store_size_mb": 6.1,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

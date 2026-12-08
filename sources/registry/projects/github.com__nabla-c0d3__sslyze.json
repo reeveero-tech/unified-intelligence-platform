@@ -1,133 +1,39 @@
 {
  "id": "github.com/nabla-c0d3/sslyze",
  "name": "SSLyze",
- "original_url": "https://github.com/nabla-c0d3/sslyze",
- "owner": "nabla-c0d3",
- "repo": "sslyze",
+ "canonical_url": "https://github.com/nabla-c0d3/sslyze",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:50:19Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:50:21Z",
-   "note": "mirror 26.2 MB, 83 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:50:22Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:50:22Z",
-   "note": "ecosystems=['container', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/nabla-c0d3/sslyze",
- "pinned_commit": "c58ca56478e76f078bdf5f5efdd27ac269e3d889",
- "default_branch": "release",
- "store_path": "collection/_store/github.com/nabla-c0d3/sslyze.git",
- "store_size_mb": 26.2,
- "tags": 83,
- "integrity": "ok",
- "file_count": 223,
- "legal_files": [
-  "LICENSE.txt"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "python": [
-   "pyproject.toml",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "1c5de2e005f0a140518d3ef86da85dba1ddf105c"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "offensive_security"
- ],
+ "description": "Fast and powerful SSL/TLS scanning library. Contribute to nabla-c0d3/sslyze development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/nabla-c0d3/sslyze",
-  "checked_at": "2026-12-07T05:33:06Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/nabla-c0d3/sslyze",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "release",
   "head_commit": "c58ca56478e76f078bdf5f5efdd27ac269e3d889",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.txt",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/nabla-c0d3/sslyze",
-  "name": "SSLyze",
-  "original_url": "https://github.com/nabla-c0d3/sslyze",
-  "canonical_url": "https://github.com/nabla-c0d3/sslyze",
-  "owner": "nabla-c0d3",
-  "host": "github.com",
-  "categories": [
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:06Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "release",
-  "pinned_commit": "c58ca56478e76f078bdf5f5efdd27ac269e3d889",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 26.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "c58ca56478e76f078bdf5f5efdd27ac269e3d889",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/nabla-c0d3/sslyze.git",
+  "store_size_mb": 26.2,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

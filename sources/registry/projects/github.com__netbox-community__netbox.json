@@ -1,178 +1,39 @@
 {
  "id": "github.com/netbox-community/netbox",
  "name": "NetBox",
- "original_url": "https://github.com/netbox-community/netbox",
- "owner": "netbox-community",
- "repo": "netbox",
+ "canonical_url": "https://github.com/netbox-community/netbox",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:50:20Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:50:54Z",
-   "note": "mirror 292.7 MB, 388 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:50:56Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:50:56Z",
-   "note": "ecosystems=['node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/netbox-community/netbox",
- "pinned_commit": "40e32b63d22a56837556f5e14a31b33a80c884cf",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/netbox-community/netbox.git",
- "store_size_mb": 292.7,
- "tags": 388,
- "integrity": "ok",
- "file_count": 2328,
- "legal_files": [
-  "LICENSE.txt",
-  "NOTICE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "node": [
-   "netbox/project-static/package.json",
-   "netbox/project-static/yarn.lock"
-  ],
-  "python": [
-   "pyproject.toml",
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "colorama==0.4.6",
-  "Django==6.1.3",
-  "django-cors-headers==4.9.0",
-  "django-debug-toolbar==8.0.0",
-  "django-filter==26.2",
-  "django-htmx==1.29.0",
-  "django-mptt==0.18.0",
-  "django-pgware==1.0.0",
-  "django-prometheus==2.4.0",
-  "django-redis==7.0.0",
-  "django-rich==2.2.0",
-  "django-rq==4.2.0",
-  "django-storages==1.14.6",
-  "django-tables2==3.0.1",
-  "django-taggit==7.0.0",
-  "django-timezone-field==7.2.2",
-  "djangorestframework==3.18.3",
-  "drf-spectacular==0.30.0",
-  "drf-spectacular-sidecar==2026.10.1",
-  "feedparser==6.0.14",
-  "gunicorn==27.0.1",
-  "Jinja2==3.1.6",
-  "jsonschema==4.26.0",
-  "Markdown==3.11.3",
-  "mkdocs==1.6.1",
-  "mkdocstrings==1.0.8",
-  "mkdocstrings-python==2.0.11",
-  "netaddr==1.3.0",
-  "nh3==0.3.8",
-  "Pillow==13.0.0",
-  "psycopg[c,pool]==3.3.9",
-  "pymdown-extensions==12.1",
-  "PyYAML==6.0.4",
-  "redis==8.1.0",
-  "requests==2.34.2",
-  "rq==2.12.0",
-  "social-auth-app-django==6.1.0",
-  "social-auth-core==5.2.0",
-  "sorl-thumbnail==13.5.0",
-  "strawberry-graphql==0.341.2",
-  "strawberry-graphql-django==0.96.3",
-  "svgwrite==1.4.3",
-  "tablib==3.10.0",
-  "tzdata==2026.6",
-  "zensical==0.1.3"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "27b289ee3b30ed3b0643a1c78c2e8caec329dcd2"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "network_infra"
- ],
+ "description": "The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free: https://netboxlabs.com/products/free-netbox-cloud/ - netbox-community/netbox",
  "validation": {
-  "id": "github.com/netbox-community/netbox",
-  "checked_at": "2026-12-07T05:33:07Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/netbox-community/netbox",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "40e32b63d22a56837556f5e14a31b33a80c884cf",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.txt",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/netbox-community/netbox",
-  "name": "NetBox",
-  "original_url": "https://github.com/netbox-community/netbox",
-  "canonical_url": "https://github.com/netbox-community/netbox",
-  "owner": "netbox-community",
-  "host": "github.com",
-  "categories": [
-   "network_infra"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:07Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "node",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "40e32b63d22a56837556f5e14a31b33a80c884cf",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 292.7,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "40e32b63d22a56837556f5e14a31b33a80c884cf",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/netbox-community/netbox.git",
+  "store_size_mb": 292.7,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

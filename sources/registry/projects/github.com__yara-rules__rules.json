@@ -1,84 +1,39 @@
 {
  "id": "github.com/yara-rules/rules",
  "name": "YARA Rules",
- "original_url": "https://github.com/Yara-Rules/rules",
- "owner": "Yara-Rules",
- "repo": "rules",
+ "canonical_url": "https://github.com/yara-rules/rules",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:23Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:23Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/Yara-Rules/rules",
- "pinned_commit": "0f93570194a80d2f2032869055808b0ddcdfb360",
- "default_branch": "master",
- "categories": [
-  "malware_re"
- ],
+ "description": "Repository of yara rules. Contribute to Yara-Rules/rules development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/yara-rules/rules",
-  "checked_at": "2026-12-07T05:33:18Z",
-  "issues": [],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/Yara-Rules/rules",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "0f93570194a80d2f2032869055808b0ddcdfb360",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/yara-rules/rules",
-  "name": "YARA Rules",
-  "original_url": "https://github.com/Yara-Rules/rules",
-  "canonical_url": "https://github.com/Yara-Rules/rules",
-  "owner": "Yara-Rules",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-08T00:53:52Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "0f93570194a80d2f2032869055808b0ddcdfb360",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

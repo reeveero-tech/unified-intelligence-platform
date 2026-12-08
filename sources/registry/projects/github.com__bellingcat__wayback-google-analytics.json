@@ -1,156 +1,39 @@
 {
  "id": "github.com/bellingcat/wayback-google-analytics",
  "name": "Bellingcat Wayback Google Analytics",
- "original_url": "https://github.com/bellingcat/wayback-google-analytics",
- "owner": "bellingcat",
- "repo": "wayback-google-analytics",
+ "canonical_url": "https://github.com/bellingcat/wayback-google-analytics",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:01Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:01Z",
-   "note": "mirror 0.4 MB, 11 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:01Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:01Z",
-   "note": "ecosystems=['python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/bellingcat/wayback-google-analytics",
- "pinned_commit": "e697ce9d0e2594175867e911b03198ae986ffce6",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/bellingcat/wayback-google-analytics.git",
- "store_size_mb": 0.4,
- "tags": 11,
- "integrity": "ok",
- "file_count": 23,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "poetry.lock",
-   "pyproject.toml",
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "aiohttp==3.8.5",
-  "aiosignal==1.3.1",
-  "async-timeout==4.0.3",
-  "asyncio==3.4.3",
-  "asynctest==0.13.0",
-  "attrs==23.1.0",
-  "beautifulsoup4==4.12.2",
-  "certifi==2023.7.22",
-  "charset-normalizer==3.2.0",
-  "coverage==7.3.2",
-  "et-xmlfile==1.1.0",
-  "frozenlist==1.4.0",
-  "idna==3.4",
-  "multidict==6.0.4",
-  "numpy==1.26.0",
-  "openpyxl==3.1.2",
-  "pandas==2.1.1",
-  "python-dateutil==2.8.2",
-  "python-dotenv==1.0.0",
-  "pytz==2023.3.post1",
-  "requests==2.31.0",
-  "six==1.16.0",
-  "soupsieve==2.5",
-  "tzdata==2023.3",
-  "urllib3==2.0.6",
-  "XlsxWriter==3.1.5",
-  "yarl==1.9.2"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "1588e0399fa7c3db9dc24fd51796ca6b6cb0636f"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "osint",
-  "web_intel"
- ],
+ "description": "A lightweight tool for scraping current and historic Google Analytics data - bellingcat/wayback-google-analytics",
  "validation": {
-  "id": "github.com/bellingcat/wayback-google-analytics",
-  "checked_at": "2026-12-07T05:32:53Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/bellingcat/wayback-google-analytics",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "e697ce9d0e2594175867e911b03198ae986ffce6",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/bellingcat/wayback-google-analytics",
-  "name": "Bellingcat Wayback Google Analytics",
-  "original_url": "https://github.com/bellingcat/wayback-google-analytics",
-  "canonical_url": "https://github.com/bellingcat/wayback-google-analytics",
-  "owner": "bellingcat",
-  "host": "github.com",
-  "categories": [
-   "osint",
-   "web_intel"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:53Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "e697ce9d0e2594175867e911b03198ae986ffce6",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "e697ce9d0e2594175867e911b03198ae986ffce6",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/bellingcat/wayback-google-analytics.git",
+  "store_size_mb": 0.4,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

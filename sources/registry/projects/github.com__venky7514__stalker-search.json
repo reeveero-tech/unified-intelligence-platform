@@ -1,0 +1,39 @@
+{
+ "id": "github.com/venky7514/stalker-search",
+ "name": "Stalker-Search",
+ "canonical_url": "https://github.com/venky7514/stalker-search",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Local OSINT privacy scanner to find and remove your exposed personal data, documents, and contact leaks online before stalkers can find them. - Venky7514/Stalker-Search",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "78a39e30225d168cd7352ac4fa4982ff2a6f694e",
+  "checked_at": "2026-12-08T00:52:18Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

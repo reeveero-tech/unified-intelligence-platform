@@ -1,90 +1,39 @@
 {
  "id": "github.com/geoserver/geoserver",
  "name": "GeoServer",
- "original_url": "https://github.com/geoserver/geoserver",
- "owner": "geoserver",
- "repo": "geoserver",
+ "canonical_url": "https://github.com/geoserver/geoserver",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 728796,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:37Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:44:37Z",
-   "note": "repository ~712 MB exceeds this host's per-repo cap 300 MB; deferred"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:47:35Z",
-   "note": "repository ~712 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/geoserver/geoserver",
- "pinned_commit": "9772246efb8f521492939b3ad28632a8c1e2588a",
- "default_branch": "main",
- "categories": [
-  "geoint"
- ],
+ "description": "Official GeoServer repository. Contribute to geoserver/geoserver development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/geoserver/geoserver",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/geoserver/geoserver",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "9772246efb8f521492939b3ad28632a8c1e2588a",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/geoserver/geoserver",
-  "name": "GeoServer",
-  "original_url": "https://github.com/geoserver/geoserver",
-  "canonical_url": "https://github.com/geoserver/geoserver",
-  "owner": "geoserver",
-  "host": "github.com",
-  "categories": [
-   "geoint"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "9772246efb8f521492939b3ad28632a8c1e2588a",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~712 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

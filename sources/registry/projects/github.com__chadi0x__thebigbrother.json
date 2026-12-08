@@ -1,184 +1,39 @@
 {
  "id": "github.com/chadi0x/thebigbrother",
  "name": "The Big Brother",
- "original_url": "https://github.com/chadi0x/TheBigBrother",
- "owner": "chadi0x",
- "repo": "TheBigBrother",
+ "canonical_url": "https://github.com/chadi0x/thebigbrother",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:39Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:40Z",
-   "note": "mirror 5.0 MB, 0 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:40Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:40Z",
-   "note": "ecosystems=['c_cpp', 'container', 'node', 'python'] hooks=1 secrets=2"
-  }
- ],
- "canonical_url": "https://github.com/chadi0x/TheBigBrother",
- "pinned_commit": "e62667a3166d64a5a9df9872d4b50d4f7e72e17f",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/chadi0x/TheBigBrother.git",
- "store_size_mb": 5.0,
- "tags": 0,
- "integrity": "ok",
- "file_count": 292,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "docker-compose.yml"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "python": [
-   "pyproject.toml",
-   "requirements.txt"
-  ],
-  "node": [
-   "web/package-lock.json",
-   "web/package.json"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "python_requirements": [
-  "fastapi>=0.104.0",
-  "uvicorn>=0.24.0",
-  "requests>=2.31.0",
-  "beautifulsoup4>=4.12.0",
-  "playwright==1.49.0",
-  "duckduckgo-search>=3.9.0",
-  "tomli>=2.0.0",
-  "pandas>=2.0.0",
-  "requests-futures>=1.0.0",
-  "colorama>=0.4.6",
-  "openpyxl>=3.1.0",
-  "holehe>=1.60",
-  "phonenumbers>=8.12.0",
-  "dnspython>=2.4.0",
-  "pyvis>=0.3.0",
-  "networkx>=3.0.0",
-  "Pillow>=9.0.0",
-  "python-whois>=0.9.0",
-  "python-multipart>=0.0.6",
-  "aiohttp>=3.9.0",
-  "psutil>=5.9.0",
-  "reportlab>=4.0,<4.1",
-  "yara-python>=4.5,<5"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "tests/test_core.py"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "the_big_brother/core/legacy_adapters.py"
-   }
-  ]
- },
- "root_commits": [
-  "d7c0714ae9516bb2841b8507bac532cc701817a1"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "osint"
- ],
+ "description": "The Big Brother is a weaponized OSINT platform featuring username enumeration (473+ platforms), quad-vector visual intelligence, Sky Radar tracking, crypto wallet analysis, SSL intelligence, digita...",
  "validation": {
-  "id": "github.com/chadi0x/thebigbrother",
-  "checked_at": "2026-12-07T05:32:55Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/chadi0x/TheBigBrother",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "e62667a3166d64a5a9df9872d4b50d4f7e72e17f",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/chadi0x/thebigbrother",
-  "name": "The Big Brother",
-  "original_url": "https://github.com/chadi0x/TheBigBrother",
-  "canonical_url": "https://github.com/chadi0x/TheBigBrother",
-  "owner": "chadi0x",
-  "host": "github.com",
-  "categories": [
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:55Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
   "pinned_commit": "e62667a3166d64a5a9df9872d4b50d4f7e72e17f",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/chadi0x/TheBigBrother.git",
   "store_size_mb": 5.0,
-  "submodules": 0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 2,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

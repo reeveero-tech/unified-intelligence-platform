@@ -1,0 +1,39 @@
+{
+ "id": "github.com/oxylabs/how-to-scrape-google-scholar",
+ "name": "how-to-scrape-google-scholar",
+ "canonical_url": "https://github.com/oxylabs/how-to-scrape-google-scholar",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A guide for extracting titles, authors, and citations from Google Scholar using Python and Oxylabs SERP Scraper API. - oxylabs/how-to-scrape-google-scholar",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "f9319dc50fb42986d48b94bcacaaeda5244f0fde",
+  "checked_at": "2026-12-08T00:51:57Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

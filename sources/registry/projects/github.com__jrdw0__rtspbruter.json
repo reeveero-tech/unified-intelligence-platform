@@ -1,0 +1,39 @@
+{
+ "id": "github.com/jrdw0/rtspbruter",
+ "name": "rtspBruter",
+ "canonical_url": "https://github.com/jrdw0/rtspbruter",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "RtspBruter is a RTSP(Real Time Streaming Protocol) brute  - JrDw0/rtspBruter",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "c7a212826f045f06dccc1303a1608a8a31ccaffd",
+  "checked_at": "2026-12-08T00:51:35Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

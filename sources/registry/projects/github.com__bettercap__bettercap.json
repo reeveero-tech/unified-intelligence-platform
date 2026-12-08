@@ -1,137 +1,39 @@
 {
  "id": "github.com/bettercap/bettercap",
  "name": "Bettercap",
- "original_url": "https://github.com/bettercap/bettercap",
- "owner": "bettercap",
- "repo": "bettercap",
+ "canonical_url": "https://github.com/bettercap/bettercap",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:01Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:02Z",
-   "note": "mirror 32.5 MB, 58 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:04Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:04Z",
-   "note": "ecosystems=['c_cpp', 'container', 'go'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/bettercap/bettercap",
- "pinned_commit": "8abcadf56bc1875b7ef36ae69069cbb9783ec1b2",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/bettercap/bettercap.git",
- "store_size_mb": 32.5,
- "tags": 58,
- "integrity": "ok",
- "file_count": 2402,
- "legal_files": [
-  "LICENSE.md"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "go": [
-   "go.mod"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "go"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "0091ffdbb3602eabc11db65129ad4785792db908"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "network_infra"
- ],
+ "description": "The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks. - bettercap/bettercap",
  "validation": {
-  "id": "github.com/bettercap/bettercap",
-  "checked_at": "2026-12-07T05:32:54Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/bettercap/bettercap",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "8abcadf56bc1875b7ef36ae69069cbb9783ec1b2",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/bettercap/bettercap",
-  "name": "Bettercap",
-  "original_url": "https://github.com/bettercap/bettercap",
-  "canonical_url": "https://github.com/bettercap/bettercap",
-  "owner": "bettercap",
-  "host": "github.com",
-  "categories": [
-   "network_infra"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:32:54Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "go"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "8abcadf56bc1875b7ef36ae69069cbb9783ec1b2",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,go",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 32.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "8abcadf56bc1875b7ef36ae69069cbb9783ec1b2",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/bettercap/bettercap.git",
+  "store_size_mb": 32.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

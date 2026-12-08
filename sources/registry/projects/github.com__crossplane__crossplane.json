@@ -1,128 +1,39 @@
 {
  "id": "github.com/crossplane/crossplane",
  "name": "Crossplane",
- "original_url": "https://github.com/crossplane/crossplane",
- "owner": "crossplane",
- "repo": "crossplane",
+ "canonical_url": "https://github.com/crossplane/crossplane",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:42Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:52Z",
-   "note": "mirror 122.5 MB, 256 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:54Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:54Z",
-   "note": "ecosystems=['go'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/crossplane/crossplane",
- "pinned_commit": "ced9af6c684dc659f8b20468feb4f30595ddf279",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/crossplane/crossplane.git",
- "store_size_mb": 122.5,
- "tags": 256,
- "integrity": "ok",
- "file_count": 1037,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "go": [
-   "apis/go.mod",
-   "go.mod"
-  ]
- },
- "ecosystems": [
-  "go"
- ],
- "install_hooks_flagged": [
-  "install.sh"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "f92ce44ae94720923f67a10eaeb152c61429c3a1"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "automation_orchestration"
- ],
+ "description": "The Cloud Native Control Plane. Contribute to crossplane/crossplane development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/crossplane/crossplane",
-  "checked_at": "2026-12-07T05:32:56Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/crossplane/crossplane",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "ced9af6c684dc659f8b20468feb4f30595ddf279",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/crossplane/crossplane",
-  "name": "Crossplane",
-  "original_url": "https://github.com/crossplane/crossplane",
-  "canonical_url": "https://github.com/crossplane/crossplane",
-  "owner": "crossplane",
-  "host": "github.com",
-  "categories": [
-   "automation_orchestration"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:56Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "go"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "ced9af6c684dc659f8b20468feb4f30595ddf279",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:go",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 122.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "install.sh"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "ced9af6c684dc659f8b20468feb4f30595ddf279",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/crossplane/crossplane.git",
+  "store_size_mb": 122.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,0 +1,39 @@
+{
+ "id": "github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+ "name": "google-ads-meta-ads-mcp",
+ "canonical_url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor &amp;amp; n8n: OAuth login, no API keys, appro...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "a4911a848c5c698484f6d02b84e1585010895a44",
+  "checked_at": "2026-12-08T00:51:31Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

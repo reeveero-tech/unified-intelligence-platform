@@ -1,0 +1,39 @@
+{
+ "id": "github.com/sharsil/mailcat",
+ "name": "mailcat",
+ "canonical_url": "https://github.com/sharsil/mailcat",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Find existing email addresses by nickname using API/SMTP checking methods without user notification. Please, don&#39;t hesitate to improve cat&#39;s job! 🐱🔎 📬 - sharsil/mailcat",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "7f61a59b68c594ea894bfc364517f08d23b07752",
+  "checked_at": "2026-12-08T00:52:05Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

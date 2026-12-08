@@ -1,148 +1,39 @@
 {
  "id": "github.com/giovabal/pulpit",
  "name": "Pulpit",
- "original_url": "https://github.com/giovabal/pulpit",
- "owner": "giovabal",
- "repo": "pulpit",
+ "canonical_url": "https://github.com/giovabal/pulpit",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:41Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:44Z",
-   "note": "mirror 23.0 MB, 31 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:45Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:45Z",
-   "note": "ecosystems=['node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/giovabal/pulpit",
- "pinned_commit": "4ae685b60a4ecaa391c2e0fc09922337ef29dbac",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/giovabal/pulpit.git",
- "store_size_mb": 23.0,
- "tags": 31,
- "integrity": "ok",
- "file_count": 494,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "node": [
-   "package.json"
-  ],
-  "python": [
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "djangorestframework==3.18.3",
-  "fa2==1.1.2",
-  "django==6.1.3",
-  "django-admin-logs==1.5.0",
-  "django-colorfield==0.14.0",
-  "django-extensions==4.1",
-  "python-decouple==3.8",
-  "tomlkit>=0.13",
-  "rich>=13  # progress bars + summary tables for export_installation.py (imported optionally; plain fallback if absent)",
-  "telethon==1.46.0",
-  "pypalettes==0.2.2",
-  "colorcet==3.2.1",
-  "leidenalg==0.12.0",
-  "openpyxl==3.1.5",
-  "umap-learn==0.5.12",
-  "pandas==3.0.6",
-  "networkx==3.7",
-  "numpy>=1.26"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "f3dd3c50e4c460b4ef0ffbfb3537d10792bbacfb"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "socmint"
- ],
+ "description": "OSINT tool that crawls Telegram channels, builds a directed reference graph, and exports data, stats and an interactive network map for political communication research. - giovabal/pulpit",
  "validation": {
-  "id": "github.com/giovabal/pulpit",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/giovabal/pulpit",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "4ae685b60a4ecaa391c2e0fc09922337ef29dbac",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/giovabal/pulpit",
-  "name": "Pulpit",
-  "original_url": "https://github.com/giovabal/pulpit",
-  "canonical_url": "https://github.com/giovabal/pulpit",
-  "owner": "giovabal",
-  "host": "github.com",
-  "categories": [
-   "socmint"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "node",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "4ae685b60a4ecaa391c2e0fc09922337ef29dbac",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 23.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "4ae685b60a4ecaa391c2e0fc09922337ef29dbac",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/giovabal/pulpit.git",
+  "store_size_mb": 23.0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

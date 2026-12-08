@@ -1,135 +1,39 @@
 {
  "id": "github.com/kevthehermit/ratdecoders",
  "name": "RATDecoders",
- "original_url": "https://github.com/kevthehermit/RATDecoders",
- "owner": "kevthehermit",
- "repo": "RATDecoders",
+ "canonical_url": "https://github.com/kevthehermit/ratdecoders",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:22Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:22Z",
-   "note": "mirror 0.5 MB, 0 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:22Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:22Z",
-   "note": "ecosystems=['python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/kevthehermit/RATDecoders",
- "pinned_commit": "d675ba1c06e6dd8365149c9ee8a8db1a6e5e508e",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/kevthehermit/RATDecoders.git",
- "store_size_mb": 0.5,
- "tags": 0,
- "integrity": "ok",
- "file_count": 111,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "requirements.txt",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "python_requirements": [
-  "pefile",
-  "pbkdf2",
-  "javaobj-py3",
-  "pycrypto",
-  "androguard"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "491db4ff2533358abde7e1d20af4feeec24b30a9"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "Python Decoders for Common Remote Access Trojans. Contribute to kevthehermit/RATDecoders development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/kevthehermit/ratdecoders",
-  "checked_at": "2026-12-07T05:33:02Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/kevthehermit/RATDecoders",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "d675ba1c06e6dd8365149c9ee8a8db1a6e5e508e",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/kevthehermit/ratdecoders",
-  "name": "RATDecoders",
-  "original_url": "https://github.com/kevthehermit/RATDecoders",
-  "canonical_url": "https://github.com/kevthehermit/RATDecoders",
-  "owner": "kevthehermit",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:02Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "d675ba1c06e6dd8365149c9ee8a8db1a6e5e508e",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "d675ba1c06e6dd8365149c9ee8a8db1a6e5e508e",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/kevthehermit/RATDecoders.git",
+  "store_size_mb": 0.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

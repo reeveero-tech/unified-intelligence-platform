@@ -1,0 +1,39 @@
+{
+ "id": "github.com/0xayb3rk/torscraper",
+ "name": "TorScraper",
+ "canonical_url": "https://github.com/0xayb3rk/torscraper",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "A tor network scraper built with Go for automated .onion service intelligence, featuring YAML-based target processing, SOCKS5 proxy routing, and automated collection of HTML and full-page screensho...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "9fd773d2831d5e15b92bc36e53bfca49e7c59ead",
+  "checked_at": "2026-12-08T00:51:00Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

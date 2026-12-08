@@ -1,182 +1,39 @@
 {
  "id": "github.com/jarryshaw/darc",
  "name": "darc",
- "original_url": "https://github.com/JarryShaw/darc",
- "owner": "JarryShaw",
- "repo": "darc",
+ "canonical_url": "https://github.com/jarryshaw/darc",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:05Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:14Z",
-   "note": "mirror 298.8 MB, 142 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:33Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:33Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=2 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/JarryShaw/darc",
- "pinned_commit": "320a83b425121f70ca5eaf7698536da6ce0e8d1e",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/JarryShaw/darc.git",
- "store_size_mb": 298.8,
- "tags": 142,
- "integrity": "ok",
- "file_count": 244,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": true,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "demo/deploy/Dockerfile",
-   "demo/deploy/docker-compose.yml",
-   "docker-compose.yml",
-   "docker/Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile",
-   "docs/Makefile"
-  ],
-  "python": [
-   "Pipfile",
-   "conda/requirements.txt",
-   "demo/deploy/Pipfile",
-   "docs/requirements.txt",
-   "pyproject.toml",
-   "requirements.txt",
-   "setup.cfg",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile",
-  "setup.py"
- ],
- "python_requirements": [
-  "beautifulsoup4[html5lib]==4.15.0; python_full_version >= '3.7.0'",
-  "cached-property==2.0.1; python_version >= '3.8'",
-  "certifi==2026.7.22; python_version >= '3.7'",
-  "cffi==2.1.1; python_version >= '3.10'",
-  "charset-normalizer==3.5.1; python_version >= '3.7'",
-  "cryptography==50.0.0; python_version >= '3.9' and python_full_version not in '3.9.0, 3.9.1'",
-  "file-magic==0.4.1; python_version >= '2.7'",
-  "hiredis==3.4.1; python_version >= '3.8'",
-  "html5lib==1.1; python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3, 3.4'",
-  "idna==3.19; python_version >= '3.9'",
-  "mmh3==5.2.1; python_version >= '3.10'",
-  "peewee==4.3.0; python_version >= '3.8'",
-  "pottery==3.0.1; python_version >= '3.9' and python_version < '4'",
-  "psutil==7.2.2; python_version >= '3.6'",
-  "pycparser==3.0; python_version >= '3.10'",
-  "pymysql[rsa]==1.2.0; python_version >= '3.9'",
-  "pysocks==1.7.1; python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3'",
-  "python-datauri==3.0.2",
-  "redis[hiredis]==8.1.0; python_version >= '3.10'",
-  "requests[socks]==2.34.2; python_version >= '3.10'",
-  "requests-futures==1.0.2",
-  "selenium==3.141.0",
-  "six==1.17.0; python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2'",
-  "soupsieve==2.9.2; python_version >= '3.10'",
-  "stem==1.8.2",
-  "typing-extensions==4.16.0; python_version >= '3.9'",
-  "urllib3==2.7.0; python_version >= '3.10'",
-  "webencodings==0.6.1; python_version >= '3.10'"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "7e71eef6d8039b007848471fc76bc06cf9efab87"
- ],
- "lfs_fetch": "ok",
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "darkweb_tor"
- ],
+ "description": "Darkweb Crawler Project. Contribute to JarryShaw/darc development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/jarryshaw/darc",
-  "checked_at": "2026-12-07T05:33:01Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/JarryShaw/darc",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "320a83b425121f70ca5eaf7698536da6ce0e8d1e",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/jarryshaw/darc",
-  "name": "darc",
-  "original_url": "https://github.com/JarryShaw/darc",
-  "canonical_url": "https://github.com/JarryShaw/darc",
-  "owner": "JarryShaw",
-  "host": "github.com",
-  "categories": [
-   "darkweb_tor"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:33:01Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "master",
-  "pinned_commit": "320a83b425121f70ca5eaf7698536da6ce0e8d1e",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 298.8,
-  "submodules": 0,
-  "uses_lfs": true,
-  "install_hooks_flagged": [
-   "Makefile",
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "320a83b425121f70ca5eaf7698536da6ce0e8d1e",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/JarryShaw/darc.git",
+  "store_size_mb": 298.8,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": true,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

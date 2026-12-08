@@ -1,155 +1,39 @@
 {
  "id": "github.com/semgrep/semgrep",
  "name": "Semgrep",
- "original_url": "https://github.com/semgrep/semgrep",
- "owner": "semgrep",
- "repo": "semgrep",
+ "canonical_url": "https://github.com/semgrep/semgrep",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:59Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:01:26Z",
-   "note": "mirror 215.7 MB, 378 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:01:34Z",
-   "note": "LGPL-2.1"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:01:34Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=2 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/semgrep/semgrep",
- "pinned_commit": "f769b01a94fbe8cb4f71bc71a6590f37c0596b0a",
- "default_branch": "develop",
- "store_path": "collection/_store/github.com/semgrep/semgrep.git",
- "store_size_mb": 215.7,
- "tags": 378,
- "integrity": "ok",
- "file_count": 13087,
- "legal_files": [
-  "COPYRIGHT",
-  "LICENSE"
- ],
- "submodules": [
-  {
-   "path": "tests/semgrep-rules",
-   "url": "https://github.com/returntocorp/semgrep-rules.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   ".github/workflows/Makefile",
-   "Makefile",
-   "cli/Makefile",
-   "perf/Makefile",
-   "src/spacegrep/Makefile"
-  ],
-  "container": [
-   "Dockerfile"
-  ],
-  "python": [
-   "cli/pyproject.toml",
-   "cli/setup.py",
-   "scripts/release/pyproject.toml",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile",
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "d4ba95267a55a137df4d638bc8766393d2e7f599",
-  "4e609fce8929c21c8f3b953ec96b4a3dba616383"
- ],
- "license_spdx": [
-  "LGPL-2.1"
- ],
- "categories": [
-  "defensive_monitoring"
- ],
+ "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code. - semgrep/semgrep",
  "validation": {
-  "id": "github.com/semgrep/semgrep",
-  "checked_at": "2026-12-07T05:33:13Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/semgrep/semgrep",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "develop",
   "head_commit": "f769b01a94fbe8cb4f71bc71a6590f37c0596b0a",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "LGPL-2.1"
-   }
-  ],
-  "license_spdx": [
-   "LGPL-2.1"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/semgrep/semgrep",
-  "name": "Semgrep",
-  "original_url": "https://github.com/semgrep/semgrep",
-  "canonical_url": "https://github.com/semgrep/semgrep",
-  "owner": "semgrep",
-  "host": "github.com",
-  "categories": [
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "LGPL-2.1"
-  ],
+  "checked_at": "2026-12-07T05:33:13Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "LGPL-2.1"
   ],
-  "default_branch": "develop",
-  "pinned_commit": "f769b01a94fbe8cb4f71bc71a6590f37c0596b0a",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 215.7,
-  "submodules": 1,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile",
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "f769b01a94fbe8cb4f71bc71a6590f37c0596b0a",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/semgrep/semgrep.git",
+  "store_size_mb": 215.7,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 1,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

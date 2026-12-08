@@ -1,124 +1,39 @@
 {
  "id": "github.com/node-red/node-red",
  "name": "Node-RED",
- "original_url": "https://github.com/node-red/node-red",
- "owner": "node-red",
- "repo": "node-red",
+ "canonical_url": "https://github.com/node-red/node-red",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:50:24Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:50:40Z",
-   "note": "mirror 130.6 MB, 225 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:50:42Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:50:42Z",
-   "note": "ecosystems=['node'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/node-red/node-red",
- "pinned_commit": "cb41af94cd1e0bece24280e49b846ec5d6e85e47",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/node-red/node-red.git",
- "store_size_mb": 130.6,
- "tags": 225,
- "integrity": "ok",
- "file_count": 1551,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "node": [
-   "package-lock.json",
-   "package.json"
-  ]
- },
- "ecosystems": [
-  "node"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "32796dd74ca2525e3fea302e79ff3fc596bb1bf3"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "automation_orchestration"
- ],
+ "description": "Low-code programming for event-driven applications - node-red/node-red",
  "validation": {
-  "id": "github.com/node-red/node-red",
-  "checked_at": "2026-12-07T05:33:07Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/node-red/node-red",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "cb41af94cd1e0bece24280e49b846ec5d6e85e47",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/node-red/node-red",
-  "name": "Node-RED",
-  "original_url": "https://github.com/node-red/node-red",
-  "canonical_url": "https://github.com/node-red/node-red",
-  "owner": "node-red",
-  "host": "github.com",
-  "categories": [
-   "automation_orchestration"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:07Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "node"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "cb41af94cd1e0bece24280e49b846ec5d6e85e47",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 130.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "cb41af94cd1e0bece24280e49b846ec5d6e85e47",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/node-red/node-red.git",
+  "store_size_mb": 130.6,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

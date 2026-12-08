@@ -1,126 +1,41 @@
 {
  "id": "github.com/security-onion-solutions/securityonion",
  "name": "Security Onion",
- "original_url": "https://github.com/Security-Onion-Solutions/securityonion",
- "owner": "Security-Onion-Solutions",
- "repo": "securityonion",
+ "canonical_url": "https://github.com/security-onion-solutions/securityonion",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:58Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:01:05Z",
-   "note": "mirror 85.1 MB, 131 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:01:07Z",
-   "note": "license status restricted: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:01:07Z",
-   "note": "ecosystems=[] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/Security-Onion-Solutions/securityonion",
- "pinned_commit": "eb17d45a4cd54233eaa8eebd528df47cea1efea2",
- "default_branch": "3/main",
- "store_path": "collection/_store/github.com/Security-Onion-Solutions/securityonion.git",
- "store_size_mb": 85.1,
- "tags": 131,
- "integrity": "ok",
- "file_count": 1759,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {},
- "ecosystems": [],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "44831f7f3569f3089a5120d1fc5ef754ebca6e37"
- ],
- "license_spdx": [
-  "Elastic-2.0"
- ],
- "review_reasons": [
-  "license: restricted"
- ],
- "categories": [
-  "darkweb_tor",
-  "defensive_monitoring"
- ],
+ "description": "Security Onion is a free and open platform for threat hunting, enterprise security monitoring, and log management. It includes our own interfaces for alerting, dashboards, hunting, PCAP, detections...",
  "validation": {
-  "id": "github.com/security-onion-solutions/securityonion",
-  "checked_at": "2026-12-07T05:33:13Z",
-  "issues": [
-   "source-available / restricted license: ['Elastic-2.0']"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/Security-Onion-Solutions/securityonion",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "3/main",
   "head_commit": "eb17d45a4cd54233eaa8eebd528df47cea1efea2",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Elastic-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Elastic-2.0"
-  ],
-  "license_status": "restricted"
- },
- "summary": {
-  "id": "github.com/security-onion-solutions/securityonion",
-  "name": "Security Onion",
-  "original_url": "https://github.com/Security-Onion-Solutions/securityonion",
-  "canonical_url": "https://github.com/Security-Onion-Solutions/securityonion",
-  "owner": "Security-Onion-Solutions",
-  "host": "github.com",
-  "categories": [
-   "darkweb_tor",
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "Elastic-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:13Z",
   "license_status": "restricted",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "3/main",
-  "pinned_commit": "eb17d45a4cd54233eaa8eebd528df47cea1efea2",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 85.1,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [
+   "Elastic-2.0"
+  ],
   "issues": [
-   "source-available / restricted license: ['Elastic-2.0']",
-   "license: restricted",
-   "ecosystems=[] hooks=0 secrets=0"
+   "source-available / restricted license: ['Elastic-2.0']"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "pinned_commit": "eb17d45a4cd54233eaa8eebd528df47cea1efea2",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/Security-Onion-Solutions/securityonion.git",
+  "store_size_mb": 85.1,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

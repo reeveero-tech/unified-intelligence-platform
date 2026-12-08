@@ -1,0 +1,41 @@
+{
+ "id": "github.com/ang13t/satintel",
+ "name": "SatIntel",
+ "canonical_url": "https://github.com/ang13t/satintel",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "SatIntel is an OSINT tool for Satellites 🛰. Extract satellite telemetry, receive orbital predictions, and parse TLEs 🔭 - ANG13T/SatIntel",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "dbd28b5227830ac18abbd87c67a435cceb16bc0f",
+  "checked_at": "2026-12-08T00:51:05Z",
+  "license_status": "no_license_file",
+  "license_spdx": [
+   "NOASSERTION"
+  ],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

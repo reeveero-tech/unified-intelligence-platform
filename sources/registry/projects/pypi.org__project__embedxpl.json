@@ -1,0 +1,39 @@
+{
+ "id": "pypi.org/project/embedxpl",
+ "name": "embedxpl",
+ "canonical_url": "https://pypi.org/project/embedxpl/",
+ "host": "pypi.org",
+ "vcs": "unknown",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "not_a_git_repository_url",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": null,
+  "head_commit": null,
+  "checked_at": "2026-12-08T00:52:24Z",
+  "license_status": "needs_review",
+  "license_spdx": [],
+  "issues": [
+   "URL is a project homepage, not a repository; upstream source location must be resolved manually"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

@@ -1,129 +1,39 @@
 {
  "id": "github.com/itzcrazykns/vane",
  "name": "Vane",
- "original_url": "https://github.com/ItzCrazyKns/Vane",
- "owner": "ItzCrazyKns",
- "repo": "Vane",
+ "canonical_url": "https://github.com/itzcrazykns/vane",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:05Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:12Z",
-   "note": "mirror 158.0 MB, 39 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:15Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:15Z",
-   "note": "ecosystems=['container', 'node'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/ItzCrazyKns/Vane",
- "pinned_commit": "81b04e803e4b286f5be6b4a937d4d5904542b298",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/ItzCrazyKns/Vane.git",
- "store_size_mb": 158.0,
- "tags": 39,
- "integrity": "ok",
- "file_count": 238,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "node": [
-   "package.json",
-   "yarn.lock"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "d1c74c861e669325d2b5dbe07c0745bd235655b9"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "uncategorized"
- ],
+ "description": "Vane is an AI-powered answering engine. Contribute to ItzCrazyKns/Vane development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/itzcrazykns/vane",
-  "checked_at": "2026-12-07T05:33:01Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ItzCrazyKns/Vane",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "81b04e803e4b286f5be6b4a937d4d5904542b298",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/itzcrazykns/vane",
-  "name": "Vane",
-  "original_url": "https://github.com/ItzCrazyKns/Vane",
-  "canonical_url": "https://github.com/ItzCrazyKns/Vane",
-  "owner": "ItzCrazyKns",
-  "host": "github.com",
-  "categories": [
-   "uncategorized"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:01Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "81b04e803e4b286f5be6b4a937d4d5904542b298",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 158.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "81b04e803e4b286f5be6b4a937d4d5904542b298",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ItzCrazyKns/Vane.git",
+  "store_size_mb": 158.0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

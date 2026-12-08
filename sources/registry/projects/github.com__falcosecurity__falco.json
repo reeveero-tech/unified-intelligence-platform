@@ -1,152 +1,39 @@
 {
  "id": "github.com/falcosecurity/falco",
  "name": "Falco",
- "original_url": "https://github.com/falcosecurity/falco",
- "owner": "falcosecurity",
- "repo": "falco",
+ "canonical_url": "https://github.com/falcosecurity/falco",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:10Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:17Z",
-   "note": "mirror 104.4 MB, 198 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:18Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:18Z",
-   "note": "ecosystems=['c_cpp', 'container'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/falcosecurity/falco",
- "pinned_commit": "86a8aa549286c57eeb13f1e6ac9051291dafa820",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/falcosecurity/falco.git",
- "store_size_mb": 104.4,
- "tags": 198,
- "integrity": "ok",
- "file_count": 412,
- "legal_files": [
-  "COPYING",
-  "LICENSE"
- ],
- "submodules": [
-  {
-   "path": "submodules/falcosecurity-rules",
-   "url": "https://github.com/falcosecurity/rules.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "CMakeLists.txt",
-   "Makefile",
-   "scripts/CMakeLists.txt",
-   "unit_tests/CMakeLists.txt",
-   "userspace/engine/CMakeLists.txt",
-   "userspace/falco/CMakeLists.txt"
-  ],
-  "container": [
-   "docker/driver-loader-buster/Dockerfile",
-   "docker/driver-loader/Dockerfile",
-   "docker/falco-debian/Dockerfile",
-   "docker/falco/Dockerfile"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "4bd8a9d4019839a371d5b7968b583e9b05073c72"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "defensive_monitoring"
- ],
+ "description": "Cloud Native Runtime Security. Contribute to falcosecurity/falco development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/falcosecurity/falco",
-  "checked_at": "2026-12-07T05:32:58Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/falcosecurity/falco",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "86a8aa549286c57eeb13f1e6ac9051291dafa820",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   },
-   {
-    "file": "COPYING",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/falcosecurity/falco",
-  "name": "Falco",
-  "original_url": "https://github.com/falcosecurity/falco",
-  "canonical_url": "https://github.com/falcosecurity/falco",
-  "owner": "falcosecurity",
-  "host": "github.com",
-  "categories": [
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:58Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "86a8aa549286c57eeb13f1e6ac9051291dafa820",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 104.4,
-  "submodules": 1,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "86a8aa549286c57eeb13f1e6ac9051291dafa820",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/falcosecurity/falco.git",
+  "store_size_mb": 104.4,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 1,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

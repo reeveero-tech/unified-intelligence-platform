@@ -1,84 +1,39 @@
 {
  "id": "github.com/werwolv/imhex",
  "name": "ImHex",
- "original_url": "https://github.com/WerWolv/ImHex",
- "owner": "WerWolv",
- "repo": "ImHex",
+ "canonical_url": "https://github.com/werwolv/imhex",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:23Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:23Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/WerWolv/ImHex",
- "pinned_commit": "59f1b314f54fee1f5a42ad54687ddc72190b1bb9",
- "default_branch": "master",
- "categories": [
-  "malware_re"
- ],
+ "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM. - WerWolv/ImHex",
  "validation": {
-  "id": "github.com/werwolv/imhex",
-  "checked_at": "2026-12-07T05:33:17Z",
-  "issues": [],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/WerWolv/ImHex",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
-  "head_commit": "59f1b314f54fee1f5a42ad54687ddc72190b1bb9",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/werwolv/imhex",
-  "name": "ImHex",
-  "original_url": "https://github.com/WerWolv/ImHex",
-  "canonical_url": "https://github.com/WerWolv/ImHex",
-  "owner": "WerWolv",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "head_commit": "eda1784bc570d0d246e7f1701c954e7b7f5e7f82",
+  "checked_at": "2026-12-08T00:53:49Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "59f1b314f54fee1f5a42ad54687ddc72190b1bb9",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,87 +1,39 @@
 {
  "id": "github.com/opensearch-project/opensearch",
  "name": "OpenSearch",
- "original_url": "https://github.com/opensearch-project/OpenSearch",
- "owner": "opensearch-project",
- "repo": "OpenSearch",
+ "canonical_url": "https://github.com/opensearch-project/opensearch",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 630250,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:52:15Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:52:15Z",
-   "note": "repository ~615 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/opensearch-project/OpenSearch",
- "pinned_commit": "4feb2a29984b81ed29cc129636e9c2bb3d722b07",
- "default_branch": "main",
- "categories": [
-  "osint",
-  "defensive_monitoring"
- ],
+ "description": "🔎 Open source distributed and RESTful search engine. - opensearch-project/OpenSearch",
  "validation": {
-  "id": "github.com/opensearch-project/opensearch",
-  "checked_at": "2026-12-07T05:33:08Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/opensearch-project/OpenSearch",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "4feb2a29984b81ed29cc129636e9c2bb3d722b07",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.txt",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/opensearch-project/opensearch",
-  "name": "OpenSearch",
-  "original_url": "https://github.com/opensearch-project/OpenSearch",
-  "canonical_url": "https://github.com/opensearch-project/OpenSearch",
-  "owner": "opensearch-project",
-  "host": "github.com",
-  "categories": [
-   "osint",
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:08Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "4feb2a29984b81ed29cc129636e9c2bb3d722b07",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~615 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

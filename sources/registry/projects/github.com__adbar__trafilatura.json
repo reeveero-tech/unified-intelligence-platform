@@ -1,219 +1,39 @@
 {
  "id": "github.com/adbar/trafilatura",
  "name": "Trafilatura",
- "original_url": "https://github.com/adbar/trafilatura",
- "owner": "adbar",
- "repo": "trafilatura",
+ "canonical_url": "https://github.com/adbar/trafilatura",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:36:34Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:36:37Z",
-   "note": "mirror 58.3 MB, 44 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:36:37Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:36:37Z",
-   "note": "ecosystems=['c_cpp', 'python'] hooks=0 secrets=21"
-  }
- ],
- "canonical_url": "https://github.com/adbar/trafilatura",
- "pinned_commit": "15c105aab3c098f42f210e4c6cd4eedcd4a88c8d",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/adbar/trafilatura.git",
- "store_size_mb": 58.3,
- "tags": 44,
- "integrity": "ok",
- "file_count": 1182,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "docs/Makefile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "tests/eval/d041d20a0bc04fdf8cef73f750f20bf6.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/cache/erp-news.info.interview.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/cache/mercurynews.com.2023.01.16.letters-1119.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/cache/scmp.com.playbook.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/0ac0531f1f0543f4a3f68159e5fd1875.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/0b96fc66e2c94f45a1b923ec9a31fcf2.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "\"tests/eval/Ile jest warta godzina pracy_ W tych krajach praca pop\\305\\202aca - Forsal.pl.html\""
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/awo.org-Menschenrechte.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/backen.de.maulwurfkuchen.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/chorknaben-ulm.de.geschichte.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/cybercook.com.br.sequilho.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/d71bfdce9dd246c9a6ee6d08c8b39e4c.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/die-tagespost.de.Demut.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/ekhn.de-Pflegefinanzierung.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/erzbistum-koeln.de-Totenmonat.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/erzbstbstum-koeln.de-halskrankheiten.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/ga.de-Graffiti.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/golfpost.de-premiere.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/hackernoon.com.scrape.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/handball.ch-bruderduell.html"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/eval/holzwerken.net-Kreissaege.html"
-   }
-  ]
- },
- "root_commits": [
-  "5bff20bfca174267067843dae6c9050066cbb833",
-  "8ece7fbd3c26c1df47e2253934fe632fdcb02e52"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "web_intel"
- ],
+ "description": "Python &amp; Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML - adbar/trafilatura",
  "validation": {
-  "id": "github.com/adbar/trafilatura",
-  "checked_at": "2026-12-07T05:32:51Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/adbar/trafilatura",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "15c105aab3c098f42f210e4c6cd4eedcd4a88c8d",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/adbar/trafilatura",
-  "name": "Trafilatura",
-  "original_url": "https://github.com/adbar/trafilatura",
-  "canonical_url": "https://github.com/adbar/trafilatura",
-  "owner": "adbar",
-  "host": "github.com",
-  "categories": [
-   "web_intel"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:51Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "master",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
   "pinned_commit": "15c105aab3c098f42f210e4c6cd4eedcd4a88c8d",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/adbar/trafilatura.git",
   "store_size_mb": 58.3,
-  "submodules": 0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 21,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

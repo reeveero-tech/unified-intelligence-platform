@@ -1,0 +1,41 @@
+{
+ "id": "github.com/lorien/awesome-web-scraping",
+ "name": "awesome-web-scraping",
+ "canonical_url": "https://github.com/lorien/awesome-web-scraping",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "List of libraries, tools and APIs for web scraping and data processing. - lorien/awesome-web-scraping",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "6b5a2be933b442b1c401b0911a00c98dd04a9881",
+  "checked_at": "2026-12-08T00:51:40Z",
+  "license_status": "unrecognized",
+  "license_spdx": [
+   "NOASSERTION"
+  ],
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

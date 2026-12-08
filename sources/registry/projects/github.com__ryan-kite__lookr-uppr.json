@@ -1,0 +1,39 @@
+{
+ "id": "github.com/ryan-kite/lookr-uppr",
+ "name": "lookr-uppr",
+ "canonical_url": "https://github.com/ryan-kite/lookr-uppr",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Lightweight reverse phone lookup single page application built with Vue, Webpack, Babel, Element-UI, and Bootstrap 4. Using the Whitepages PRO API.  - ryan-kite/lookr-uppr",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "a01ca14730ac708b3154669a0ef71c0ea3a50189",
+  "checked_at": "2026-12-08T00:52:04Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

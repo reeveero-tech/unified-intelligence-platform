@@ -1,0 +1,39 @@
+{
+ "id": "github.com/0x5477/ingram-pro",
+ "name": "Ingram-Pro",
+ "canonical_url": "https://github.com/0x5477/ingram-pro",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Ingram-Pro: Network camera vulnerability scanner (enhanced edition). Based on Ingram; extended with 40+ POCs for 2017-2024 CVEs. Covers Hikvision, Dahua, EZVIZ, Reolink, Hanwha, Uniview, Xiongmai, ...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "df63e84e22a7dac341aca7e8bd0723e8602c04c6",
+  "checked_at": "2026-12-08T00:51:00Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

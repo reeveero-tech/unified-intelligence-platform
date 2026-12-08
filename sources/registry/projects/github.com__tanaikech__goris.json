@@ -1,84 +1,39 @@
 {
  "id": "github.com/tanaikech/goris",
  "name": "goris",
- "original_url": "https://github.com/tanaikech/goris",
- "owner": "tanaikech",
- "repo": "goris",
+ "canonical_url": "https://github.com/tanaikech/goris",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/tanaikech/goris",
- "pinned_commit": "524dc2067cf50a4aaac23288ec6d30c817715dc1",
- "default_branch": "master",
- "categories": [
-  "media_analysis"
- ],
+ "description": "This is a CLI tool to search for images with Google Reverse Image Search (goris). - tanaikech/goris",
  "validation": {
-  "id": "github.com/tanaikech/goris",
-  "checked_at": "2026-12-07T05:33:15Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/tanaikech/goris",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "524dc2067cf50a4aaac23288ec6d30c817715dc1",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENCE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/tanaikech/goris",
-  "name": "goris",
-  "original_url": "https://github.com/tanaikech/goris",
-  "canonical_url": "https://github.com/tanaikech/goris",
-  "owner": "tanaikech",
-  "host": "github.com",
-  "categories": [
-   "media_analysis"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:15Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "524dc2067cf50a4aaac23288ec6d30c817715dc1",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

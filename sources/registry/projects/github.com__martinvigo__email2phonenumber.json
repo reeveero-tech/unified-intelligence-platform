@@ -1,0 +1,39 @@
+{
+ "id": "github.com/martinvigo/email2phonenumber",
+ "name": "email2phonenumber",
+ "canonical_url": "https://github.com/martinvigo/email2phonenumber",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "A OSINT tool to obtain a target&#39;s phone number just by having his email address - martinvigo/email2phonenumber",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "9df9dbe838d4e32208b358df6de299474ff22a7d",
+  "checked_at": "2026-12-08T00:51:41Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

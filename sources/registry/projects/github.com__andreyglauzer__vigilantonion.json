@@ -1,0 +1,39 @@
+{
+ "id": "github.com/andreyglauzer/vigilantonion",
+ "name": "VigilantOnion",
+ "canonical_url": "https://github.com/andreyglauzer/vigilantonion",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": ":snake: - Crawler on tor network sites, searching for keywords. - andreyglauzer/VigilantOnion",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "6c98216222e00a47d595fc41d06bf2df1e2ac6da",
+  "checked_at": "2026-12-08T00:51:03Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

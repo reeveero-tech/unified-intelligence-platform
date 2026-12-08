@@ -1,158 +1,39 @@
 {
  "id": "github.com/cilium/tetragon",
  "name": "Tetragon",
- "original_url": "https://github.com/cilium/tetragon",
- "owner": "cilium",
- "repo": "tetragon",
+ "canonical_url": "https://github.com/cilium/tetragon",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:39Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:58Z",
-   "note": "mirror 135.8 MB, 74 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:43:02Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:43:02Z",
-   "note": "ecosystems=['c_cpp', 'container', 'go', 'node'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/cilium/tetragon",
- "pinned_commit": "432d957afcbf7574f1fc7dfb30f9972ceed026ac",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/cilium/tetragon.git",
- "store_size_mb": 135.8,
- "tags": 74,
- "integrity": "ok",
- "file_count": 18661,
- "legal_files": [
-  "AUTHORS",
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "contrib/devcontainer/Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile",
-   "api/Makefile",
-   "bpf/Makefile",
-   "contrib/tester-progs/Makefile",
-   "contrib/tetragon-rthooks/Makefile",
-   "docs/Makefile",
-   "install/kubernetes/Makefile",
-   "pkg/k8s/Makefile",
-   "tools/Makefile"
-  ],
-  "go": [
-   "api/go.mod",
-   "contrib/tetragon-rthooks/go.mod",
-   "docs/go.mod",
-   "go.mod",
-   "pkg/k8s/go.mod",
-   "tools/go.mod"
-  ],
-  "node": [
-   "docs/package-lock.json",
-   "docs/package.json"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "go",
-  "node"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "ec2df9bff86bb61b4d099d60f50634f1ee7f69a5"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "defensive_monitoring"
- ],
+ "description": "eBPF-based Security Observability and Runtime Enforcement - cilium/tetragon",
  "validation": {
-  "id": "github.com/cilium/tetragon",
-  "checked_at": "2026-12-07T05:32:55Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/cilium/tetragon",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "432d957afcbf7574f1fc7dfb30f9972ceed026ac",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/cilium/tetragon",
-  "name": "Tetragon",
-  "original_url": "https://github.com/cilium/tetragon",
-  "canonical_url": "https://github.com/cilium/tetragon",
-  "owner": "cilium",
-  "host": "github.com",
-  "categories": [
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:55Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "go",
-   "node"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "432d957afcbf7574f1fc7dfb30f9972ceed026ac",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,go,node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 135.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "432d957afcbf7574f1fc7dfb30f9972ceed026ac",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/cilium/tetragon.git",
+  "store_size_mb": 135.8,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

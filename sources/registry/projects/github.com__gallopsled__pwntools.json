@@ -1,139 +1,41 @@
 {
  "id": "github.com/gallopsled/pwntools",
  "name": "pwntools",
- "original_url": "https://github.com/Gallopsled/pwntools",
- "owner": "Gallopsled",
- "repo": "pwntools",
+ "canonical_url": "https://github.com/gallopsled/pwntools",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:36Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:40Z",
-   "note": "mirror 69.2 MB, 126 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:44:41Z",
-   "note": "license status no_license_file: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:44:41Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/Gallopsled/pwntools",
- "pinned_commit": "640ff7297a09db4d0c5d1efa437f5f82838aa618",
- "default_branch": "dev",
- "store_path": "collection/_store/github.com/Gallopsled/pwntools.git",
- "store_size_mb": 69.2,
- "tags": 126,
- "integrity": "ok",
- "file_count": 1466,
- "legal_files": [
-  "LICENSE-pwntools.txt"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "docs/Makefile",
-   "extra/docker/Makefile",
-   "travis/docker/Makefile"
-  ],
-  "python": [
-   "docs/requirements.txt",
-   "pyproject.toml",
-   "setup.py"
-  ],
-  "container": [
-   "travis/docker/Dockerfile"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "8369916cd12f0bba679018844cc7441fde9e4f09"
- ],
- "license_spdx": [],
- "review_reasons": [
-  "license: no_license_file"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "CTF framework and exploit development library. Contribute to Gallopsled/pwntools development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/gallopsled/pwntools",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/Gallopsled/pwntools",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "dev",
   "head_commit": "640ff7297a09db4d0c5d1efa437f5f82838aa618",
-  "repo_status": "active",
-  "license_files": [],
-  "license_spdx": [],
-  "license_status": "no_license_file"
- },
- "summary": {
-  "id": "github.com/gallopsled/pwntools",
-  "name": "pwntools",
-  "original_url": "https://github.com/Gallopsled/pwntools",
-  "canonical_url": "https://github.com/Gallopsled/pwntools",
-  "owner": "Gallopsled",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "no_license_file",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "NOASSERTION"
   ],
-  "default_branch": "dev",
-  "pinned_commit": "640ff7297a09db4d0c5d1efa437f5f82838aa618",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 69.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source",
-   "license: no_license_file",
-   "ecosystems=['c_cpp', 'container', 'python'] hooks=1 secrets=0"
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "pinned_commit": "640ff7297a09db4d0c5d1efa437f5f82838aa618",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/Gallopsled/pwntools.git",
+  "store_size_mb": 69.2,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

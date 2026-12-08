@@ -1,0 +1,39 @@
+{
+ "id": "github.com/giuliacassara/awesome-social-engineering",
+ "name": "awesome-social-engineering",
+ "canonical_url": "https://github.com/giuliacassara/awesome-social-engineering",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A curated list of awesome social engineering resources. - giuliacassara/awesome-social-engineering",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "9d8de79388cd28284d07bf2f223e2d420fb720d2",
+  "checked_at": "2026-12-08T00:51:27Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

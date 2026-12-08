@@ -1,0 +1,41 @@
+{
+ "id": "github.com/shinobicctv/shinobi",
+ "name": "Shinobi",
+ "canonical_url": "https://github.com/shinobicctv/shinobi",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "description": ":zap: Shinobi Pro - The Next Generation in Open-Source Video Management Software with support for over 6000 IP and USB Cameras - ShinobiCCTV/Shinobi",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "984deef28caef29d36ae2b27ae6da2fd44b8a5b7",
+  "checked_at": "2026-12-08T00:54:30Z",
+  "license_status": "unrecognized",
+  "license_spdx": [
+   "NOASSERTION"
+  ],
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

@@ -1,0 +1,45 @@
+{
+ "snapshot_id": "5e69faebe74af2bb",
+ "generated_at": "2026-12-08T01:39:45Z",
+ "source_index_sha256": "07abc456f64641d67320d2d49ce1a62fa65faf1a1d4dbe390d66f5fedd2192c5",
+ "validation_sha256": "d5e0ea96829941478b109e78f624b3c566cddb77de1bf1d89ab76624bd955001",
+ "registry_sha256": "018dbc82120833986a850b7a99cf9a882c078f80cc7baf87b55d83c4621c2472",
+ "checks": {
+  "index_records": 1067,
+  "inventory_records": 1067,
+  "catalog_records": 1067,
+  "csv_rows": 1067,
+  "per_project_files": 1067,
+  "validation_records_current": 1067,
+  "legacy_registry_records": 11
+ },
+ "import_state_counts": {
+  "dependencies_analyzed": 350,
+  "discovered": 472,
+  "needs_review": 234,
+  "rejected": 11
+ },
+ "mirrors_recorded": 375,
+ "mirrors_present_in_repo": 0,
+ "ready_external": 0,
+ "assertions": {
+  "all_current_ids_validated": true,
+  "inventory_matches_index": true,
+  "csv_matches_index": true,
+  "state_counts_sum_matches": true,
+  "no_ready_without_adapter": true
+ },
+ "legacy_ids": [
+  "github.com/aff4/afflib",
+  "github.com/bitdefender/drakvuf",
+  "github.com/darthnull/iosbackup",
+  "github.com/freedesktop/poppler",
+  "github.com/greatexpectations/great_expectations",
+  "github.com/keydet89/regripper",
+  "github.com/lgandx/coercer",
+  "github.com/nickelc/android-platform-tools",
+  "github.com/onvif/onvif-device-manager",
+  "github.com/quarkslab/quarklysis",
+  "github.com/shinobi-systems/shinobi"
+ ]
+}

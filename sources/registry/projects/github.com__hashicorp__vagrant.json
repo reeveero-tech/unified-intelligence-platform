@@ -1,123 +1,39 @@
 {
  "id": "github.com/hashicorp/vagrant",
  "name": "Vagrant",
- "original_url": "https://github.com/hashicorp/vagrant",
- "owner": "hashicorp",
- "repo": "vagrant",
+ "canonical_url": "https://github.com/hashicorp/vagrant",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:45:28Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:45:41Z",
-   "note": "mirror 100.9 MB, 349 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:45:41Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:45:41Z",
-   "note": "ecosystems=['ruby'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/hashicorp/vagrant",
- "pinned_commit": "747762783149cb6fe3bd6480970b5b1e660be5e5",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/hashicorp/vagrant.git",
- "store_size_mb": 100.9,
- "tags": 349,
- "integrity": "ok",
- "file_count": 1897,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "ruby": [
-   "Gemfile"
-  ]
- },
- "ecosystems": [
-  "ruby"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "050bfd9c686b06c292a9614662b0ab1bbf652db3"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "automation_orchestration"
- ],
+ "description": "Vagrant is a tool for building and distributing development environments. - hashicorp/vagrant",
  "validation": {
-  "id": "github.com/hashicorp/vagrant",
-  "checked_at": "2026-12-07T05:33:00Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/hashicorp/vagrant",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "747762783149cb6fe3bd6480970b5b1e660be5e5",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/hashicorp/vagrant",
-  "name": "Vagrant",
-  "original_url": "https://github.com/hashicorp/vagrant",
-  "canonical_url": "https://github.com/hashicorp/vagrant",
-  "owner": "hashicorp",
-  "host": "github.com",
-  "categories": [
-   "automation_orchestration"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:00Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "ruby"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "747762783149cb6fe3bd6480970b5b1e660be5e5",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:ruby",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 100.9,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "747762783149cb6fe3bd6480970b5b1e660be5e5",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/hashicorp/vagrant.git",
+  "store_size_mb": 100.9,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

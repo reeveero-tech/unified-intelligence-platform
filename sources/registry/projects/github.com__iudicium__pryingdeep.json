@@ -1,0 +1,39 @@
+{
+ "id": "github.com/iudicium/pryingdeep",
+ "name": "Prying Deep",
+ "canonical_url": "https://github.com/iudicium/pryingdeep",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Prying Deep - An OSINT tool to collect intelligence on the dark web. - iudicium/pryingdeep",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "archived",
+  "rate_limited": false,
+  "archived": true,
+  "default_branch": "main",
+  "head_commit": "5cc64c9cdf537e15d80f359d5335c3d2b3a122d7",
+  "checked_at": "2026-12-08T00:51:31Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

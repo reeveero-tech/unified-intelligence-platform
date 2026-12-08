@@ -1,0 +1,39 @@
+{
+ "id": "github.com/oxylabs/how-to-scrape-amazon-prices",
+ "name": "how-to-scrape-amazon-prices",
+ "canonical_url": "https://github.com/oxylabs/how-to-scrape-amazon-prices",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A code for extracting best-selling items, search results, and currently available deals from Amazon using Python and Oxylabs E-Commerce Scraper API. - oxylabs/how-to-scrape-amazon-prices",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "4cd1fa1ac685baed4a16ba482c5b7f888bf07f40",
+  "checked_at": "2026-12-08T00:51:57Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

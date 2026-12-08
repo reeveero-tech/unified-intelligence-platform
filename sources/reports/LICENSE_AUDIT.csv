@@ -1,0 +1,1068 @@
+id,name,license_status,license_spdx,license_file_sha256,detector,legal_review,approved_for_execution,approved_for_archival
+apify.com/api402/face-finder,Face Finder API,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+apify.com/nkactors/face-search,Face Search OSINT API,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+apify.com/rexreus/identity-risk-analyzer,Identity Risk Analyzer,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+codeberg.org/consenttheater/playbill,ConsentTheater Playbill,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+codeberg.org/mikf/gallery-dl,gallery-dl,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+facecheck.id,FaceCheck.ID,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/003random/getjs,getJS,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/0x4m4/hexstrike-ai,hexstrike-ai,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/0x5477/ingram-pro,Ingram-Pro,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/0xayb3rk/torscraper,TorScraper,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/0xinfection/tidos-framework,TIDoS-Framework,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/0xjacky/nginx-ui,nginx-ui,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/0xmassi/webclaw,webclaw,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/0xrawsec/whids,whids,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/0xsobky/hackvault,HackVault,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/1panel-dev/maxkb,MaxKB,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/3441293738/creatorhub,creatorhub,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/504ensicslabs/lime,LiME,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/6abd/horus,horus,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/abdulhalimaltuntas/jsharvest,JSHarvest,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/abelcheung/rifiuti2,rifiuti2,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/abrignoni/aleapp,ALEAPP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/abrignoni/ileapp,iLEAPP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/abusech/malwarebazaar,MalwareBazaar API,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/activepieces/activepieces,activepieces,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/adbar/trafilatura,Trafilatura,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/adithya-s-k/omniparse,omniparse,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aegisceo/phone-osint-framework,Phone Deep (SO DEEP),verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aff4/pyaff4,AFF4 Python,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ageitgey/face_recognition,face_recognition,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/agentdeskai/browser-tools-mcp,browser-tools-mcp,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/agents365-ai/drawio-skill,drawio-skill,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/agentset-ai/agentset,Agentset,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/agordon/ios_backup_decode,iOSbackup,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ahmadhassan-bted/noria,Noria,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ahmadhassan-bted/silentsniffer,SilentSniffer,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ahmia/ahmia-crawler,Ahmia (crawler),verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ahmia/ahmia-site,Ahmia,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ahmyth/ahmyth-android-rat,AhMyth,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aide/aide,AIDE,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aider-ai/aider,Aider,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ail-project/ail-framework,AIL Framework,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ail-project/onion-lookup,onion-lookup,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aim-uofa/adelaidet,AdelaiDet,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/airbytehq/airbyte,Airbyte,restricted,Elastic-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/al-255/awesome-camera-hacking,Awesome-Camera-Hacking,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/alectrocute/ipcrawl,ipcrawl,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/alephdata/followthemoney,FollowTheMoney,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/alexandreborges/malwoverview,Malwoverview,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/alexx-cyber3/numberinfo,numberinfo,verified,LGPL-2.1,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/alexxit/go2rtc,Go2RTC,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/alirezamika/autoscraper,autoscraper,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/all-hands-ai/openhands,OpenHands,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/alphacep/vosk-api,Vosk,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/alpkeskin/mosint,mosint,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/alw1ez/pano,PANO,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/amal-david/keyleak-detector,KeyLeak Detector,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/amundsen-io/amundsen,Amundsen,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/anakin-inc/anakin,anakin,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/anchore/grype,Grype,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/anchore/syft,Syft,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/andresriancho/w3af,W3af,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/andrewrathbun/dfirartifactmuseum,DFIRArtifactMuseum,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/andrewrathbun/dfirmindmaps,DFIRMindMaps,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/andreyglauzer/vigilantonion,VigilantOnion,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/androguard/androguard,Androguard,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/andybrandt/mcp-simple-pubmed,Simple PubMed MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ang13t/satintel,SatIntel,no_license_file,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/angr/angr,angr,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/angr/angr-management,angr-management,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/anoncatalyst/ominis-osint,Ominis-OSINT,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ansible/ansible,Ansible,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/anssi-fr/adtimeline,ADTimeline,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/antirez/dump1090,dump1090,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/antoniaci/blackbird,Blackbird,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aorimn/dislocker,Dislocker,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/airflow,Apache Airflow,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/beam,Apache Beam,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/camel,Apache Camel,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/camel-k,Apache Camel K,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/flink,Apache Flink,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/kafka,Apache Kafka,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/nifi,Apache NiFi,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/nutch,nutch,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/pdfbox,Apache PDFBox,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/spark,Apache Spark,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/superset,Apache Superset,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apache/tika,Apache Tika,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apify/apify-mcp-server,Apify MCP Server,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apify/crawlee,Crawlee,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apify/crawlee-python,crawlee-python,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apurvsinghgautam/dark-web-osint-tools,OSINT Tools for the Dark Web,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/apurvsinghgautam/robin,robin,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aquasecurity/cloudsploit,CloudSploit,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aquasecurity/kube-bench,kube-bench,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aquasecurity/kube-hunter,kube-hunter,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aquasecurity/tracee,Tracee,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aquasecurity/trivy,Trivy,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/arachni/arachni,Arachni,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/archivebox/abx-dl,abx-dl,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/archivebox/archivebox,ArchiveBox,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/arcmira/arcmira,Arcmira,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/argoproj/argo-cd,Argo CD,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/argoproj/argo-workflows,Argo Workflows,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aristocratos/btop,btop,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/arize-ai/phoenix,Arize Phoenix,restricted,Elastic-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/arkime/arkime,Arkime,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/arpsyndicate/puncia,Puncia,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/arunhax/ah-osint,AH-OSINT,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/arxhr007/aliens_eye,Aliens_eye,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/aryanguenthner/darkfox,DarkFox,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ashemery/linuxforensics,LinuxForensics,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/assafelovic/gpt-researcher,GPT Researcher,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/assafkip/investigators-copilot,Huntkit,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/astrosp/awesome-osint-list,Awesome-OSINT-List,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/atc-project/atc-react,atc-react,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/autoscrape-labs/pydoll,pydoll,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/avast/retdec,RetDec,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/avilladaniel/avillaforensics,AvillaForensics,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/awarexone/agentic-bug-hunter,Agentic-Bug-Hunter,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/awslabs/mcp,mcp,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/axa-group/parsr,Parsr,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/azeemidrisi/phonesploit-pro,PhoneSploit-Pro,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/azizkpln/gokboru_intel,Moriarty Project,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/babaralijamali/rtspscan,RtspScan,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/barretlee/agent-pulse,agent-pulse,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/beenuar/aisoc,AiSOC,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bellingcat/adsb-history,Bellingcat ADS-B History,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bellingcat/auto-archiver,Bellingcat Auto Archiver,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bellingcat/councilsearcher,Bellingcat CouncilSearcher,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bellingcat/geoclustering,Bellingcat Geoclustering,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bellingcat/name-variant-search,Bellingcat Name Variant Search,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bellingcat/octosuite,Bellingcat Octosuite,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bellingcat/osm-search,Bellingcat OSM Search,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bellingcat/sugartrail,Bellingcat Sugartrail,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bellingcat/wayback-google-analytics,Bellingcat Wayback Google Analytics,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/belval/textrecognitiondatagenerator,TextRecognitionDataGenerator,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bendobrown/dark-light-viewer,Dark Light Viewer,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/berriai/litellm,LiteLLM,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bert-janp/hunting-queries-detection-rules,Hunting-Queries-Detection-Rules,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bettercap/bettercap,Bettercap,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/betterleaks/betterleaks,Betterleaks,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bigbodycobain/shadowbroker,Shadowbroker,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bilawalsidhu/gods-eye-view,gods-eye-view,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bishopfox/gitgot,GitGot,verified,LGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/blacklanternsecurity/bbot,bbot,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/blakeblackshear/frigate,Frigate,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/blechschmidt/massdns,MassDNS,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/blockchain-etl/ethereum-etl,Ethereum ETL,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bluenviron/mediamtx,MediaMTX,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bogdanp/dramatiq,Dramatiq,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bonetrees/osint-mcp-gateway,OSINT MCP Gateway,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/brave/brave-search-mcp-server,Brave Search MCP Server,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/brcrusoe72/agent-search,Agent Search,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/breezedeus/pix2text,Pix2Text,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bridgecrewio/checkov,Checkov,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/brightdata/brightdata-mcp,Bright Data MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/browser-act/skills,skills,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/browser-use/browser-use,Browser Use,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/browserbase/stagehand,Stagehand,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/brucedone/awesome-crawler,awesome-crawler,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/budtmo/docker-android,docker-android,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bytedance/deer-flow,DeerFlow,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/bytedance/dolphin,Dolphin,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/c4tcom/katana,Katana,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cacti/cacti,Cacti,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/calesthio/crucix,Crucix,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cameraui/camera.ui,camera.ui,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/capstone-engine/capstone,Capstone,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ccfos/nightingale,nightingale,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/celery/celery,Celery,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cesiumgs/cesium,CesiumJS,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cgsecurity/testdisk,TestDisk,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ch0udharyji/necrospider,NecroSpider,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/chadi0x/ghostbullet,GhostBullet,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/chadi0x/thebigbrother,The Big Brother,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/champmq/thescrapper,TheScrapper,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/checkmk/checkmk,Checkmk,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/chiasmod0n/chiasmodon,chiasmodon,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/chineseocr/chineseocr,chineseocr,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/chrismaddalena/odin,ODIN,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/chromedevtools/chrome-devtools-mcp,chrome-devtools-mcp,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/chromedp/chromedp,chromedp,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/chvancooten/bugbountyscanner,BugBountyScanner,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/chylex/discord-history-tracker,Discord History Tracker,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cilium/tetragon,Tetragon,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cipher387/osint_stuff_tool_collection,osint_stuff_tool_collection,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cisco-ai-defense/mcp-scanner,MCP Scanner,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cisco-talos/clamav,ClamAV,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cisofy/lynis,Lynis,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/claude-world/notebooklm-skill,NotebookLM Skill,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/clickhouse/clickhouse,ClickHouse,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cline/cline,Cline,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cloakhq/cloakbrowser,CloakBrowser,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/clong/detectionlab,DetectionLab,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/clovaai/craft-pytorch,CRAFT-pytorch,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/clovaai/deep-text-recognition-benchmark,deep-text-recognition-benchmark,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/clovaai/donut,donut,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/clusterzx/paperless-ai,paperless-ai,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/codingforentrepreneurs/30-days-of-python,30-Days-of-Python,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/codingo/nosqlmap,NoSQLMap,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cognis-digital/personagraph,PersonaGraph,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/commixproject/commix,Commix,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/comodosecurity/openedr,OpenEDR,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/continuedev/continue,Continue,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/coyasong/youtube-mcp-server,YouTube Research MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cporter202/api-mega-list,API-mega-list,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/crawlab-team/crawlab,crawlab,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/crewaiinc/crewai,CrewAI,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cristianzsh/forensictools,forensictools,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/crossplane/crossplane,Crossplane,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/crowdsecurity/crowdsec,crowdsec,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cryptax/droidlysis,DroidLysis,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cs-si/eodag,EODAG,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cuckoosandbox/cuckoo,Cuckoo Sandbox,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cugu/awesome-forensics,awesome-forensics,verified,CC0-1.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cvhub520/x-anylabeling,X-AnyLabeling,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cyanfish/naps2,naps2,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cyanheads/internet-archive-mcp-server,Internet Archive MCP,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cyb3r-monk/threat-hunting-and-detection,Threat-Hunting-and-Detection,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cyb3rxp/awesome-soc,awesome-soc,verified,CC0-1.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cyberblu3s/cyberblue,CyberBlue,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/cyberdefenders/detectionlabelk,DetectionLabELK,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/czlonkowski/n8n-mcp,n8n-mcp,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/d4vinci/scrapling,Scrapling,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/d60/twikit,twikit,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/daffainfo/allaboutbugbounty,AllAboutBugBounty,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dagster-io/dagster,Dagster,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/damionrashford/rivalsearchmcp,RivalSearch MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/danieleperera/onioningestor,OnionIngestor,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/darkquasar/azurehunter,AzureHunter,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/datacommonsorg/agent-toolkit,Data Commons Agent Toolkit,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dataelement/bisheng,bisheng,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/datahub-project/datahub,DataHub,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/datalab-to/chandra,chandra,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/datalab-to/marker,Marker,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/datalab-to/surya,surya,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/datalux/osintgram,Osintgram,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dataresearchcenter/memorious,Memorious4,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dave-theunsub/clamtk,ClamTk,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/daybreak-u/chineseocr_lite,chineseocr_lite,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dayuanjiang/next-ai-draw-io,next-ai-draw-io,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dborasik/argus,ARGUS,verified,GPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dbt-labs/dbt-core,dbt Core,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/decalage2/oletools,oletools,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dedsecinside/torbot,TorBot,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/deepset-ai/haystack,Haystack,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/deniscarriere/geocoder,Python Geocoder,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/derailed/k9s,K9s,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dessant/search-by-image,Search by Image,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/deusdata/codebase-memory-mcp,codebase-memory-mcp,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/devanshbatham/favfreak,FavFreak,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/devlikeapro/waha,waha,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/devploit/nomore403,nomore403,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/devsecops/awesome-devsecops,awesome-devsecops,verified,CC0-1.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/devxprite/infoooze,infoooze,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dfir-iris/iris-web,iris-web,verified,LGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dfir-orc/dfir-orc,DFIR-ORC,verified,LGPL-2.1,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dfirkuiper/kuiper,Kuiper,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dfirtrack/dfirtrack,dfirtrack,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dgtlmoon/changedetection.io,changedetection.io,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dheerajmadhukar/karma_v2,karma_v2,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dhruvathaide/android_webrtc_spyware,Android_WebRTC_Spyware,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/didierstevens/didierstevenssuite,OfficeMalScanner,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/digitaldisarray/osint-tools,OSINT-Tools,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/digitalisx/awesome-memory-forensics,awesome-memory-forensics,verified,CC0-1.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dirkjanm/ldapdomaindump,ldapdomaindump,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dirkjanm/mitm6,mitm6,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dirtyfilthy/freshonions-torscraper,Fresh Onions,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dissectmalware/xlmmacrodeobfuscator,XLMMacroDeobfuscator,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/django/django,Django,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dmmaze/ballonstranslator,BallonsTranslator,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/docling-project/docling,Docling,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/docling-project/docling-mcp,Docling MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/drew-alleman/datasurgeon,DataSurgeon,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/drolbr/overpass-api,Overpass API,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/duckdb/duckdb,DuckDB,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dwisiswant0/apkleaks,ApkLeaks,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/dzhng/deep-research,deep-research,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/edoardottt/awesome-hacker-search-engines,awesome-hacker-search-engines,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/edoardottt/scilla,scilla,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/egnake/leakrecon,LeakRecon,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/el4cteo/fast-anything,fast-anything,verified,Apache-2.0;MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/elceef/dnstwist,dnstwist,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/emrekybs/socmintelligence,SOCMIntelligence,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/emrekybs/veiled-eye,Veiled Eye,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/emtee40/android-ratlist,DroidJack,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/enablesecurity/wafw00f,wafw00f,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/encod3d-sec/torch,TORCH,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/encode/starlette,Starlette,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/epi052/feroxbuster,feroxbuster,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/eragonruan/text-detection-ctpn,text-detection-ctpn,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/erocarrera/pefile,pefile,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/eu-cdse/copernicus-browser,Copernicus Browser,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/euronymou5/dark-hydro,Dark-Hydro,verified,MPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/euronymou5/linex,LineX,verified,MPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/evil0ctal/douyin_tiktok_download_api,Douyin_TikTok_Download_API,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/evyatarmeged/raccoon,Raccoon,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/exa-labs/exa-mcp-server,Exa MCP Server,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/exadel-inc/compreface,CompreFace,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/explodinggradients/ragas,Ragas,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/fahimahamed1/fasonrat,FasonRat,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/falco-talon/falco-talon,Falco Talon,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/falcosecurity/falco,Falco,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/fastapi/fastapi,FastAPI,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/fastfire/deepdarkcti,DeepDarkCTI,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/felt/tippecanoe,Tippecanoe,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ffmpeg/ffmpeg,FFmpeg,verified,LGPL-2.1,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ffuf/ffuf,ffuf,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/firecrawl/firecrawl,Firecrawl,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/firecrawl/firecrawl-mcp-server,Firecrawl MCP Server,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/firerpa/lamda,lamda,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/fivetran/great_expectations,Great Expectations,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/fleetdm/fleet,Fleet,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/flowiseai/flowise,Flowise,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/flowsint/flowsint,Flowsint,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/fluxcd/flux2,Flux CD,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/forrest-orr/moneta,Moneta,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/fortra/impacket,Impacket,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/fox-it/dissect,Dissect,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/freelabz/secator,secator,restricted,BUSL-1.1,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/frida/frida,Frida,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gacut/opentrace,OpenTrace,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gallopsled/pwntools,pwntools,no_license_file,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gboeing/osmnx,OSMnx,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/geiserx/telegram-archive,Telegram Archive,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/genymobile/scrcpy,scrcpy,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/geopandas/geopandas,GeoPandas,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/geopy/geopy,GeoPy,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/geoserver/geoserver,GeoServer,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/getmaxun/maxun,Maxun,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/getomni-ai/zerox,zerox,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/getsentry/mobilebuildmcp,MobileBuildMCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ggml-org/llama.cpp,llama.cpp,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ggml-org/whisper.cpp,whisper.cpp,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/giasip/giasip-skills,GiaSip Skills,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gildas-lormeau/singlefile,SingleFile,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gill-singh-a/rtsp-brute-force,RTSP-Brute-Force,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/giovabal/pulpit,Pulpit,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/giskard-ai/giskard,Giskard,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/github/github-mcp-server,github-mcp-server,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gitleaks/gitleaks,Gitleaks,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gitleaks/gitleaks-action,GitLeaks Action,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/giuliacassara/awesome-social-engineering,awesome-social-engineering,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gnix45/-phonetrackx-,PhoneTrackX,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/go-rod/rod,rod,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/goodnight000/api-anything,api-anything,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/google-gemini/gemini-cli,gemini-cli,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/google/grr,GRR Rapid Response,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/google/rekall,Rekall,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/google/timesketch,Timesketch,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/google/turbinia,turbinia,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gorkemguler/metascout,MetaScout,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gosom/google-maps-scraper,Google Maps Scraper by gosom,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/grafana/grafana,Grafana,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/grafana/loki,Loki,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/greenbone/gvmd,Greenbone Vulnerability Manager,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/greenbone/openvas-scanner,OpenVAS Scanner,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/grisuno/estorides,Estorides,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/gstreamer/gstreamer,GStreamer,verified,LGPL-2.1,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/guardicore/monkey,Infection Monkey,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/guidobartoli/sherloq,Sherloq,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/guymager/guymager,Guymager,unknown,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/h4r5h1t/webcopilot,webcopilot,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/h9zdev/wiretapper,WireTapper,no_license_file,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hackerest/pwneye,pwneye,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hackplayers/evil-winrm,Evil-WinRM,verified,LGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hackunderway/searchphone,SearchPhone,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hackunderway/tokintel,TokIntel,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hahwul/dalfox,Dalfox,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hakluke/hakrawler,hakrawler,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hasherezade/hollows_hunter,HollowsHunter,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hasherezade/pe-sieve,pe-sieve,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hashicorp/packer,Packer,restricted,BUSL-1.1,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/hashicorp/terraform-plugin-sdk,Terraform Provider SDK,verified,MPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hashicorp/vagrant,Vagrant,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hdks-bug/hiddenbot,hiddenbot,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/helm/helm,Helm,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hgmzhn/manga-translator-ui,manga-translator-ui,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hillya51/lunatranslator,LunaTranslator,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hiroi-sora/umi-ocr,Umi-OCR,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/homarr-labs/dashboard-icons,dashboard-icons,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/horsicq/detect-it-easy,Detect It Easy,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hueristiq/xurlfind3r,xurlfind3r,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/huggingface/transformers,Transformers,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/hunxbyts/ghosttrack,GhostTrack,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ibotpeaches/apktool,Apktool,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/iccteam/owl-sint,OwlSint,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/icij/datashare,ICIJ Datashare,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/icij/extract,ICIJ Extract,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/icinga/icinga2,Icinga,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/idefasoft/emora-project,Emora-Project,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/iknowjason/purplecloud,PurpleCloud,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ilyagusev/academia_mcp,Academia MCP,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/infosecb/loobins,LOOBins,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/inktimerecord/ttime,TTime,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/instaloader/instaloader,instaloader,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/inteleyes/deepwebharvester,DeepWebHarvester,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/intelowlproject/intelowl,IntelOwl,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/iojw/socialscan,socialscan,verified,MPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ionicabizau/scrape-it,scrape-it,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/irinabuht12-oss/google-ads-meta-ads-mcp,google-ads-meta-ads-mcp,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/iterative/dvc,DVC,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/itzcrazykns/vane,Vane,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/iudicium/pryingdeep,Prying Deep,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ivan-sincek/penetration-testing-cheat-sheet,penetration-testing-cheat-sheet,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ivbeg/awesome-forensicstools,awesome-forensicstools,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ivre/ivre,ivre,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/j3ssie/metabigor,metabigor,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/j3ssie/osmedeus,osmedeus,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jabref/jabref,jabref,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jackjuly/linkook,Linkook,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jacobjandon/onionclaw,OnionClaw,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jaidedai/easyocr,EasyOCR,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jamie-sherriff/android-platform-tools,Android Platform Tools,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jarryshaw/darc,darc,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jcodesmore/ai-website-cloner-template,ai-website-cloner-template,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jev-chat/jev-chat-jarvis,jev-chat-jarvis,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jgm/pandoc,Pandoc,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jhy/jsoup,jsoup,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jivoi/awesome-osint,awesome-osint,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jlospinoso/gargoyle,gargoyle,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jlowin/fastmcp,FastMCP,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jo-inc/camofox-browser,camofox-browser,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/joeanamier/xhs-downloader,XHS-Downloader,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jofpin/trape,trape,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/johannesbuchner/imagehash,ImageHash,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/john0n1/camsniff,CamSniff,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jonaylor89/ignorant,ignorant,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/josh0xa/darkdump,Darkdump,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jpcertcc/logontracer,LogonTracer,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jrdw0/rtspbruter,rtspBruter,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jsvine/pdfplumber,pdfplumber,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/junzis/pymodes,pyModeS,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jupyter/notebook,Jupyter Notebook,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/jupyterlab/jupyterlab,JupyterLab,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/justakazh/sicat,sicat,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/k4m4/onioff,Onioff,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kaifcodec/phonsint,phonsint,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kaifcodec/user-scanner,user-scanner,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kaiyangzhou/deep-person-reid,Torchreid,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kajisho5/ffmpeg-skill,ffmpeg-skill,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kaldi-asr/kaldi,Kaldi,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kaliiiiiiiiii-vinyzu/patchright,patchright,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kalmux1/phoneosint,PhoneOsint,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/karim852/kamstrike,KAMSTRIKE,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/karma9874/androrat,AndroRAT,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/katrielmoses/voidaccess,VoidAccess,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kde/kdenlive,Kdenlive,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kedro-org/kedro,Kedro,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/keplergl/kepler.gl,kepler.gl,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kerberos-io/agent,Kerberos Agent,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kestra-io/kestra,Kestra,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kevoreilly/capev2,CAPE Sandbox,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kevthehermit/ratdecoders,RATDecoders,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/keydet89/regripper3.0,RegRipper,no_license_file,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/keystone-engine/keystone,Keystone,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/khast3x/h8mail,h8mail,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kiminewt/pyshark,PyShark,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kirozaku/wiwok,Wiwok,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/knockoutez/wigolo,wigolo,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/koala73/worldmonitor,worldmonitor,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ktzgraph/sarenka,sarenka,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kubernetes/kubernetes,Kubernetes,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kvos/coastsat,CoastSat,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/kyverno/kyverno,Kyverno,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/langchain-ai/langchain,LangChain,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/langchain-ai/langgraph,LangGraph,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lanmaster53/recon-ng,Recon-ng,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/laofeng-mouse/flyingmouse-format,flyingmouse-format,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/laramies/theharvester,theHarvester,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/layout-parser/layout-parser,layout-parser,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lazza/recuperabit,RecuperaBit,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/leakix/leakix-mcp,LeakIX MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lethal-forensics/memprocfs-analyzer,MemProcFS-Analyzer,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/letox4/osinthunter,OsintHunter,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lexiforest/curl_cffi,curl_cffi,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lexmount/moli,moli,verified,Apache-2.0;MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lgandx/responder,Responder,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libgeos/geos,GEOS,verified,LGPL-2.1,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libimobiledevice/libimobiledevice,libimobiledevice,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libimobiledevice/usbmuxd,usbmuxd,no_license_file,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/librenms/librenms,LibreNMS,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/librosa/librosa,librosa,unrecognized,ISC,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libyal/libbde,libbde,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libyal/libesedb,libesedb,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libyal/libevtx,libevtx,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libyal/libewf,libewf,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libyal/libfsntfs,libfsntfs,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libyal/libqcow,libqcow,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libyal/libregf,libregf,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libyal/libvmdk,libvmdk,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/libyal/libvshadow,libvshadow,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lief-project/lief,LIEF,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/liketrek/trek,TREK,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/linkwarden/linkwarden,Linkwarden,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/linux-audit/audit-userspace,Auditd,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/linvxcode/cyberninja,CyberNinja,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lissy93/web-check,web-check,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lit26/finvizfinance,finvizfinance,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/liustack/modlens,modlens,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lkarlslund/adalanche,Adalanche,no_license_file,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lockfale/osint-framework,OSINT-Framework,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/log2timeline/dfvfs,dfVFS,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/log2timeline/plaso,Plaso,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lolbas-project/lolbas,LOLBAS,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lookyloo/hashlookup,CIRCL Hash Lookup,unknown,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/lookyloo/lookyloo,Lookyloo,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lookyloo/passivedns,CIRCL Passive DNS,unknown,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/lorien/awesome-web-scraping,awesome-web-scraping,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lorien/grab,grab,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lucksi/darkus,Darkus,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lucksi/mr.holmes,Mr.Holmes,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/lukas-blecher/latex-ocr,LaTeX-OCR,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ly4k/certipy,Certipy,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/m-bain/whisperx,WhisperX,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/m3n0sd0n4ld/goofuzz,GooFuzz,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ma1co/sony-pmca-re,Sony-PMCA-RE,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/magentron/chkrootkit,chkrootkit,no_license_file,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mahanaicoach/google-maps-scraper-kit,google-maps-scraper-kit,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mahuttha/offensive-recon,Offensive Recon,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/malwaredb/malwaredb-rs,MalwareDB,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/malwareman007/underworldquest,UnderworldQuest,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/manavarya09/design-extract,design-extract,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mandiant/capa,Capa,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mandiant/flare-fakenet-ng,Fakenet-NG,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mandiant/flare-floss,FLOSS,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mandiant/speakeasy,Speakeasy,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/maplibre/maplibre-gl-js,MapLibre GL JS,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/maplibre/maplibre-native,MapLibre Native,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/marc-shade/world-intel-mcp,World Intel MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/marginaliasearch/marginaliasearch,MarginaliaSearch,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mark3labs/mcp-go,MCP Go SDK,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/marker-inc-korea/autorag,AutoRAG,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/martinvigo/email2phonenumber,email2phonenumber,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/matanolabs/matano,matano,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/matronator/awesome-darknet,matronator/awesome-darknet,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mattnotmax/cyberchef-recipes,cyberchef-recipes,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/maurosoria/dirsearch,dirsearch,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/may215/awesome-termux-hacking,awesome-termux-hacking,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mcp-use/mcp-use,mcp-use,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mediaarea/mediainfo,MediaInfo,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/megadose/holehe,Holehe,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/megadose/ignorant,ignorant,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/megadose/onionsearch,OnionSearch,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/megadose/toutatis,Toutatis,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/meirwah/awesome-incident-response,awesome-incident-response,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/meltano/meltano,Meltano,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mesquidar/forensicstools,ForensicsTools,verified,CC0-1.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/metabase/metabase,Metabase,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mg-chao/snow-shot,snow-shot,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mherrmann/helium,helium,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/micmacign/micmac,MicMac,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/microlinkhq/browserless,browserless,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/microsoft/autogen,AutoGen,unrecognized,CC-BY-4.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/microsoft/avml,AVML,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/microsoft/markitdown,MarkItDown,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/microsoft/mcp-for-beginners,mcp-for-beginners,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/microsoft/planetary-computer-sdk-for-python,Planetary Computer SDK,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/microsoft/semantic-kernel,Semantic Kernel,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/microsoft/sysmonforlinux,Sysmon for Linux,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mifi/lossless-cut,LosslessCut,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mikemeliz/torcrawl.py,TorCrawl.py,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mindee/doctr,docTR,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mintplex-labs/anything-llm,AnythingLLM,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mir1ce/hawkeye,Hawkeye,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/misp/misp,MISP,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/misp/misp-galaxy,MISP Galaxy,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/misp/misp-modules,MISP Modules,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/misp/misp-taxonomies,MISP Taxonomies,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mitmproxy/mitmproxy,mitmproxy,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mitre/caldera,MITRE Caldera,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mksglu/context-mode,context-mode,restricted,Elastic-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/mlflow/mlflow,MLflow,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mltframework/shotcut,Shotcut,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mobile-next/mobile-mcp,mobile-mcp,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mobsf/mobile-security-framework-mobsf,MobSF,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/modelcontextprotocol/csharp-sdk,MCP C# SDK,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/modelcontextprotocol/python-sdk,MCP Python SDK,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/modelcontextprotocol/rust-sdk,MCP Rust SDK,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/modelcontextprotocol/typescript-sdk,MCP TypeScript SDK,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/modelscope/funasr,FunASR,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/modsetter/surfsense,SurfSense,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mohammedfarhannp/firefly,FireFly,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mohilisop/argis,Argis,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/moj-analytical-services/splink,Splink,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/momenbasel/keyfinder,keyFinder,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/montferret/ferret,ferret,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/moond4rk/hackbrowserdata,HackBrowserData,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/motion-project/motion,Motion,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/motioneye-project/motioneye,motionEye,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mpv-player/mpv,mpv,no_license_file,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mrexodia/ida-pro-mcp,ida-pro-mcp,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mschwager/fierce,fierce,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/muckrock/documentcloud,DocumentCloud,no_license_file,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mukul975/anthropic-cybersecurity-skills,Anthropic-Cybersecurity-Skills,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mukul975/cve-mcp-server,CVE MCP Server,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mukul975/malware-sandbox-mcp,Malware Sandbox MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mukul975/threatswarm,ThreatSwarm,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mutonby/openshorts,openshorts,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mvanhorn/last30days-skill,last30days-skill,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mvt-project/mvt,MVT,verified,MPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mxrch/ghunt,GHunt,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/mylo-2001/cam-pwn-framework,Cam-PWN Framework,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/n0kovo/n0kovo_subdomains,n0kovo_subdomains,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/n0rz3/phunter,Phunter,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/n8n-io/n8n,n8n,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nabla-c0d3/sslyze,SSLyze,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nagiosenterprises/nagioscore,Nagios Core,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/naibowang/easyspider,EasySpider,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nanobrowser/nanobrowser,nanobrowser,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/naptha/tesseract.js,tesseract.js,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nationalsecurityagency/ghidra,Ghidra,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/natlas/natlas,natlas,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nats-io/nats-server,NATS,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nautobot/nautobot,Nautobot,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nccgroup/scoutsuite,ScoutSuite,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/netbox-community/netbox,NetBox,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/netdata/netdata,Netdata,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/netflix-skunkworks/diffy,diffy,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nicolargo/glances,Glances,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/niudaii/rtspscan,rtspscan,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nmac427/swiftocr,SwiftOCR,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nmap/nmap,Nmap,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/node-red/node-red,Node-RED,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/noob-hackers/seeu,SeeU,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nopechallc/nopecha-extension,nopecha-extension,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/novacode37/prism-platform,PRISM,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nowsecure/r2frida,r2frida,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ntop/ndpi,nDPI,verified,LGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ntop/ntopng,ntopng,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nukeop/nuclear,nuclear,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nvidia/garak,garak,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/nyxgeek/o365recon,o365recon,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ocrmypdf/ocrmypdf,OCRmyPDF,verified,MPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/octagonai/octagon-mcp-server,Octagon MCP Server,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oetiker/smokeping,Smokeping,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oisf/suricata,Suricata,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oj/gobuster,Gobuster,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oksure/openalex-research-mcp,OpenAlex Research MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/olafhartong/sysmon-modular,sysmon-modular,no_license_file,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/olafhartong/threathunting,ThreatHunting,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oldcircle/geo-sleuth,geo-sleuth,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ollama/ollama,Ollama,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/omkarcloud/botasaurus,botasaurus,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/omkarcloud/google-maps-scraper,Google Maps Scraper by omkarcloud,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oomol-lab/pdf-craft,pdf-craft,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/open-jarvis/openjarvis,OpenJarvis,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/open-metadata/openmetadata,OpenMetadata,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/open-mmlab/mmocr,mmocr,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/open-policy-agent/gatekeeper,OPA Gatekeeper,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/open-policy-agent/opa,Open Policy Agent,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/open-telemetry/opentelemetry-collector,OpenTelemetry Collector,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/open-telemetry/opentelemetry-collector-contrib,OpenTelemetry Collector Contrib,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/open-webui/open-webui,Open WebUI,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openai/whisper,Whisper,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openalpr/openalpr,OpenALPR,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openarchive/save-app-ios,OpenArchive Save,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openbyteinc/quantdinger,QuantDinger,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opencost/opencost,OpenCost,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opencti-platform/connectors,OpenCTI Connectors,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opencti-platform/opencti,OpenCTI,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opencv/opencv,OpenCV,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opendatalab/mineru,MinerU,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opendataloader-project/opendataloader-pdf,OpenDataLoader PDF,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opendronemap/odm,OpenDroneMap,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opendronemap/webodm,WebODM,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opengeos/geoai,GeoAI,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opengeos/geolibre,GeoLibre,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opennms/opennms,OpenNMS,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openosint/openosint,OpenOSINT,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openrefine/openrefine,OpenRefine,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openrelik/openrelik,OpenRelik,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openrelik/openrelik-worker-plaso,OpenRelik Worker Plaso,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openscap/openscap,OpenSCAP,verified,LGPL-2.1,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opensearch-project/opensearch,OpenSearch,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opensearch-project/opensearch-dashboards,OpenSearch Dashboards,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openshot/openshot-qt,OpenShot,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openskynetwork/opensky-api,OpenSky API,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/openstatushq/openstatus,openstatus,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/opentofu/opentofu,OpenTofu,verified,MPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oraios/serena,serena,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/orfeotoolbox/otb,Orfeo ToolBox,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/orizon-eu/claude-code-pentest,Claude Code Pentest,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/osaurus-ai/osaurus,osaurus,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/osgeo/gdal,GDAL,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/osint-experts-society/consensus-osint,Consensus OSINT,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/osintshifu/filegrail,FileGrail,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/osm2pgsql-dev/osm2pgsql,osm2pgsql,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/osmcode/osmium-tool,Osmium Tool,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/osquery/osquery,osquery,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oss-invisible/playwright,playwright,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ossec/ossec-hids,OSSEC,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ostafen/digler,digler,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/otrf/threathunter-playbook,ThreatHunter-Playbook,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/owasp-amass/amass,amass,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oxylabs/amazon-scraper,amazon-scraper,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oxylabs/how-to-scrape-amazon-prices,how-to-scrape-amazon-prices,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oxylabs/how-to-scrape-amazon-product-data,how-to-scrape-amazon-product-data,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oxylabs/how-to-scrape-google-jobs,how-to-scrape-google-jobs,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oxylabs/how-to-scrape-google-scholar,how-to-scrape-google-scholar,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/oxylabs/how-to-scrape-google-trends,how-to-scrape-google-trends,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/p0dalirius/coercer,Coercer,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/p0f/p0f,p0f,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/paddlepaddle/paddleocr,PaddleOCR,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/paddlepaddle/paddlex,PaddleX,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pallets/flask,Flask,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/panniantong/agent-reach,Agent Reach,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/paperless-ngx/paperless-ngx,paperless-ngx,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pascalorg/editor,editor,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pathintegral-institute/mcp.science,mcp.science,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pennyw0rth/netexec,NetExec,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/photonixapp/photonix,Photonix,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/php-curl-class/php-curl-class,php-curl-class,verified,Unlicense,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/phpipam/phpipam,phpIPAM,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pielco11/doge,DOGE,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pikepdf/pikepdf,pikepdf,verified,MPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pikpikcu/airecon,airecon,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pinchtab/pinchtab,pinchtab,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pminervini/deep-research-mcp,Deep Research MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ponylama/remoteapp,RemoteApp,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/postgis/postgis,PostGIS,verified,BSL-1.0;GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/postgres/postgres,PostgreSQL,no_license_file,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/praetorian-inc/pius,Pius,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/prakhar0x01/tornet_granted,Tornet_Granted,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/prefecthq/prefect,Prefect,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/preludeorg/labs,Prelude Operator,unknown,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/projectdiscovery/httpx,httpx,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/projectdiscovery/katana,Katana,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/projectdiscovery/naabu,Naabu,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/projectdiscovery/public-bugbounty-programs,public-bugbounty-programs,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/projectdiscovery/shuffledns,shuffledns,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/projectdiscovery/subfinder,subfinder,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/projectdiscovery/urlfinder,urlfinder,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/prometheus/prometheus,Prometheus,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/promptfoo/promptfoo,Promptfoo,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/prowler-cloud/prowler,Prowler,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/proxidize/x-scraper,x-scraper,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/proxyshard/shardbrowser,ShardBrowser,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/proxzima/darkspider,DarkSpider,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pulumi/pulumi,Pulumi,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/purp1ew0lf/blue-team-notes,Blue-Team-Notes,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pwnxotus/digi-netra,DIGI-NETRA,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/py4n6/pytsk,pytsk,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pyannote/pyannote-audio,pyannote.audio,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pycqa/bandit,Bandit,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pydantic/pydantic,Pydantic,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pymupdf/pymupdf,PyMuPDF,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pyproj4/pyproj,pyproj,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/pytroll/satpy,Satpy,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/qeeqbox/social-analyzer,social-analyzer,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/qgis/qgis,QGIS,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/qilingframework/qiling,Qiling Framework,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/qpd-v/mcp-deepwebresearch,Deep Web Research MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/quark-engine/quark-engine,Quark Engine,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/quedale/onvifdevicemanager,ONVIF Device Manager,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/qybaihe/bla,bla,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/r0x4r/garud,Garud,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rabbitmq/rabbitmq-server,RabbitMQ,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/radareorg/radare2,radare2,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/radiantearth/stac-browser,STAC Browser,verified,ISC,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ramjke/translumo,Translumo,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rapidai/rapidocr,RapidOCR,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rasterio/rasterio,Rasterio,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rawfilejson/awesome-osint-arsenal,Awesome OSINT Arsenal,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rbsec/sslscan,sslscan,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/reactive-resume/reactive-resume,reactive-resume,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/redcanaryco/atomic-red-team,Atomic Red Team,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rednaga/apkid,APKiD,no_license_file,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/refirmlabs/binwalk,Binwalk,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/renkagod/osint-toolbox-mcp,OSINT Toolbox MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/revoltsecurities/subdominator,Subdominator,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rezaduty/cybersecurity-career-path,cybersecurity-career-path,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rfxn/linux-malware-detect,Linux Malware Detect,no_license_file,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rgsecteam/evil-eye,Evil-Eye,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ripperhe/bob,Bob,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rishvinreddy/mbox-viewer,MBOX Viewer,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ritchiemwewa/pyahmia,PyAhmia,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ritchiemwewa/tor2tor,tor2tor,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rizinorg/cutter,Cutter,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rizinorg/rizin,Rizin,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/robertdavidgraham/masscan,Masscan,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rocketride-org/rocketride-server,rocketride-server,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/roflcoopter/viseron,Viseron,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rogerbinns/nmon,nmon,unknown,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/roocodeinc/roo-code,Roo Code,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rootkit-hunter/rootkit_hunter,rkhunter,unknown,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/ropnop/kerbrute,Kerbrute,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/roryclear/clearcam,clearcam,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/royhills/arp-scan,arp-scan,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rq/rq,RQ,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rshipp/awesome-malware-analysis,awesome-malware-analysis,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/run-llama/liteparse,liteparse,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/run-llama/llama_index,LlamaIndex,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/rustscan/rustscan,RustScan,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ruvnet/ruflo,ruflo,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ruvnet/ruvector,RuVector,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ryan-kite/lookr-uppr,lookr-uppr,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ryandfir/hindsight,hindsight,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ryze-ai-adgent/marketing-engineering-skills,marketing-engineering-skills,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ryze-ai-adgent/open-seo-mcp-claude-skills,open-seo-mcp-claude-skills,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/s-rah/onionscan,Onionscan,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/s0md3v/arjun,Arjun,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/s0md3v/photon,Photon,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/s0md3v/xsstrike,XSStrike,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/saifyxpro/headlessx,HeadlessX,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/saltstack/salt,Salt,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sammothxc/spiderfoot-ng,spiderfoot-ng,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/samugit83/redamon,redamon,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sansan0/trendradar,TrendRadar,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sbousseaden/evtx-attack-samples,EVTX-ATTACK-SAMPLES,no_license_file,GPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/scaso01/monster-search,monster-search,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/scottlamb/moonfire-nvr,Moonfire NVR,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/scottmartinanderson/clearfront,Clearfront,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/scrapegraphai/scrapegraph-ai,ScrapeGraphAI,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/scrapy/scrapy,Scrapy,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/screetsec/sudomy,Sudomy,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/searxng/searxng,SearXNG,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/secdev/scapy,Scapy,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/security-onion-solutions/securityonion,Security Onion,restricted,Elastic-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,no
+github.com/securityjoes/masterparser,MasterParser,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/seleniumbase/seleniumbase,SeleniumBase,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/semgrep/semgrep,Semgrep,verified,LGPL-2.1,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sensepost/objection,Objection,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sentinel-hub/eo-learn,eo-eo-learn,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sentinel-hub/sentinelhub-py,Sentinel Hub Python,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sentryshot/sentryshot,SentryShot,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sepinf-inc/iped,IPED,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/serengil/deepface,DeepFace,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/serengil/retinaface,RetinaFace,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sg4dylan/efficientir,EfficientIR,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sgl-project/sglang,SGLang,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/shapely/shapely,Shapely,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sharex/sharex,ShareX,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sharpai/deepcamera,DeepCamera,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sharsil/mailcat,mailcat,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/shellrow/nscan,NScan,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/shelpuk-ai-technology-consulting/kindly-web-search-mcp-server,Kindly Web Search MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sherlock-project/sherlock,Sherlock,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/shinobicctv/shinobi,Shinobi,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/shmilylty/oneforall,OneForAll,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/shroudedcode/apk-mitm,apk-mitm,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/shuffle/shuffle,Shuffle,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sigmahq/sigma,Sigma,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sigmahq/sigma-cli,Sigma CLI,verified,LGPL-2.1,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/simplifaisoul/osiris,osiris,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/simsong/afflibv3,AFFLIB,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/simsong/bulk_extractor,bulk_extractor,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/simsong/tcpflow,tcpflow,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/six2dez/reconftw,reconftw,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sjdirect/abot,abot,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sjkim1127/reversecore_mcp,Reversecore MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sk-cert/taranis-ng,Taranis NG,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/skavngr/rapidscan,rapidscan,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/skylot/jadx,JADX,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sleuthkit/autopsy,Autopsy,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sleuthkit/scalpel,Scalpel,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sleuthkit/sleuthkit,The Sleuth Kit,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/smarks26/digital-research-skills,Digital Research Skills,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/smicallef/spiderfoot,SpiderFoot,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sml2h3/ddddocr,ddddocr,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/snakers4/silero-vad,Silero VAD,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/snooppr/snoop,snoop,no_license_file,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/snort3/snort3,Snort 3,verified,GPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/socai-io/jev-social,Jev Social,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/socai-io/socai,socai,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/somarkai/oxr,OXR,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sosintops/claudii-exploratores,Claudii Exploratores,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/soxoj/claude-osint-deploy,Claude OSINT Deploy,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/soxoj/commipiste,CommiPiste,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/soxoj/gitcolombo,Gitcolombo,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/soxoj/kronikier,kronikier,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/soxoj/maigret,Maigret,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/soxoj/sharetrace,sharetrace,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/specterops/bloodhound,BloodHound,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/speechbrain/speechbrain,SpeechBrain,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spences10/mcp-omnisearch,MCP Omnisearch,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spider-rs/spider,spider,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spiderlabs/hosthunter,HostHunter,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spieglt/whatfiles,whatfiles,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spinkham/skipfish,Skipfish,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spix0r/robofinder,Robofinder,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spree/spree,spree,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spupuz/vibenvr,VibeNVR,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spyboy-productions/camxploit,CamXploit,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spyboy-productions/cloakquest3r,CloakQuest3r,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/spyboy-productions/r4ven,r4ven,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sqlite/sqlite,SQLite,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sqlmapproject/sqlmap,sqlmap,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ssssssss-team/spider-flow,spider-flow,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/stac-utils/pystac-client,pystac-client,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/stackstorm/st2,StackStorm,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/stamparm/maltrail,Maltrail,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/stanfordnlp/dspy,DSPy,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/stanislav-web/opendoor,OpenDoor,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/steel-dev/steel-browser,Steel Browser,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/stevemurr/reverse-phone-lookup,reverse-phone-lookup,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/stevethekiller/killerpdf,KillerPDF,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/stranslate/stranslate,STranslate,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/stuhli/awesome-event-ids,awesome-event-ids,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/stuxnet999/memlabs,MemLabs,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/subzeroid/instagrapi,instagrapi,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sullo/nikto,Nikto,verified,GPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sumanth077/hands-on-ai-engineering,Hands-On-AI-Engineering,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sundowndev/phoneinfoga,PhoneInfoga,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/superhedgy/attacksurfacemapper,AttackSurfaceMapper,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/swe-agent/swe-agent,SWE-agent,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/swift-ai/swift-ai,Swift-AI,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/sylphxai/anymd,PDF Reader MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tadata-org/fastapi_mcp,fastapi_mcp,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tanaikech/goris,goris,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tavily-ai/tavily-mcp,Tavily MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tclahr/uac,uac,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/teal33t/poopak,POOPAK,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/techchipnet/camphish,CamPhish,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/temporalio/temporal,Temporal,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tencent/tnn,TNN,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/termix-bit/sword,Sword,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/termuxhackers-id/sigit,sigit,verified,Unlicense,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/termuxhackz/x-osint,X-osint,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tesseract-ocr/tessdata,tessdata,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tesseract-ocr/tesseract,Tesseract,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/testssl/testssl.sh,testssl.sh,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/the-tcpdump-group/tcpdump,tcpdump,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/the-useless-one/pywerview,pywerview,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/thefault666/mmfic-framework,MMFIC-Framework,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/thehive-project/cortex,Cortex,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/thehive-project/thehive,TheHive,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/thejoefin/text-grab,Text-Grab,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/themendas/modspiderfoot,SpiderFoot Mod,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/thetechrobo/discord-urls-extractor,discord-urls-extractor,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/thewhiteh4t/finalrecon,FinalRecon,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/thewhiteh4t/seeker,seeker,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/threatrecall/zettelforge,ZettelForge,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/threekiii/awesome-redteam,Awesome-Redteam,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/thumpersecure/telespot,Telespot,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/thumpersecure/telespotter,Telespotter,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/thumpersecure/xtelenumsint,xTELENUMSINT,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tinyhumansai/openhuman,OpenHuman,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tisfeng/easydict,Easydict,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tklengyel/drakvuf,DRAKVUF,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/toblerity/fiona,Fiona,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tolboy/telegram-mcp-tdlib,Telegram MCP TDLib,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tonhowtf/omniget,omniget,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/toniblyx/my-arsenal-of-aws-security-tools,my-arsenal-of-aws-security-tools,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/topdu/openocr,OpenOCR,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/trailhq/trail-code,Trail-Code,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/transilienceai/communitytools,Transilience Community Tools,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/trickest/wordlists,wordlists,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/triggerdotdev/trigger.dev,trigger.dev,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/trufflesecurity/trufflehog,TruffleHog,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/twelvesec/gasmask,gasmask,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/tyrrrz/discordchatexporter,DiscordChatExporter,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/u14app/deep-research,Deep Research,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/uberguidoz/bloodcat,BloodCat,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ullaakut/cameradar,Cameradar,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ultrasecurity/webkiller,webkiller,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/umlx5h/llplayer,LLPlayer,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/unclecode/crawl4ai,Crawl4AI,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/unicorn-engine/unicorn,Unicorn Engine,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/unionai-oss/pandera,Pandera,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/unrealisedd/nightfall,NightFall,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/unstructured-io/unstructured,Unstructured,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/uphiago/recon-skills,Recon Skills,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/upstash/context7,context7,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/upx/upx,UPX,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/urchade/gliner,GLiNER,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/useosint/skills,OSINT Skills,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/utkusen/shotlooter,shotlooter,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/utsav-404/advanced-camphish-toolkit,Advanced CamPhish Toolkit,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/velocidex/velociraptor,Velociraptor,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/venky7514/stalker-search,Stalker-Search,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/vibheksoni/stealth-browser-mcp,stealth-browser-mcp,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/videolan/vlc,VLC,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/vidithq/vidit,Vidit,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/viralmaniar/bigbountyrecon,BigBountyRecon,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/viralmaniar/i-see-you,I-See-You,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/virtual-browser/virtualbrowser,VirtualBrowser,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/virustotal/yara,YARA,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/virustotal/yara-x,YARA-X,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/visgl/deck.gl,deck.gl,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/vitaly-kamluk/bitscout,bitscout,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/vladkens/twscrape,twscrape,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/vladmandic/human,Human,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/vladtepes84/rekos,REKOS,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/vllm-project/vllm,vLLM,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/volatilityfoundation/volatility3,Volatility 3,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/vorota-ai/shodan-mcp,Shodan MCP by Vorota,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/vshulcz/darkweb_search_engine,darkweb_search_engine,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/w0h1v/mcp-shodan,Shodan MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/w0h1v/mcp-virustotal,VirusTotal MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/wagga40/zircolite,Zircolite,verified,LGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/wangcai0124/camera-hack,camera-hack,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/wanshuiyin/auto-claude-code-research-in-sleep,Auto-claude-code-research-in-sleep,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/wapiti-scanner/wapiti,Wapiti,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/wazuh/wazuh,Wazuh,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/wazuh/wazuh-ruleset,Wazuh Ruleset,no_license_file,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/wddadk/offensive-osint-tools,Offensive-OSINT-Tools,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/webrecorder/archiveweb.page,ArchiveWeb.page,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/webrecorder/browsertrix,Browsertrix,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/webrecorder/browsertrix-crawler,Browsertrix Crawler,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/webrecorder/pywb,pywb,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/webrecorder/replayweb.page,ReplayWeb.page,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/werwolv/imhex,ImHex,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/wheattoast11/openrouter-deep-research-mcp,OpenRouter Deep Research MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/wireshark/wireshark,Wireshark,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/withsecurelabs/chainsaw,Chainsaw,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/x1n-q/osint-hub,OSINT Hub (x1n-Q),verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/x4nth055/pythoncode-tutorials,pythoncode-tutorials,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/x64dbg/x64dbg,x64dbg,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/xd-mhloo/osintgraph,OSINTGraph,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/xemle/home-gallery,HomeGallery,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/xerj-org/xerj,xerj,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/xianhu/pspider,PSpider,verified,BSD-2-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/xinnan-tech/xiaozhi-esp32-server,xiaozhi-esp32-server,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/xmendez/wfuzz,WFuzz,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/xpzouying/xiaohongshu-mcp,xiaohongshu-mcp,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/xunhe730/zotpilot,ZotPilot,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/xushengfeng/esearch,eSearch,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/y0oshi/project-eyes-on,Project Eyes On,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yamato-security/enablewindowslogsettings,EnableWindowsLogSettings,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yamato-security/hayabusa,Hayabusa,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yamato-security/hayabusa-rules,Hayabusa Rules,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yamato-security/wela,WELA,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yamato-security/wela-deprecated,WELA-deprecated,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yampelo/beagle,beagle,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yaofanguk/video-subtitle-extractor,video-subtitle-extractor,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yara-rules/rules,YARA Rules,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yassineaboukir/sublert,sublert,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ydkhatri/mac_apt,mac_apt,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yeti-platform/yeti,Yeti,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yikart/aitoearn,AiToEarn,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yogeshojha/rengine,reNgine,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yogsoth-ai/de-anthropocentric-research-engine,De-Anthropocentric Research Engine,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/ytisf/thezoo,TheZoo,unrecognized,NOASSERTION,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yusufkaraaslan/skill_seekers,Skill_Seekers,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/yzfly/awesome-mcp-zh,Awesome-MCP-ZH,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/z0m31en7/uscrapper,Uscrapper Vanta,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zabbix/zabbix,Zabbix,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zai-org/glm-ocr,GLM-OCR,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zapdos-labs/unblink,unblink,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zaproxy/zaproxy,OWASP ZAP,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zarcolio/sitedorks,sitedorks,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zeek/zeek,Zeek,verified,BSD-3-Clause,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zhouxiaoka/autoclip,autoclip,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zipstack/unstract,unstract,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zmap/zgrab2,zgrab2,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zmap/zmap,ZMap,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zoharbabin/web-researcher-mcp,Web Researcher MCP,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zoneminder/zoneminder,ZoneMinder,verified,GPL-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zongmin-yu/semantic-scholar-skills,Semantic Scholar Skills,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zyddnys/manga-image-translator,manga-image-translator,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+github.com/zyrexnn/cybermes,Cybermes,verified,Apache-2.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+gitlab.com/guardianproject/proofmode/proofmode-android,ProofMode,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+gitlab.com/opendata.ch/openparldatach/web-archive,openParlData.ch Web Archive,verified,AGPL-3.0,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+gitlab.com/varg.alejandro25/amanu,Amanu,verified,MIT,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+gitlab.freedesktop.org/poppler/poppler,Poppler,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+gnu.org/software/ddrescue,GNU ddrescue,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+hub.docker.com/r/asdatarius/osint-hub,OSINT Hub (asdatarius),needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+maltego.com,Maltego,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+pipl.com,Pipl,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+pypi.org/project/embedxpl,embedxpl,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+pypi.org/project/omniscan,OmniScan,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+pypi.org/project/tessera-2600,Tessera-2600,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+pypi.org/project/vamp-darkweb-intel,vamp-darkweb-intel,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+shadowdragon.io,SocialNet,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes
+shodan.io,Shodan,needs_review,,,uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates),not_reviewed,no,yes

@@ -1,133 +1,39 @@
 {
  "id": "github.com/assafkip/investigators-copilot",
  "name": "Huntkit",
- "original_url": "https://github.com/assafkip/investigators-copilot",
- "owner": "assafkip",
- "repo": "investigators-copilot",
+ "canonical_url": "https://github.com/assafkip/investigators-copilot",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:41:44Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:41:44Z",
-   "note": "mirror 11.5 MB, 1 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:41:45Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:41:45Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/assafkip/investigators-copilot",
- "pinned_commit": "f38c4df19c0c0b3b9fcc1f8529801db153f795fa",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/assafkip/investigators-copilot.git",
- "store_size_mb": 11.5,
- "tags": 1,
- "integrity": "ok",
- "file_count": 332,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "mcp-servers/osint-infra/pyproject.toml",
-   "mcp-servers/osint-infra/requirements.txt",
-   "mcp-servers/threat-intel/pyproject.toml",
-   "skills/telegram-harvest/requirements.txt",
-   "tools/tgspyder/pyproject.toml",
-   "tools/tgspyder/requirements.txt"
-  ],
-  "container": [
-   "tools/docker-compose.yml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "6d2c2a7ab252baf05d8ff15f10bb9f7dca38b7f1"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "osint"
- ],
+ "description": "Free open-source OSINT and investigation toolkit for Claude Code: case management, 54 OSINT enrichment adapters, structured analytic techniques (ACH), chain-of-custody evidence capture, and threat-...",
  "validation": {
-  "id": "github.com/assafkip/investigators-copilot",
-  "checked_at": "2026-12-07T05:32:53Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/assafkip/investigators-copilot",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "f38c4df19c0c0b3b9fcc1f8529801db153f795fa",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/assafkip/investigators-copilot",
-  "name": "Huntkit",
-  "original_url": "https://github.com/assafkip/investigators-copilot",
-  "canonical_url": "https://github.com/assafkip/investigators-copilot",
-  "owner": "assafkip",
-  "host": "github.com",
-  "categories": [
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:53Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "f38c4df19c0c0b3b9fcc1f8529801db153f795fa",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 11.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "f38c4df19c0c0b3b9fcc1f8529801db153f795fa",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/assafkip/investigators-copilot.git",
+  "store_size_mb": 11.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

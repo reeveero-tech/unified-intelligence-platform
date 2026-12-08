@@ -1,124 +1,39 @@
 {
  "id": "codeberg.org/consenttheater/playbill",
  "name": "ConsentTheater Playbill",
- "original_url": "https://codeberg.org/ConsentTheater/playbill",
- "owner": "ConsentTheater",
- "repo": "playbill",
+ "canonical_url": "https://codeberg.org/consenttheater/playbill",
  "host": "codeberg.org",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:36:20Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:36:23Z",
-   "note": "mirror 1.8 MB, 13 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:36:23Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:36:23Z",
-   "note": "ecosystems=['node'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://codeberg.org/ConsentTheater/playbill",
- "pinned_commit": "8d4908e972b7bba71c6521d742643df648ec89cb",
- "default_branch": "main",
- "store_path": "collection/_store/codeberg.org/ConsentTheater/playbill.git",
- "store_size_mb": 1.8,
- "tags": 13,
- "integrity": "ok",
- "file_count": 72,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "node": [
-   "package-lock.json",
-   "package.json"
-  ]
- },
- "ecosystems": [
-  "node"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "ad559d3d7cafac77e0cf571d3df2d9fee6bcbd96"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "uncategorized"
- ],
+ "description": "",
  "validation": {
-  "id": "codeberg.org/consenttheater/playbill",
-  "checked_at": "2026-12-07T05:32:41Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://codeberg.org/ConsentTheater/playbill",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "8d4908e972b7bba71c6521d742643df648ec89cb",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "codeberg.org/consenttheater/playbill",
-  "name": "ConsentTheater Playbill",
-  "original_url": "https://codeberg.org/ConsentTheater/playbill",
-  "canonical_url": "https://codeberg.org/ConsentTheater/playbill",
-  "owner": "ConsentTheater",
-  "host": "codeberg.org",
-  "categories": [
-   "uncategorized"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:32:41Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "node"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "8d4908e972b7bba71c6521d742643df648ec89cb",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 1.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "8d4908e972b7bba71c6521d742643df648ec89cb",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/codeberg.org/ConsentTheater/playbill.git",
+  "store_size_mb": 1.8,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

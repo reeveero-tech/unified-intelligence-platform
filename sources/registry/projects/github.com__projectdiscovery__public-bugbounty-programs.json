@@ -1,0 +1,39 @@
+{
+ "id": "github.com/projectdiscovery/public-bugbounty-programs",
+ "name": "public-bugbounty-programs",
+ "canonical_url": "https://github.com/projectdiscovery/public-bugbounty-programs",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Community curated list of public bug bounty and responsible disclosure programs.   - projectdiscovery/public-bugbounty-programs",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "2a2e429be627cb74a01f8a6f53c7563c85361e1f",
+  "checked_at": "2026-12-08T00:51:59Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

@@ -1,0 +1,39 @@
+{
+ "id": "github.com/hunxbyts/ghosttrack",
+ "name": "GhostTrack",
+ "canonical_url": "https://github.com/hunxbyts/ghosttrack",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Useful tool to track location or mobile number. Contribute to HunxByts/GhostTrack development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "a5cb8ad4c08acd803f166fb067b7dac724d6cb3d",
+  "checked_at": "2026-12-08T00:51:31Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

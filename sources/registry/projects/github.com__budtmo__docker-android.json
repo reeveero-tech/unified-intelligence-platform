@@ -1,0 +1,39 @@
+{
+ "id": "github.com/budtmo/docker-android",
+ "name": "docker-android",
+ "canonical_url": "https://github.com/budtmo/docker-android",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent - budtmo/docker-android",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "e3b62ce41b9a86fcb8b7c6955abf754d4195a064",
+  "checked_at": "2026-12-08T00:51:10Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

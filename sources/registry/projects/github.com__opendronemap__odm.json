@@ -1,133 +1,39 @@
 {
  "id": "github.com/opendronemap/odm",
  "name": "OpenDroneMap",
- "original_url": "https://github.com/OpenDroneMap/ODM",
- "owner": "OpenDroneMap",
- "repo": "ODM",
+ "canonical_url": "https://github.com/opendronemap/odm",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:51:14Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:52:09Z",
-   "note": "mirror 1245.0 MB, 66 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:52:09Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:52:09Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/OpenDroneMap/ODM",
- "pinned_commit": "95bc0d8aab78f8ac1bfb324000958f294479a8e6",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/OpenDroneMap/ODM.git",
- "store_size_mb": 1245.0,
- "tags": 66,
- "integrity": "ok",
- "file_count": 228,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "SuperBuild/CMakeLists.txt"
-  ],
-  "python": [
-   "contrib/resize/requirements.txt"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "ba25e13ec6122c5fa1f41690577298993e64e2bc"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "satellite_air"
- ],
+ "description": "A command line toolkit to generate maps, point clouds, 3D models and DEMs from drone, balloon or kite images. 📷 - OpenDroneMap/ODM",
  "validation": {
-  "id": "github.com/opendronemap/odm",
-  "checked_at": "2026-12-07T05:33:08Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/OpenDroneMap/ODM",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "95bc0d8aab78f8ac1bfb324000958f294479a8e6",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/opendronemap/odm",
-  "name": "OpenDroneMap",
-  "original_url": "https://github.com/OpenDroneMap/ODM",
-  "canonical_url": "https://github.com/OpenDroneMap/ODM",
-  "owner": "OpenDroneMap",
-  "host": "github.com",
-  "categories": [
-   "satellite_air"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:08Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "95bc0d8aab78f8ac1bfb324000958f294479a8e6",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 1245.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "95bc0d8aab78f8ac1bfb324000958f294479a8e6",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/OpenDroneMap/ODM.git",
+  "store_size_mb": 1245.0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

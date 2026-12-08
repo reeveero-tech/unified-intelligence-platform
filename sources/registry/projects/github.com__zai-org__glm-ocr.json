@@ -1,0 +1,39 @@
+{
+ "id": "github.com/zai-org/glm-ocr",
+ "name": "GLM-OCR",
+ "canonical_url": "https://github.com/zai-org/glm-ocr",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "GLM-OCR: Accurate ×  Fast × Comprehensive. Contribute to zai-org/GLM-OCR development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "0288f96bb9e78cb439883eaa725eeae90bd177c5",
+  "checked_at": "2026-12-08T00:52:23Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

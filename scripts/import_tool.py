@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures as cf
 import threading
+import hashlib
 import json
 import os
 import re
@@ -107,15 +108,25 @@ def show(repo: Path, commit: str, path: str, limit: int = 300_000) -> str:
 
 def analyze(rec: dict, repo: Path, commit: str) -> None:
     files = tree_files(repo, commit)
-    rec["file_count"] = len(files)
+    # file count of ONE commit snapshot, not a historical file total (Git stores blobs/trees, not per-version files)
+    rec["pinned_tree_file_count"] = len(files)
     top = {f for f in files if "/" not in f}
-    # legal files, copied verbatim
+    # legal files, copied verbatim with a content digest: a digest proves file integrity, never a legal opinion
     legal = [f for f in top if LEGAL.match(f)]
     dest = LIC / rec["id"].replace("/", "__")
     dest.mkdir(parents=True, exist_ok=True)
+    license_files = []
     for f in legal:
-        (dest / f).write_text(show(repo, commit, f, 2_000_000))
+        body = show(repo, commit, f, 2_000_000)
+        (dest / f).write_text(body)
+        license_files.append({
+            "path": f,
+            "commit": commit,
+            "bytes": len(body.encode("utf-8")),
+            "sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
+        })
     rec["legal_files"] = sorted(legal)
+    rec["license_files"] = license_files
     # submodules
     gm = show(repo, commit, ".gitmodules") if ".gitmodules" in top else ""
     rec["submodules"] = [{"path": p, "url": u} for p, u in re.findall(r"path\s*=\s*(\S+)\s*\n\s*url\s*=\s*(\S+)", gm)]
@@ -156,6 +167,19 @@ def analyze(rec: dict, repo: Path, commit: str) -> None:
     rec["root_commits"] = git("rev-list", "--max-parents=0", commit, cwd=repo).stdout.split()[:5]
 
 
+def submodule_gate(submodules: list[dict]) -> tuple[bool, str]:
+    """A parent tree is incomplete when a required submodule did not mirror.
+
+    Returning a failure here means the project may not advance to a "analysed/ready" state; it becomes
+    `partial_submodules` instead. Silent advance was the previous behaviour.
+    """
+    failed = [s for s in submodules if not s.get("mirrored")]
+    if not failed:
+        return True, ""
+    detail = "; ".join(f"{s['path']}={s.get('error')}" for s in failed)[:280]
+    return False, f"{len(failed)}/{len(submodules)} submodules failed: {detail}"
+
+
 def process(rec: dict, val: dict, max_mb: int) -> None:
     rec.setdefault("history", [])
 
@@ -190,11 +214,17 @@ def process(rec: dict, val: dict, max_mb: int) -> None:
     commit = rec["pinned_commit"] or git("rev-parse", "HEAD", cwd=dest).stdout.strip()
     rec["pinned_commit"] = commit
     rec["store_path"] = str(dest.relative_to(ROOT))
-    rec["store_size_mb"] = round(sum(p.stat().st_size for p in dest.rglob("*") if p.is_file()) / 1e6, 1)
+    rec["ref_count"] = len(git("for-each-ref", cwd=dest).stdout.splitlines())
+    rec["branch_count"] = len(git("for-each-ref", "--format=%(refname)", "refs/heads", cwd=dest).stdout.splitlines())
     rec["tags"] = len(git("tag", cwd=dest).stdout.split())
-    fsck = git("fsck", "--connectivity-only", "--no-progress", cwd=dest, timeout=1800)
+    rec["tag_count"] = rec["tags"]
+    rec["commit_count"] = len(git("rev-list", "--all", "--count", cwd=dest).stdout.split() or [])
+    # full object integrity: --connectivity-only proves reachability, not object contents
+    fsck = git("fsck", "--full", "--strict", "--no-reflogs", "--no-progress", cwd=dest, timeout=3600)
     rec["integrity"] = "ok" if fsck.returncode == 0 else f"fsck failed: {fsck.stderr[-200:]}"
-    state("imported", f"mirror {rec['store_size_mb']} MB, {rec['tags']} tags, fsck={rec['integrity'][:20]}")
+    rec["integrity_check"] = "git fsck --full --strict --no-reflogs"
+    rec["pinned_commit_present"] = bool(git("cat-file", "-e", f"{commit}^{{commit}}", cwd=dest).returncode == 0)
+    state("imported", f"mirror, {rec['tag_count']} tags, fsck={rec['integrity'][:20]}")
     analyze(rec, dest, commit)
     if rec["uses_lfs"]:
         r = subprocess.run(["git", "lfs", "fetch", "--all"], cwd=dest, env=ENV, capture_output=True, text=True,
@@ -212,6 +242,10 @@ def process(rec: dict, val: dict, max_mb: int) -> None:
             e = mirror(u, store_path(u)) if u.startswith("https://") and u.count("/") >= 4 else "unsupported url"
             subs.append({**s, "mirrored": e is None, "error": e and e[:200]})
     rec["submodules"] = subs
+    subs_ok, subs_note = submodule_gate(subs)
+    # size must reflect what was actually fetched, i.e. after LFS objects and submodule mirrors land
+    rec["store_size_mb"] = round(sum(p.stat().st_size for p in dest.rglob("*") if p.is_file()) / 1e6, 1)
+    rec["lfs_bytes"] = rec["store_size_mb"] if rec.get("uses_lfs") else 0
     lic = val.get("license_status")
     rec["license_spdx"] = val.get("license_spdx", [])
     if lic == "verified":
@@ -221,6 +255,11 @@ def process(rec: dict, val: dict, max_mb: int) -> None:
         state("needs_review", f"license status {lic}: not confirmed open source")
     if rec["secret_scan"]["hits"]:
         rec["review_reasons"] = sorted(set(rec.get("review_reasons", []) + ["secret-like strings in tree"]))
+    # a required submodule that did not mirror means the parent tree is incomplete: it must not advance
+    if not subs_ok:
+        rec["review_reasons"] = sorted(set(rec.get("review_reasons", []) + ["submodules not mirrored"]))
+        state("partial_submodules", subs_note)
+        return
     state("dependencies_analyzed" if rec["import_state"] == "license_verified" else rec["import_state"],
           f"ecosystems={rec['ecosystems']} hooks={len(rec['install_hooks_flagged'])} secrets={len(rec['secret_scan']['hits'])}")
 

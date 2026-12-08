@@ -1,142 +1,41 @@
 {
  "id": "github.com/giskard-ai/giskard",
  "name": "Giskard",
- "original_url": "https://github.com/Giskard-AI/giskard",
- "owner": "Giskard-AI",
- "repo": "giskard",
+ "canonical_url": "https://github.com/giskard-ai/giskard",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:42Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:45:03Z",
-   "note": "mirror 260.1 MB, 163 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:45:03Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:45:03Z",
-   "note": "ecosystems=['c_cpp', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/Giskard-AI/giskard-oss",
- "pinned_commit": "6855c57f5e9245f490f9c18ae4b7ab9b58b6522f",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/Giskard-AI/giskard-oss.git",
- "store_size_mb": 260.1,
- "tags": 163,
- "integrity": "ok",
- "file_count": 472,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "Makefile"
-  ],
-  "python": [
-   "libs/giskard-agents/pyproject.toml",
-   "libs/giskard-checks/pyproject.toml",
-   "libs/giskard-core/pyproject.toml",
-   "libs/giskard-llm/pyproject.toml",
-   "libs/giskard-scan/pyproject.toml",
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "e6ed2501261e911471d2502babdc6b4d058faadc"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "ai_agents"
- ],
+ "description": "🐢 Open-Source Evaluation &amp; Testing library for LLM Agents - Giskard-AI/giskard-oss",
  "validation": {
-  "id": "github.com/giskard-ai/giskard",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [
-   "repository moved/renamed to github.com/Giskard-AI/giskard-oss"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "renamed_to": "github.com/Giskard-AI/giskard-oss",
-  "resolved_url": "https://github.com/Giskard-AI/giskard-oss",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "6855c57f5e9245f490f9c18ae4b7ab9b58b6522f",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/giskard-ai/giskard",
-  "name": "Giskard",
-  "original_url": "https://github.com/Giskard-AI/giskard",
-  "canonical_url": "https://github.com/Giskard-AI/giskard-oss",
-  "owner": "Giskard-AI",
-  "host": "github.com",
-  "categories": [
-   "ai_agents"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "6855c57f5e9245f490f9c18ae4b7ab9b58b6522f",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 260.1,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": [
    "repository moved/renamed to github.com/Giskard-AI/giskard-oss"
   ]
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "6855c57f5e9245f490f9c18ae4b7ab9b58b6522f",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/Giskard-AI/giskard-oss.git",
+  "store_size_mb": 260.1,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

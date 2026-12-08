@@ -1,128 +1,41 @@
 {
  "id": "github.com/falco-talon/falco-talon",
  "name": "Falco Talon",
- "original_url": "https://github.com/falco-talon/falco-talon",
- "owner": "falco-talon",
- "repo": "falco-talon",
+ "canonical_url": "https://github.com/falco-talon/falco-talon",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:10Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:11Z",
-   "note": "mirror 3.6 MB, 10 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:11Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:11Z",
-   "note": "ecosystems=['go'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/falcosecurity/falco-talon",
- "pinned_commit": "5d3b29b70fe2d134dd7680cf14f802ae2873f4fd",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/falcosecurity/falco-talon.git",
- "store_size_mb": 3.6,
- "tags": 10,
- "integrity": "ok",
- "file_count": 113,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "go": [
-   "go.mod"
-  ]
- },
- "ecosystems": [
-  "go"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "b50f9d2936f2c3ea43f1289fbbad52a160cce372"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "defensive_monitoring"
- ],
+ "description": "Response Engine for managing threats in your Kubernetes - falcosecurity/falco-talon",
  "validation": {
-  "id": "github.com/falco-talon/falco-talon",
-  "checked_at": "2026-12-07T05:32:58Z",
-  "issues": [
-   "repository moved/renamed to github.com/falcosecurity/falco-talon"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "renamed_to": "github.com/falcosecurity/falco-talon",
-  "resolved_url": "https://github.com/falcosecurity/falco-talon",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "5d3b29b70fe2d134dd7680cf14f802ae2873f4fd",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/falco-talon/falco-talon",
-  "name": "Falco Talon",
-  "original_url": "https://github.com/falco-talon/falco-talon",
-  "canonical_url": "https://github.com/falcosecurity/falco-talon",
-  "owner": "falco-talon",
-  "host": "github.com",
-  "categories": [
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:58Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "go"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "5d3b29b70fe2d134dd7680cf14f802ae2873f4fd",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:go",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 3.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": [
    "repository moved/renamed to github.com/falcosecurity/falco-talon"
   ]
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "5d3b29b70fe2d134dd7680cf14f802ae2873f4fd",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/falcosecurity/falco-talon.git",
+  "store_size_mb": 3.6,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

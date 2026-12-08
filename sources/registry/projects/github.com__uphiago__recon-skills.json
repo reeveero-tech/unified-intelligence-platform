@@ -1,86 +1,39 @@
 {
  "id": "github.com/uphiago/recon-skills",
  "name": "Recon Skills",
- "original_url": "https://github.com/uphiago/recon-skills",
- "owner": "uphiago",
- "repo": "recon-skills",
+ "canonical_url": "https://github.com/uphiago/recon-skills",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/uphiago/recon-skills",
- "pinned_commit": "fd7e2e8105e8c83c5a3820bfd67082a754a69ac0",
- "default_branch": "main",
- "categories": [
-  "ai_agents",
-  "osint"
- ],
+ "description": "Recon &amp; pentest skill pack. CORS, XSS, SQLi, SSRF, RCE, WordPress, MCP, cloud, subdomain takeover, and more. Field-tested. MIT. Full write-up at hiago.sh - uphiago/recon-skills",
  "validation": {
-  "id": "github.com/uphiago/recon-skills",
-  "checked_at": "2026-12-07T05:33:16Z",
-  "issues": [],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/uphiago/recon-skills",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "fd7e2e8105e8c83c5a3820bfd67082a754a69ac0",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/uphiago/recon-skills",
-  "name": "Recon Skills",
-  "original_url": "https://github.com/uphiago/recon-skills",
-  "canonical_url": "https://github.com/uphiago/recon-skills",
-  "owner": "uphiago",
-  "host": "github.com",
-  "categories": [
-   "ai_agents",
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-08T00:53:37Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "fd7e2e8105e8c83c5a3820bfd67082a754a69ac0",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

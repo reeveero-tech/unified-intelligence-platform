@@ -1,79 +1,41 @@
 {
  "id": "github.com/postgres/postgres",
  "name": "PostgreSQL",
- "original_url": "https://github.com/postgres/postgres",
- "owner": "postgres",
- "repo": "postgres",
+ "canonical_url": "https://github.com/postgres/postgres",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 838520,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:59:32Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:59:32Z",
-   "note": "repository ~819 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/postgres/postgres",
- "pinned_commit": "cfd973719ba0a7d7d7679364ab91a5ab4079c402",
- "default_branch": "master",
- "categories": [
-  "data_platform"
- ],
+ "description": "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don&amp;#39;t work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Subm...",
  "validation": {
-  "id": "github.com/postgres/postgres",
-  "checked_at": "2026-12-07T05:33:10Z",
-  "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/postgres/postgres",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "cfd973719ba0a7d7d7679364ab91a5ab4079c402",
-  "repo_status": "active",
-  "license_files": [],
-  "license_spdx": [],
-  "license_status": "no_license_file"
- },
- "summary": {
-  "id": "github.com/postgres/postgres",
-  "name": "PostgreSQL",
-  "original_url": "https://github.com/postgres/postgres",
-  "canonical_url": "https://github.com/postgres/postgres",
-  "owner": "postgres",
-  "host": "github.com",
-  "categories": [
-   "data_platform"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:33:10Z",
   "license_status": "no_license_file",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
-  "pinned_commit": "cfd973719ba0a7d7d7679364ab91a5ab4079c402",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [
+   "NOASSERTION"
+  ],
   "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source",
-   "repository ~819 MB exceeds this host's per-repo cap 300 MB; deferred"
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "pinned_commit": "cfd973719ba0a7d7d7679364ab91a5ab4079c402",
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

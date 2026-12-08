@@ -1,134 +1,39 @@
 {
  "id": "github.com/openskynetwork/opensky-api",
  "name": "OpenSky API",
- "original_url": "https://github.com/openskynetwork/opensky-api",
- "owner": "openskynetwork",
- "repo": "opensky-api",
+ "canonical_url": "https://github.com/openskynetwork/opensky-api",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:52:15Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:52:15Z",
-   "note": "mirror 11.7 MB, 0 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:52:15Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:52:15Z",
-   "note": "ecosystems=['c_cpp', 'java', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/openskynetwork/opensky-api",
- "pinned_commit": "5b0392bc1f5d4511c1742e7396974581d6a45cb1",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/openskynetwork/opensky-api.git",
- "store_size_mb": 11.7,
- "tags": 0,
- "integrity": "ok",
- "file_count": 36,
- "legal_files": [
-  "LICENSE.txt"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "docs/Makefile",
-   "docs/free/Makefile"
-  ],
-  "java": [
-   "java/pom.xml"
-  ],
-  "python": [
-   "python/pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "java",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "9dc6cd24538c82ad4e9c7ddc324ecc9aa7c3cf5e"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "satellite_air"
- ],
+ "description": "Python and Java bindings for the OpenSky Network REST API - openskynetwork/opensky-api",
  "validation": {
-  "id": "github.com/openskynetwork/opensky-api",
-  "checked_at": "2026-12-07T05:33:09Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/openskynetwork/opensky-api",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "5b0392bc1f5d4511c1742e7396974581d6a45cb1",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.txt",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/openskynetwork/opensky-api",
-  "name": "OpenSky API",
-  "original_url": "https://github.com/openskynetwork/opensky-api",
-  "canonical_url": "https://github.com/openskynetwork/opensky-api",
-  "owner": "openskynetwork",
-  "host": "github.com",
-  "categories": [
-   "satellite_air"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:09Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "java",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "5b0392bc1f5d4511c1742e7396974581d6a45cb1",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,java,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 11.7,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "5b0392bc1f5d4511c1742e7396974581d6a45cb1",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/openskynetwork/opensky-api.git",
+  "store_size_mb": 11.7,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

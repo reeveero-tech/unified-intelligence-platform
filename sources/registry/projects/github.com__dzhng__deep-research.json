@@ -1,132 +1,39 @@
 {
  "id": "github.com/dzhng/deep-research",
  "name": "deep-research",
- "original_url": "https://github.com/dzhng/deep-research",
- "owner": "dzhng",
- "repo": "deep-research",
+ "canonical_url": "https://github.com/dzhng/deep-research",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:10Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:10Z",
-   "note": "mirror 1.1 MB, 0 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:10Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:10Z",
-   "note": "ecosystems=['container', 'node'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/dzhng/deep-research",
- "pinned_commit": "1f8f3e285bbc23e80b98a66a64effab9069f3ad4",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/dzhng/deep-research.git",
- "store_size_mb": 1.1,
- "tags": 0,
- "integrity": "ok",
- "file_count": 21,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "docker-compose.yml"
-  ],
-  "node": [
-   "package-lock.json",
-   "package.json"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "7d9998f65a3ab92d859ce88cbe414bef515bdf4d"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "ai_agents",
-  "osint"
- ],
+ "description": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the s...",
  "validation": {
-  "id": "github.com/dzhng/deep-research",
-  "checked_at": "2026-12-07T05:32:57Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/dzhng/deep-research",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "1f8f3e285bbc23e80b98a66a64effab9069f3ad4",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/dzhng/deep-research",
-  "name": "deep-research",
-  "original_url": "https://github.com/dzhng/deep-research",
-  "canonical_url": "https://github.com/dzhng/deep-research",
-  "owner": "dzhng",
-  "host": "github.com",
-  "categories": [
-   "ai_agents",
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:57Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "1f8f3e285bbc23e80b98a66a64effab9069f3ad4",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 1.1,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "1f8f3e285bbc23e80b98a66a64effab9069f3ad4",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/dzhng/deep-research.git",
+  "store_size_mb": 1.1,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

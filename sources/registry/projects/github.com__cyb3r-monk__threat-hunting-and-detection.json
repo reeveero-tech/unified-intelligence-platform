@@ -1,0 +1,39 @@
+{
+ "id": "github.com/cyb3r-monk/threat-hunting-and-detection",
+ "name": "Threat-Hunting-and-Detection",
+ "canonical_url": "https://github.com/cyb3r-monk/threat-hunting-and-detection",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Repository for threat hunting and detection queries, etc. for Defender for Endpoint and Microsoft Sentinel in KQL(Kusto Query Language). - Cyb3r-Monk/Threat-Hunting-and-Detection",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "cae828da77d923bb6f7866832b23d5d2a188ad42",
+  "checked_at": "2026-12-08T00:51:14Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

@@ -1,187 +1,39 @@
 {
  "id": "github.com/avast/retdec",
  "name": "RetDec",
- "original_url": "https://github.com/avast/retdec",
- "owner": "avast",
- "repo": "retdec",
+ "canonical_url": "https://github.com/avast/retdec",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:41:44Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:41:47Z",
-   "note": "mirror 41.3 MB, 7 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:41:49Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:41:49Z",
-   "note": "ecosystems=['c_cpp', 'container'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/avast/retdec",
- "pinned_commit": "9450585772e6f1c18e5f0b2ad5518a18d6bce71e",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/avast/retdec.git",
- "store_size_mb": 41.3,
- "tags": 7,
- "integrity": "ok",
- "file_count": 3851,
- "legal_files": [
-  "LICENSE",
-  "LICENSE-PELIB",
-  "LICENSE-THIRD-PARTY"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "CMakeLists.txt",
-   "deps/CMakeLists.txt",
-   "deps/authenticode-parser/CMakeLists.txt",
-   "deps/capstone/CMakeLists.txt",
-   "deps/elfio/CMakeLists.txt",
-   "deps/googletest/CMakeLists.txt",
-   "deps/keystone/CMakeLists.txt",
-   "deps/llvm/CMakeLists.txt",
-   "deps/rapidjson/CMakeLists.txt",
-   "deps/stb/CMakeLists.txt",
-   "deps/tinyxml2/CMakeLists.txt",
-   "deps/tlsh/CMakeLists.txt",
-   "deps/yara/CMakeLists.txt",
-   "deps/yaramod/CMakeLists.txt",
-   "doc/CMakeLists.txt",
-   "doc/doxygen/CMakeLists.txt",
-   "scripts/CMakeLists.txt",
-   "scripts/type_extractor/Makefile",
-   "src/CMakeLists.txt",
-   "src/ar-extractor/CMakeLists.txt",
-   "src/ar-extractortool/CMakeLists.txt",
-   "src/bin2llvmir/CMakeLists.txt",
-   "src/bin2pat/CMakeLists.txt",
-   "src/capstone2llvmir/CMakeLists.txt",
-   "src/capstone2llvmirtool/CMakeLists.txt",
-   "src/common/CMakeLists.txt",
-   "src/config/CMakeLists.txt",
-   "src/cpdetect/CMakeLists.txt",
-   "src/ctypes/CMakeLists.txt",
-   "src/ctypesparser/CMakeLists.txt",
-   "src/debugformat/CMakeLists.txt",
-   "src/demangler/CMakeLists.txt",
-   "src/demanglertool/CMakeLists.txt",
-   "src/fileformat/CMakeLists.txt",
-   "src/fileinfo/CMakeLists.txt",
-   "src/getsig/CMakeLists.txt",
-   "src/idr2pat/CMakeLists.txt",
-   "src/llvmir-emul/CMakeLists.txt",
-   "src/llvmir2hll/CMakeLists.txt",
-   "src/loader/CMakeLists.txt",
-   "src/macho-extractor/CMakeLists.txt",
-   "src/macho-extractortool/CMakeLists.txt",
-   "src/pat2yara/CMakeLists.txt",
-   "src/patterngen/CMakeLists.txt",
-   "src/pdbparser/CMakeLists.txt",
-   "src/pelib/CMakeLists.txt",
-   "src/retdec-decompiler/CMakeLists.txt",
-   "src/retdec/CMakeLists.txt",
-   "src/retdectool/CMakeLists.txt",
-   "src/rtti-finder/CMakeLists.txt",
-   "src/serdes/CMakeLists.txt",
-   "src/stacofin/CMakeLists.txt",
-   "src/stacofintool/CMakeLists.txt",
-   "src/unpacker/CMakeLists.txt",
-   "src/unpackertool/CMakeLists.txt",
-   "src/utils/CMakeLists.txt",
-   "src/yaracpp/CMakeLists.txt",
-   "support/CMakeLists.txt"
-  ],
-  "container": [
-   "Dockerfile"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "d9230cbc943783701ba9917c794910a0f3a6f730"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "RetDec is a retargetable machine-code decompiler based on LLVM. - avast/retdec",
  "validation": {
-  "id": "github.com/avast/retdec",
-  "checked_at": "2026-12-07T05:32:53Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/avast/retdec",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "9450585772e6f1c18e5f0b2ad5518a18d6bce71e",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/avast/retdec",
-  "name": "RetDec",
-  "original_url": "https://github.com/avast/retdec",
-  "canonical_url": "https://github.com/avast/retdec",
-  "owner": "avast",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:53Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "9450585772e6f1c18e5f0b2ad5518a18d6bce71e",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 41.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "9450585772e6f1c18e5f0b2ad5518a18d6bce71e",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/avast/retdec.git",
+  "store_size_mb": 41.3,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

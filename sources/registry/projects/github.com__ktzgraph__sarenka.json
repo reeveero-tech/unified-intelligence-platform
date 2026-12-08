@@ -1,0 +1,39 @@
+{
+ "id": "github.com/ktzgraph/sarenka",
+ "name": "sarenka",
+ "canonical_url": "https://github.com/ktzgraph/sarenka",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "OSINT tool - gets data from services like shodan, censys etc. in one app - KTZgraph/sarenka",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "f1fb931ab722d6c096d581ed6e3c5966d799fbaa",
+  "checked_at": "2026-12-08T00:51:38Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

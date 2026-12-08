@@ -1,189 +1,39 @@
 {
  "id": "github.com/amal-david/keyleak-detector",
  "name": "KeyLeak Detector",
- "original_url": "https://github.com/Amal-David/keyleak-detector",
- "owner": "Amal-David",
- "repo": "keyleak-detector",
+ "canonical_url": "https://github.com/amal-david/keyleak-detector",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:37:12Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:37:12Z",
-   "note": "mirror 4.5 MB, 8 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:37:12Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:37:12Z",
-   "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=7"
-  }
- ],
- "canonical_url": "https://github.com/Amal-David/keyleak-detector",
- "pinned_commit": "95949ab51319f6e0cb3d2271e353d641a19098c1",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/Amal-David/keyleak-detector.git",
- "store_size_mb": 4.5,
- "tags": 8,
- "integrity": "ok",
- "file_count": 313,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "python": [
-   "deploy/php-check/requirements.txt",
-   "poetry.lock",
-   "pyproject.toml",
-   "requirements.txt"
-  ],
-  "node": [
-   "extension/package.json",
-   "web/package.json"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "Flask[async]==3.1.3",
-  "requests==2.34.2",
-  "certifi==2026.11.20",
-  "beautifulsoup4==4.12.2",
-  "soupsieve==4.1.4",
-  "python-dotenv==1.2.4",
-  "regex==2023.10.3",
-  "playwright==1.63.0",
-  "PyJWT==2.15.1",
-  "tldextract==5.1.2",
-  "PyYAML==6.0.4",
-  "PySocks==1.7.1"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "extension/tests/pii-scrub.test.js"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "keyleak/local_scanner.py"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/test_binary_archive.py"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/test_binary_scan_contract.py"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "tests/test_binary_scanner.py"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "web/tests/engine.test.js"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/test_baas_validator.py"
-   }
-  ]
- },
- "root_commits": [
-  "9620d7fc6817983cb6ebaa1467a68bfaeeb2763b"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "osint",
-  "darkweb_tor",
-  "defensive_monitoring"
- ],
+ "description": "Find API keys and open Supabase/Firebase tables your running app actually ships. Chrome extension + CLI. - Amal-David/keyleak-detector",
  "validation": {
-  "id": "github.com/amal-david/keyleak-detector",
-  "checked_at": "2026-12-07T05:32:51Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/Amal-David/keyleak-detector",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "95949ab51319f6e0cb3d2271e353d641a19098c1",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/amal-david/keyleak-detector",
-  "name": "KeyLeak Detector",
-  "original_url": "https://github.com/Amal-David/keyleak-detector",
-  "canonical_url": "https://github.com/Amal-David/keyleak-detector",
-  "owner": "Amal-David",
-  "host": "github.com",
-  "categories": [
-   "osint",
-   "darkweb_tor",
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:51Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
   "pinned_commit": "95949ab51319f6e0cb3d2271e353d641a19098c1",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/Amal-David/keyleak-detector.git",
   "store_size_mb": 4.5,
-  "submodules": 0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 7,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

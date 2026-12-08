@@ -1,118 +1,41 @@
 {
  "id": "github.com/comodosecurity/openedr",
  "name": "OpenEDR",
- "original_url": "https://github.com/ComodoSecurity/openedr",
- "owner": "ComodoSecurity",
- "repo": "openedr",
+ "canonical_url": "https://github.com/comodosecurity/openedr",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:41Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:59Z",
-   "note": "mirror 155.0 MB, 2 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:43:11Z",
-   "note": "license status unrecognized: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:43:11Z",
-   "note": "ecosystems=[] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/ComodoSecurity/openedr",
- "pinned_commit": "30b36f203afbe5106c61812832bcd302d16c38fb",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/ComodoSecurity/openedr.git",
- "store_size_mb": 155.0,
- "tags": 2,
- "integrity": "ok",
- "file_count": 66967,
- "legal_files": [
-  "LICENSE.md"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {},
- "ecosystems": [],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "6f948608d08837431263e81f4b4c711354a35229"
- ],
- "license_spdx": [],
- "review_reasons": [
-  "license: unrecognized"
- ],
- "categories": [
-  "defensive_monitoring"
- ],
+ "description": "Open EDR public repository. Contribute to ComodoSecurity/openedr development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/comodosecurity/openedr",
-  "checked_at": "2026-12-07T05:32:56Z",
-  "issues": [
-   "license file present but text not matched to a known SPDX license; manual review"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ComodoSecurity/openedr",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "30b36f203afbe5106c61812832bcd302d16c38fb",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": null
-   }
-  ],
-  "license_spdx": [],
-  "license_status": "unrecognized"
- },
- "summary": {
-  "id": "github.com/comodosecurity/openedr",
-  "name": "OpenEDR",
-  "original_url": "https://github.com/ComodoSecurity/openedr",
-  "canonical_url": "https://github.com/ComodoSecurity/openedr",
-  "owner": "ComodoSecurity",
-  "host": "github.com",
-  "categories": [
-   "defensive_monitoring"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:32:56Z",
   "license_status": "unrecognized",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
-  "pinned_commit": "30b36f203afbe5106c61812832bcd302d16c38fb",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 155.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [
+   "NOASSERTION"
+  ],
   "issues": [
-   "license file present but text not matched to a known SPDX license; manual review",
-   "license: unrecognized",
-   "ecosystems=[] hooks=0 secrets=0"
+   "license file present but text not matched to a known SPDX license; manual review"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "pinned_commit": "30b36f203afbe5106c61812832bcd302d16c38fb",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ComodoSecurity/openedr.git",
+  "store_size_mb": 155.0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

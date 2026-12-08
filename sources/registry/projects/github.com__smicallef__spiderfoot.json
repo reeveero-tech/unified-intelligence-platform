@@ -1,0 +1,39 @@
+{
+ "id": "github.com/smicallef/spiderfoot",
+ "name": "SpiderFoot",
+ "canonical_url": "https://github.com/smicallef/spiderfoot",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. - smicallef/spiderfoot",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "0f815a203afebf05c98b605dba5cf0475a0ee5fd",
+  "checked_at": "2026-12-08T00:52:06Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

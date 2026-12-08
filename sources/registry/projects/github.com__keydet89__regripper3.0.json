@@ -1,0 +1,41 @@
+{
+ "id": "github.com/keydet89/regripper3.0",
+ "name": "RegRipper",
+ "canonical_url": "https://github.com/keydet89/regripper3.0",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-600-projects.md"
+ ],
+ "description": "RegRipper3.0. Contribute to keydet89/RegRipper3.0 development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "ec96dd4a6a5c3ea70d8fece9b47a374f83582335",
+  "checked_at": "2026-12-08T00:54:30Z",
+  "license_status": "no_license_file",
+  "license_spdx": [
+   "NOASSERTION"
+  ],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

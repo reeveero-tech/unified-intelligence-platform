@@ -1,0 +1,39 @@
+{
+ "id": "github.com/devanshbatham/favfreak",
+ "name": "FavFreak",
+ "canonical_url": "https://github.com/devanshbatham/favfreak",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Making Favicon.ico based Recon Great again ! . Contribute to devanshbatham/FavFreak development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "8acea5ef7e2dba9a92e6fcec15404022a70315e5",
+  "checked_at": "2026-12-08T00:51:17Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

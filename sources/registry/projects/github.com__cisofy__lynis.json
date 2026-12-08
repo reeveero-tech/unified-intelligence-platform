@@ -1,116 +1,39 @@
 {
  "id": "github.com/cisofy/lynis",
  "name": "Lynis",
- "original_url": "https://github.com/CISOfy/lynis",
- "owner": "CISOfy",
- "repo": "lynis",
+ "canonical_url": "https://github.com/cisofy/lynis",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:40Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:42Z",
-   "note": "mirror 10.8 MB, 66 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:42Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:42Z",
-   "note": "ecosystems=[] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/CISOfy/lynis",
- "pinned_commit": "a9527dc768f447bce71205fa3f2b0f78492844c0",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/CISOfy/lynis.git",
- "store_size_mb": 10.8,
- "tags": 66,
- "integrity": "ok",
- "file_count": 133,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {},
- "ecosystems": [],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "c0ae2e217b7f1fb0171017ce5afb8eb8898470db",
-  "02e66e323f58f34faafc43710f9d60e90f16c0fe"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "defensive_monitoring"
- ],
+ "description": "Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27001/PCI DSS) and system hardening. Agentless, and installation optional. - CISOf...",
  "validation": {
-  "id": "github.com/cisofy/lynis",
-  "checked_at": "2026-12-07T05:32:56Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/CISOfy/lynis",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "a9527dc768f447bce71205fa3f2b0f78492844c0",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/cisofy/lynis",
-  "name": "Lynis",
-  "original_url": "https://github.com/CISOfy/lynis",
-  "canonical_url": "https://github.com/CISOfy/lynis",
-  "owner": "CISOfy",
-  "host": "github.com",
-  "categories": [
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:32:56Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
-  "pinned_commit": "a9527dc768f447bce71205fa3f2b0f78492844c0",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 10.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "a9527dc768f447bce71205fa3f2b0f78492844c0",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/CISOfy/lynis.git",
+  "store_size_mb": 10.8,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

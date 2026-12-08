@@ -1,356 +1,39 @@
 {
  "id": "github.com/betterleaks/betterleaks",
  "name": "Betterleaks",
- "original_url": "https://github.com/betterleaks/betterleaks",
- "owner": "betterleaks",
- "repo": "betterleaks",
+ "canonical_url": "https://github.com/betterleaks/betterleaks",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:01Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:03Z",
-   "note": "mirror 20.0 MB, 40 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:04Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:04Z",
-   "note": "ecosystems=['c_cpp', 'container', 'go', 'node', 'python', 'rust'] hooks=1 secrets=49"
-  }
- ],
- "canonical_url": "https://github.com/betterleaks/betterleaks",
- "pinned_commit": "641211421c9808df44769a74a96f8f854f771a81",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/betterleaks/betterleaks.git",
- "store_size_mb": 20.0,
- "tags": 40,
- "integrity": "ok",
- "file_count": 982,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "node": [
-   "bindings/node/package.json"
-  ],
-  "python": [
-   "bindings/python/pyproject.toml"
-  ],
-  "rust": [
-   "bindings/rust/Cargo.toml"
-  ],
-  "go": [
-   "go.mod"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "go",
-  "node",
-  "python",
-  "rust"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "bindings/python/README.md"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "internal/exprruntime/bindings_aws_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "internal/exprruntime/bindings_obfuscate_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "internal/exprruntime/validation_limits_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "internal/sigv4/sigv4_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "rules/aws.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "scan/scanner_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "sources/github/github_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "sources/huggingface/huggingface_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "sources/s3/s3_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/archives/files/api.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/archives/files/main.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/expected/git/small-branch-foo.txt"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/expected/git/small.txt"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/repos/nogit/api.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/repos/nogit/main.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/repos/small/api/ignoreCommit.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/repos/small/api/ignoreGlobal.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/repos/staged/api/api.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "README.md"
-   },
-   {
-    "rule": "github_token",
-    "file": "bindings/c/tests/boundary.c"
-   },
-   {
-    "rule": "github_token",
-    "file": "bindings/node/scripts/test-api.mjs"
-   },
-   {
-    "rule": "github_token",
-    "file": "bindings/node/scripts/test-pack.mjs"
-   },
-   {
-    "rule": "github_token",
-    "file": "bindings/rust/tests/scan.rs"
-   },
-   {
-    "rule": "github_token",
-    "file": "cmd/cli_test.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "docs/v2_migration.md"
-   },
-   {
-    "rule": "github_token",
-    "file": "examples/node/scan.mjs"
-   },
-   {
-    "rule": "github_token",
-    "file": "examples/python/native_smoke.py"
-   },
-   {
-    "rule": "github_token",
-    "file": "examples/redact.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "examples/rust/src/main.rs"
-   },
-   {
-    "rule": "github_token",
-    "file": "examples/simple.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "examples/with_re2_regexp.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "examples/with_stdlib_regexp.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "examples/without_analysis.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "internal/tokenizer/tokenizer_test.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "redact/doc_test.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "redact/redact_test.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "rules/github.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "scan/doc_test.go"
-   },
-   {
-    "rule": "slack_token",
-    "file": "rules/slack.go"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "config/betterleaks.toml"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "rules/gcp.go"
-   },
-   {
-    "rule": "openai_key",
-    "file": "rules/cerebras.go"
-   },
-   {
-    "rule": "openai_key",
-    "file": "rules/curl.go"
-   },
-   {
-    "rule": "openai_key",
-    "file": "rules/deepseek.go"
-   },
-   {
-    "rule": "openai_key",
-    "file": "rules/kimi.go"
-   },
-   {
-    "rule": "openai_key",
-    "file": "rules/minimax.go"
-   },
-   {
-    "rule": "openai_key",
-    "file": "rules/openai.go"
-   },
-   {
-    "rule": "openai_key",
-    "file": "rules/stabilityai.go"
-   }
-  ]
- },
- "root_commits": [
-  "25a022692d1e2eef5b8b8c9b43d84321f9143d24"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "osint",
-  "defensive_monitoring"
- ],
+ "description": "Find leaked secrets everywhere. Contribute to betterleaks/betterleaks development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/betterleaks/betterleaks",
-  "checked_at": "2026-12-07T05:32:54Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/betterleaks/betterleaks",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "641211421c9808df44769a74a96f8f854f771a81",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/betterleaks/betterleaks",
-  "name": "Betterleaks",
-  "original_url": "https://github.com/betterleaks/betterleaks",
-  "canonical_url": "https://github.com/betterleaks/betterleaks",
-  "owner": "betterleaks",
-  "host": "github.com",
-  "categories": [
-   "osint",
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:54Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "go",
-   "node",
-   "python",
-   "rust"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
   "pinned_commit": "641211421c9808df44769a74a96f8f854f771a81",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,go,node,python,rust",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/betterleaks/betterleaks.git",
   "store_size_mb": 20.0,
-  "submodules": 0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 49,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

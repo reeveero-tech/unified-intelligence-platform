@@ -1,209 +1,39 @@
 {
  "id": "github.com/google/timesketch",
  "name": "Timesketch",
- "original_url": "https://github.com/google/timesketch",
- "owner": "google",
- "repo": "timesketch",
+ "canonical_url": "https://github.com/google/timesketch",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:47Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:45:12Z",
-   "note": "mirror 314.6 MB, 54 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:45:13Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:45:13Z",
-   "note": "ecosystems=['container', 'node', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/google/timesketch",
- "pinned_commit": "857504e1094cf313da28ae70964bcd34e0e62491",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/google/timesketch.git",
- "store_size_mb": 314.6,
- "tags": 54,
- "integrity": "ok",
- "file_count": 1109,
- "legal_files": [
-  "AUTHORS",
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "api_client/python/setup.py",
-   "cli_client/python/setup.py",
-   "contrib/secgemini_byot/requirements.txt",
-   "importer_client/python/setup.py",
-   "requirements.txt",
-   "setup.cfg",
-   "setup.py"
-  ],
-  "container": [
-   "contrib/secgemini_byot/Dockerfile",
-   "docker/dev/docker-compose.yml",
-   "docker/e2e/Dockerfile",
-   "docker/e2e/docker-compose.yml",
-   "docker/release/docker-compose.yml"
-  ],
-  "node": [
-   "package.json",
-   "timesketch/frontend-ng/package.json",
-   "timesketch/frontend-ng/yarn.lock",
-   "timesketch/frontend-v3/package.json",
-   "timesketch/frontend-v3/yarn.lock",
-   "timesketch/frontend/package.json"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "python_requirements": [
-  "alembic==1.11.1",
-  "altair==4.2.2",
-  "celery==5.4.0",
-  "kombu==5.6.2",
-  "cryptography==50.0.0",
-  "datasketch==1.6.5",
-  "dfir-unfurl>=20260405",
-  "opensearch-py==2.8.0",
-  "opentelemetry-api>=1.42.1",
-  "opentelemetry-sdk>=1.42.1",
-  "opentelemetry-instrumentation-flask>=0.63b1",
-  "opentelemetry-instrumentation-celery>=0.63b1",
-  "opentelemetry-instrumentation-sqlalchemy>=0.63b1",
-  "google-cloud-trace>=1.19.0",
-  "opentelemetry-resourcedetector-gcp>=1.14.0",
-  "opentelemetry-exporter-gcp-trace>=1.12.0",
-  "opentelemetry-exporter-otlp>=1.42.1",
-  "Flask==3.1.3",
-  "flask_bcrypt==1.0.1",
-  "flask_login==0.6.3",
-  "flask_migrate==4.0.4",
-  "flask_restful==0.3.10",
-  "flask_sqlalchemy==3.0.3",
-  "flask_wtf==1.2.1",
-  "google-auth==2.53.0",
-  "google_auth_oauthlib==1.2.4",
-  "google-genai==2.7.0",
-  "gunicorn==26.0.0",
-  "numpy>=2.4.6",
-  "scipy>=1.17.1",
-  "oauthlib==4.0.0",
-  "pandas>=3.0.3",
-  "PyJWT==2.15.0",
-  "python_dateutil==2.9.0",
-  "PyYAML==6.0.1",
-  "redis==4.4.4",
-  "requests==2.33.0",
-  "setuptools>=78.1.1",
-  "sigmatools==0.19.1 ; python_version > '3.4'",
-  "six==1.17.0",
-  "SQLAlchemy==1.4.54",
-  "Werkzeug==3.1.9",
-  "WTForms==3.0.1",
-  "xlrd==1.2.0",
-  "tabulate==0.9.0",
-  "markdown==3.8.1",
-  "networkx==3.4.2",
-  "prometheus-client==0.16.0",
-  "prometheus-flask-exporter==0.22.4",
-  "decorator==5.0.5",
-  "geoip2==4.8.0",
-  "jsonschema==4.23.0",
-  "yeti-python>=2.1.1",
-  "protobuf>=6.33.6"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "47fd9dc2aa8c7d09f00bc53f4e490cc02d23b880"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "Collaborative forensic timeline analysis. Contribute to google/timesketch development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/google/timesketch",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/google/timesketch",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "857504e1094cf313da28ae70964bcd34e0e62491",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/google/timesketch",
-  "name": "Timesketch",
-  "original_url": "https://github.com/google/timesketch",
-  "canonical_url": "https://github.com/google/timesketch",
-  "owner": "google",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "857504e1094cf313da28ae70964bcd34e0e62491",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 314.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "857504e1094cf313da28ae70964bcd34e0e62491",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/google/timesketch.git",
+  "store_size_mb": 314.6,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

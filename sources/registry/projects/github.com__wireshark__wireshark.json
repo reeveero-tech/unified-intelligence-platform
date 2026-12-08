@@ -1,85 +1,39 @@
 {
  "id": "github.com/wireshark/wireshark",
  "name": "Wireshark",
- "original_url": "https://github.com/wireshark/wireshark",
- "owner": "wireshark",
- "repo": "wireshark",
+ "canonical_url": "https://github.com/wireshark/wireshark",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 1637111,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:23Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:23Z",
-   "note": "repository ~1599 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/wireshark/wireshark",
- "pinned_commit": "b3845da6ec77c938f633623feaede054aba795c2",
- "default_branch": "master",
- "categories": [
-  "network_infra"
- ],
+ "description": "Read-only mirror of Wireshark&#39;s Git repository at https://gitlab.com/wireshark/wireshark. You&#39;re welcome to submit pull requests there. - wireshark/wireshark",
  "validation": {
-  "id": "github.com/wireshark/wireshark",
-  "checked_at": "2026-12-07T05:33:18Z",
-  "issues": [],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/wireshark/wireshark",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
-  "head_commit": "b3845da6ec77c938f633623feaede054aba795c2",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/wireshark/wireshark",
-  "name": "Wireshark",
-  "original_url": "https://github.com/wireshark/wireshark",
-  "canonical_url": "https://github.com/wireshark/wireshark",
-  "owner": "wireshark",
-  "host": "github.com",
-  "categories": [
-   "network_infra"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "head_commit": "91e621ff9a1861387f4242c94a7e6796c6a43d74",
+  "checked_at": "2026-12-08T00:53:49Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "b3845da6ec77c938f633623feaede054aba795c2",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~1599 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

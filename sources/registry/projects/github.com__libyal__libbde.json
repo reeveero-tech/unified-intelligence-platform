@@ -1,130 +1,39 @@
 {
  "id": "github.com/libyal/libbde",
  "name": "libbde",
- "original_url": "https://github.com/libyal/libbde",
- "owner": "libyal",
- "repo": "libbde",
+ "canonical_url": "https://github.com/libyal/libbde",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:52Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:52Z",
-   "note": "mirror 7.4 MB, 2 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:53Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:53Z",
-   "note": "ecosystems=['c_cpp', 'dotnet'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/libyal/libbde",
- "pinned_commit": "4343f149fd37dbae30a832fac5571a97f471d579",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/libyal/libbde.git",
- "store_size_mb": 7.4,
- "tags": 2,
- "integrity": "ok",
- "file_count": 375,
- "legal_files": [
-  "AUTHORS",
-  "COPYING",
-  "COPYING.LESSER"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "configure.ac"
-  ],
-  "dotnet": [
-   "msvscpp/libbde.sln"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "dotnet"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "16eb6bd4ca8b5ff871944e7595f320012216f223"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "Library and tools to access the BitLocker Drive Encryption (BDE) encrypted volumes - libyal/libbde",
  "validation": {
-  "id": "github.com/libyal/libbde",
-  "checked_at": "2026-12-07T05:33:03Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/libyal/libbde",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "4343f149fd37dbae30a832fac5571a97f471d579",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/libyal/libbde",
-  "name": "libbde",
-  "original_url": "https://github.com/libyal/libbde",
-  "canonical_url": "https://github.com/libyal/libbde",
-  "owner": "libyal",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:03Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "dotnet"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "4343f149fd37dbae30a832fac5571a97f471d579",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,dotnet",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 7.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "4343f149fd37dbae30a832fac5571a97f471d579",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/libyal/libbde.git",
+  "store_size_mb": 7.4,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

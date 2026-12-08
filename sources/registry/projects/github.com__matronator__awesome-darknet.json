@@ -1,0 +1,40 @@
+{
+ "id": "github.com/matronator/awesome-darknet",
+ "name": "matronator/awesome-darknet",
+ "canonical_url": "https://github.com/matronator/awesome-darknet",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "PGP verified list of Onion Services (formerly tor hidden services) on the darknet. - matronator/awesome-darknet",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": null,
+  "head_commit": null,
+  "checked_at": "2026-12-08T00:51:41Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

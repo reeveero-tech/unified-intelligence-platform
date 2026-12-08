@@ -1,137 +1,39 @@
 {
  "id": "github.com/exa-labs/exa-mcp-server",
  "name": "Exa MCP Server",
- "original_url": "https://github.com/exa-labs/exa-mcp-server",
- "owner": "exa-labs",
- "repo": "exa-mcp-server",
+ "canonical_url": "https://github.com/exa-labs/exa-mcp-server",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:10Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:11Z",
-   "note": "mirror 6.0 MB, 0 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:11Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:11Z",
-   "note": "ecosystems=['container', 'node'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/exa-labs/exa-mcp-server",
- "pinned_commit": "54b04a646d08d8b4d9ec7a480ff5333621ff9958",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/exa-labs/exa-mcp-server.git",
- "store_size_mb": 6.0,
- "tags": 0,
- "integrity": "ok",
- "file_count": 89,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "node": [
-   "package-lock.json",
-   "package.json"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node"
- ],
- "install_hooks_flagged": [
-  "package.json#prepare"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "f2a8c7fee73956afbd201face1b152ab3b84d127"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "mcp_servers",
-  "web_intel",
-  "offensive_security"
- ],
+ "description": "Exa MCP for web search and web crawling! Contribute to exa-labs/exa-mcp-server development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/exa-labs/exa-mcp-server",
-  "checked_at": "2026-12-07T05:32:58Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/exa-labs/exa-mcp-server",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "54b04a646d08d8b4d9ec7a480ff5333621ff9958",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/exa-labs/exa-mcp-server",
-  "name": "Exa MCP Server",
-  "original_url": "https://github.com/exa-labs/exa-mcp-server",
-  "canonical_url": "https://github.com/exa-labs/exa-mcp-server",
-  "owner": "exa-labs",
-  "host": "github.com",
-  "categories": [
-   "mcp_servers",
-   "web_intel",
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:58Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "54b04a646d08d8b4d9ec7a480ff5333621ff9958",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 6.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "package.json#prepare"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "54b04a646d08d8b4d9ec7a480ff5333621ff9958",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/exa-labs/exa-mcp-server.git",
+  "store_size_mb": 6.0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

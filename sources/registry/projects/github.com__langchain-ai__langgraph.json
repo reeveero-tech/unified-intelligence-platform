@@ -1,90 +1,39 @@
 {
  "id": "github.com/langchain-ai/langgraph",
  "name": "LangGraph",
- "original_url": "https://github.com/langchain-ai/langgraph",
- "owner": "langchain-ai",
- "repo": "langgraph",
+ "canonical_url": "https://github.com/langchain-ai/langgraph",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 537264,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:51Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:46:51Z",
-   "note": "repository ~525 MB exceeds this host's per-repo cap 300 MB; deferred"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:47:35Z",
-   "note": "repository ~525 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/langchain-ai/langgraph",
- "pinned_commit": "c56ad515dfc1d8ebf228aad243cb7c150ada7330",
- "default_branch": "main",
- "categories": [
-  "ai_agents"
- ],
+ "description": "Build resilient agents. Contribute to langchain-ai/langgraph development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/langchain-ai/langgraph",
-  "checked_at": "2026-12-07T05:33:02Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/langchain-ai/langgraph",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "c56ad515dfc1d8ebf228aad243cb7c150ada7330",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/langchain-ai/langgraph",
-  "name": "LangGraph",
-  "original_url": "https://github.com/langchain-ai/langgraph",
-  "canonical_url": "https://github.com/langchain-ai/langgraph",
-  "owner": "langchain-ai",
-  "host": "github.com",
-  "categories": [
-   "ai_agents"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:02Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "c56ad515dfc1d8ebf228aad243cb7c150ada7330",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~525 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

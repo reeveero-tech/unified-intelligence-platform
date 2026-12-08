@@ -1,0 +1,39 @@
+{
+ "id": "github.com/ch0udharyji/necrospider",
+ "name": "NecroSpider",
+ "canonical_url": "https://github.com/ch0udharyji/necrospider",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "NecroSpider a automates OSINT for threat intelligence and mapping your attack surface and an enhanced version of spiderfoot  - ch0udharyji/NecroSpider",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "ad086af226e18ea4500df45c9ff451b52563fc2f",
+  "checked_at": "2026-12-08T00:51:10Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

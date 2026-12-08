@@ -1,0 +1,39 @@
+{
+ "id": "github.com/ahmia/ahmia-crawler",
+ "name": "Ahmia (crawler)",
+ "canonical_url": "https://github.com/ahmia/ahmia-crawler",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Collection of crawlers used by the ahmia search engine - ahmia/ahmia-crawler",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "9fcee8fcfe0df6a0f3c5c3b09570ac3d21c6cd85",
+  "checked_at": "2026-12-08T00:51:03Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "BSD-3-Clause"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

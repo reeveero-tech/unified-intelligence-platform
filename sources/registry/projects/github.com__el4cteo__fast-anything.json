@@ -1,0 +1,40 @@
+{
+ "id": "github.com/el4cteo/fast-anything",
+ "name": "fast-anything",
+ "canonical_url": "https://github.com/el4cteo/fast-anything",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Don&amp;#39;t rewrite it in Rust. Rewrite the 5% that&amp;#39;s slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "7e3b8dbd59e942e8e3ce79c1bed0d88848896647",
+  "checked_at": "2026-12-08T00:51:23Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

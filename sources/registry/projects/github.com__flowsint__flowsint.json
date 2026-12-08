@@ -1,0 +1,39 @@
+{
+ "id": "github.com/flowsint/flowsint",
+ "name": "Flowsint",
+ "canonical_url": "https://github.com/flowsint/flowsint",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators. - flowsint/flowsint",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "a07b664a8b58dfa8ef48fd4567e1a2cc93196f26",
+  "checked_at": "2026-12-08T00:51:26Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

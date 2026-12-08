@@ -1,206 +1,41 @@
 {
  "id": "github.com/frida/frida",
  "name": "Frida",
- "original_url": "https://github.com/frida/frida",
- "owner": "frida",
- "repo": "frida",
+ "canonical_url": "https://github.com/frida/frida",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:36Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:41Z",
-   "note": "mirror 41.4 MB, 871 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:45:03Z",
-   "note": "license status unrecognized: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:45:03Z",
-   "note": "ecosystems=['c_cpp'] hooks=2 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/frida/frida",
- "pinned_commit": "ada423e3cf18b204ff5df3713a6622b4f511023a",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/frida/frida.git",
- "store_size_mb": 41.4,
- "tags": 871,
- "integrity": "ok",
- "file_count": 45,
- "legal_files": [
-  "COPYING"
- ],
- "submodules": [
-  {
-   "path": "subprojects/frida-gum",
-   "url": "https://github.com/frida/frida-gum.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "subprojects/frida-core",
-   "url": "https://github.com/frida/frida-core.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "subprojects/frida-python",
-   "url": "https://github.com/frida/frida-python.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "subprojects/frida-node",
-   "url": "https://github.com/frida/frida-node.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "subprojects/frida-swift",
-   "url": "https://github.com/frida/frida-swift.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "subprojects/frida-net",
-   "url": "https://github.com/frida/frida-net.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "subprojects/frida-qml",
-   "url": "https://github.com/frida/frida-qml.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "subprojects/frida-tools",
-   "url": "https://github.com/frida/frida-tools.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "subprojects/frida-go",
-   "url": "https://github.com/frida/frida-go",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "releng",
-   "url": "https://github.com/frida/releng.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "subprojects/efni",
-   "url": "https://github.com/frida/efni.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "subprojects/idun",
-   "url": "https://github.com/frida/idun.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "Makefile",
-   "meson.build"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [
-  "Makefile",
-  "configure"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "2bae6057fb435e552b11fbb76947e2c05a09d6d7"
- ],
- "license_spdx": [],
- "review_reasons": [
-  "license: unrecognized"
- ],
- "categories": [
-  "mobile_devices"
- ],
+ "description": "Main repo for hosting release binaries. Contribute to frida/frida development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/frida/frida",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [
-   "license file present but text not matched to a known SPDX license; manual review"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/frida/frida",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "ada423e3cf18b204ff5df3713a6622b4f511023a",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": null
-   }
-  ],
-  "license_spdx": [],
-  "license_status": "unrecognized"
- },
- "summary": {
-  "id": "github.com/frida/frida",
-  "name": "Frida",
-  "original_url": "https://github.com/frida/frida",
-  "canonical_url": "https://github.com/frida/frida",
-  "owner": "frida",
-  "host": "github.com",
-  "categories": [
-   "mobile_devices"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "unrecognized",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "NOASSERTION"
   ],
-  "default_branch": "main",
-  "pinned_commit": "ada423e3cf18b204ff5df3713a6622b4f511023a",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 41.4,
-  "submodules": 12,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile",
-   "configure"
-  ],
-  "secret_hits": 0,
   "issues": [
-   "license file present but text not matched to a known SPDX license; manual review",
-   "license: unrecognized",
-   "ecosystems=['c_cpp'] hooks=2 secrets=0"
+   "license file present but text not matched to a known SPDX license; manual review"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "pinned_commit": "ada423e3cf18b204ff5df3713a6622b4f511023a",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/frida/frida.git",
+  "store_size_mb": 41.4,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 12,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

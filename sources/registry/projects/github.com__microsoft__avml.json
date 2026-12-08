@@ -1,123 +1,39 @@
 {
  "id": "github.com/microsoft/avml",
  "name": "AVML",
- "original_url": "https://github.com/microsoft/avml",
- "owner": "microsoft",
- "repo": "avml",
+ "canonical_url": "https://github.com/microsoft/avml",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:45Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:45Z",
-   "note": "mirror 2.7 MB, 33 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:48:45Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:48:45Z",
-   "note": "ecosystems=['rust'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/microsoft/avml",
- "pinned_commit": "58cf55cf33d3256a58858c156f0739ded6e8b797",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/microsoft/avml.git",
- "store_size_mb": 2.7,
- "tags": 33,
- "integrity": "ok",
- "file_count": 60,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "rust": [
-   "Cargo.toml"
-  ]
- },
- "ecosystems": [
-  "rust"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "d2288aad21b9036eebcd97b4d1c1100a2afed2b7"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "AVML - Acquire Volatile Memory for Linux. Contribute to microsoft/avml development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/microsoft/avml",
-  "checked_at": "2026-12-07T05:33:05Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/microsoft/avml",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "58cf55cf33d3256a58858c156f0739ded6e8b797",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/microsoft/avml",
-  "name": "AVML",
-  "original_url": "https://github.com/microsoft/avml",
-  "canonical_url": "https://github.com/microsoft/avml",
-  "owner": "microsoft",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:05Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "rust"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "58cf55cf33d3256a58858c156f0739ded6e8b797",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:rust",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 2.7,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "58cf55cf33d3256a58858c156f0739ded6e8b797",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/microsoft/avml.git",
+  "store_size_mb": 2.7,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

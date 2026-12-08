@@ -1,0 +1,39 @@
+{
+ "id": "github.com/infosecb/loobins",
+ "name": "LOOBins",
+ "canonical_url": "https://github.com/infosecb/loobins",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Living Off the Orchard: macOS Binaries (LOOBins) is designed to provide detailed information on various built-in &amp;quot;living off the land&amp;quot; macOS binaries and how they can be used by threat ac...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "d4363e191d00649a5115157e4358cca8b909e4ac",
+  "checked_at": "2026-12-08T00:51:31Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

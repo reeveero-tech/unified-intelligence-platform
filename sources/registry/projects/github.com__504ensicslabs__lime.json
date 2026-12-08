@@ -1,130 +1,41 @@
 {
  "id": "github.com/504ensicslabs/lime",
  "name": "LiME",
- "original_url": "https://github.com/504ensicsLabs/LiME",
- "owner": "504ensicsLabs",
- "repo": "LiME",
+ "canonical_url": "https://github.com/504ensicslabs/lime",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:36:29Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:36:29Z",
-   "note": "mirror 1.9 MB, 21 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:36:29Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:36:29Z",
-   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/jtsylve/LiME",
- "pinned_commit": "7511bffe797df9d87ae4db853ef123745cc5bc2c",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/jtsylve/LiME.git",
- "store_size_mb": 1.9,
- "tags": 21,
- "integrity": "ok",
- "file_count": 28,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "src/Makefile"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "6eddf6b45cce90f02ad130d4cc42e15f73b11fa8"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "dfir",
-  "offensive_security"
- ],
+ "description": "LiME (formerly DMD) is a Loadable Kernel Module (LKM), which allows the acquisition of volatile memory from Linux and Linux-based devices, such as those powered by Android. The tool supports acquir...",
  "validation": {
-  "id": "github.com/504ensicslabs/lime",
-  "checked_at": "2026-12-07T05:32:41Z",
-  "issues": [
-   "repository moved/renamed to github.com/jtsylve/LiME"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "renamed_to": "github.com/jtsylve/LiME",
-  "resolved_url": "https://github.com/jtsylve/LiME",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "7511bffe797df9d87ae4db853ef123745cc5bc2c",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/504ensicslabs/lime",
-  "name": "LiME",
-  "original_url": "https://github.com/504ensicsLabs/LiME",
-  "canonical_url": "https://github.com/jtsylve/LiME",
-  "owner": "504ensicsLabs",
-  "host": "github.com",
-  "categories": [
-   "dfir",
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:41Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "7511bffe797df9d87ae4db853ef123745cc5bc2c",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 1.9,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": [
    "repository moved/renamed to github.com/jtsylve/LiME"
   ]
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "7511bffe797df9d87ae4db853ef123745cc5bc2c",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/jtsylve/LiME.git",
+  "store_size_mb": 1.9,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

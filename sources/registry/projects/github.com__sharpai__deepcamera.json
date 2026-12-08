@@ -1,85 +1,39 @@
 {
  "id": "github.com/sharpai/deepcamera",
  "name": "DeepCamera",
- "original_url": "https://github.com/SharpAI/DeepCamera",
- "owner": "SharpAI",
- "repo": "DeepCamera",
+ "canonical_url": "https://github.com/sharpai/deepcamera",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 540265,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "repository ~528 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/SharpAI/DeepCamera",
- "pinned_commit": "933dcc7c90226cd1f92dc6ea7cee3b3c94790ad0",
- "default_branch": "master",
- "categories": [
-  "cctv_nvr"
- ],
+ "description": "Open-Source AI Camera Skills Platform, AI NVR &amp;amp; CCTV Surveillance. Local VLM video analysis with Qwen, DeepSeek, SmolVLM, LLaVA, YOLO26. LLM-powered agentic security camera agent — watches, und...",
  "validation": {
-  "id": "github.com/sharpai/deepcamera",
-  "checked_at": "2026-12-07T05:33:13Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/SharpAI/DeepCamera",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "933dcc7c90226cd1f92dc6ea7cee3b3c94790ad0",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/sharpai/deepcamera",
-  "name": "DeepCamera",
-  "original_url": "https://github.com/SharpAI/DeepCamera",
-  "canonical_url": "https://github.com/SharpAI/DeepCamera",
-  "owner": "SharpAI",
-  "host": "github.com",
-  "categories": [
-   "cctv_nvr"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:13Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "933dcc7c90226cd1f92dc6ea7cee3b3c94790ad0",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~528 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

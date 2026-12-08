@@ -1,0 +1,39 @@
+{
+ "id": "github.com/yzfly/awesome-mcp-zh",
+ "name": "Awesome-MCP-ZH",
+ "canonical_url": "https://github.com/yzfly/awesome-mcp-zh",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients - yzfly/Awesome-MCP-ZH",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "dc9d5b46a99748b313274906305ad167c79323f4",
+  "checked_at": "2026-12-08T00:52:23Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

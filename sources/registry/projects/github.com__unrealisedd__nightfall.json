@@ -1,0 +1,39 @@
+{
+ "id": "github.com/unrealisedd/nightfall",
+ "name": "NightFall",
+ "canonical_url": "https://github.com/unrealisedd/nightfall",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Windows security research framework built around Defender and kernel vulnerability research. - Unrealisedd/nightfall",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "1db360ef30af32d83052951b0350ef589822bc3c",
+  "checked_at": "2026-12-08T00:52:18Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

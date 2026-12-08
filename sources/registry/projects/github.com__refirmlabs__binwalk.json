@@ -1,136 +1,39 @@
 {
  "id": "github.com/refirmlabs/binwalk",
  "name": "Binwalk",
- "original_url": "https://github.com/ReFirmLabs/binwalk",
- "owner": "ReFirmLabs",
- "repo": "binwalk",
+ "canonical_url": "https://github.com/refirmlabs/binwalk",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:22Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:00:25Z",
-   "note": "mirror 56.4 MB, 12 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:00:25Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:00:25Z",
-   "note": "ecosystems=['container', 'python', 'rust'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/ReFirmLabs/binwalk",
- "pinned_commit": "26713972e3f9f52dc37d4a421c4554b0bd9e82ef",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/ReFirmLabs/binwalk.git",
- "store_size_mb": 56.4,
- "tags": 12,
- "integrity": "ok",
- "file_count": 302,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "rust": [
-   "Cargo.toml",
-   "fuzzing/Cargo.toml"
-  ],
-  "container": [
-   "Dockerfile"
-  ],
-  "python": [
-   "dependencies/requirements.txt"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python",
-  "rust"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "4001b759711ddb16b73006f4a3ee64ea1d85c2a3"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "malware_re",
-  "offensive_security"
- ],
+ "description": "Firmware Analysis Tool. Contribute to ReFirmLabs/binwalk development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/refirmlabs/binwalk",
-  "checked_at": "2026-12-07T05:33:11Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ReFirmLabs/binwalk",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "26713972e3f9f52dc37d4a421c4554b0bd9e82ef",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/refirmlabs/binwalk",
-  "name": "Binwalk",
-  "original_url": "https://github.com/ReFirmLabs/binwalk",
-  "canonical_url": "https://github.com/ReFirmLabs/binwalk",
-  "owner": "ReFirmLabs",
-  "host": "github.com",
-  "categories": [
-   "malware_re",
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:11Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python",
-   "rust"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "26713972e3f9f52dc37d4a421c4554b0bd9e82ef",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python,rust",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 56.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "26713972e3f9f52dc37d4a421c4554b0bd9e82ef",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ReFirmLabs/binwalk.git",
+  "store_size_mb": 56.4,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

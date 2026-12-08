@@ -1,143 +1,39 @@
 {
  "id": "github.com/pathintegral-institute/mcp.science",
  "name": "mcp.science",
- "original_url": "https://github.com/pathintegral-institute/mcp.science",
- "owner": "pathintegral-institute",
- "repo": "mcp.science",
+ "canonical_url": "https://github.com/pathintegral-institute/mcp.science",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:52:21Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:52:21Z",
-   "note": "mirror 3.0 MB, 2 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:52:21Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:52:21Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/pathintegral-institute/mcp.science",
- "pinned_commit": "4dcc2cbd573de5d10214c729f400a124c90eb42b",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/pathintegral-institute/mcp.science.git",
- "store_size_mb": 3.0,
- "tags": 2,
- "integrity": "ok",
- "file_count": 198,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "pyproject.toml",
-   "servers/example-server/pyproject.toml",
-   "servers/gpaw-computation/pyproject.toml",
-   "servers/jupyter-act/pyproject.toml",
-   "servers/materials-project/pyproject.toml",
-   "servers/mathematica-check/pyproject.toml",
-   "servers/mathematica-check/setup.py",
-   "servers/nemad/pyproject.toml",
-   "servers/netket/pyproject.toml",
-   "servers/python-code-execution/pyproject.toml",
-   "servers/ssh-exec/pyproject.toml",
-   "servers/timer/pyproject.toml",
-   "servers/tinydb/pyproject.toml",
-   "servers/txyz-search/pyproject.toml",
-   "servers/web-fetch/pyproject.toml"
-  ],
-  "container": [
-   "servers/txyz-search/Dockerfile",
-   "servers/web-fetch/Dockerfile"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "3eefa95479172a258f624e34f82825b405576d7e"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "mcp_servers"
- ],
+ "description": "Open Source MCP Servers for Scientific Research. Contribute to pathintegral-institute/mcp.science development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/pathintegral-institute/mcp.science",
-  "checked_at": "2026-12-07T05:33:09Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/pathintegral-institute/mcp.science",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "4dcc2cbd573de5d10214c729f400a124c90eb42b",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/pathintegral-institute/mcp.science",
-  "name": "mcp.science",
-  "original_url": "https://github.com/pathintegral-institute/mcp.science",
-  "canonical_url": "https://github.com/pathintegral-institute/mcp.science",
-  "owner": "pathintegral-institute",
-  "host": "github.com",
-  "categories": [
-   "mcp_servers"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:09Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "4dcc2cbd573de5d10214c729f400a124c90eb42b",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 3.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "4dcc2cbd573de5d10214c729f400a124c90eb42b",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/pathintegral-institute/mcp.science.git",
+  "store_size_mb": 3.0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

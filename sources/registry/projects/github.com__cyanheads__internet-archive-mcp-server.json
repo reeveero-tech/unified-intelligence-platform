@@ -1,130 +1,39 @@
 {
  "id": "github.com/cyanheads/internet-archive-mcp-server",
  "name": "Internet Archive MCP",
- "original_url": "https://github.com/cyanheads/internet-archive-mcp-server",
- "owner": "cyanheads",
- "repo": "internet-archive-mcp-server",
+ "canonical_url": "https://github.com/cyanheads/internet-archive-mcp-server",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:51Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:51Z",
-   "note": "mirror 2.1 MB, 18 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:52Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:52Z",
-   "note": "ecosystems=['container', 'node'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/cyanheads/internet-archive-mcp-server",
- "pinned_commit": "8b2e2f90578cf1d2826a978330317198fc071162",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/cyanheads/internet-archive-mcp-server.git",
- "store_size_mb": 2.1,
- "tags": 18,
- "integrity": "ok",
- "file_count": 185,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "node": [
-   "package.json"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "c716b7086c973375f2543065cf03a7c31b689b02"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "mcp_servers",
-  "web_archiving"
- ],
+ "description": "Search the Wayback Machine and IA library (40M+ items), fetch archived snapshots, retrieve item metadata and full text via MCP. STDIO or Streamable HTTP. - cyanheads/internet-archive-mcp-server",
  "validation": {
-  "id": "github.com/cyanheads/internet-archive-mcp-server",
-  "checked_at": "2026-12-07T05:32:56Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/cyanheads/internet-archive-mcp-server",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "8b2e2f90578cf1d2826a978330317198fc071162",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/cyanheads/internet-archive-mcp-server",
-  "name": "Internet Archive MCP",
-  "original_url": "https://github.com/cyanheads/internet-archive-mcp-server",
-  "canonical_url": "https://github.com/cyanheads/internet-archive-mcp-server",
-  "owner": "cyanheads",
-  "host": "github.com",
-  "categories": [
-   "mcp_servers",
-   "web_archiving"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:56Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "8b2e2f90578cf1d2826a978330317198fc071162",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 2.1,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "8b2e2f90578cf1d2826a978330317198fc071162",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/cyanheads/internet-archive-mcp-server.git",
+  "store_size_mb": 2.1,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

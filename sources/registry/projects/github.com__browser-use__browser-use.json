@@ -1,139 +1,39 @@
 {
  "id": "github.com/browser-use/browser-use",
  "name": "Browser Use",
- "original_url": "https://github.com/browser-use/browser-use",
- "owner": "browser-use",
- "repo": "browser-use",
+ "canonical_url": "https://github.com/browser-use/browser-use",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:03Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:16Z",
-   "note": "mirror 145.7 MB, 171 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:25Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:25Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=1"
-  }
- ],
- "canonical_url": "https://github.com/browser-use/browser-use",
- "pinned_commit": "51b3cf3062e88fb3aec5223ef8ec6e47bf58dac9",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/browser-use/browser-use.git",
- "store_size_mb": 145.7,
- "tags": 171,
- "integrity": "ok",
- "file_count": 148,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": true,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "tests/ci/test_telemetry.py"
-   }
-  ]
- },
- "root_commits": [
-  "eeb91764d18f716364b8167ee714494581c5e7ad"
- ],
- "lfs_fetch": "ok",
- "license_spdx": [
-  "MIT"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "web_intel"
- ],
+ "description": "Browser Use: open source browser agent infrastructure - browser-use/browser-use",
  "validation": {
-  "id": "github.com/browser-use/browser-use",
-  "checked_at": "2026-12-07T05:32:55Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/browser-use/browser-use",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "51b3cf3062e88fb3aec5223ef8ec6e47bf58dac9",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/browser-use/browser-use",
-  "name": "Browser Use",
-  "original_url": "https://github.com/browser-use/browser-use",
-  "canonical_url": "https://github.com/browser-use/browser-use",
-  "owner": "browser-use",
-  "host": "github.com",
-  "categories": [
-   "web_intel"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:55Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
   "pinned_commit": "51b3cf3062e88fb3aec5223ef8ec6e47bf58dac9",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/browser-use/browser-use.git",
   "store_size_mb": 145.7,
-  "submodules": 0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": true,
-  "install_hooks_flagged": [],
-  "secret_hits": 1,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

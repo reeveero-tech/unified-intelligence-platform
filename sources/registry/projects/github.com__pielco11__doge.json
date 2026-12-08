@@ -1,0 +1,39 @@
+{
+ "id": "github.com/pielco11/doge",
+ "name": "DOGE",
+ "canonical_url": "https://github.com/pielco11/doge",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Darknet Osint Graph Explorer. Contribute to pielco11/DOGE development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "archived",
+  "rate_limited": false,
+  "archived": true,
+  "default_branch": "master",
+  "head_commit": "7eef6bb496de17bb4e6c3c0932b79cb9debfa240",
+  "checked_at": "2026-12-08T00:51:59Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

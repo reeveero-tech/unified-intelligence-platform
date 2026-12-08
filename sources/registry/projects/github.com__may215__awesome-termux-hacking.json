@@ -1,0 +1,39 @@
+{
+ "id": "github.com/may215/awesome-termux-hacking",
+ "name": "awesome-termux-hacking",
+ "canonical_url": "https://github.com/may215/awesome-termux-hacking",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "⚡️An awesome list of the best Termux hacking tools  - may215/awesome-termux-hacking",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "52f03810e937c3861ffd3af467f552f6a5b0cdc6",
+  "checked_at": "2026-12-08T00:51:42Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

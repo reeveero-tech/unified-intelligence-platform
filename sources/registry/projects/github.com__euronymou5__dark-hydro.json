@@ -1,0 +1,39 @@
+{
+ "id": "github.com/euronymou5/dark-hydro",
+ "name": "Dark-Hydro",
+ "canonical_url": "https://github.com/euronymou5/dark-hydro",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Dark-Hydro es una herramienta de osint completa para un numero telefonico. - Euronymou5/Dark-Hydro",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "d01df35fbb298fadbcd8da8cc54b9e346e034f3a",
+  "checked_at": "2026-12-08T00:51:26Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MPL-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

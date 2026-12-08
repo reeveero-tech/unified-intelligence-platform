@@ -1,0 +1,39 @@
+{
+ "id": "github.com/karim852/kamstrike",
+ "name": "KAMSTRIKE",
+ "canonical_url": "https://github.com/karim852/kamstrike",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "KAMSTRIKE Open-source surveillance security framework  Discover. Analyze. Validate.  A modular offensive security framework for IP cameras, CCTV, NVRs, DVRs, and other surveillance infrastructure. ...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "ad29e1c6471fdd9d941cd51518adfcb7d81f8a91",
+  "checked_at": "2026-12-08T00:51:36Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

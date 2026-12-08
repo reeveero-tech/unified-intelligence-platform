@@ -1,0 +1,39 @@
+{
+ "id": "github.com/devxprite/infoooze",
+ "name": "infoooze",
+ "canonical_url": "https://github.com/devxprite/infoooze",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "A OSINT tool which helps you to quickly find information effectively. All you need is to input and it will take take care of rest. - devxprite/infoooze",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "69c69ab2a5691f3bd947d54c5b4cf5b1960e0a0c",
+  "checked_at": "2026-12-08T00:51:17Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

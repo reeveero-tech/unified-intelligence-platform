@@ -1,134 +1,39 @@
 {
  "id": "github.com/ansible/ansible",
  "name": "Ansible",
- "original_url": "https://github.com/ansible/ansible",
- "owner": "ansible",
- "repo": "ansible",
+ "canonical_url": "https://github.com/ansible/ansible",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:38:00Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:38:50Z",
-   "note": "mirror 591.2 MB, 769 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:38:51Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:38:51Z",
-   "note": "ecosystems=['python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/ansible/ansible",
- "pinned_commit": "439ded179564fd24b76b811545d57002da06a64e",
- "default_branch": "devel",
- "store_path": "collection/_store/github.com/ansible/ansible.git",
- "store_size_mb": 591.2,
- "tags": 769,
- "integrity": "ok",
- "file_count": 5936,
- "legal_files": [
-  "COPYING"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "pyproject.toml",
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "jinja2 >= 3.1.0  # Jinja2 native macro support fixed in 3.1.0",
-  "PyYAML >= 5.1  # PyYAML 5.1 is required for Python 3.8+ support",
-  "cryptography",
-  "packaging",
-  "resolvelib >= 0.8.0, < 2.0.0  # dependency resolver used by ansible-galaxy"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "b72b1eb50c4b317f8a4db4f15f12faeedc22c8b2",
-  "d3aaecba43bd3b7f7dd7e73109022e77ddd78e92",
-  "2e75c21e4bc31fabd33a27c0084aba73dc2017dc",
-  "f31421576b00f0b167cdbe61217c31c21a41ac02"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "automation_orchestration"
- ],
+ "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to clo...",
  "validation": {
-  "id": "github.com/ansible/ansible",
-  "checked_at": "2026-12-07T05:32:52Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ansible/ansible",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "devel",
   "head_commit": "439ded179564fd24b76b811545d57002da06a64e",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/ansible/ansible",
-  "name": "Ansible",
-  "original_url": "https://github.com/ansible/ansible",
-  "canonical_url": "https://github.com/ansible/ansible",
-  "owner": "ansible",
-  "host": "github.com",
-  "categories": [
-   "automation_orchestration"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:32:52Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "devel",
-  "pinned_commit": "439ded179564fd24b76b811545d57002da06a64e",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 591.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "439ded179564fd24b76b811545d57002da06a64e",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ansible/ansible.git",
+  "store_size_mb": 591.2,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

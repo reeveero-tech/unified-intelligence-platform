@@ -1,0 +1,39 @@
+{
+ "id": "github.com/spieglt/whatfiles",
+ "name": "whatfiles",
+ "canonical_url": "https://github.com/spieglt/whatfiles",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Log what files are accessed by any Linux process. Contribute to spieglt/whatfiles development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "01af09a99afbe87137dd8a1f31a01e5f6282db55",
+  "checked_at": "2026-12-08T00:52:07Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

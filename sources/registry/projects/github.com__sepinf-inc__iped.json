@@ -1,0 +1,41 @@
+{
+ "id": "github.com/sepinf-inc/iped",
+ "name": "IPED",
+ "canonical_url": "https://github.com/sepinf-inc/iped",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "IPED Digital Forensic Tool - open-source software used to process and analyze digital evidence seized at crime scenes by law enforcement or in corporate investigations by private examiners. - sepin...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "26f59c5151a76edd5eded84ffd49cb76bb644157",
+  "checked_at": "2026-12-08T00:52:05Z",
+  "license_status": "unrecognized",
+  "license_spdx": [
+   "NOASSERTION"
+  ],
+  "issues": [
+   "license file present but text not matched to a known SPDX license; manual review"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

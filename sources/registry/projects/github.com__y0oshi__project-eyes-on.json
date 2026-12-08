@@ -1,84 +1,39 @@
 {
  "id": "github.com/y0oshi/project-eyes-on",
  "name": "Project Eyes On",
- "original_url": "https://github.com/Y0oshi/Project-Eyes-On",
- "owner": "Y0oshi",
- "repo": "Project-Eyes-On",
+ "canonical_url": "https://github.com/y0oshi/project-eyes-on",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:23Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:23Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/Y0oshi/Project-Eyes-On",
- "pinned_commit": "bdfe9cbea14e0687b96c8aebb2c4ce24a7c88b07",
- "default_branch": "main",
- "categories": [
-  "cctv_nvr"
- ],
+ "description": "Project Eyes On is a high-speed, multi-threaded surveillance tool by Y0oshi (@rde0) for locating open IP cameras worldwide. Unifies Google Dorking and Directory Scraping into a single OSINT engine....",
  "validation": {
-  "id": "github.com/y0oshi/project-eyes-on",
-  "checked_at": "2026-12-07T05:33:18Z",
-  "issues": [],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/Y0oshi/Project-Eyes-On",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "bdfe9cbea14e0687b96c8aebb2c4ce24a7c88b07",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/y0oshi/project-eyes-on",
-  "name": "Project Eyes On",
-  "original_url": "https://github.com/Y0oshi/Project-Eyes-On",
-  "canonical_url": "https://github.com/Y0oshi/Project-Eyes-On",
-  "owner": "Y0oshi",
-  "host": "github.com",
-  "categories": [
-   "cctv_nvr"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-08T00:53:52Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "bdfe9cbea14e0687b96c8aebb2c4ce24a7c88b07",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

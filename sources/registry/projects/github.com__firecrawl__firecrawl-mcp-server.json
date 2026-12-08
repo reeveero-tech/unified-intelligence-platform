@@ -1,135 +1,39 @@
 {
  "id": "github.com/firecrawl/firecrawl-mcp-server",
  "name": "Firecrawl MCP Server",
- "original_url": "https://github.com/firecrawl/firecrawl-mcp-server",
- "owner": "firecrawl",
- "repo": "firecrawl-mcp-server",
+ "canonical_url": "https://github.com/firecrawl/firecrawl-mcp-server",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:11Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:14Z",
-   "note": "mirror 12.3 MB, 19 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:14Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:14Z",
-   "note": "ecosystems=['container', 'node'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/firecrawl/firecrawl-mcp-server",
- "pinned_commit": "76386ab64a7f3100b513eab31a2957d5e4022c36",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/firecrawl/firecrawl-mcp-server.git",
- "store_size_mb": 12.3,
- "tags": 19,
- "integrity": "ok",
- "file_count": 148,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "node": [
-   "package.json",
-   "pnpm-lock.yaml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node"
- ],
- "install_hooks_flagged": [
-  "package.json#prepare"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "d43fd6970be4fdd3b27a8d671276cc94802974a5"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "mcp_servers",
-  "web_intel"
- ],
+ "description": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client. - firecrawl/firecrawl-mcp-se...",
  "validation": {
-  "id": "github.com/firecrawl/firecrawl-mcp-server",
-  "checked_at": "2026-12-07T05:32:58Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "76386ab64a7f3100b513eab31a2957d5e4022c36",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/firecrawl/firecrawl-mcp-server",
-  "name": "Firecrawl MCP Server",
-  "original_url": "https://github.com/firecrawl/firecrawl-mcp-server",
-  "canonical_url": "https://github.com/firecrawl/firecrawl-mcp-server",
-  "owner": "firecrawl",
-  "host": "github.com",
-  "categories": [
-   "mcp_servers",
-   "web_intel"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:58Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "76386ab64a7f3100b513eab31a2957d5e4022c36",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 12.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "package.json#prepare"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "76386ab64a7f3100b513eab31a2957d5e4022c36",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/firecrawl/firecrawl-mcp-server.git",
+  "store_size_mb": 12.3,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

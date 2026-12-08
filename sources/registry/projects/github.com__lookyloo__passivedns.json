@@ -1,68 +1,39 @@
 {
  "id": "github.com/lookyloo/passivedns",
  "name": "CIRCL Passive DNS",
- "original_url": "https://github.com/Lookyloo/passivedns",
- "owner": "Lookyloo",
- "repo": "passivedns",
+ "canonical_url": "https://github.com/lookyloo/passivedns",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "rejected",
- "history": [
-  {
-   "state": "rejected",
-   "at": "2026-12-07T05:48:07Z",
-   "note": "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
-  }
- ],
- "categories": [
-  "threat_intel"
- ],
+ "description": "GitHub is where people build software. More than 225 million people use GitHub to discover, fork, and contribute to over 800 million projects.",
  "validation": {
-  "id": "github.com/lookyloo/passivedns",
-  "checked_at": "2026-12-07T05:33:03Z",
-  "issues": [
-   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
-  ],
   "http_status": 404,
-  "reachable": false,
-  "resolved_url": "https://github.com/Lookyloo/passivedns",
+  "repo_status": "unavailable",
+  "rate_limited": false,
   "archived": false,
   "default_branch": null,
   "head_commit": null,
-  "repo_status": "unavailable",
-  "license_status": "unknown"
- },
- "summary": {
-  "id": "github.com/lookyloo/passivedns",
-  "name": "CIRCL Passive DNS",
-  "original_url": "https://github.com/Lookyloo/passivedns",
-  "canonical_url": "https://github.com/Lookyloo/passivedns",
-  "owner": "Lookyloo",
-  "host": "github.com",
-  "categories": [
-   "threat_intel"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-08T00:54:14Z",
   "license_status": "unknown",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": null,
-  "pinned_commit": null,
-  "repo_status": "unavailable",
-  "import_state": "rejected",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [],
   "issues": [
-   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
-   "upstream unavailable: git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+   "git ls-remote failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
   ]
- }
+ },
+ "import": {
+  "state": "rejected",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

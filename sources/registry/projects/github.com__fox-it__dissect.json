@@ -1,124 +1,39 @@
 {
  "id": "github.com/fox-it/dissect",
  "name": "Dissect",
- "original_url": "https://github.com/fox-it/dissect",
- "owner": "fox-it",
- "repo": "dissect",
+ "canonical_url": "https://github.com/fox-it/dissect",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:36Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:36Z",
-   "note": "mirror 0.2 MB, 27 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:36Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:36Z",
-   "note": "ecosystems=['python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/fox-it/dissect",
- "pinned_commit": "4beb282bca5fecb2675fd6c32ecf259e1e1b4146",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/fox-it/dissect.git",
- "store_size_mb": 0.2,
- "tags": 27,
- "integrity": "ok",
- "file_count": 13,
- "legal_files": [
-  "COPYRIGHT",
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "39a187093829860cd441a11abc8e341d78282d85"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "Dissect is a digital forensics &amp;amp; incident response framework and toolset that allows you to quickly access and analyse forensic artefacts from various disk and file formats, developed by Fox-IT...",
  "validation": {
-  "id": "github.com/fox-it/dissect",
-  "checked_at": "2026-12-07T05:32:58Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/fox-it/dissect",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "4beb282bca5fecb2675fd6c32ecf259e1e1b4146",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/fox-it/dissect",
-  "name": "Dissect",
-  "original_url": "https://github.com/fox-it/dissect",
-  "canonical_url": "https://github.com/fox-it/dissect",
-  "owner": "fox-it",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:32:58Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "4beb282bca5fecb2675fd6c32ecf259e1e1b4146",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "4beb282bca5fecb2675fd6c32ecf259e1e1b4146",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/fox-it/dissect.git",
+  "store_size_mb": 0.2,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

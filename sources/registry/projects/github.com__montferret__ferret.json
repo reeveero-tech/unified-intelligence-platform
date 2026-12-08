@@ -1,0 +1,39 @@
+{
+ "id": "github.com/montferret/ferret",
+ "name": "ferret",
+ "canonical_url": "https://github.com/montferret/ferret",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Declarative data automation language and Go runtime for structured extraction workflows. - MontFerret/ferret",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "7ddea06439c4110e5ae54be0cfb09849d267fc7b",
+  "checked_at": "2026-12-08T00:51:52Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

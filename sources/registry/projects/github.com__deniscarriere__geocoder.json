@@ -1,145 +1,39 @@
 {
  "id": "github.com/deniscarriere/geocoder",
  "name": "Python Geocoder",
- "original_url": "https://github.com/DenisCarriere/geocoder",
- "owner": "DenisCarriere",
- "repo": "geocoder",
+ "canonical_url": "https://github.com/deniscarriere/geocoder",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:43:12Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:43:12Z",
-   "note": "mirror 3.3 MB, 7 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:43:13Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:43:13Z",
-   "note": "ecosystems=['c_cpp', 'python'] hooks=2 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/DenisCarriere/geocoder",
- "pinned_commit": "39b9999ec70e61da9fa52fe9fe82a261ad70fa8b",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/DenisCarriere/geocoder.git",
- "store_size_mb": 3.3,
- "tags": 7,
- "integrity": "ok",
- "file_count": 199,
- "legal_files": [
-  "AUTHORS.rst",
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "Makefile",
-   "docs/Makefile"
-  ],
-  "python": [
-   "requirements.txt",
-   "setup.cfg",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile",
-  "setup.py"
- ],
- "python_requirements": [
-  "click==6.7",
-  "ratelim==0.1.6",
-  "requests==2.18.1",
-  "six==1.10.0",
-  "future==0.16.0"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "ee362b708d43c5969cc558204bf1dac2764a4133"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "geoint"
- ],
+ "description": ":earth_asia: Python Geocoder. Contribute to DenisCarriere/geocoder development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/deniscarriere/geocoder",
-  "checked_at": "2026-12-07T05:32:57Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/DenisCarriere/geocoder",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "39b9999ec70e61da9fa52fe9fe82a261ad70fa8b",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/deniscarriere/geocoder",
-  "name": "Python Geocoder",
-  "original_url": "https://github.com/DenisCarriere/geocoder",
-  "canonical_url": "https://github.com/DenisCarriere/geocoder",
-  "owner": "DenisCarriere",
-  "host": "github.com",
-  "categories": [
-   "geoint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:57Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "39b9999ec70e61da9fa52fe9fe82a261ad70fa8b",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 3.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile",
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "39b9999ec70e61da9fa52fe9fe82a261ad70fa8b",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/DenisCarriere/geocoder.git",
+  "store_size_mb": 3.3,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,134 +1,39 @@
 {
  "id": "github.com/jgm/pandoc",
  "name": "Pandoc",
- "original_url": "https://github.com/jgm/pandoc",
- "owner": "jgm",
- "repo": "pandoc",
+ "canonical_url": "https://github.com/jgm/pandoc",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:05Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:22Z",
-   "note": "mirror 94.5 MB, 312 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:23Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:23Z",
-   "note": "ecosystems=['c_cpp'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/jgm/pandoc",
- "pinned_commit": "139b7abdd7e2021d6b2b70b3f1c2fec8eefeabba",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/jgm/pandoc.git",
- "store_size_mb": 94.5,
- "tags": 312,
- "integrity": "ok",
- "file_count": 3086,
- "legal_files": [
-  "AUTHORS.md",
-  "COPYING.md",
-  "COPYRIGHT"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "Makefile",
-   "macos/Makefile",
-   "wasm/Makefile",
-   "windows/Makefile"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "9e52ac6bb02afd7b4ed5dad61021a1fa33051203",
-  "d095685bde2f938f6282692adc27bf59d0fb4803",
-  "e7dbfef4d8aa528d9245424e9c372e900a774c90"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "documents_data"
- ],
+ "description": "Universal markup converter. Contribute to jgm/pandoc development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/jgm/pandoc",
-  "checked_at": "2026-12-07T05:33:01Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/jgm/pandoc",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "139b7abdd7e2021d6b2b70b3f1c2fec8eefeabba",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING.md",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/jgm/pandoc",
-  "name": "Pandoc",
-  "original_url": "https://github.com/jgm/pandoc",
-  "canonical_url": "https://github.com/jgm/pandoc",
-  "owner": "jgm",
-  "host": "github.com",
-  "categories": [
-   "documents_data"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:01Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "139b7abdd7e2021d6b2b70b3f1c2fec8eefeabba",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 94.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "139b7abdd7e2021d6b2b70b3f1c2fec8eefeabba",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/jgm/pandoc.git",
+  "store_size_mb": 94.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

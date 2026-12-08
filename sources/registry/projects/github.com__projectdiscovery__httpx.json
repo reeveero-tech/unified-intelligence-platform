@@ -1,137 +1,39 @@
 {
  "id": "github.com/projectdiscovery/httpx",
  "name": "httpx",
- "original_url": "https://github.com/projectdiscovery/httpx",
- "owner": "projectdiscovery",
- "repo": "httpx",
+ "canonical_url": "https://github.com/projectdiscovery/httpx",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:59:32Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:59:35Z",
-   "note": "mirror 31.7 MB, 69 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:59:35Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:59:35Z",
-   "note": "ecosystems=['c_cpp', 'container', 'go'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/projectdiscovery/httpx",
- "pinned_commit": "f2e93c7ad7ea261940321eb65208dc5f8914656f",
- "default_branch": "dev",
- "store_path": "collection/_store/github.com/projectdiscovery/httpx.git",
- "store_size_mb": 31.7,
- "tags": 69,
- "integrity": "ok",
- "file_count": 172,
- "legal_files": [
-  "LICENSE.md"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "go": [
-   "go.mod"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "go"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "e974bb52e5d2d32355f18977d0b57b99926b6278"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "web_intel"
- ],
+ "description": "httpx is a fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library. - projectdiscovery/httpx",
  "validation": {
-  "id": "github.com/projectdiscovery/httpx",
-  "checked_at": "2026-12-07T05:33:10Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/projectdiscovery/httpx",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "dev",
   "head_commit": "f2e93c7ad7ea261940321eb65208dc5f8914656f",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/projectdiscovery/httpx",
-  "name": "httpx",
-  "original_url": "https://github.com/projectdiscovery/httpx",
-  "canonical_url": "https://github.com/projectdiscovery/httpx",
-  "owner": "projectdiscovery",
-  "host": "github.com",
-  "categories": [
-   "web_intel"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:10Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "go"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "dev",
-  "pinned_commit": "f2e93c7ad7ea261940321eb65208dc5f8914656f",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,go",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 31.7,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "f2e93c7ad7ea261940321eb65208dc5f8914656f",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/projectdiscovery/httpx.git",
+  "store_size_mb": 31.7,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

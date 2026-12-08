@@ -1,145 +1,39 @@
 {
  "id": "github.com/ggml-org/whisper.cpp",
  "name": "whisper.cpp",
- "original_url": "https://github.com/ggml-org/whisper.cpp",
- "owner": "ggml-org",
- "repo": "whisper.cpp",
+ "canonical_url": "https://github.com/ggml-org/whisper.cpp",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:40Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:45:16Z",
-   "note": "mirror 725.7 MB, 97 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:45:17Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:45:17Z",
-   "note": "ecosystems=['c_cpp', 'go', 'java'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/ggml-org/whisper.cpp",
- "pinned_commit": "197887742188b0ca0368e350b6815e57a80e1375",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/ggml-org/whisper.cpp.git",
- "store_size_mb": 725.7,
- "tags": 97,
- "integrity": "ok",
- "file_count": 2281,
- "legal_files": [
-  "AUTHORS",
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "CMakeLists.txt",
-   "Makefile",
-   "bindings/CMakeLists.txt",
-   "bindings/go/Makefile",
-   "bindings/javascript/CMakeLists.txt",
-   "ggml/CMakeLists.txt",
-   "ggml/src/CMakeLists.txt",
-   "src/CMakeLists.txt"
-  ],
-  "go": [
-   "bindings/go/go.mod"
-  ],
-  "java": [
-   "bindings/java/build.gradle"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "go",
-  "java"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "b0a11594aec50892a02cd8d129eee2dfe93a8bb8"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "media_analysis"
- ],
+ "description": "Port of OpenAI&#39;s Whisper model in C/C++. Contribute to ggml-org/whisper.cpp development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/ggml-org/whisper.cpp",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ggml-org/whisper.cpp",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "197887742188b0ca0368e350b6815e57a80e1375",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/ggml-org/whisper.cpp",
-  "name": "whisper.cpp",
-  "original_url": "https://github.com/ggml-org/whisper.cpp",
-  "canonical_url": "https://github.com/ggml-org/whisper.cpp",
-  "owner": "ggml-org",
-  "host": "github.com",
-  "categories": [
-   "media_analysis"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "go",
-   "java"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "197887742188b0ca0368e350b6815e57a80e1375",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,go,java",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 725.7,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "197887742188b0ca0368e350b6815e57a80e1375",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ggml-org/whisper.cpp.git",
+  "store_size_mb": 725.7,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

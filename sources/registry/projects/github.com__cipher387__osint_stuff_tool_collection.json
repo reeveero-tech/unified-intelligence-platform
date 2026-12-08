@@ -1,0 +1,39 @@
+{
+ "id": "github.com/cipher387/osint_stuff_tool_collection",
+ "name": "osint_stuff_tool_collection",
+ "canonical_url": "https://github.com/cipher387/osint_stuff_tool_collection",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A collection of several hundred online tools for OSINT - cipher387/osint_stuff_tool_collection",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "bc0d81924d678b4fb5347e5fed86947098d866e1",
+  "checked_at": "2026-12-08T00:51:11Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

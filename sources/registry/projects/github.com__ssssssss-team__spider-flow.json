@@ -1,0 +1,39 @@
+{
+ "id": "github.com/ssssssss-team/spider-flow",
+ "name": "spider-flow",
+ "canonical_url": "https://github.com/ssssssss-team/spider-flow",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "新一代爬虫平台，以图形化方式定义爬虫流程，不写代码即可完成爬虫。. Contribute to ssssssss-team/spider-flow development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "c799cca99c7d064673dc79e6ef06a08bbc0e292d",
+  "checked_at": "2026-12-08T00:52:08Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

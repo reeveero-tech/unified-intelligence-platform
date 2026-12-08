@@ -1,124 +1,39 @@
 {
  "id": "github.com/aide/aide",
  "name": "AIDE",
- "original_url": "https://github.com/aide/aide",
- "owner": "aide",
- "repo": "aide",
+ "canonical_url": "https://github.com/aide/aide",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:36:44Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:36:44Z",
-   "note": "mirror 2.3 MB, 51 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:36:44Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:36:44Z",
-   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/aide/aide",
- "pinned_commit": "e4c5cfc80f443aab46bfa9d8f27fe1e0f7c1cb55",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/aide/aide.git",
- "store_size_mb": 2.3,
- "tags": 51,
- "integrity": "ok",
- "file_count": 101,
- "legal_files": [
-  "AUTHORS",
-  "COPYING"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "configure.ac"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "bcf57b1d911cec7fc5ce3e29c1da560c81a0fac5"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "defensive_monitoring"
- ],
+ "description": "aide source code. Contribute to aide/aide development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/aide/aide",
-  "checked_at": "2026-12-07T05:32:51Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/aide/aide",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "e4c5cfc80f443aab46bfa9d8f27fe1e0f7c1cb55",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/aide/aide",
-  "name": "AIDE",
-  "original_url": "https://github.com/aide/aide",
-  "canonical_url": "https://github.com/aide/aide",
-  "owner": "aide",
-  "host": "github.com",
-  "categories": [
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:51Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "e4c5cfc80f443aab46bfa9d8f27fe1e0f7c1cb55",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 2.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "e4c5cfc80f443aab46bfa9d8f27fe1e0f7c1cb55",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/aide/aide.git",
+  "store_size_mb": 2.3,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

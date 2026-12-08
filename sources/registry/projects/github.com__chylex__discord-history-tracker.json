@@ -1,126 +1,39 @@
 {
  "id": "github.com/chylex/discord-history-tracker",
  "name": "Discord History Tracker",
- "original_url": "https://github.com/chylex/Discord-History-Tracker",
- "owner": "chylex",
- "repo": "Discord-History-Tracker",
+ "canonical_url": "https://github.com/chylex/discord-history-tracker",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:39Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:40Z",
-   "note": "mirror 16.2 MB, 36 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:40Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:40Z",
-   "note": "ecosystems=['dotnet'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/chylex/Discord-History-Tracker",
- "pinned_commit": "23a59c733ed217f5034c2d5d67a0da09b46aa5ff",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/chylex/Discord-History-Tracker.git",
- "store_size_mb": 16.2,
- "tags": 36,
- "integrity": "ok",
- "file_count": 280,
- "legal_files": [
-  "LICENSE.md"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "dotnet": [
-   "app/Desktop/Desktop.csproj",
-   "app/DiscordHistoryTracker.sln",
-   "app/Server/Server.csproj",
-   "app/Utils/Utils.csproj"
-  ]
- },
- "ecosystems": [
-  "dotnet"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "5ea92ca15506f73562db394ee885624495ffd228"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "socmint"
- ],
+ "description": "Desktop app &amp; browser script that saves Discord chat history into a file, and an offline viewer that displays the file. - chylex/Discord-History-Tracker",
  "validation": {
-  "id": "github.com/chylex/discord-history-tracker",
-  "checked_at": "2026-12-07T05:32:55Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/chylex/Discord-History-Tracker",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "23a59c733ed217f5034c2d5d67a0da09b46aa5ff",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/chylex/discord-history-tracker",
-  "name": "Discord History Tracker",
-  "original_url": "https://github.com/chylex/Discord-History-Tracker",
-  "canonical_url": "https://github.com/chylex/Discord-History-Tracker",
-  "owner": "chylex",
-  "host": "github.com",
-  "categories": [
-   "socmint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:55Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "dotnet"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "23a59c733ed217f5034c2d5d67a0da09b46aa5ff",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:dotnet",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 16.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "23a59c733ed217f5034c2d5d67a0da09b46aa5ff",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/chylex/Discord-History-Tracker.git",
+  "store_size_mb": 16.2,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

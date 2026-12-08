@@ -1,85 +1,39 @@
 {
  "id": "github.com/pymupdf/pymupdf",
  "name": "PyMuPDF",
- "original_url": "https://github.com/pymupdf/PyMuPDF",
- "owner": "pymupdf",
- "repo": "PyMuPDF",
+ "canonical_url": "https://github.com/pymupdf/pymupdf",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 365662,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:59:35Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:59:35Z",
-   "note": "repository ~357 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/pymupdf/PyMuPDF",
- "pinned_commit": "7d809f8194819b4150d05c0290d7fac1af87c0b0",
- "default_branch": "main",
- "categories": [
-  "documents_data"
- ],
+ "description": "Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. Since version 2.0, its ML-based layout analysis turns PDFs and ...",
  "validation": {
-  "id": "github.com/pymupdf/pymupdf",
-  "checked_at": "2026-12-07T05:33:11Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/pymupdf/PyMuPDF",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "7d809f8194819b4150d05c0290d7fac1af87c0b0",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/pymupdf/pymupdf",
-  "name": "PyMuPDF",
-  "original_url": "https://github.com/pymupdf/PyMuPDF",
-  "canonical_url": "https://github.com/pymupdf/PyMuPDF",
-  "owner": "pymupdf",
-  "host": "github.com",
-  "categories": [
-   "documents_data"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:11Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "7d809f8194819b4150d05c0290d7fac1af87c0b0",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~357 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

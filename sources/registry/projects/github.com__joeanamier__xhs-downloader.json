@@ -1,0 +1,39 @@
+{
+ "id": "github.com/joeanamier/xhs-downloader",
+ "name": "XHS-Downloader",
+ "canonical_url": "https://github.com/joeanamier/xhs-downloader",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "小红书（XiaoHongShu、RedNote）链接提取/作品采集工具. Contribute to JoeanAmier/XHS-Downloader development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "1bfab502478f8fb771770602ab3c66521e4c0378",
+  "checked_at": "2026-12-08T00:51:33Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

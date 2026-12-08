@@ -1,0 +1,39 @@
+{
+ "id": "github.com/anoncatalyst/ominis-osint",
+ "name": "Ominis-OSINT",
+ "canonical_url": "https://github.com/anoncatalyst/ominis-osint",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "This Python application is an OSINT (Open Source Intelligence) tool called &amp;quot;Ominis OSINT - Web Hunter.&amp;quot; It performs online information gathering by querying Google for search results rela...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "0cebd2d0508c2c0360304a640037a1151fa2a092",
+  "checked_at": "2026-12-08T00:51:05Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

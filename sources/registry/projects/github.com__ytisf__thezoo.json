@@ -1,84 +1,41 @@
 {
  "id": "github.com/ytisf/thezoo",
  "name": "TheZoo",
- "original_url": "https://github.com/ytisf/theZoo",
- "owner": "ytisf",
- "repo": "theZoo",
+ "canonical_url": "https://github.com/ytisf/thezoo",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 1119740,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:23Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:23Z",
-   "note": "repository ~1093 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/ytisf/theZoo",
- "pinned_commit": "48515e492013bc5bb2769249ea539436bb3e733f",
- "default_branch": "master",
- "categories": [
-  "malware_re"
- ],
+ "description": "A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public. - ytisf/theZoo",
  "validation": {
-  "id": "github.com/ytisf/thezoo",
-  "checked_at": "2026-12-07T05:33:18Z",
-  "issues": [
-   "license file present but text not matched to a known SPDX license; manual review"
-  ],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/ytisf/theZoo",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "48515e492013bc5bb2769249ea539436bb3e733f",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": null
-   }
-  ],
-  "license_spdx": [],
-  "license_status": "unrecognized"
- },
- "summary": {
-  "id": "github.com/ytisf/thezoo",
-  "name": "TheZoo",
-  "original_url": "https://github.com/ytisf/theZoo",
-  "canonical_url": "https://github.com/ytisf/theZoo",
-  "owner": "ytisf",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-08T00:54:02Z",
   "license_status": "unrecognized",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
-  "pinned_commit": "48515e492013bc5bb2769249ea539436bb3e733f",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [
+   "NOASSERTION"
+  ],
   "issues": [
-   "license file present but text not matched to a known SPDX license; manual review",
-   "repository ~1093 MB exceeds this host's per-repo cap 300 MB; deferred"
+   "license file present but text not matched to a known SPDX license; manual review"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "pinned_commit": "48515e492013bc5bb2769249ea539436bb3e733f",
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

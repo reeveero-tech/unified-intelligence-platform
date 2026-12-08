@@ -1,86 +1,39 @@
 {
  "id": "github.com/velocidex/velociraptor",
  "name": "Velociraptor",
- "original_url": "https://github.com/Velocidex/velociraptor",
- "owner": "Velocidex",
- "repo": "velociraptor",
+ "canonical_url": "https://github.com/velocidex/velociraptor",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/Velocidex/velociraptor",
- "pinned_commit": "1ea5fa781ca4a03ea99ac04258cc028ff6ea5321",
- "default_branch": "master",
- "categories": [
-  "darkweb_tor",
-  "dfir"
- ],
+ "description": "Digging Deeper.... Contribute to Velocidex/velociraptor development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/velocidex/velociraptor",
-  "checked_at": "2026-12-07T05:33:17Z",
-  "issues": [],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/Velocidex/velociraptor",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
-  "head_commit": "1ea5fa781ca4a03ea99ac04258cc028ff6ea5321",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/velocidex/velociraptor",
-  "name": "Velociraptor",
-  "original_url": "https://github.com/Velocidex/velociraptor",
-  "canonical_url": "https://github.com/Velocidex/velociraptor",
-  "owner": "Velocidex",
-  "host": "github.com",
-  "categories": [
-   "darkweb_tor",
-   "dfir"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "head_commit": "4a52d311e2b403d2b5a90851356a5d9d7db3e6ab",
+  "checked_at": "2026-12-08T00:53:37Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
   "pinned_commit": "1ea5fa781ca4a03ea99ac04258cc028ff6ea5321",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  ]
- }
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

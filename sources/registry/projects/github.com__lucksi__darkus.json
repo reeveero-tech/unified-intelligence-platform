@@ -1,127 +1,39 @@
 {
  "id": "github.com/lucksi/darkus",
  "name": "Darkus",
- "original_url": "https://github.com/Lucksi/Darkus",
- "owner": "Lucksi",
- "repo": "Darkus",
+ "canonical_url": "https://github.com/lucksi/darkus",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:07Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:08Z",
-   "note": "mirror 0.3 MB, 0 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:48:08Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:48:08Z",
-   "note": "ecosystems=['python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/Lucksi/Darkus",
- "pinned_commit": "0361520b4c516b3c9aa1b1a312342e1ad3d27562",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/Lucksi/Darkus.git",
- "store_size_mb": 0.3,
- "tags": 0,
- "integrity": "ok",
- "file_count": 15,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "requests>=2.31.0",
-  "beautifulsoup4==4.9.3"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "25ff3a696035850791ea85ebf02031b214f98c18"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "darkweb_tor"
- ],
+ "description": "A Onion websites searcher. Contribute to Lucksi/Darkus development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/lucksi/darkus",
-  "checked_at": "2026-12-07T05:33:03Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/Lucksi/Darkus",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "0361520b4c516b3c9aa1b1a312342e1ad3d27562",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/lucksi/darkus",
-  "name": "Darkus",
-  "original_url": "https://github.com/Lucksi/Darkus",
-  "canonical_url": "https://github.com/Lucksi/Darkus",
-  "owner": "Lucksi",
-  "host": "github.com",
-  "categories": [
-   "darkweb_tor"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:03Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "0361520b4c516b3c9aa1b1a312342e1ad3d27562",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "0361520b4c516b3c9aa1b1a312342e1ad3d27562",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/Lucksi/Darkus.git",
+  "store_size_mb": 0.3,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

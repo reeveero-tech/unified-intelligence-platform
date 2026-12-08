@@ -1,134 +1,39 @@
 {
  "id": "github.com/helm/helm",
  "name": "Helm",
- "original_url": "https://github.com/helm/helm",
- "owner": "helm",
- "repo": "helm",
+ "canonical_url": "https://github.com/helm/helm",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:45:30Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:45:45Z",
-   "note": "mirror 160.2 MB, 270 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:45:45Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:45:45Z",
-   "note": "ecosystems=['c_cpp', 'go'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/helm/helm",
- "pinned_commit": "d0eb1248e59eb46d44cc39cfb232adc3cb0e18b9",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/helm/helm.git",
- "store_size_mb": 160.2,
- "tags": 270,
- "integrity": "ok",
- "file_count": 2060,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "Makefile"
-  ],
-  "go": [
-   "go.mod"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "go"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "336386b6211ed63cbc9bd0e54fd6e4339bd383f0",
-  "a7401137d068d56570e84661366a9ee4a8e5dd56",
-  "94db53d0803034083a3a9b1c7a9a197c327eb6b0"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "automation_orchestration"
- ],
+ "description": "The Kubernetes Package Manager. Contribute to helm/helm development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/helm/helm",
-  "checked_at": "2026-12-07T05:33:01Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/helm/helm",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "d0eb1248e59eb46d44cc39cfb232adc3cb0e18b9",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/helm/helm",
-  "name": "Helm",
-  "original_url": "https://github.com/helm/helm",
-  "canonical_url": "https://github.com/helm/helm",
-  "owner": "helm",
-  "host": "github.com",
-  "categories": [
-   "automation_orchestration"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:01Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "go"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "d0eb1248e59eb46d44cc39cfb232adc3cb0e18b9",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,go",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 160.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "d0eb1248e59eb46d44cc39cfb232adc3cb0e18b9",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/helm/helm.git",
+  "store_size_mb": 160.2,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

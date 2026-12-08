@@ -1,131 +1,39 @@
 {
  "id": "github.com/greenbone/gvmd",
  "name": "Greenbone Vulnerability Manager",
- "original_url": "https://github.com/greenbone/gvmd",
- "owner": "greenbone",
- "repo": "gvmd",
+ "canonical_url": "https://github.com/greenbone/gvmd",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:45:17Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:05Z",
-   "note": "mirror 162.1 MB, 259 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:05Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:05Z",
-   "note": "ecosystems=['c_cpp', 'container'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/greenbone/gvmd",
- "pinned_commit": "047a6dba979a14d738d0868063c5c8d6ce5ddc90",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/greenbone/gvmd.git",
- "store_size_mb": 162.1,
- "tags": 259,
- "integrity": "ok",
- "file_count": 504,
- "legal_files": [
-  "COPYING"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   ".devcontainer/Dockerfile"
-  ],
-  "c_cpp": [
-   "CMakeLists.txt",
-   "config/CMakeLists.txt",
-   "docs/CMakeLists.txt",
-   "src/CMakeLists.txt"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "ec02a2f9a141eeee8be3d803fa67bfe71d2e6da6"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "offensive_security"
- ],
+ "description": "Greenbone Vulnerability Manager - The database backend for the Greenbone Community Edition - greenbone/gvmd",
  "validation": {
-  "id": "github.com/greenbone/gvmd",
-  "checked_at": "2026-12-07T05:33:00Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/greenbone/gvmd",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "047a6dba979a14d738d0868063c5c8d6ce5ddc90",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/greenbone/gvmd",
-  "name": "Greenbone Vulnerability Manager",
-  "original_url": "https://github.com/greenbone/gvmd",
-  "canonical_url": "https://github.com/greenbone/gvmd",
-  "owner": "greenbone",
-  "host": "github.com",
-  "categories": [
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:00Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "047a6dba979a14d738d0868063c5c8d6ce5ddc90",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 162.1,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "047a6dba979a14d738d0868063c5c8d6ce5ddc90",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/greenbone/gvmd.git",
+  "store_size_mb": 162.1,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

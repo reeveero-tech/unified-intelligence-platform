@@ -1,0 +1,39 @@
+{
+ "id": "github.com/dedsecinside/torbot",
+ "name": "TorBot",
+ "canonical_url": "https://github.com/dedsecinside/torbot",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Dark Web OSINT Tool. Contribute to DedSecInside/TorBot development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "dev",
+  "head_commit": "ff0049df5f1d8478865f46c0518e0836d6c8a5a6",
+  "checked_at": "2026-12-08T00:51:16Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

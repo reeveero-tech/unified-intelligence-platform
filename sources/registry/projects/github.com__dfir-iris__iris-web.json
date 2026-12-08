@@ -1,0 +1,39 @@
+{
+ "id": "github.com/dfir-iris/iris-web",
+ "name": "iris-web",
+ "canonical_url": "https://github.com/dfir-iris/iris-web",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Collaborative Incident Response platform. Contribute to dfir-iris/iris-web development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "37c5521ac009bd018a2fac7bc01d70735d130c6c",
+  "checked_at": "2026-12-08T00:51:18Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "LGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

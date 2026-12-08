@@ -1,0 +1,41 @@
+{
+ "id": "github.com/olafhartong/sysmon-modular",
+ "name": "sysmon-modular",
+ "canonical_url": "https://github.com/olafhartong/sysmon-modular",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "A repository of sysmon configuration modules. Contribute to olafhartong/sysmon-modular development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "a45dedb13a43c0d8ea1fc6b580a0ac396fa74457",
+  "checked_at": "2026-12-08T00:51:54Z",
+  "license_status": "no_license_file",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

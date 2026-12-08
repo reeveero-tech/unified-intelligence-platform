@@ -1,131 +1,39 @@
 {
  "id": "github.com/cgsecurity/testdisk",
  "name": "TestDisk",
- "original_url": "https://github.com/cgsecurity/testdisk",
- "owner": "cgsecurity",
- "repo": "testdisk",
+ "canonical_url": "https://github.com/cgsecurity/testdisk",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:39Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:41Z",
-   "note": "mirror 8.0 MB, 9 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:41Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:41Z",
-   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/cgsecurity/testdisk",
- "pinned_commit": "1656893508ab347212b9694e3fef40e6c26c3be4",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/cgsecurity/testdisk.git",
- "store_size_mb": 8.0,
- "tags": 9,
- "integrity": "ok",
- "file_count": 793,
- "legal_files": [
-  "AUTHORS",
-  "COPYING"
- ],
- "submodules": [
-  {
-   "path": "doc",
-   "url": "https://github.com/cgsecurity/testdisk_documentation.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "configure.ac"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "9928d99936105b4653d2d1b8ca74dc3ffba5c71e"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "TestDisk &amp; PhotoRec. Contribute to cgsecurity/testdisk development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/cgsecurity/testdisk",
-  "checked_at": "2026-12-07T05:32:55Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/cgsecurity/testdisk",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "1656893508ab347212b9694e3fef40e6c26c3be4",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/cgsecurity/testdisk",
-  "name": "TestDisk",
-  "original_url": "https://github.com/cgsecurity/testdisk",
-  "canonical_url": "https://github.com/cgsecurity/testdisk",
-  "owner": "cgsecurity",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:55Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "1656893508ab347212b9694e3fef40e6c26c3be4",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 8.0,
-  "submodules": 1,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "1656893508ab347212b9694e3fef40e6c26c3be4",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/cgsecurity/testdisk.git",
+  "store_size_mb": 8.0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 1,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

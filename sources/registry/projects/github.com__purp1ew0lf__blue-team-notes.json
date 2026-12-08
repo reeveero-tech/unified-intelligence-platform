@@ -1,0 +1,39 @@
+{
+ "id": "github.com/purp1ew0lf/blue-team-notes",
+ "name": "Blue-Team-Notes",
+ "canonical_url": "https://github.com/purp1ew0lf/blue-team-notes",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "You didn&#39;t think I&#39;d go and leave the blue team out, right?  - Purp1eW0lf/Blue-Team-Notes",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "933ae4e803bd46963f6cd694dd34f625e305fd36",
+  "checked_at": "2026-12-08T00:52:00Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

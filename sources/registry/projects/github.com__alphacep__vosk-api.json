@@ -1,162 +1,39 @@
 {
  "id": "github.com/alphacep/vosk-api",
  "name": "Vosk",
- "original_url": "https://github.com/alphacep/vosk-api",
- "owner": "alphacep",
- "repo": "vosk-api",
+ "canonical_url": "https://github.com/alphacep/vosk-api",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:37:10Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:37:12Z",
-   "note": "mirror 68.1 MB, 30 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:37:12Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:37:12Z",
-   "note": "ecosystems=['c_cpp', 'dotnet', 'go', 'java', 'node', 'python', 'ruby'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/alphacep/vosk-api",
- "pinned_commit": "3be6700ffe40f9af15c988f1dea247ad4d16ec76",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/alphacep/vosk-api.git",
- "store_size_mb": 68.1,
- "tags": 30,
- "integrity": "ok",
- "file_count": 273,
- "legal_files": [
-  "COPYING"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "CMakeLists.txt",
-   "c/Makefile",
-   "src/Makefile"
-  ],
-  "java": [
-   "android/build.gradle",
-   "android/lib/build.gradle",
-   "android/model-en/build.gradle",
-   "java/demo/build.gradle",
-   "java/lib/build.gradle",
-   "kotlin/build.gradle.kts"
-  ],
-  "dotnet": [
-   "csharp/demo/VoskDemo.csproj",
-   "csharp/nuget/Vosk.csproj"
-  ],
-  "go": [
-   "go/go.mod"
-  ],
-  "node": [
-   "nodejs/package.json",
-   "webjs/package.json"
-  ],
-  "python": [
-   "python/setup.py"
-  ],
-  "ruby": [
-   "ruby/Gemfile"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "dotnet",
-  "go",
-  "java",
-  "node",
-  "python",
-  "ruby"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "5a49c26d9deeadfbe3d3544748dd31b1fc7ea96b"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "media_analysis"
- ],
+ "description": "Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and Node - alphacep/vosk-api",
  "validation": {
-  "id": "github.com/alphacep/vosk-api",
-  "checked_at": "2026-12-07T05:32:51Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/alphacep/vosk-api",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "3be6700ffe40f9af15c988f1dea247ad4d16ec76",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/alphacep/vosk-api",
-  "name": "Vosk",
-  "original_url": "https://github.com/alphacep/vosk-api",
-  "canonical_url": "https://github.com/alphacep/vosk-api",
-  "owner": "alphacep",
-  "host": "github.com",
-  "categories": [
-   "media_analysis"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:51Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "dotnet",
-   "go",
-   "java",
-   "node",
-   "python",
-   "ruby"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "3be6700ffe40f9af15c988f1dea247ad4d16ec76",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,dotnet,go,java,node,python,ruby",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 68.1,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "3be6700ffe40f9af15c988f1dea247ad4d16ec76",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/alphacep/vosk-api.git",
+  "store_size_mb": 68.1,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

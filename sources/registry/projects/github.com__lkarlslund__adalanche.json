@@ -1,0 +1,41 @@
+{
+ "id": "github.com/lkarlslund/adalanche",
+ "name": "Adalanche",
+ "canonical_url": "https://github.com/lkarlslund/adalanche",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Attack Graph Visualizer and Explorer (Active Directory) ...Who&#39;s *really* Domain Admin? - lkarlslund/Adalanche",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "ca46c3ad64b8f6de19f2f87ce77b26737aecc57a",
+  "checked_at": "2026-12-08T00:51:39Z",
+  "license_status": "no_license_file",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

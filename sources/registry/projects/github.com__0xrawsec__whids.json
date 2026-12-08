@@ -1,0 +1,39 @@
+{
+ "id": "github.com/0xrawsec/whids",
+ "name": "whids",
+ "canonical_url": "https://github.com/0xrawsec/whids",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Open Source EDR for Windows. Contribute to 0xrawsec/whids development by creating an account on GitHub.",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "44a57e6023c222572a9daa4112c55f396259576f",
+  "checked_at": "2026-12-08T00:51:00Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "44a57e6023c222572a9daa4112c55f396259576f",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/0xrawsec/whids.git",
+  "store_size_mb": 11.1,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

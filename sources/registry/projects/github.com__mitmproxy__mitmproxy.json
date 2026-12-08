@@ -1,147 +1,39 @@
 {
  "id": "github.com/mitmproxy/mitmproxy",
  "name": "mitmproxy",
- "original_url": "https://github.com/mitmproxy/mitmproxy",
- "owner": "mitmproxy",
- "repo": "mitmproxy",
+ "canonical_url": "https://github.com/mitmproxy/mitmproxy",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:46Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:58Z",
-   "note": "mirror 110.8 MB, 123 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:49:00Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:49:00Z",
-   "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=1"
-  }
- ],
- "canonical_url": "https://github.com/mitmproxy/mitmproxy",
- "pinned_commit": "96f268eeb1845a5d269a2081bcfb3bef34b438ac",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/mitmproxy/mitmproxy.git",
- "store_size_mb": 110.8,
- "tags": 123,
- "integrity": "ok",
- "file_count": 1289,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "pyproject.toml"
-  ],
-  "container": [
-   "release/docker/Dockerfile"
-  ],
-  "node": [
-   "web/package-lock.json",
-   "web/package.json"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "google_api_key",
-    "file": "test/mitmproxy/data/flows/diff_data.har"
-   }
-  ]
- },
- "root_commits": [
-  "20d89cd34fa89ceaceab962bc15dac2c0c59d702",
-  "b558997fd9db8406b2a24a1831d06e283dbf35a6",
-  "b4105be21e967f79d819749c44eff6ed4311f65d",
-  "cb0e3287090786fad566feb67ac07b8ef361b2c3"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "network_infra"
- ],
+ "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. - mitmproxy/mitmproxy",
  "validation": {
-  "id": "github.com/mitmproxy/mitmproxy",
-  "checked_at": "2026-12-07T05:33:05Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/mitmproxy/mitmproxy",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "96f268eeb1845a5d269a2081bcfb3bef34b438ac",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/mitmproxy/mitmproxy",
-  "name": "mitmproxy",
-  "original_url": "https://github.com/mitmproxy/mitmproxy",
-  "canonical_url": "https://github.com/mitmproxy/mitmproxy",
-  "owner": "mitmproxy",
-  "host": "github.com",
-  "categories": [
-   "network_infra"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:05Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
   "pinned_commit": "96f268eeb1845a5d269a2081bcfb3bef34b438ac",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/mitmproxy/mitmproxy.git",
   "store_size_mb": 110.8,
-  "submodules": 0,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 1,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

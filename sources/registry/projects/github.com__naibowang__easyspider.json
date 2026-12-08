@@ -1,131 +1,39 @@
 {
  "id": "github.com/naibowang/easyspider",
  "name": "EasySpider",
- "original_url": "https://github.com/NaiboWang/EasySpider",
- "owner": "NaiboWang",
- "repo": "EasySpider",
+ "canonical_url": "https://github.com/naibowang/easyspider",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:50:19Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:50:24Z",
-   "note": "mirror 160.8 MB, 11 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:50:25Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:50:25Z",
-   "note": "ecosystems=['node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/NaiboWang/EasySpider",
- "pinned_commit": "b96438080631ba1dbfc40ca76ccebc316c63b0a7",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/NaiboWang/EasySpider.git",
- "store_size_mb": 160.8,
- "tags": 11,
- "integrity": "ok",
- "file_count": 1755,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "node": [
-   "ElectronJS/package-lock.json",
-   "ElectronJS/package.json",
-   "Extension/manifest_v3/package-lock.json",
-   "Extension/manifest_v3/package.json"
-  ],
-  "python": [
-   "ExecuteStage/requirements.txt"
-  ]
- },
- "ecosystems": [
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "74e1c886ac28a58d31f8e8f0d90bd26bc5ad47c1"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "web_intel"
- ],
+ "description": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。 - NaiboWang/EasySpider",
  "validation": {
-  "id": "github.com/naibowang/easyspider",
-  "checked_at": "2026-12-07T05:33:06Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/NaiboWang/EasySpider",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "b96438080631ba1dbfc40ca76ccebc316c63b0a7",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/naibowang/easyspider",
-  "name": "EasySpider",
-  "original_url": "https://github.com/NaiboWang/EasySpider",
-  "canonical_url": "https://github.com/NaiboWang/EasySpider",
-  "owner": "NaiboWang",
-  "host": "github.com",
-  "categories": [
-   "web_intel"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:06Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "node",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "b96438080631ba1dbfc40ca76ccebc316c63b0a7",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 160.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "b96438080631ba1dbfc40ca76ccebc316c63b0a7",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/NaiboWang/EasySpider.git",
+  "store_size_mb": 160.8,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

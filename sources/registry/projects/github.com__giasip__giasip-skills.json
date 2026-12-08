@@ -1,115 +1,39 @@
 {
  "id": "github.com/giasip/giasip-skills",
  "name": "GiaSip Skills",
- "original_url": "https://github.com/GiaSip/giasip-skills",
- "owner": "GiaSip",
- "repo": "giasip-skills",
+ "canonical_url": "https://github.com/giasip/giasip-skills",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:41Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:41Z",
-   "note": "mirror 0.5 MB, 0 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:41Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:41Z",
-   "note": "ecosystems=[] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/GiaSip/giasip-skills",
- "pinned_commit": "7886a35b6e49168a5655fcc55ce6f1fc92a8895c",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/GiaSip/giasip-skills.git",
- "store_size_mb": 0.5,
- "tags": 0,
- "integrity": "ok",
- "file_count": 27,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {},
- "ecosystems": [],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "4569dbb00a4b82c066947cbe0884f6a9b44c7cd6"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "ai_agents"
- ],
+ "description": "Turn research questions into reports with source links and open questions: Research for Codex and Claude Code, plus multi-model dispatch tooling for Claude Code. - GiaSip/giasip-skills",
  "validation": {
-  "id": "github.com/giasip/giasip-skills",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/GiaSip/giasip-skills",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "7886a35b6e49168a5655fcc55ce6f1fc92a8895c",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/giasip/giasip-skills",
-  "name": "GiaSip Skills",
-  "original_url": "https://github.com/GiaSip/giasip-skills",
-  "canonical_url": "https://github.com/GiaSip/giasip-skills",
-  "owner": "GiaSip",
-  "host": "github.com",
-  "categories": [
-   "ai_agents"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
-  "pinned_commit": "7886a35b6e49168a5655fcc55ce6f1fc92a8895c",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [
+   "MIT"
+  ],
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "7886a35b6e49168a5655fcc55ce6f1fc92a8895c",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/GiaSip/giasip-skills.git",
+  "store_size_mb": 0.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

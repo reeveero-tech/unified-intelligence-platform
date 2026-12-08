@@ -1,0 +1,39 @@
+{
+ "id": "github.com/utkusen/shotlooter",
+ "name": "shotlooter",
+ "canonical_url": "https://github.com/utkusen/shotlooter",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "a recon tool that finds sensitive data inside the screenshots uploaded to prnt.sc - utkusen/shotlooter",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "master",
+  "head_commit": "14e57f0bda282fee3637a222f6cd0a4f599a2b32",
+  "checked_at": "2026-12-08T00:52:18Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

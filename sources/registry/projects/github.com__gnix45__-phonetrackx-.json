@@ -1,0 +1,39 @@
+{
+ "id": "github.com/gnix45/-phonetrackx-",
+ "name": "PhoneTrackX",
+ "canonical_url": "https://github.com/gnix45/-phonetrackx-",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "🚀 PhoneTrackX is a Python-based tool that retrieves detailed information about a phone number, including: ✅ Carrier &amp;amp; country details (via NumVerify API) ✅ IP address linked to the phone number...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "cd969ee4c4a0f60bd16c1721760f2f14deb15260",
+  "checked_at": "2026-12-08T00:51:28Z",
+  "license_status": "no_license_file",
+  "license_spdx": [],
+  "issues": [
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
+  ]
+ },
+ "import": {
+  "state": "discovered",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

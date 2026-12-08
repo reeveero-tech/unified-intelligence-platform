@@ -1,152 +1,39 @@
 {
  "id": "github.com/bonetrees/osint-mcp-gateway",
  "name": "OSINT MCP Gateway",
- "original_url": "https://github.com/bonetrees/osint-mcp-gateway",
- "owner": "bonetrees",
- "repo": "osint-mcp-gateway",
+ "canonical_url": "https://github.com/bonetrees/osint-mcp-gateway",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:02Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:02Z",
-   "note": "mirror 1.5 MB, 6 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:02Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:02Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/bonetrees/osint-mcp-gateway",
- "pinned_commit": "4ca36a6baaf942e18d033d37d32e75b3c5ba306f",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/bonetrees/osint-mcp-gateway.git",
- "store_size_mb": 1.5,
- "tags": 6,
- "integrity": "ok",
- "file_count": 232,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "docker-compose.yml",
-   "tools/dns-osint-mcp/Dockerfile",
-   "tools/osint-gateway/Dockerfile",
-   "tools/otx-mcp/Dockerfile",
-   "tools/ripestat-mcp/Dockerfile",
-   "tools/shodan_mcp/Dockerfile",
-   "tools/vt_mcp/Dockerfile",
-   "tools/whois-mcp/Dockerfile"
-  ],
-  "python": [
-   "tools/dns-osint-mcp/poetry.lock",
-   "tools/dns-osint-mcp/pyproject.toml",
-   "tools/osint-gateway/poetry.lock",
-   "tools/osint-gateway/pyproject.toml",
-   "tools/otx-mcp/poetry.lock",
-   "tools/otx-mcp/pyproject.toml",
-   "tools/ripestat-mcp/poetry.lock",
-   "tools/ripestat-mcp/pyproject.toml",
-   "tools/shodan_mcp/poetry.lock",
-   "tools/shodan_mcp/pyproject.toml",
-   "tools/shodan_mcp/requirements.txt",
-   "tools/vt_mcp/poetry.lock",
-   "tools/vt_mcp/pyproject.toml",
-   "tools/vt_mcp/requirements.txt",
-   "tools/whois-mcp/poetry.lock",
-   "tools/whois-mcp/pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "775244032e0bb2f58f1665e31349c5a2c93b50d2"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "mcp_servers",
-  "osint"
- ],
+ "description": "Modular OSINT MCP server platform with BM25 gateway aggregating VirusTotal, Shodan, DNS, WHOIS, RIPEStat, and OTX for AI-powered threat intelligence investigations. - bonetrees/osint-mcp-gateway",
  "validation": {
-  "id": "github.com/bonetrees/osint-mcp-gateway",
-  "checked_at": "2026-12-07T05:32:55Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/bonetrees/osint-mcp-gateway",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "4ca36a6baaf942e18d033d37d32e75b3c5ba306f",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/bonetrees/osint-mcp-gateway",
-  "name": "OSINT MCP Gateway",
-  "original_url": "https://github.com/bonetrees/osint-mcp-gateway",
-  "canonical_url": "https://github.com/bonetrees/osint-mcp-gateway",
-  "owner": "bonetrees",
-  "host": "github.com",
-  "categories": [
-   "mcp_servers",
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:55Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "4ca36a6baaf942e18d033d37d32e75b3c5ba306f",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 1.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "pinned_commit": "4ca36a6baaf942e18d033d37d32e75b3c5ba306f",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/bonetrees/osint-mcp-gateway.git",
+  "store_size_mb": 1.5,
+  "integrity": "ok",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }
