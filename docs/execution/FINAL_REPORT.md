@@ -102,8 +102,10 @@ canonical sources, one decision each**, counts summing exactly to the total.
   built).
 - Acceptance journey: `scripts/acceptance_journey.py` → `docs/execution/ACCEPTANCE.json`, 10 steps, all `ok`,
   queue drained at the end.
-- CI on the final commit: see the PR #2 checks (`workflow ci`), 5 jobs — backend, import pipeline, manifest schema,
-  frontend, compose smoke.
+- CI: workflow `ci` run [47997733576](https://github.com/reeveero-tech/unified-intelligence-platform/actions/runs/47997733576)
+  (pull_request) and [47997729164](https://github.com/reeveero-tech/unified-intelligence-platform/actions/runs/47997729164)
+  (push) on code commit `761ae5b` — all five jobs **success** (backend unit/structural/integration, import pipeline,
+  manifest schema, frontend, compose smoke). Any commit after `761ae5b` in this branch is documentation only.
 - Merge status: PR #2 open, stacked on PR #1; **merging is the owner's decision**, and PR #1 is still unmerged.
 
 ## 7. What is not done (no external blocker — software work remains)
