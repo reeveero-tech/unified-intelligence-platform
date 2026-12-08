@@ -39,8 +39,15 @@ async def test_mcp_tool_runs_through_the_platform(client, analyst, worker):
     assert phases == ["validate", "prepare", "execute", "collect", "cleanup"]
 
 
+@pytest.mark.skipif(os.environ.get("UIP_LIVE_API") != "1",
+                    reason="live external API: set UIP_LIVE_API=1 where egress to api.openalex.org is allowed")
 async def test_http_api_tool_runs_through_the_platform(client, analyst, worker):
-    """The HTTP API adapter is exercised against the live OpenAlex API (no key, allowlisted destination)."""
+    """The HTTP API adapter against the live OpenAlex API (no key, allowlisted destination).
+
+    Opt-in because CI runners sometimes block or throttle egress to public APIs; the recorded run for the report is
+    `83bd695f` (local, `egress:allowlisted`), and the adapter's contract is covered without the network in
+    tests/unit/test_http_api_adapter.py.
+    """
     r = await client.post("/api/v1/tasks", json={
         "project_id": analyst["project_id"], "tool_id": "openalex.works",
         "inputs": {"search": "tool orchestration", "per_page": 2}}, headers=analyst["headers"])
