@@ -36,6 +36,9 @@
   "submodules_failed": 0,
   "uses_lfs": false,
   "lfs": {
+   "used": false,
+   "detection_scope": "root_only_not_full_tree",
+   "attributes_files": null,
    "fetch": null,
    "fetch_command": null,
    "integrity": null,

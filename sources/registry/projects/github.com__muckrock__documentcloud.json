@@ -38,13 +38,16 @@
   "submodules_failed": 0,
   "uses_lfs": true,
   "lfs": {
+   "used": true,
+   "detection_scope": "root_only_not_full_tree",
+   "attributes_files": null,
    "fetch": "ok",
    "fetch_command": null,
    "integrity": null,
    "integrity_command": null,
    "integrity_status": "not_verified",
    "bytes": null,
-   "bytes_source": null
+   "bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone"
   },
   "store_in_git": false
  },

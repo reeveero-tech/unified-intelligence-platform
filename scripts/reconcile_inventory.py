@@ -286,6 +286,10 @@ def build() -> dict:
                 "submodules_failed": sum(1 for s in (imp.get("submodules") or []) if not s.get("mirrored")),
                 "uses_lfs": imp.get("uses_lfs", False),
                 "lfs": {
+                    "used": imp.get("uses_lfs"),
+                    "detection_scope": imp.get("lfs_detection_scope") or
+                    ("root_only_not_full_tree" if imp.get("store_path") else "not_checked"),
+                    "attributes_files": imp.get("lfs_attributes_files"),
                     "fetch": imp.get("lfs_fetch"),
                     "fetch_command": imp.get("lfs_fetch_command"),
                     "integrity": imp.get("lfs_fsck"),
@@ -588,14 +592,20 @@ def render_report(result: dict) -> str:
         "",
         "## Git LFS sources",
         "",
-        "| Source | Git LFS integrity | Import state |",
-        "|---|---|---|",
+        "| Source | LFS detection scope | Git LFS integrity | LFS bytes | Import state |",
+        "|---|---|---|---|---|",
     ]
     for inv in result["inventory"]:
         lfs = inv["import"].get("lfs") or {}
         if inv["import"].get("uses_lfs"):
-            lines.append(f"| `{inv['id']}` | `{lfs.get('integrity_status')}` | `{inv['import']['state']}` |")
+            size = f"{lfs['bytes']} B" if isinstance(lfs.get("bytes"), int) and inv["import"]["uses_lfs"] else "`null` (reason recorded)"
+            lines.append(f"| `{inv['id']}` | `{lfs.get('detection_scope')}` | `{lfs.get('integrity_status')}` | {size} "
+                         f"| `{inv['import']['state']}` |")
     lines += [
+        "",
+        "`detection_scope: root_only_not_full_tree` marks a mirror whose LFS use was detected from the root",
+        "`.gitattributes` alone: a nested attributes file could add LFS without being seen, so a project can only stop",
+        "being called \"no LFS\" after a re-import with full-tree detection. New imports scan every `.gitattributes`.",
         "",
         "`verified` means `git lfs fsck` ran and passed. `not_verified` means the objects were fetched but the check",
         "could not run or was never recorded — that is not evidence that the objects are good, and not evidence that",

@@ -84,6 +84,24 @@ git-lfs without `fsck` therefore produces `lfs_unverified`, never a pass.
 Size: `lfs_bytes` is measured from `lfs/objects` only and is `null` with a reason when that directory is absent; the
 mirror total stays in `store_size_mb`. The old `lfs_bytes = store_size_mb` line is gone.
 
+**Detection covers the whole tree.** `detect_lfs()` lists the pinned commit and reads *every* `.gitattributes` in
+it, root first and deeper directories later, so a nested rule overrides a shallower one exactly as git does; comments
+and `[attr]` macro lines are ignored, and a later `-filter`/`!filter` cancels an earlier `filter=lfs`. `used` is
+`None` when the tree could not be listed — that is "not checked", never "does not use LFS" — and such a project is
+`lfs_unverified` rather than passing the gate. Records imported before this change carry
+`lfs_detection_scope: root_only_not_full_tree`: their "no LFS" answer came from the root file only, so it is not
+proof, and only a re-import can settle it.
+
+**The state note says what happened.** `process()` builds the reason from the actual result instead of a fixed
+"lfs fetch failed" string: `LFS fetch failed: <stderr>` for a failed fetch, `LFS integrity check failed: <stderr>`
+for a failed check, and `LFS integrity not verified: fetch ok, but the check did not run (<message>)` when the check
+is unavailable. The same sentence goes into `review_reasons` and into the history note.
+
+**Bytes are measured before any early return.** `store_size_mb` and `lfs_bytes` are recorded right after the fetch,
+so a `partial_lfs` or `lfs_unverified` project still reports what is on disk; `lfs_bytes` is `0` only for a project
+that does not use LFS, `null` with a reason when `lfs/objects` is absent, and `null` with a different reason when
+LFS use itself was never checked.
+
 The five Git LFS sources after reclassification (from `sources/index/registry.json`):
 
 | Source | Git LFS integrity | State |
@@ -99,8 +117,11 @@ date. Re-checking them needs the mirror store; the data now says "not verified" 
 
 Tests: the six required cases — fetch ok + check ok, fetch failed, fetch ok + check failed, check unavailable,
 non-zero exit with a message that does not mean "missing command", and a legacy record with no check evidence —
-plus `test_measure_lfs_bytes_never_falls_back_to_the_mirror_size` and
-`test_lfs_bytes_are_null_when_unmeasured`.
+plus `test_measure_lfs_bytes_never_falls_back_to_the_mirror_size`,
+`test_lfs_bytes_are_null_when_unmeasured`, and `tests/unit/test_lfs_pipeline.py`, which drives **process()** itself
+against a real local repository and asserts the state, the `review_reasons` sentence, the history note and the size
+for the fetch-failed, check-failed and check-unavailable paths. Nested-attribute detection, comment/negation
+handling and the unlistable-tree case have their own tests.
 
 ## 5. The file-map test tests the generator
 

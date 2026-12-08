@@ -185,6 +185,75 @@ def lfs_verify(rec: dict, repo: Path) -> str:
     return "failed"
 
 
+def _attribute_rules(text: str) -> list[tuple[str, dict]]:
+    """Parse one .gitattributes file into (pattern, {attr: value}) rules.
+
+    Comments, blank lines and `[attr]` macro definitions are not path rules. `-filter` / `!filter` unset the
+    attribute, so a later line can cancel an earlier `filter=lfs`.
+    """
+    rules = []
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or line.startswith("[attr]"):
+            continue
+        parts = line.split()
+        if len(parts) < 2:
+            continue
+        attrs: dict = {}
+        for token in parts[1:]:
+            if token in ("-filter", "!filter"):
+                attrs["filter"] = None
+            elif token.startswith("!") or token.startswith("-"):
+                continue
+            elif token == "filter" or token.startswith("filter="):
+                attrs["filter"] = token.split("=", 1)[1] if "=" in token else "set"
+        if "filter" in attrs:
+            rules.append((parts[0], attrs))
+    return rules
+
+
+def detect_lfs(repo: Path, commit: str) -> tuple[bool | None, list[str]]:
+    """Does the pinned tree use Git LFS? Scans EVERY .gitattributes in the tree, not only the root one.
+
+    Returns (used, attribute_files). `used` is None when the tree could not be listed — "not checked" is not
+    "does not use LFS", and the caller must not report it as such.
+      * files are read root-first, deeper directories later: the later rule wins, as git's precedence does
+      * a pattern whose last rule unsets `filter` does not count as LFS
+      * comments and `[attr]` macros never count
+    """
+    try:
+        tree = tree_files(repo, commit)
+    except OSError:  # the mirror could not even be read: that is "not checked", not "no LFS"
+        return None, []
+    if not tree:
+        return None, []
+    attrs = [f for f in tree if f == ".gitattributes" or f.endswith("/.gitattributes")]
+    if not attrs:
+        return False, []
+    rules: dict[tuple[str, str], object] = {}
+    for f in sorted(attrs, key=lambda x: (x.count("/"), x)):
+        directory = f.rsplit("/", 1)[0] if "/" in f else ""
+        for pattern, kv in _attribute_rules(show(repo, commit, f)):
+            rules[(directory, pattern)] = kv["filter"]
+    return any(v == "lfs" for v in rules.values()), attrs
+
+
+def _lfs_reason(rec: dict, lfs_state: str) -> str:
+    """One sentence that states what actually happened, not a fixed label."""
+    fetch = str(rec.get("lfs_fetch") or "")
+    fsck = str(rec.get("lfs_fsck") or "")
+    if lfs_state == "partial_lfs" and rec.get("lfs_integrity") == "check_failed":
+        return f"LFS integrity check failed: {fsck[8:][:180]}" if fsck.startswith("failed:") else \
+            f"LFS integrity check failed: {fsck[:180]}"
+    if lfs_state == "partial_lfs":
+        return f"LFS fetch failed: {fetch[8:][:180]}" if fetch.startswith("failed:") else \
+            f"LFS fetch failed: {fetch[:180]}"
+    if rec.get("lfs_integrity") == "not_checked":
+        return "LFS not checked: the pinned tree could not be listed, so LFS use and integrity are unproven"
+    detail = fsck[14:][:160] if fsck.startswith("not_verified:") else fsck[:160]
+    return f"LFS integrity not verified: fetch ok, but the check did not run ({detail})"
+
+
 def measure_lfs_bytes(repo: Path) -> tuple[int | None, str]:
     """Bytes of LFS objects actually held by this mirror — never the whole mirror size under an LFS label."""
     obj = repo / "lfs" / "objects"
@@ -201,6 +270,9 @@ def lfs_gate(rec: dict, repo: Path) -> str | None:
       * fetch ok, fsck failed       -> `partial_lfs`    (objects are present but integrity is broken)
       * fetch ok, fsck unavailable  -> `lfs_unverified` (objects are there; integrity is simply not proven)
     """
+    if rec.get("uses_lfs") is None:
+        rec["lfs_integrity"] = "not_checked"
+        return "lfs_unverified"
     if not rec.get("uses_lfs"):
         rec["lfs_integrity"] = "not_used"
         return None
@@ -252,9 +324,12 @@ def analyze(rec: dict, repo: Path, commit: str) -> None:
     # submodules
     gm = show(repo, commit, ".gitmodules") if ".gitmodules" in top else ""
     rec["submodules"] = [{"path": p, "url": u} for p, u in re.findall(r"path\s*=\s*(\S+)\s*\n\s*url\s*=\s*(\S+)", gm)]
-    # LFS
-    ga = show(repo, commit, ".gitattributes") if ".gitattributes" in top else ""
-    rec["uses_lfs"] = "filter=lfs" in ga
+    # LFS: every .gitattributes in the tree, not only the root one
+    used, attrs = detect_lfs(repo, commit)
+    rec["uses_lfs"] = used
+    rec["lfs_attributes_files"] = attrs
+    rec["lfs_detection_scope"] = ("full_tree" if used is not None else
+                                  "not_checked: the pinned tree could not be listed")
     # dependencies per ecosystem (any depth <= 2, skipping vendored dirs)
     eco: dict[str, list[str]] = {}
     for f in files:
@@ -369,11 +444,21 @@ def process(rec: dict, val: dict, max_mb: int) -> None:
     rec["pinned_commit_present"] = bool(git("cat-file", "-e", f"{commit}^{{commit}}", cwd=dest).returncode == 0)
     state("imported", f"mirror, {rec['tag_count']} tags, fsck={rec['integrity'][:20]}")
     analyze(rec, dest, commit)
+    # Size is measured here, after the fetch, so a partial or unverified LFS project still reports what is on disk
+    # instead of returning before any measurement exists.
+    rec["store_size_mb"] = round(sum(p.stat().st_size for p in dest.rglob("*") if p.is_file()) / 1e6, 1)
+    if rec.get("uses_lfs") is True:
+        rec["lfs_bytes"], rec["lfs_bytes_source"] = measure_lfs_bytes(dest)
+    elif rec.get("uses_lfs") is None:
+        rec["lfs_bytes"], rec["lfs_bytes_source"] = None, "LFS use was not checked: the pinned tree could not be listed"
+    else:
+        rec["lfs_bytes"], rec["lfs_bytes_source"] = 0, "project does not use LFS"
     # LFS objects are part of the tree: a failed fetch or a failed LFS check leaves the mirror incomplete
     lfs_state = lfs_gate(rec, dest)
     if lfs_state:
-        rec["review_reasons"] = sorted(set(rec.get("review_reasons", []) + ["lfs fetch failed"]))
-        state(lfs_state, (rec.get("lfs_fetch") or "lfs fetch failed")[:200])
+        why = _lfs_reason(rec, lfs_state)
+        rec["review_reasons"] = sorted(set(rec.get("review_reasons", []) + [why]))
+        state(lfs_state, why[:240])
         return
     declared = len(rec["submodules"])
     subs = []
@@ -387,11 +472,6 @@ def process(rec: dict, val: dict, max_mb: int) -> None:
     rec["submodules"] = subs
     subs_ok, subs_note = submodule_gate(subs, declared=declared)
     # size must reflect what was actually fetched, i.e. after LFS objects and submodule mirrors land
-    rec["store_size_mb"] = round(sum(p.stat().st_size for p in dest.rglob("*") if p.is_file()) / 1e6, 1)
-    if rec.get("uses_lfs"):
-        rec["lfs_bytes"], rec["lfs_bytes_source"] = measure_lfs_bytes(dest)
-    else:
-        rec["lfs_bytes"], rec["lfs_bytes_source"] = 0, "project does not use LFS"
     lic = val.get("license_status")
     rec["license_spdx"] = val.get("license_spdx", [])
     if lic == "verified":

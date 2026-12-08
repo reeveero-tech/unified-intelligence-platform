@@ -289,3 +289,19 @@ def test_no_published_project_with_failed_submodules_is_analyzed():
     partial = {p["id"] for p in base["projects"] if p["import"]["state"] == "partial_submodules"}
     assert partial == {"github.com/bridgecrewio/checkov", "github.com/hasherezade/hollows_hunter",
                        "github.com/rizinorg/cutter"}
+
+
+def test_published_lfs_records_carry_a_scope_and_a_byte_reason():
+    root = pathlib.Path(__file__).resolve().parents[2]
+    base = json.loads((root / "sources/inventory/SOURCE_INVENTORY_BASELINE.json").read_text())
+    for p in base["projects"]:
+        lfs = p["import"]["lfs"]
+        assert lfs["detection_scope"] in ("full_tree", "root_only_not_full_tree", "not_checked"), p["id"]
+        if p["import"]["uses_lfs"]:
+            assert lfs["bytes"] is None or isinstance(lfs["bytes"], int)
+            if lfs["bytes"] is None:
+                assert lfs["bytes_source"], f"{p['id']} has an unmeasured LFS size with no reason"
+        else:
+            # 0 means "does not use LFS" only when LFS use was actually checked
+            if lfs["bytes"] == 0:
+                assert lfs["detection_scope"] in ("full_tree", "root_only_not_full_tree")
