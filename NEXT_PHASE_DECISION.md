@@ -20,9 +20,10 @@
    Measured on this host: 34 mirrors in 4 minutes at 6 workers, 2.59 GB for that sample (~76 MB each). The remaining set
    needs ≈33 GB against 16 GB free — so it cannot finish here whatever the batch size. Each run now writes
    `sources/runs/<run_id>.json` with its arguments and free-space readings.
-3. **P0-04 three failed submodules — not retried.** They need a larger temp volume (`tmp_pack` failures) and, for
-   `SAST-Core`, an authorised credential. Until then their parents will now land in `partial_submodules` instead of
-   silently reaching `dependencies_analyzed`.
+3. **P0-04 submodules — 2 of 3 fixed.** `pe-sieve` and `rizin` now mirror and verify, and their parents returned to
+   `dependencies_analyzed`. `checkov/sast/sast_core` still fails with "Repository not found" (private or removed):
+   it needs an authorised credential, or your confirmation that the submodule is optional. Until then `checkov`
+   stays `partial_submodules` — which is the gate working, not a gap being hidden.
 4. **P1-01 branch protection / required checks — not done.** This needs repository admin rights that the credential
    available to me does not have. Someone with admin must enable it after the first workflow run appears.
 5. **Per-record triage is now published** (`EXCLUSIONS.csv`, `NEEDS_REVIEW.csv`): 15 non-repository sources, 19

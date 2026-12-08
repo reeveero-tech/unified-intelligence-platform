@@ -25,13 +25,13 @@
  "import": {
   "state": "dependencies_analyzed",
   "pinned_commit": "cd694375bbc810e9b0faa93530568953118278ce",
-  "pinned_commit_present": null,
+  "pinned_commit_present": true,
   "store_path": "collection/_store/github.com/hasherezade/hollows_hunter.git",
   "store_size_mb": 18.6,
   "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 3,
-  "submodules_failed": 1,
+  "submodules_failed": 0,
   "uses_lfs": false,
   "store_in_git": false
  },

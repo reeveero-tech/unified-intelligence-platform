@@ -1,9 +1,9 @@
 {
- "snapshot_id": "7ccbf4bbcf53e703",
- "generated_at": "2026-12-08T04:41:54Z",
+ "snapshot_id": "92c0ce820a332fa6",
+ "generated_at": "2026-12-08T04:43:32Z",
  "source_index_sha256": "07abc456f64641d67320d2d49ce1a62fa65faf1a1d4dbe390d66f5fedd2192c5",
  "validation_sha256": "d5e0ea96829941478b109e78f624b3c566cddb77de1bf1d89ab76624bd955001",
- "registry_sha256": "19597e773575f3959c62e01256e65f071a4f21f1287b8bfa782684e10c22d5eb",
+ "registry_sha256": "e12071f7006c7f63110796dec0633d88034841e2487d472927fd84cfe99606b6",
  "checks": {
   "index_records": 1067,
   "inventory_records": 1067,
@@ -14,9 +14,10 @@
   "legacy_registry_records": 11
  },
  "import_state_counts": {
-  "dependencies_analyzed": 376,
+  "dependencies_analyzed": 375,
   "discovered": 437,
   "needs_review": 242,
+  "partial_submodules": 1,
   "rejected": 11,
   "validated": 1
  },
@@ -46,6 +47,7 @@
  "exclusions_by_class": {
   "not_a_git_repository": 15,
   "archived_upstream": 19,
+  "partial_submodules": 1,
   "unavailable_404": 6
  }
 }

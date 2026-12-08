@@ -1,10 +1,10 @@
 {
  "snapshot": {
-  "snapshot_id": "7ccbf4bbcf53e703",
-  "generated_at": "2026-12-08T04:41:54Z",
+  "snapshot_id": "92c0ce820a332fa6",
+  "generated_at": "2026-12-08T04:43:32Z",
   "source_index_sha256": "07abc456f64641d67320d2d49ce1a62fa65faf1a1d4dbe390d66f5fedd2192c5",
   "validation_sha256": "d5e0ea96829941478b109e78f624b3c566cddb77de1bf1d89ab76624bd955001",
-  "registry_sha256": "19597e773575f3959c62e01256e65f071a4f21f1287b8bfa782684e10c22d5eb"
+  "registry_sha256": "e12071f7006c7f63110796dec0633d88034841e2487d472927fd84cfe99606b6"
  },
  "durable_mirrors": 0,
  "recorded_mirrors": 409,
@@ -1883,12 +1883,12 @@
    "source_id": "github.com/bridgecrewio/checkov",
    "canonical_url": "https://github.com/bridgecrewio/checkov",
    "pinned_commit": "375ed1dc5ea2cf679e6fa60fd4777d62d18ca1cf",
-   "pinned_commit_present": null,
+   "pinned_commit_present": true,
    "mirror_uri": null,
    "durable": false,
    "not_durable_reason": "no artifact store is configured; the mirror exists only at the importing host path",
    "local_store_path": "collection/_store/github.com/bridgecrewio/checkov.git",
-   "mirror_bytes_mb_recorded": 151.1,
+   "mirror_bytes_mb_recorded": 151.2,
    "integrity_check": "git fsck --full --strict --no-reflogs",
    "integrity_result": "ok",
    "lfs_used": false,
@@ -3481,7 +3481,7 @@
    "source_id": "github.com/hasherezade/hollows_hunter",
    "canonical_url": "https://github.com/hasherezade/hollows_hunter",
    "pinned_commit": "cd694375bbc810e9b0faa93530568953118278ce",
-   "pinned_commit_present": null,
+   "pinned_commit_present": true,
    "mirror_uri": null,
    "durable": false,
    "not_durable_reason": "no artifact store is configured; the mirror exists only at the importing host path",
@@ -3491,7 +3491,7 @@
    "integrity_result": "ok",
    "lfs_used": false,
    "submodules_total": 3,
-   "submodules_failed": 1,
+   "submodules_failed": 0,
    "bundle_sha256": null
   },
   {
@@ -6524,7 +6524,7 @@
    "source_id": "github.com/rizinorg/cutter",
    "canonical_url": "https://github.com/rizinorg/cutter",
    "pinned_commit": "5d44c1dee00c614258aca7f7c62edff0c3e2e73d",
-   "pinned_commit_present": null,
+   "pinned_commit_present": true,
    "mirror_uri": null,
    "durable": false,
    "not_durable_reason": "no artifact store is configured; the mirror exists only at the importing host path",
@@ -6534,7 +6534,7 @@
    "integrity_result": "ok",
    "lfs_used": false,
    "submodules_total": 2,
-   "submodules_failed": 1,
+   "submodules_failed": 0,
    "bundle_sha256": null
   },
   {

@@ -2172,3 +2172,15 @@
 {"id": "github.com/antoniaci/blackbird", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:41:40Z"}
 {"id": "github.com/antoniaci/blackbird", "state": "needs_review", "note": "license status no_license_file: not confirmed open source", "at": "2026-12-08T04:41:40Z"}
 {"id": "github.com/antoniaci/blackbird", "state": "needs_review", "note": "ecosystems=['container', 'python'] hooks=0 secrets=0", "at": "2026-12-08T04:41:40Z"}
+{"id": "github.com/hasherezade/hollows_hunter", "state": "imported", "note": "mirror, 47 tags, fsck=ok", "at": "2026-12-08T04:42:26Z"}
+{"id": "github.com/hasherezade/hollows_hunter", "state": "license_verified", "note": "BSD-2-Clause", "at": "2026-12-08T04:42:33Z"}
+{"id": "github.com/hasherezade/hollows_hunter", "state": "dependencies_analyzed", "note": "ecosystems=['c_cpp'] hooks=0 secrets=0", "at": "2026-12-08T04:42:33Z"}
+{"batch": 0, "projects": ["github.com/hasherezade/hollows_hunter"], "state": "batch_complete", "at": "2026-12-08T04:42:33Z"}
+{"id": "github.com/rizinorg/cutter", "state": "imported", "note": "mirror, 73 tags, fsck=ok", "at": "2026-12-08T04:42:40Z"}
+{"id": "github.com/rizinorg/cutter", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T04:43:01Z"}
+{"id": "github.com/rizinorg/cutter", "state": "dependencies_analyzed", "note": "ecosystems=['c_cpp', 'container'] hooks=0 secrets=0", "at": "2026-12-08T04:43:01Z"}
+{"batch": 0, "projects": ["github.com/rizinorg/cutter"], "state": "batch_complete", "at": "2026-12-08T04:43:01Z"}
+{"id": "github.com/bridgecrewio/checkov", "state": "imported", "note": "mirror, 3923 tags, fsck=ok", "at": "2026-12-08T04:43:26Z"}
+{"id": "github.com/bridgecrewio/checkov", "state": "license_verified", "note": "Apache-2.0", "at": "2026-12-08T04:43:29Z"}
+{"id": "github.com/bridgecrewio/checkov", "state": "partial_submodules", "note": "1/1 submodules failed: checkov/sast/sast_core=remote: Repository not found.\nfatal: repository 'https://github.com/bridgecrewio/SAST-Core.git/' not found\n", "at": "2026-12-08T04:43:29Z"}
+{"batch": 0, "projects": ["github.com/bridgecrewio/checkov"], "state": "batch_complete", "at": "2026-12-08T04:43:29Z"}

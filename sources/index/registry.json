@@ -7604,7 +7604,7 @@
   "source_lists": [
    "list-600-projects.md"
   ],
-  "import_state": "dependencies_analyzed",
+  "import_state": "partial_submodules",
   "history": [
    {
     "state": "validated",
@@ -7625,13 +7625,28 @@
     "state": "dependencies_analyzed",
     "at": "2026-12-07T05:42:22Z",
     "note": "ecosystems=['container', 'python', 'ruby'] hooks=1 secrets=20"
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:43:26Z",
+    "note": "mirror, 3923 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:43:29Z",
+    "note": "Apache-2.0"
+   },
+   {
+    "state": "partial_submodules",
+    "at": "2026-12-08T04:43:29Z",
+    "note": "1/1 submodules failed: checkov/sast/sast_core=remote: Repository not found.\nfatal: repository 'https://github.com/bridgecrewio/SAST-Core.git/' not found\n"
    }
   ],
   "canonical_url": "https://github.com/bridgecrewio/checkov",
   "pinned_commit": "375ed1dc5ea2cf679e6fa60fd4777d62d18ca1cf",
   "default_branch": "main",
   "store_path": "collection/_store/github.com/bridgecrewio/checkov.git",
-  "store_size_mb": 151.1,
+  "store_size_mb": 151.2,
   "tags": 3923,
   "integrity": "ok",
   "file_count": 9973,
@@ -7643,7 +7658,7 @@
     "path": "checkov/sast/sast_core",
     "url": "git@github.com:bridgecrewio/SAST-Core.git",
     "mirrored": false,
-    "error": "fatal: could not read Username for 'https://github.com': terminal prompts disabled\n"
+    "error": "remote: Repository not found.\nfatal: repository 'https://github.com/bridgecrewio/SAST-Core.git/' not found\n"
    }
   ],
   "uses_lfs": false,
@@ -7762,11 +7777,28 @@
    "Apache-2.0"
   ],
   "review_reasons": [
-   "secret-like strings in tree"
+   "secret-like strings in tree",
+   "submodules not mirrored"
   ],
   "categories": [
    "defensive_monitoring"
-  ]
+  ],
+  "ref_count": 10051,
+  "branch_count": 223,
+  "tag_count": 3923,
+  "commit_count": 1,
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 9973,
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "375ed1dc5ea2cf679e6fa60fd4777d62d18ca1cf",
+    "bytes": 11348,
+    "sha256": "ea45084c567928ec4116df7172beba374bbf67bc96c06a38171fafcb49a37510"
+   }
+  ],
+  "lfs_bytes": 0
  },
  "github.com/brightdata/brightdata-mcp": {
   "id": "github.com/brightdata/brightdata-mcp",
@@ -16892,6 +16924,21 @@
     "state": "dependencies_analyzed",
     "at": "2026-12-07T05:45:30Z",
     "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:42:26Z",
+    "note": "mirror, 47 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:42:33Z",
+    "note": "BSD-2-Clause"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:42:33Z",
+    "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
    }
   ],
   "canonical_url": "https://github.com/hasherezade/hollows_hunter",
@@ -16909,8 +16956,8 @@
    {
     "path": "pe-sieve",
     "url": "https://github.com/hasherezade/pe-sieve.git",
-    "mirrored": false,
-    "error": "fatal: could not open '/workspace/uip/collection/_store/github.com/hasherezade/pe-sieve.git.partial/objects/pack/tmp_pack_15eSjA' for reading: No such file or directory\nfatal: fetch-pack: invalid inde"
+    "mirrored": true,
+    "error": null
    },
    {
     "path": "paramkit",
@@ -16947,7 +16994,23 @@
   ],
   "categories": [
    "malware_re"
-  ]
+  ],
+  "ref_count": 60,
+  "branch_count": 7,
+  "tag_count": 47,
+  "commit_count": 1,
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 49,
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "cd694375bbc810e9b0faa93530568953118278ce",
+    "bytes": 1322,
+    "sha256": "fff0e4442634a917397078532660cd2df50fd5ab5f098d1ba640f0439368fe4f"
+   }
+  ],
+  "lfs_bytes": 0
  },
  "github.com/hasherezade/pe-sieve": {
   "id": "github.com/hasherezade/pe-sieve",
@@ -34999,6 +35062,21 @@
     "state": "dependencies_analyzed",
     "at": "2026-12-07T06:00:38Z",
     "note": "ecosystems=['c_cpp', 'container'] hooks=0 secrets=0"
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:42:40Z",
+    "note": "mirror, 73 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:43:01Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:43:01Z",
+    "note": "ecosystems=['c_cpp', 'container'] hooks=0 secrets=0"
    }
   ],
   "canonical_url": "https://github.com/rizinorg/cutter",
@@ -35016,8 +35094,8 @@
    {
     "path": "rizin",
     "url": "https://github.com/rizinorg/rizin",
-    "mirrored": false,
-    "error": "fatal: could not open '/workspace/uip/collection/_store/github.com/rizinorg/rizin.git.partial/objects/pack/tmp_pack_PZQWbR' for reading: No such file or directory\nfatal: fetch-pack: invalid index-pack"
+    "mirrored": true,
+    "error": null
    },
    {
     "path": "src/translations",
@@ -35056,7 +35134,23 @@
   ],
   "categories": [
    "malware_re"
-  ]
+  ],
+  "ref_count": 2045,
+  "branch_count": 19,
+  "tag_count": 73,
+  "commit_count": 1,
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 922,
+  "license_files": [
+   {
+    "path": "COPYING",
+    "commit": "5d44c1dee00c614258aca7f7c62edff0c3e2e73d",
+    "bytes": 35148,
+    "sha256": "0ae0485a5bd37a63e63603596417e4eb0e653334fa6c7f932ca3a0e85d4af227"
+   }
+  ],
+  "lfs_bytes": 0
  },
  "github.com/rizinorg/rizin": {
   "id": "github.com/rizinorg/rizin",

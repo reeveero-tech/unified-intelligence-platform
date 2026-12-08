@@ -6,6 +6,7 @@ facecheck.id,FaceCheck.ID,https://facecheck.id/,not_a_git_repository,rejected,20
 github.com/ahmyth/ahmyth-android-rat,AhMyth,https://github.com/ahmyth/ahmyth-android-rat,archived_upstream,dependencies_analyzed,200,,yes,archive only; never execution-enabled without an explicit decision
 github.com/amundsen-io/amundsen,Amundsen,https://github.com/amundsen-io/amundsen,archived_upstream,dependencies_analyzed,200,,yes,archive only; never execution-enabled without an explicit decision
 github.com/arachni/arachni,Arachni,https://github.com/arachni/arachni,archived_upstream,needs_review,200,license file present but text not matched to a known SPDX license; manual review,yes,archive only; never execution-enabled without an explicit decision
+github.com/bridgecrewio/checkov,Checkov,https://github.com/bridgecrewio/checkov,partial_submodules,partial_submodules,200,,yes,retry the submodule on a host with enough temp space
 github.com/c4tcom/katana,Katana,https://github.com/c4tcom/katana,archived_upstream,discovered,200,,yes,archive only; never execution-enabled without an explicit decision
 github.com/cuckoosandbox/cuckoo,Cuckoo Sandbox,https://github.com/cuckoosandbox/cuckoo,archived_upstream,dependencies_analyzed,200,,yes,archive only; never execution-enabled without an explicit decision
 github.com/danieleperera/onioningestor,OnionIngestor,https://github.com/danieleperera/onioningestor,archived_upstream,discovered,200,,yes,archive only; never execution-enabled without an explicit decision
