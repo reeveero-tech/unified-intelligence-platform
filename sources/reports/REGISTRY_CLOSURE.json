@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-08T05:49:51Z",
+ "generated_at": "2026-12-08T05:52:46Z",
  "total_sources": 1067,
  "counts": {
-  "eligible_queued": 595,
-  "imported_unbuildable": 375,
+  "eligible_queued": 594,
+  "imported_unbuildable": 374,
   "needs_upstream_resolution": 13,
   "rejected_policy": 76,
+  "runnable": 2,
   "unsupported_source_type": 8
  },
  "definitions": {
@@ -7030,9 +7031,10 @@
     "BSD-2-Clause"
    ],
    "upstream_note": "",
-   "decision": "imported_unbuildable",
-   "reason": "mirrored; no build adapter for this tool yet",
-   "evidence": "sources/registry/projects/github.com__decalage2__oletools.json"
+   "decision": "runnable",
+   "tool_id": "decalage2.oletools",
+   "reason": "built and verified as tool decalage2.oletools; run build-verify-decalage2.oletools-1796708495",
+   "evidence": "runtime/builds/decalage2.oletools.json"
   },
   {
    "id": "github.com/dedsecinside/torbot",
@@ -18341,10 +18343,10 @@
     "BSD-3-Clause"
    ],
    "upstream_note": "",
-   "license_risk": "permissive",
-   "decision": "eligible_queued",
-   "reason": "active repo, license BSD-3-Clause; import queue priority high",
-   "evidence": "sources/index/registry.json"
+   "decision": "runnable",
+   "tool_id": "virustotal.yara",
+   "reason": "built and verified as tool virustotal.yara; run build-verify-virustotal.yara-1796708485",
+   "evidence": "runtime/builds/virustotal.yara.json"
   },
   {
    "id": "github.com/virustotal/yara-x",

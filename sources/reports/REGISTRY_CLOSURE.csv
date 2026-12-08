@@ -243,7 +243,7 @@ github.com/daybreak-u/chineseocr_lite,eligible_queued,"active repo, license GPL-
 github.com/dayuanjiang/next-ai-draw-io,eligible_queued,"active repo, license Apache-2.0; import queue priority high",discovered,active,verified,https://github.com/dayuanjiang/next-ai-draw-io
 github.com/dborasik/argus,eligible_queued,"active repo, license GPL-3.0; import queue priority high",discovered,active,verified,https://github.com/dborasik/argus
 github.com/dbt-labs/dbt-core,imported_unbuildable,mirrored; no build adapter for this tool yet,dependencies_analyzed,active,verified,https://github.com/dbt-labs/dbt-core
-github.com/decalage2/oletools,imported_unbuildable,mirrored; no build adapter for this tool yet,dependencies_analyzed,active,verified,https://github.com/decalage2/oletools
+github.com/decalage2/oletools,runnable,built and verified as tool decalage2.oletools; run build-verify-decalage2.oletools-1796708495,dependencies_analyzed,active,verified,https://github.com/decalage2/oletools
 github.com/dedsecinside/torbot,eligible_queued,"active repo, license AGPL-3.0; import queue priority high",discovered,active,verified,https://github.com/dedsecinside/torbot
 github.com/deepset-ai/haystack,eligible_queued,"active repo, license Apache-2.0; import queue priority high",needs_review,active,verified,https://github.com/deepset-ai/haystack
 github.com/deniscarriere/geocoder,imported_unbuildable,mirrored; no build adapter for this tool yet,dependencies_analyzed,active,verified,https://github.com/deniscarriere/geocoder
@@ -977,7 +977,7 @@ github.com/vidithq/vidit,eligible_queued,"active repo, license AGPL-3.0; import 
 github.com/viralmaniar/bigbountyrecon,eligible_queued,"active repo, license MIT; import queue priority high",discovered,active,verified,https://github.com/viralmaniar/bigbountyrecon
 github.com/viralmaniar/i-see-you,rejected_policy,"license no_license_file: rights not established, tool may not be imported",discovered,active,no_license_file,https://github.com/viralmaniar/i-see-you
 github.com/virtual-browser/virtualbrowser,eligible_queued,"active repo, license BSD-2-Clause; import queue priority high",discovered,active,verified,https://github.com/virtual-browser/virtualbrowser
-github.com/virustotal/yara,eligible_queued,"active repo, license BSD-3-Clause; import queue priority high",needs_review,active,verified,https://github.com/virustotal/yara
+github.com/virustotal/yara,runnable,built and verified as tool virustotal.yara; run build-verify-virustotal.yara-1796708485,needs_review,active,verified,https://github.com/virustotal/yara
 github.com/virustotal/yara-x,eligible_queued,"active repo, license BSD-3-Clause; import queue priority high",needs_review,active,verified,https://github.com/virustotal/yara-x
 github.com/visgl/deck.gl,eligible_queued,"active repo, license MIT; import queue priority high",needs_review,active,verified,https://github.com/visgl/deck.gl
 github.com/vitaly-kamluk/bitscout,eligible_queued,"active repo, license GPL-2.0; import queue priority high",needs_review,active,verified,https://github.com/vitaly-kamluk/bitscout

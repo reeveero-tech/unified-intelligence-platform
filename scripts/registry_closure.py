@@ -38,7 +38,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "sources" / "index" / "registry.json"
 PROJECTS = ROOT / "sources" / "registry" / "projects"
 MANIFESTS = ROOT / "manifests" / "tools"
-BUILDS = ROOT / "runtime" / "builds"
+BUILDS = ROOT / "docs" / "evidence" / "builds"
 OUT = ROOT / "sources" / "reports"
 
 # Source types that are real but have no execution adapter yet (see docs/execution/REALITY_MAP.md).
@@ -75,13 +75,21 @@ def build_evidence() -> dict[str, dict]:
     return {p.stem: load_json(p, {}) or {} for p in sorted(BUILDS.glob("*.json"))} if BUILDS.exists() else {}
 
 
-def manifest_ids() -> set[str]:
-    ids = set()
+def manifest_ids() -> dict[str, str]:
+    """repository_url / origin -> manifest id, so a source record can be matched to the tool built from it."""
+    out: dict[str, str] = {}
     for p in MANIFESTS.glob("*.json"):
         d = load_json(p, {}) or {}
-        if d.get("id"):
-            ids.add(d["id"])
-    return ids
+        if not d.get("id"):
+            continue
+        src = d.get("source") or {}
+        for key in ("repository_url", "origin"):
+            v = (src.get(key) or "").strip().lower().rstrip("/")
+            if v.startswith("http"):
+                v = v.removeprefix("https://").removeprefix("http://").removeprefix("www.")
+            if v:
+                out.setdefault(v, d["id"])
+    return out
 
 
 def import_block(rec: dict) -> dict:
@@ -124,22 +132,30 @@ def canonical_sources() -> tuple[list[str], dict[str, str]]:
     return canonical, aliases
 
 
-def decide(sid: str, rec: dict, builds: dict[str, dict], manifests: set[str]) -> dict:
+def _manifest_for(url: str, manifests: dict[str, str]) -> str | None:
+    u = (url or "").lower().rstrip("/")
+    for prefix in ("https://", "http://", "www."):
+        u = u.removeprefix(prefix)
+    return manifests.get(u) or manifests.get(u.removesuffix(".git"))
+
+
+def decide(sid: str, rec: dict, builds: dict[str, dict], manifests: dict[str, str]) -> dict:
     st = state_of(rec)
     ls = license_of(rec)
     rs = repo_status(rec)
     host = rec.get("host") or sid.split("/")[0]
-    evidence = builds.get(sid, {})
     url = rec.get("canonical_url") or rec.get("original_url") or ""
+    tool_id = _manifest_for(url, manifests)
+    evidence = builds.get(tool_id, {}) if tool_id else {}
 
     base = {"id": sid, "url": url, "host": host, "state": st, "repo_status": rs,
             "license_status": ls["status"], "license_spdx": ls["spdx"], "upstream_note": ""}
 
     # 1. actually runnable
-    if sid in manifests and evidence.get("verified_run", {}).get("ok"):
-        return {**base, "decision": "runnable",
-                "reason": f"built {evidence.get('built_at')}; run {evidence['verified_run'].get('run_id')} verified",
-                "evidence": f"runtime/builds/{sid}.json"}
+    if tool_id and evidence.get("verified_run", {}).get("ok"):
+        return {**base, "decision": "runnable", "tool_id": tool_id,
+                "reason": f"built and verified as tool {tool_id}; run {evidence['verified_run'].get('run_id')}",
+                "evidence": f"runtime/builds/{tool_id}.json"}
 
     # 3. mirrored but not runnable
     mirrored = bool(import_block(rec).get("store_path") or state_of(rec) in

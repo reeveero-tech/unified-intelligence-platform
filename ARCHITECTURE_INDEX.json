@@ -893,12 +893,36 @@
    "description": "Stage 0 remediation — review `audit/p0-baseline-reconciliation`"
   },
   {
+   "path": "docs/evidence/builds/decalage2.oletools.json",
+   "description": "tool\": \"decalage2.oletools\","
+  },
+  {
+   "path": "docs/evidence/builds/decalage2.oletools.json.md",
+   "description": "Build and verification evidence — decalage2.oletools"
+  },
+  {
+   "path": "docs/evidence/builds/virustotal.yara.json",
+   "description": "tool\": \"virustotal.yara\","
+  },
+  {
+   "path": "docs/evidence/builds/virustotal.yara.json.md",
+   "description": "Build and verification evidence — virustotal.yara"
+  },
+  {
    "path": "docs/execution/ACCEPTANCE.json",
    "description": "started_at\": \"2026-12-08T05:44:24Z\","
   },
   {
    "path": "docs/execution/ACCEPTANCE.json.md",
    "description": "Acceptance evidence (pointer)"
+  },
+  {
+   "path": "docs/execution/FINAL_REPORT.md",
+   "description": "Final report — Unified Intelligence Platform, execution order of 2026-12-08"
+  },
+  {
+   "path": "docs/execution/REALITY_MAP.md",
+   "description": "Reality map — what the platform actually is (Phase 0 gate)"
   },
   {
    "path": "docs/execution/REGISTRY_CLOSURE.md",
@@ -919,6 +943,14 @@
   {
    "path": "docs/implementation/PHASE_2_REMEDIATION_AND_IMPORT_REPORT.md",
    "description": "Phase 2 — Remediation and source import report"
+  },
+  {
+   "path": "docs/runbooks/DEPLOYMENT.md",
+   "description": "Runbook — deployment profiles"
+  },
+  {
+   "path": "docs/runbooks/OPERATIONS.md",
+   "description": "Runbook — run, operate, back up and restore the platform"
   },
   {
    "path": "dump.rdb",
@@ -1314,7 +1346,7 @@
   },
   {
    "path": "sources/reports/REGISTRY_CLOSURE.json",
-   "description": "generated_at\": \"2026-12-08T05:49:51Z\","
+   "description": "generated_at\": \"2026-12-08T05:52:46Z\","
   },
   {
    "path": "sources/reports/REGISTRY_CLOSURE.json.md",

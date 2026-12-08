@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RUNTIME = Path(os.environ.get("UIP_RUNTIME_DIR", ROOT / "runtime"))
 MIRRORS = RUNTIME / "mirrors"
 ENVS = RUNTIME / "envs"
-BUILDS = RUNTIME / "builds"
+BUILDS = ROOT / "docs" / "evidence" / "builds"
 MANIFESTS = ROOT / "manifests" / "tools"
 
 
