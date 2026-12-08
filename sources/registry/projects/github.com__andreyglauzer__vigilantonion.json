@@ -23,12 +23,12 @@
   ]
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "needs_review",
+  "pinned_commit": "6c98216222e00a47d595fc41d06bf2df1e2ac6da",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/andreyglauzer/VigilantOnion.git",
+  "store_size_mb": 8.0,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

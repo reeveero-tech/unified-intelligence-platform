@@ -10,7 +10,7 @@
   },
   {
    "path": ".git/COMMIT_EDITMSG",
-   "description": "Phase 3: prove new sources import end-to-end; note store is not in the repo"
+   "description": "P0 baseline reconciliation: one snapshot for index, registry and every derived report"
   },
   {
    "path": ".git/HEAD",
@@ -82,7 +82,7 @@
   },
   {
    "path": ".git/index",
-   "description": "DIRC\u0000\u0000\u0000\u0002\u0000\u0000\u0007[k\u0017TT\u0016k\u0017TT\u0016\u0000\u0000 \u0000\u000e\"\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0003\u0000\u0000\u0000}\u001f\u0006PXh귓uJVxKM\u0000"
+   "description": "DIRC\u0000\u0000\u0000\u0002\u0000\u0000\u0007ek\u0017TT\u0016k\u0017TT\u0016\u0000\u0000 \u0000\u000e\"\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0003\u0000\u0000\u0000}\u001f\u0006PXh귓uJVxKM\u0000"
   },
   {
    "path": ".git/info/exclude",
@@ -103,6 +103,10 @@
   {
    "path": ".git/logs/refs/remotes/origin/HEAD",
    "description": "0000000000000000000000000000000000000000 7377af53ed538b5f7e8e96c477fa44d09c71cba2 genspark_dev <genspark_dev@genspark.ai> 1796691028 +0000\tclone: from https://g"
+  },
+  {
+   "path": ".git/logs/refs/remotes/origin/audit/p0-baseline-reconciliation",
+   "description": "0000000000000000000000000000000000000000 514f573283e7032d86b1a4a2de7390072d5ad63e genspark_dev <genspark_dev@genspark.ai> 1796694022 +0000\tupdate by push"
   },
   {
    "path": ".git/logs/refs/remotes/origin/main",
@@ -153,6 +157,10 @@
    "description": "x\u0001SMo0"
   },
   {
+   "path": ".git/objects/02/061663b8887d677d1bd47f519b1cc199f5f542",
+   "description": "x\u0001WMo6\u0010Y"
+  },
+  {
    "path": ".git/objects/02/0c28e3470438a89face04d173e221ce6dbad4a",
    "description": "x\u0001Sr0"
   },
@@ -167,6 +175,10 @@
   {
    "path": ".git/objects/03/5e92b0eb7987fba070d9ecf003350c0996c176",
    "description": "x\u0001Sr0"
+  },
+  {
+   "path": ".git/objects/03/63d6c319805dedf0640a898a5a84dd06bb76fb",
+   "description": "x\u0001+)JMU0`040031Q(/-JNLI+,/J-)-K..czIgQ>vO?q%\u001f\u0001\u0002t\u0018"
   },
   {
    "path": ".git/objects/03/8f19579fb9a37d84444f1421f6d67148d4d267",
@@ -239,6 +251,10 @@
   {
    "path": ".git/objects/05/d00b8d9cda48ff3ad5cbc107723599850f8af5",
    "description": "x\u0001S0\u0010ܯ\u0018٦.=\u0002w$\u0004ZY\u0013{ܘulvZ"
+  },
+  {
+   "path": ".git/objects/05/dd436c931ad43cbfcb33cba8ce3921ec70aec8",
+   "description": "x\u0001rH-zW R"
   },
   {
    "path": ".git/objects/06/1a61883caee16a94dc39f1b7f92a312378e529",
@@ -369,6 +385,10 @@
    "description": "x\u0001SK0\u0010_aL$}Z\u0003\u0012B{\u0002hbO\u001a~ɏB\u0017gt\u0003<f3c+۳Y7oX%Ec^1"
   },
   {
+   "path": ".git/objects/0b/1f4d1bd21fc7fad0965fddc9dee9f7637fc9f3",
+   "description": "x\u0001+)JMU012g040031Q\brutuMax]\u0017|\u0012qni\u0001\u0013\u0003 PLI+,d`NvX!\u0014ήl~C䥤V0Hn3ױsUZeeړWPZ[_ZZ"
+  },
+  {
    "path": ".git/objects/0b/3d67b73e33d8eb0c7ec494d9806ab5fcb145ca",
    "description": "x\u0001Sn0\u0010_A"
   },
@@ -449,6 +469,10 @@
    "description": "x\u0001}Sn0"
   },
   {
+   "path": ".git/objects/0f/763918213437b00b9330f9b322d89dc2c02b4a",
+   "description": "x\u0001]SKo0"
+  },
+  {
    "path": ".git/objects/0f/86db582846799e7da3a48e881354ad7ab81c76",
    "description": "x\u0001Sn0\u0010_A\\ْɷ\u0002I{h\u0011\u0010+reH:EKʍ"
   },
@@ -511,6 +535,10 @@
   {
    "path": ".git/objects/13/7ea89cee3d9656be2b297e60bb6443d21beaf2",
    "description": "x\u0001TKO@\u00109b3N(!in\b"
+  },
+  {
+   "path": ".git/objects/13/80dc4ecfbac89f843a90282a7bc3b784889343",
+   "description": "x\u0001+)JMU014e040031QHI,.L/(JM.)+d(Ru\u0010e/y\u0014f"
   },
   {
    "path": ".git/objects/13/ca9a12e826b2b9a0423391cc90ce842fbf153e",
@@ -655,6 +683,10 @@
   {
    "path": ".git/objects/1b/a75e5f4b865f75b292476cfe071ac4051c8695",
    "description": "x\u0001S=s0"
+  },
+  {
+   "path": ".git/objects/1b/e7136da114020d81085dc29b6ba53d246f0811",
+   "description": "x\u0001uTђ8\u0010~\u0005\u0011K-"
   },
   {
    "path": ".git/objects/1b/edc0a013f193da67e66d3afaa002fbfac07d43",
@@ -1037,6 +1069,10 @@
    "description": "x\u0001SMo0\u0010弿b\u0013&e?7\u0004\u0004\u0014D{\u0001UcOv:v8\u0016i-\u0017N獟߼yik`^Y3Ll"
   },
   {
+   "path": ".git/objects/31/cef94345ba39b99f1246a94ae63a844510ac29",
+   "description": "x\u0001+)JMU041e040031QHK+I-.+dxA*u]{Z\u0003\u0013\u0003 P+IM/J,cT'[]w*_LT"
+  },
+  {
    "path": ".git/objects/31/d6dc543c2bb0f665786ff2d2f729506f863b4e",
    "description": "x\u0001SM0\u0010_aLZn?\\\u0010BӢ5'c[Shwβ=\u00045e"
   },
@@ -1093,6 +1129,10 @@
    "description": "x\u0001SM0\u0010_1\t$uӏ\u0007\u000eH=\t&1ؖ[wl\u0016!!q{o&"
   },
   {
+   "path": ".git/objects/34/ecc2bbfcab50622e7f67c31b68ef314190e25f",
+   "description": "x\u0001+)JMU06a040031QHԫa&t%\u001fK1\u0013et,\u0000!@\u000f"
+  },
+  {
    "path": ".git/objects/35/697da7ec5c6d352b9d8a06aa3201bdb7d25e33",
    "description": "x\u0001S1r\u001b1"
   },
@@ -1123,6 +1163,10 @@
   {
    "path": ".git/objects/37/40b965d6a45f79e2f09f7b515b96a7f566cf11",
    "description": "x\u0001SMO@\u00109bsM\u0010-*E-\u0002J5"
+  },
+  {
+   "path": ".git/objects/37/8fb23865f97670360a7fbc9f596339ded205f8",
+   "description": "x\u0001+)JMU054d040031Qp"
   },
   {
    "path": ".git/objects/37/d3898039167bb8b62ee82e07fba0502dc77041",
@@ -1437,6 +1481,10 @@
    "description": "x\u0001SMo\u00131\u0010_a-ROl\u001f%iS8 ĥTTYlW7%wޔ$\\\u0010"
   },
   {
+   "path": ".git/objects/43/c014154bdf235e69caf3a8cc6a4313ca27226a",
+   "description": "x\u0001[ksV\u0015wu\t$\u0019&̬b3*䩙e40H$\"\u0010\u0000,F=AJfFUntl\u000e޼~p"
+  },
+  {
    "path": ".git/objects/44/1252b51fc4cc668b36bef7ab342fe5a508ef90",
    "description": "x\u0001SM0\u0010_aLlB\u0010\u0012'@+kbO\u0012c[݂3v\u00137_\u0019{{"
   },
@@ -1557,6 +1605,10 @@
    "description": "x\u0001S]o0\u0014广\u0013Hu5+}eBh\u0004\u001b1sv::εS*\u0001\u000f<ܓƸ-Տ\u0019+*؍\\~ats\u0000~<-X1UIj\tFޤd\u0017\u0010ſGu.y^c4"
   },
   {
+   "path": ".git/objects/4a/06eda22c251565e61ff1030a3f56b5924c71b7",
+   "description": "x\u0001ko#Yz&+Τ\u0001"
+  },
+  {
    "path": ".git/objects/4a/11621fa0c6967062785aeda0bf030cec577a58",
    "description": "x\u0001SMo0"
   },
@@ -1667,6 +1719,10 @@
   {
    "path": ".git/objects/51/3963d9c1bd50757465c1c5750371bda1287dda",
    "description": "x\u0001S͎0\u0010ܧr\u0002N۴io\u0001\t$\u0004h\u0015I2ؑt)\u0017Yx!\u0002;٥]\u0007o~V'\u0017,#"
+  },
+  {
+   "path": ".git/objects/51/4f573283e7032d86b1a4a2de7390072d5ad63e",
+   "description": "x\u0001VvZ7\u00103_1"
   },
   {
    "path": ".git/objects/51/c39f9b3a470c274a6a53466e314e91511d4f1b",
@@ -1929,6 +1985,10 @@
    "description": "x\u0001SMo0"
   },
   {
+   "path": ".git/objects/64/93abbb4c6491c9ef6fd00ad82ba0345343ada8",
+   "description": "x\u0001ܽs]u~\u0002\u0001\u0012$p<\u0010\u0002\t\u0004@ \u0000\u000e .\t\u00001\u0003\u0017\u0000A\u0010Hd+e+#)mǶ\"ڦ*[\u0014%Qe\u001a(Zҫt҃}\u0017 $lUzJL\u0012g\u000fk]]t\\Lvk?6c\u0013来T*qy&ͭt2͍6_Kdnl:6=%;fJDZJji~2(ESii>KjK>eU\u001b>lj5\u0018ML\u0007웞Y.UK|"
+  },
+  {
    "path": ".git/objects/64/b17162510a815ccc87405631aa1fe060afd2e2",
    "description": "x\u0001S=o0\u0010_q"
   },
@@ -1991,6 +2051,10 @@
   {
    "path": ".git/objects/68/0d288731ffc5539b6bb28caac9e6a99f3d9969",
    "description": "x\u0001ܽ]n(z+y"
+  },
+  {
+   "path": ".git/objects/68/37d8ac04210231b181b3fb6a63f64477c6be08",
+   "description": "x\u0001+)JMU07`040031Qp"
   },
   {
    "path": ".git/objects/68/86f70d10725e6570ab260ecb326a12c7702653",
@@ -2185,6 +2249,10 @@
    "description": "x\u0001SM0\u0010_aLڴ\u001f\u0003\u0001$N dMIcֱt.m%\u000e͛7ϝ"
   },
   {
+   "path": ".git/objects/76/3d28cf9af7317d5da5c60104d868ede44e6b91",
+   "description": "x\u0001}Vr6\u0014_q(^HqT-+\u0011\"!\t1\t\u0000i\u0019/\u0007t"
+  },
+  {
    "path": ".git/objects/76/4abefa77b203569a7df4532ddcf1ead81a81ae",
    "description": "x\u0001SMo\u00131\u0010_a$M\u001a\u0010\u0007*!$\u000e=5'YSm#wP\t.\\vf޼y3+\u0005;<\u0016R~ZhG`\u0007\u0013ք[\u0002Q`E\"c!R>=\u001aIhLDk˂~,w/CP崚t`_0IE\u0013܍>\u0014a>#\u0015Ww9\u001aY2L\t\u000f\u0013䙩;2p"
   },
@@ -2301,6 +2369,14 @@
    "description": "x\u0001S]o0\u0014广\u0013Hu&И\u0004\u0004\u001b1slc;"
   },
   {
+   "path": ".git/objects/7c/bc0e66ed1e5878f91c8214583773da737d9699",
+   "description": "x\u0001+)JMU06e01\u0000\u0002bGޜ`"
+  },
+  {
+   "path": ".git/objects/7c/f1a78f460fa31237c6816d8cf2f83a0d8eb971",
+   "description": "x\u0001+)JMU`040031QKON-L/Je\u0016vzDƫߗzU{)L+KH-Ie|ʹz\u001a1>3+eb\u0000\u0004"
+  },
+  {
    "path": ".git/objects/7d/27908ad3b92527187a8dee50c1b55f96754c39",
    "description": "x\u0001SM\u00131"
   },
@@ -2355,6 +2431,10 @@
   {
    "path": ".git/objects/7f/859b2dd61e6ed11906c7a589e998c8941417cf",
    "description": "x\u0001ĽY8֦{{\u000fqg-ęT!ӕvX \t*T\u001a\u0011\u0014)P\u0002\u0015PخS\b*\u0000\u0019\u001b"
+  },
+  {
+   "path": ".git/objects/7f/a58d7113c08b27c628836167dbd0cfd9068f4d",
+   "description": "x\u0001+)JMU02`040031Q(I-.OM/J-./(ʯ+djai;;^CV[_T\u0012_Y"
   },
   {
    "path": ".git/objects/7f/b4bac9ce53adb511ffc8a692eb434de03ce0fd",
@@ -2431,6 +2511,10 @@
   {
    "path": ".git/objects/85/bf99c68ba976fba1506d891a531f0e9c8eebec",
    "description": "x\u0001SM0\u0010_aLZot\u0010\u0007."
+  },
+  {
+   "path": ".git/objects/85/d921ca51f4bb5e338f7f8be90506efb372bc17",
+   "description": "x\u0001MQN0"
   },
   {
    "path": ".git/objects/85/dfa3773b0ca9d9bcf7106a2e9375eb5553fa6b",
@@ -2605,6 +2689,10 @@
    "description": "x\u0001TMo0"
   },
   {
+   "path": ".git/objects/8e/d1f7aebd657b78eec49c7a1f366c143374838b",
+   "description": "x\u0001M0"
+  },
+  {
    "path": ".git/objects/8f/1beeaf14460d9bfcd6ecd13ffb6ff6b6066087",
    "description": "x\u0001SKn0\u0010ڧ mYԻtEQt\" FȚ\"\u0005r-r^'zTR;\u0014ޛac\\#Ve]>\u0013\u0005b'=q76"
   },
@@ -2637,6 +2725,10 @@
    "description": "x\u0001SMk\u001b1\u0010ٿB쩅^o8ЋiB F쮈VZ8-"
   },
   {
+   "path": ".git/objects/90/c96e48ae76f6692650f50fc3652ca9bc06c56f",
+   "description": "x\u0001+)JMU027f040031Q"
+  },
+  {
    "path": ".git/objects/91/08457b8b4a218e80d29f9dd6be8050cf87754f",
    "description": "x\u0001}SR0\u00109_3!N )'pP`"
   },
@@ -2667,6 +2759,10 @@
   {
    "path": ".git/objects/93/3e7bfa31390568df3548a6594fefc76f6d3d41",
    "description": "x\u0001Sj\u001b1\u0014_!fݱI"
+  },
+  {
+   "path": ".git/objects/93/b99871522b9a5f4a23ce2ffa92a24b62701fc5",
+   "description": "x\u0001͝YsHFy\u001b0d˵<ڬ\u0012U~q\u0004HBf,\u0014O?\t& Sec"
   },
   {
    "path": ".git/objects/93/d6e9d11abd0c852bcdce3d93d0bac0d346c516",
@@ -2781,6 +2877,10 @@
    "description": "x\u0001Sn0\u0010_A\"MQ\u0015E\u0002\u0004ȡ(zj\u0011\b+reH8EKʉCQGsfvh۰\u0005\u0016~MXdeNnhfs:oQ\\R"
   },
   {
+   "path": ".git/objects/9d/4a69fa680a235d1f32a5b985f8ac2a85d4a0f4",
+   "description": "x\u0001+)JMU041b01\u0000\u0002Ĕ\"}R\u0006_6c\u0015+׎_7E\u0019%%E"
+  },
+  {
    "path": ".git/objects/9d/939c81333c5d83c7f29bc48ed175615c7df209",
    "description": "x\u0001S=o0\u0010_Ahm}J@ӡC\u0002\u0001Z\u0004\u0004E,\u0014)G;q#v\u000e"
   },
@@ -2839,6 +2939,10 @@
   {
    "path": ".git/objects/a1/37be8e34823a2b8c580e87eed430d0b9d4a879",
    "description": "x\u0001SMo0"
+  },
+  {
+   "path": ".git/objects/a1/37ca6d97d0faf40f46120d4269066738aa689a",
+   "description": "x\u0001+)JMU0c040031Q\brutuMah'7Oo\u0007U3\u0013VfݽPE%\u0019I%yźəz9"
   },
   {
    "path": ".git/objects/a1/cf2aeee68b62f45cc471be3b0b2f6cc46cd688",
@@ -3109,6 +3213,10 @@
    "description": "x\u0001SM0\u0010_aLZ7'\u0004\u0012\u0007N5'c[S]J\u0011\u0002S73\u0019Ƶl7WgҪ:S?sqt\u0001\u0017'T\tfa"
   },
   {
+   "path": ".git/objects/ae/170056b7a1663e9a830c752304cec04e43c463",
+   "description": "x\u0001e݊@"
+  },
+  {
    "path": ".git/objects/ae/8d1d61dee2710117423223f604b17bd624e092",
    "description": "x\u0001SM0\u00109B\\'MlΥC{RhYX\u001a\"dt[wN6IУǛFXWUB\u0014F\u0017;QMsT~Xe\u0017\u0010ʙ}:xO\u000e\u0006/"
   },
@@ -3255,6 +3363,10 @@
   {
    "path": ".git/objects/b5/abe6bf62a753d233d5d727c22787fda0357c92",
    "description": "x\u0001Sn0\u0010 46NХC\u0002\u0005Z\u0004ĉ<Yl) ON\"#N\u0002Zxx{TB'6R޼\u00105^4\u0007Kԭt\u0018Q\u001ap6)u15ÈEM\u000fjpjJ\u0003Q㆐5qe9T"
+  },
+  {
+   "path": ".git/objects/b5/c4ecc80650bdd28978b2f32bbb8d5ccf70098f",
+   "description": "x\u0001}y\\L]\u0012!IYN{\u0012)\u0014\u0011E\u0012ʙ}Y)#YRP)\u0012,e+5R,\u00169g~n3s]^}-G!p\u0006ژ[[ٴ273\u001bke5"
   },
   {
    "path": ".git/objects/b5/d211f9728832be07494e0fcf1b5e740f398df1",
@@ -3701,6 +3813,10 @@
    "description": "x\u0001S=o0\u0010_q"
   },
   {
+   "path": ".git/objects/d1/ec80d250111af2be263d67b314668e0c790235",
+   "description": "x\u0001+)JMU06c01\u0000\u0002촜b\u00067vY"
+  },
+  {
    "path": ".git/objects/d2/78271500d7a7b3cd31286e0f22bbb4bee8b457",
    "description": "x\u0001Sn0\u0010_AlŲ\u0012;oO9\u0004\bZ\u0004Ċ\\YP:E~D_RRrꤧ\u0017\u00012\u0012bm\"2Zd;"
   },
@@ -3723,6 +3839,10 @@
   {
    "path": ".git/objects/d3/9781990a8807fb5e421cf7f394b0f8beaef747",
    "description": "x\u0001SM0\u0010_aL4"
+  },
+  {
+   "path": ".git/objects/d3/da976b45afd3fc848b0345e0cbc503f777b70e",
+   "description": "x\u0001ERKn0\u0010Z\u0018PhEVia4\u0001"
   },
   {
    "path": ".git/objects/d3/ef202a181919cb8e223d95503df3b715c2416e",
@@ -3859,6 +3979,10 @@
   {
    "path": ".git/objects/d9/c96e9400f55835d3856e0e7d784de2b368b32e",
    "description": "x\u0001SM0\u0010_a\u0004ҦMm#\u001fwr\u0002=i:q"
+  },
+  {
+   "path": ".git/objects/d9/d3e0c2e063f1965e3e77692d8856c663aa50ac",
+   "description": "x\u0001}Wr\u00113b~\b\u0010RT\u0014YfE\u0014INވ%$\u0002v\u0005)R\u0011|X$=\u0003+N"
   },
   {
    "path": ".git/objects/d9/ee60f0623aca50e7066074d759387382ac310b",
@@ -4009,6 +4133,10 @@
    "description": "x\u0001SM0\u0010_aL[7in,\u0012\bq\u0013heMIű-d)h;cg-‸f\u0019ڶl÷\u0017?\u0016R]u`Q!+iCr^C{q^R\u0011s9\u0003%,X$h\u0010"
   },
   {
+   "path": ".git/objects/e2/34e0e936ccfc60c6a1617f169592bcb465f3f0",
+   "description": "x\u0001\\rF\u0014sHD%\u0012e_*ɞr+P޵-nQ \u0001@"
+  },
+  {
    "path": ".git/objects/e2/37895b9322778d2f168428fdafd1a5394e5256",
    "description": "x\u0001SMo0"
   },
@@ -4109,6 +4237,10 @@
    "description": "x\u0001S0\u0010L T6\u0017lwIKqE\u0010Jp\u0010V\"B\u0002t\u0017ܿg)&\u0001kg\u001f3Z\\|;\u0011^\u0014\u0007Cmgws"
   },
   {
+   "path": ".git/objects/e5/ebde3323f0a3eba454869a240623a4e4eb754a",
+   "description": "x\u0001_w\u001bǕ=z)|!NĎ=̬}Ъ`\u0000\u001a\u0006(ѳ] @\u0011l"
+  },
+  {
    "path": ".git/objects/e6/068601662734fa18b7cc467074d4123288a482",
    "description": "x\u0001Sn0\u0010_йC#qO\u0005\u0002$AC\u0010V&B\u0002\u0014.%'NrA/"
   },
@@ -4203,6 +4335,10 @@
   {
    "path": ".git/objects/e9/fc591487978095357b1f8a2ac31265149026f0",
    "description": "x\u0001SMk\u0014A\u0010s&"
+  },
+  {
+   "path": ".git/objects/ea/93f3c96323a144ecd670f87822d9cc75308f51",
+   "description": "x\u0001eT&\u0010_A"
   },
   {
    "path": ".git/objects/ea/f9231597cc5efff1e86e4cf76c5e9e8e6ce696",
@@ -4509,6 +4645,10 @@
    "description": "x\u0001SMk@\u0010ٿbѩؖȎ}3B"
   },
   {
+   "path": ".git/objects/fb/899e7bf18e2add7f797e5a560be1a3cb8626b7",
+   "description": "x\u0001ԽW]y-\u0010 ?\b\u0004\b]A\u001b"
+  },
+  {
    "path": ".git/objects/fb/991d2684c0f50314af81081e898e93fa5f7dc9",
    "description": "x\u0001SMo0"
   },
@@ -4590,7 +4730,7 @@
   },
   {
    "path": ".git/refs/heads/audit/p0-baseline-reconciliation",
-   "description": "3d5f184e18043e647c8675fd0a3c815790df2952"
+   "description": "514f573283e7032d86b1a4a2de7390072d5ad63e"
   },
   {
    "path": ".git/refs/heads/main",
@@ -4599,6 +4739,10 @@
   {
    "path": ".git/refs/remotes/origin/HEAD",
    "description": "ref: refs/remotes/origin/main"
+  },
+  {
+   "path": ".git/refs/remotes/origin/audit/p0-baseline-reconciliation",
+   "description": "514f573283e7032d86b1a4a2de7390072d5ad63e"
   },
   {
    "path": ".git/refs/remotes/origin/main",
@@ -5770,7 +5914,7 @@
   },
   {
    "path": "sources/inventory/integrity.json",
-   "description": "snapshot_id\": \"5e69faebe74af2bb\","
+   "description": "snapshot_id\": \"7ccbf4bbcf53e703\","
   },
   {
    "path": "sources/inventory/integrity.json.md",
@@ -5797,20 +5941,28 @@
    "description": "أدوات ومشاريع وردت في رسالة المالك (مدققة 2026-12-08)"
   },
   {
+   "path": "sources/reports/EXCLUSIONS.csv",
+   "description": "id,name,canonical_url,reason_class,import_state,http_status,detail,recoverable,next_action"
+  },
+  {
    "path": "sources/reports/IMPORT_PROJECTS.csv",
    "description": "id,name,canonical_url,host,categories,project_type,maintenance_status,http_status,repo_status,license_status,license_spdx,import_state,pinned_commit,mirror_in_g"
   },
   {
    "path": "sources/reports/IMPORT_REPORT.md",
-   "description": "IMPORT_REPORT — snapshot 5e69faebe74af2bb (2026-12-08)"
+   "description": "IMPORT_REPORT — snapshot 7ccbf4bbcf53e703 (2026-12-08)"
   },
   {
    "path": "sources/reports/LICENSE_AUDIT.csv",
    "description": "id,name,license_status,license_spdx,license_file_sha256,detector,legal_review,approved_for_execution,approved_for_archival"
   },
   {
+   "path": "sources/reports/NEEDS_REVIEW.csv",
+   "description": "id,name,canonical_url,review_reasons,last_state_note,last_state_at,has_mirror,reason_class"
+  },
+  {
    "path": "sources/reports/import_summary.json",
-   "description": "snapshot_id\": \"5e69faebe74af2bb\","
+   "description": "snapshot_id\": \"7ccbf4bbcf53e703\","
   },
   {
    "path": "sources/reports/import_summary.json.md",
@@ -5819,6 +5971,14 @@
   {
    "path": "sources/reports/projects.csv",
    "description": "id,name,original_url,canonical_url,owner,host,categories,license_spdx,license_status,language,ecosystems,default_branch,pinned_commit,repo_status,import_state,v"
+  },
+  {
+   "path": "sources/runs/20261208T043825Z.json",
+   "description": "run_id\": \"20261208T043825Z\","
+  },
+  {
+   "path": "sources/runs/README.md",
+   "description": "Import run records"
   },
   {
    "path": "sources/source-index.schema.json",

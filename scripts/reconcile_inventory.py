@@ -241,6 +241,39 @@ def build() -> dict:
             "snapshot_id": snapshot["snapshot_id"],
         })
 
+    exclusions = []
+    for inv in inventory:
+        v, imp = inv["validation"], inv["import"]
+        reason = None
+        if v["repo_status"] == "unavailable":
+            reason = "unavailable_404"
+        elif v["repo_status"] == "not_a_git_repository_url":
+            reason = "not_a_git_repository"
+        elif v["archived"]:
+            reason = "archived_upstream"
+        elif imp["state"] == "rejected":
+            reason = "rejected_current"
+        elif imp["state"] == "partial_submodules":
+            reason = "partial_submodules"
+        if reason:
+            exclusions.append({
+                "id": inv["id"],
+                "name": inv["name"],
+                "canonical_url": inv["canonical_url"],
+                "reason_class": reason,
+                "import_state": imp["state"],
+                "http_status": v["http_status"],
+                "detail": "; ".join(v.get("issues", []))[:300] or imp.get("wrapper_note") or "",
+                "recoverable": "no" if reason in ("unavailable_404", "not_a_git_repository") else "yes",
+                "next_action": {
+                    "unavailable_404": "keep as unavailable; only replace with an owner-approved source",
+                    "not_a_git_repository": "record as a service/API source, never as a clonable repository",
+                    "archived_upstream": "archive only; never execution-enabled without an explicit decision",
+                    "rejected_current": "re-check the rejection cause; a transient failure must return to the queue",
+                    "partial_submodules": "retry the submodule on a host with enough temp space",
+                }[reason],
+            })
+
     # ---- integrity assertions: a mismatch must fail the build, never publish a stale report
     state_counts: dict[str, int] = {}
     for inv in inventory:
@@ -271,9 +304,36 @@ def build() -> dict:
             ),
         },
         "legacy_ids": legacy_ids,
+        "exclusions_by_class": {},
     }
+    for x in exclusions:
+        d = integrity["exclusions_by_class"]
+        d[x["reason_class"]] = d.get(x["reason_class"], 0) + 1
     if not all(integrity["assertions"].values()):
         raise SystemExit(f"ABORT: integrity assertion failed: {integrity['assertions']}")
+
+    review_rows = []
+    for inv in inventory:
+        imp = inv["import"]
+        if imp["state"] != "needs_review":
+            continue
+        hist = (registry.get(inv["id"], {}) or {}).get("history") or []
+        last = hist[-1] if hist else {}
+        review_rows.append({
+            "id": inv["id"],
+            "name": inv["name"],
+            "canonical_url": inv["canonical_url"],
+            "review_reasons": ";".join((registry.get(inv["id"], {}) or {}).get("review_reasons") or []),
+            "last_state_note": (last.get("note") or "")[:300],
+            "last_state_at": last.get("at") or "",
+            "has_mirror": "yes" if imp.get("store_path") else "no",
+            "reason_class": ("license" if "license" in ((last.get("note") or "") + " ".join(
+                (registry.get(inv["id"], {}) or {}).get("review_reasons") or [])).lower()
+                else "size_or_capacity" if "cap" in (last.get("note") or "").lower()
+                or "disk" in (last.get("note") or "").lower()
+                else "clone_failure" if "clone" in (last.get("note") or "").lower()
+                else "other"),
+        })
 
     license_rows = []
     mirror_lock = []
@@ -312,7 +372,8 @@ def build() -> dict:
             })
 
     return {"snapshot": snapshot, "inventory": inventory, "catalog": catalog, "rows": rows,
-            "integrity": integrity, "licenses": license_rows, "mirror_lock": mirror_lock}
+            "integrity": integrity, "licenses": license_rows, "mirror_lock": mirror_lock,
+            "exclusions": exclusions, "review_rows": review_rows}
 
 
 def write(result: dict, base: Path = ROOT) -> None:
@@ -331,6 +392,19 @@ def write(result: dict, base: Path = ROOT) -> None:
     (inv_dir / "MIRROR_LOCKFILE.json").write_text(
         json.dumps({"snapshot": snap, "durable_mirrors": 0, "recorded_mirrors": len(result["mirror_lock"]),
                     "mirrors": result["mirror_lock"]}, ensure_ascii=False, indent=1))
+    with (rep_dir / "NEEDS_REVIEW.csv").open("w", newline="", encoding="utf-8") as f:
+        rr = result["review_rows"]
+        w = csv.DictWriter(f, fieldnames=list(rr[0].keys()) if rr else
+                           ["id", "name", "canonical_url", "review_reasons", "last_state_note", "last_state_at",
+                            "has_mirror", "reason_class"])
+        w.writeheader()
+        w.writerows(rr)
+    with (rep_dir / "EXCLUSIONS.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(result["exclusions"][0].keys()) if result["exclusions"] else
+                           ["id", "name", "canonical_url", "reason_class", "import_state", "http_status",
+                            "detail", "recoverable", "next_action"])
+        w.writeheader()
+        w.writerows(result["exclusions"])
     with (rep_dir / "LICENSE_AUDIT.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(result["licenses"][0].keys()))
         w.writeheader()
@@ -380,6 +454,8 @@ TARGETS = ["sources/inventory/SOURCE_INVENTORY_BASELINE.json",
            "sources/inventory/integrity.json",
            "sources/reports/IMPORT_PROJECTS.csv",
            "sources/reports/LICENSE_AUDIT.csv",
+           "sources/reports/EXCLUSIONS.csv",
+           "sources/reports/NEEDS_REVIEW.csv",
            "sources/reports/import_summary.json"]
 
 

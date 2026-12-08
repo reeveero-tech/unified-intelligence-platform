@@ -1,0 +1,244 @@
+id,name,canonical_url,review_reasons,last_state_note,last_state_at,has_mirror,reason_class
+github.com/0x5477/ingram-pro,Ingram-Pro,https://github.com/0x5477/ingram-pro,license: no_license_file,ecosystems=['python'] hooks=0 secrets=0,2026-12-08T04:37:17Z,yes,license
+github.com/0xsobky/hackvault,HackVault,https://github.com/0xsobky/hackvault,license: no_license_file,ecosystems=[] hooks=0 secrets=0,2026-12-08T04:37:18Z,yes,license
+github.com/3441293738/creatorhub,creatorhub,https://github.com/3441293738/creatorhub,license: unrecognized,"ecosystems=['node', 'python'] hooks=0 secrets=0",2026-12-08T04:37:22Z,yes,license
+github.com/abrignoni/ileapp,iLEAPP,https://github.com/abrignoni/ileapp,,repository ~332 MB exceeds this host's per-repo cap 200 MB; deferred,2026-12-08T04:38:26Z,no,size_or_capacity
+github.com/abusech/malwarebazaar,MalwareBazaar API,https://github.com/abusech/malwarebazaar,license: no_license_file,ecosystems=[] hooks=0 secrets=0,2026-12-07T05:36:34Z,yes,license
+github.com/agordon/ios_backup_decode,iOSbackup,https://github.com/agordon/ios_backup_decode,license: no_license_file,ecosystems=[] hooks=0 secrets=0,2026-12-08T04:38:26Z,yes,license
+github.com/airbytehq/airbyte,Airbyte,https://github.com/airbytehq/airbyte,,repository ~697 MB exceeds this host's per-repo cap 200 MB; deferred,2026-12-08T04:38:27Z,no,size_or_capacity
+github.com/all-hands-ai/openhands,OpenHands,https://github.com/all-hands-ai/openhands,,repository ~721 MB exceeds this host's per-repo cap 200 MB; deferred,2026-12-08T04:41:36Z,no,size_or_capacity
+github.com/alw1ez/pano,PANO,https://github.com/alw1ez/pano,license: unrecognized,ecosystems=['python'] hooks=0 secrets=0,2026-12-08T04:41:37Z,yes,license
+github.com/andresriancho/w3af,W3af,https://github.com/andresriancho/w3af,license: no_license_file,"ecosystems=['c_cpp', 'container'] hooks=0 secrets=0",2026-12-07T05:37:35Z,yes,license
+github.com/andreyglauzer/vigilantonion,VigilantOnion,https://github.com/andreyglauzer/vigilantonion,license: no_license_file,ecosystems=['python'] hooks=0 secrets=0,2026-12-08T04:41:38Z,yes,license
+github.com/ang13t/satintel,SatIntel,https://github.com/ang13t/satintel,license: no_license_file,ecosystems=['go'] hooks=0 secrets=0,2026-12-08T04:41:38Z,yes,license
+github.com/antoniaci/blackbird,Blackbird,https://github.com/antoniaci/blackbird,license: no_license_file,"ecosystems=['container', 'python'] hooks=0 secrets=0",2026-12-08T04:41:40Z,yes,license
+github.com/apache/airflow,Apache Airflow,https://github.com/apache/airflow,,repository ~823 MB exceeds this host's per-repo cap 200 MB; deferred,2026-12-08T04:41:38Z,no,size_or_capacity
+github.com/apache/beam,Apache Beam,https://github.com/apache/beam,,repository ~1115 MB exceeds this host's per-repo cap 200 MB; deferred,2026-12-08T04:41:38Z,no,size_or_capacity
+github.com/apache/camel,Apache Camel,https://github.com/apache/camel,,repository ~1591 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/apache/flink,Apache Flink,https://github.com/apache/flink,,repository ~552 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/apache/kafka,Apache Kafka,https://github.com/apache/kafka,,repository ~327 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/apache/nifi,Apache NiFi,https://github.com/apache/nifi,,repository ~320 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/apache/spark,Apache Spark,https://github.com/apache/spark,,repository ~651 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/apache/superset,Apache Superset,https://github.com/apache/superset,,repository ~1574 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/apache/tika,Apache Tika,https://github.com/apache/tika,,repository ~385 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/aquasecurity/trivy,Trivy,https://github.com/aquasecurity/trivy,,repository ~928 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/arachni/arachni,Arachni,https://github.com/arachni/arachni,license: unrecognized,ecosystems=['ruby'] hooks=0 secrets=0,2026-12-07T05:39:58Z,yes,license
+github.com/arize-ai/phoenix,Arize Phoenix,https://github.com/arize-ai/phoenix,,repository ~573 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/berriai/litellm,LiteLLM,https://github.com/berriai/litellm,,repository ~3329 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/cacti/cacti,Cacti,https://github.com/cacti/cacti,,repository ~400 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/capstone-engine/capstone,Capstone,https://github.com/capstone-engine/capstone,license: no_license_file,"ecosystems=['c_cpp', 'dotnet', 'python'] hooks=1 secrets=0",2026-12-07T05:43:02Z,yes,license
+github.com/cesiumgs/cesium,CesiumJS,https://github.com/cesiumgs/cesium,,repository ~1270 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/checkmk/checkmk,Checkmk,https://github.com/checkmk/checkmk,,repository ~6930 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/clickhouse/clickhouse,ClickHouse,https://github.com/clickhouse/clickhouse,,repository ~18419 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/cline/cline,Cline,https://github.com/cline/cline,,repository ~625 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/comodosecurity/openedr,OpenEDR,https://github.com/comodosecurity/openedr,license: unrecognized,ecosystems=[] hooks=0 secrets=0,2026-12-07T05:43:11Z,yes,license
+github.com/continuedev/continue,Continue,https://github.com/continuedev/continue,,repository ~852 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/crewaiinc/crewai,CrewAI,https://github.com/crewaiinc/crewai,,repository ~305 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/dagster-io/dagster,Dagster,https://github.com/dagster-io/dagster,,repository ~1501 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/datahub-project/datahub,DataHub,https://github.com/datahub-project/datahub,,repository ~652 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:25Z,no,size_or_capacity
+github.com/deepset-ai/haystack,Haystack,https://github.com/deepset-ai/haystack,,repository ~521 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/didierstevens/didierstevenssuite,OfficeMalScanner,https://github.com/didierstevens/didierstevenssuite,license: no_license_file,ecosystems=['python'] hooks=0 secrets=0,2026-12-07T05:43:16Z,yes,license
+github.com/docling-project/docling,Docling,https://github.com/docling-project/docling,,repository ~482 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/duckdb/duckdb,DuckDB,https://github.com/duckdb/duckdb,,repository ~595 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/erocarrera/pefile,pefile,https://github.com/erocarrera/pefile,,repository ~1240 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/exadel-inc/compreface,CompreFace,https://github.com/exadel-inc/compreface,,repository ~553 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/ffmpeg/ffmpeg,FFmpeg,https://github.com/ffmpeg/ffmpeg,,repository ~511 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/fleetdm/fleet,Fleet,https://github.com/fleetdm/fleet,,repository ~2183 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/frida/frida,Frida,https://github.com/frida/frida,license: unrecognized,ecosystems=['c_cpp'] hooks=2 secrets=0,2026-12-07T05:45:03Z,yes,license
+github.com/gallopsled/pwntools,pwntools,https://github.com/gallopsled/pwntools,license: no_license_file,"ecosystems=['c_cpp', 'container', 'python'] hooks=1 secrets=0",2026-12-07T05:44:41Z,yes,license
+github.com/geoserver/geoserver,GeoServer,https://github.com/geoserver/geoserver,,repository ~712 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/ggml-org/llama.cpp,llama.cpp,https://github.com/ggml-org/llama.cpp,,repository ~530 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/gitleaks/gitleaks-action,GitLeaks Action,https://github.com/gitleaks/gitleaks-action,license: unrecognized,ecosystems=['node'] hooks=0 secrets=0,2026-12-07T05:44:48Z,yes,license
+github.com/grafana/grafana,Grafana,https://github.com/grafana/grafana,,repository ~2168 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/grafana/loki,Loki,https://github.com/grafana/loki,,repository ~572 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/gstreamer/gstreamer,GStreamer,https://github.com/gstreamer/gstreamer,,repository ~381 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/hashicorp/packer,Packer,https://github.com/hashicorp/packer,license: restricted,"ecosystems=['c_cpp', 'container', 'go'] hooks=1 secrets=0",2026-12-07T05:45:41Z,yes,license
+github.com/huggingface/transformers,Transformers,https://github.com/huggingface/transformers,,repository ~577 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/ibotpeaches/apktool,Apktool,https://github.com/ibotpeaches/apktool,,repository ~353 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/icij/datashare,ICIJ Datashare,https://github.com/icij/datashare,,repository ~412 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/jupyterlab/jupyterlab,JupyterLab,https://github.com/jupyterlab/jupyterlab,,repository ~314 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/kde/kdenlive,Kdenlive,https://github.com/kde/kdenlive,,repository ~5300 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/kubernetes/kubernetes,Kubernetes,https://github.com/kubernetes/kubernetes,,repository ~1532 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/langchain-ai/langchain,LangChain,https://github.com/langchain-ai/langchain,,repository ~631 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/langchain-ai/langgraph,LangGraph,https://github.com/langchain-ai/langgraph,,repository ~525 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/libimobiledevice/usbmuxd,usbmuxd,https://github.com/libimobiledevice/usbmuxd,license: no_license_file,ecosystems=['c_cpp'] hooks=0 secrets=0,2026-12-07T05:46:52Z,yes,license
+github.com/librenms/librenms,LibreNMS,https://github.com/librenms/librenms,,repository ~395 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:47:35Z,no,size_or_capacity
+github.com/librosa/librosa,librosa,https://github.com/librosa/librosa,license: unrecognized,"ecosystems=['c_cpp', 'python'] hooks=0 secrets=0",2026-12-07T05:47:12Z,yes,license
+github.com/magentron/chkrootkit,chkrootkit,https://github.com/magentron/chkrootkit,license: no_license_file,ecosystems=['c_cpp'] hooks=1 secrets=0,2026-12-07T05:48:08Z,yes,license
+github.com/maplibre/maplibre-gl-js,MapLibre GL JS,https://github.com/maplibre/maplibre-gl-js,,repository ~1068 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:48:08Z,no,size_or_capacity
+github.com/maplibre/maplibre-native,MapLibre Native,https://github.com/maplibre/maplibre-native,,repository ~6315 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:48:08Z,no,size_or_capacity
+github.com/maurosoria/dirsearch,dirsearch,https://github.com/maurosoria/dirsearch,license: no_license_file,"ecosystems=['container', 'python', 'rust'] hooks=1 secrets=0",2026-12-07T05:48:15Z,yes,license
+github.com/metabase/metabase,Metabase,https://github.com/metabase/metabase,,repository ~2572 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:48:15Z,no,size_or_capacity
+github.com/micmacign/micmac,MicMac,https://github.com/micmacign/micmac,,repository ~1205 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:48:15Z,no,size_or_capacity
+github.com/microsoft/autogen,AutoGen,https://github.com/microsoft/autogen,license: unrecognized,"ecosystems=['container', 'dotnet', 'python'] hooks=0 secrets=0",2026-12-07T05:48:41Z,yes,license
+github.com/mindee/doctr,docTR,https://github.com/mindee/doctr,,repository ~621 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:48:45Z,no,size_or_capacity
+github.com/mlflow/mlflow,MLflow,https://github.com/mlflow/mlflow,,repository ~1492 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:48:50Z,no,size_or_capacity
+github.com/mobsf/mobile-security-framework-mobsf,MobSF,https://github.com/mobsf/mobile-security-framework-mobsf,,repository ~1514 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:48:50Z,no,size_or_capacity
+github.com/mpv-player/mpv,mpv,https://github.com/mpv-player/mpv,license: no_license_file,"ecosystems=['c_cpp', 'python'] hooks=0 secrets=0",2026-12-07T05:49:50Z,yes,license
+github.com/muckrock/documentcloud,DocumentCloud,https://github.com/muckrock/documentcloud,license: no_license_file,"ecosystems=['c_cpp', 'python'] hooks=0 secrets=0",2026-12-07T05:50:48Z,yes,license
+github.com/nationalsecurityagency/ghidra,Ghidra,https://github.com/nationalsecurityagency/ghidra,,repository ~409 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:50:19Z,no,size_or_capacity
+github.com/nautobot/nautobot,Nautobot,https://github.com/nautobot/nautobot,,repository ~325 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:50:19Z,no,size_or_capacity
+github.com/netdata/netdata,Netdata,https://github.com/netdata/netdata,,repository ~344 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:50:20Z,no,size_or_capacity
+github.com/ntop/ntopng,ntopng,https://github.com/ntop/ntopng,,repository ~402 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:50:27Z,no,size_or_capacity
+github.com/open-metadata/openmetadata,OpenMetadata,https://github.com/open-metadata/openmetadata,,repository ~3723 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:51:07Z,no,size_or_capacity
+github.com/open-policy-agent/opa,Open Policy Agent,https://github.com/open-policy-agent/opa,,repository ~3670 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:51:07Z,no,size_or_capacity
+github.com/open-telemetry/opentelemetry-collector-contrib,OpenTelemetry Collector Contrib,https://github.com/open-telemetry/opentelemetry-collector-contrib,,repository ~949 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:51:08Z,no,size_or_capacity
+github.com/open-webui/open-webui,Open WebUI,https://github.com/open-webui/open-webui,,repository ~829 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:51:08Z,no,size_or_capacity
+github.com/opencti-platform/connectors,OpenCTI Connectors,https://github.com/opencti-platform/connectors,,repository ~825 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:51:13Z,no,size_or_capacity
+github.com/opencti-platform/opencti,OpenCTI,https://github.com/opencti-platform/opencti,,repository ~975 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:51:14Z,no,size_or_capacity
+github.com/opencv/opencv,OpenCV,https://github.com/opencv/opencv,,repository ~562 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:51:14Z,no,size_or_capacity
+github.com/opennms/opennms,OpenNMS,https://github.com/opennms/opennms,,repository ~848 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:52:15Z,no,size_or_capacity
+github.com/openrefine/openrefine,OpenRefine,https://github.com/openrefine/openrefine,,repository ~398 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:52:15Z,no,size_or_capacity
+github.com/opensearch-project/opensearch,OpenSearch,https://github.com/opensearch-project/opensearch,,repository ~615 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:52:15Z,no,size_or_capacity
+github.com/opensearch-project/opensearch-dashboards,OpenSearch Dashboards,https://github.com/opensearch-project/opensearch-dashboards,,repository ~3213 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:52:15Z,no,size_or_capacity
+github.com/openshot/openshot-qt,OpenShot,https://github.com/openshot/openshot-qt,,repository ~780 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:52:15Z,no,size_or_capacity
+github.com/orfeotoolbox/otb,Orfeo ToolBox,https://github.com/orfeotoolbox/otb,,repository ~560 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:52:15Z,no,size_or_capacity
+github.com/osgeo/gdal,GDAL,https://github.com/osgeo/gdal,,repository ~486 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:52:15Z,no,size_or_capacity
+github.com/osquery/osquery,osquery,https://github.com/osquery/osquery,license: unrecognized,"ecosystems=['c_cpp', 'python'] hooks=1 secrets=0",2026-12-07T05:59:32Z,yes,license
+github.com/p0f/p0f,p0f,https://github.com/p0f/p0f,license: no_license_file,ecosystems=['c_cpp'] hooks=2 secrets=0,2026-12-07T05:52:16Z,yes,license
+github.com/paddlepaddle/paddleocr,PaddleOCR,https://github.com/paddlepaddle/paddleocr,,repository ~1911 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:52:16Z,no,size_or_capacity
+github.com/phpipam/phpipam,phpIPAM,https://github.com/phpipam/phpipam,license: no_license_file,ecosystems=['php'] hooks=0 secrets=0,2026-12-07T05:59:38Z,yes,license
+github.com/postgis/postgis,PostGIS,https://github.com/postgis/postgis,,repository ~312 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:59:32Z,no,size_or_capacity
+github.com/postgres/postgres,PostgreSQL,https://github.com/postgres/postgres,,repository ~819 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:59:32Z,no,size_or_capacity
+github.com/promptfoo/promptfoo,Promptfoo,https://github.com/promptfoo/promptfoo,,repository ~837 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:59:34Z,no,size_or_capacity
+github.com/prowler-cloud/prowler,Prowler,https://github.com/prowler-cloud/prowler,,repository ~341 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:59:34Z,no,size_or_capacity
+github.com/pulumi/pulumi,Pulumi,https://github.com/pulumi/pulumi,,repository ~395 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:59:34Z,no,size_or_capacity
+github.com/pydantic/pydantic,Pydantic,https://github.com/pydantic/pydantic,,repository ~464 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:59:35Z,no,size_or_capacity
+github.com/pymupdf/pymupdf,PyMuPDF,https://github.com/pymupdf/pymupdf,,repository ~357 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T05:59:35Z,no,size_or_capacity
+github.com/qgis/qgis,QGIS,https://github.com/qgis/qgis,,repository ~5611 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:00:22Z,no,size_or_capacity
+github.com/rabbitmq/rabbitmq-server,RabbitMQ,https://github.com/rabbitmq/rabbitmq-server,license: unrecognized;secret-like strings in tree,"ecosystems=['c_cpp', 'container', 'java', 'node'] hooks=1 secrets=2",2026-12-07T06:00:50Z,yes,license
+github.com/radareorg/radare2,radare2,https://github.com/radareorg/radare2,license: unrecognized,"ecosystems=['c_cpp', 'container', 'node', 'python'] hooks=2 secrets=0",2026-12-07T06:00:57Z,yes,license
+github.com/redcanaryco/atomic-red-team,Atomic Red Team,https://github.com/redcanaryco/atomic-red-team,,repository ~614 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:00:22Z,no,size_or_capacity
+github.com/rednaga/apkid,APKiD,https://github.com/rednaga/apkid,license: no_license_file,"ecosystems=['container', 'python'] hooks=1 secrets=0",2026-12-07T06:00:23Z,yes,license
+github.com/rfxn/linux-malware-detect,Linux Malware Detect,https://github.com/rfxn/linux-malware-detect,license: no_license_file;secret-like strings in tree,ecosystems=['c_cpp'] hooks=1 secrets=1,2026-12-07T06:00:25Z,yes,license
+github.com/rizinorg/rizin,Rizin,https://github.com/rizinorg/rizin,,"clone failed (retry on next run): fatal: could not open '/workspace/uip/collection/_store/github.com/rizinorg/rizin.git.partial/objects/pack/tmp_pack_Ou5MM1' for reading: No such file or directory
+fatal: fetch-pack: invalid index-pack",2026-12-07T06:00:35Z,no,clone_failure
+github.com/roocodeinc/roo-code,Roo Code,https://github.com/roocodeinc/roo-code,,repository ~359 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:00:25Z,no,size_or_capacity
+github.com/run-llama/llama_index,LlamaIndex,https://github.com/run-llama/llama_index,,repository ~551 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:00:57Z,no,size_or_capacity
+github.com/saltstack/salt,Salt,https://github.com/saltstack/salt,,repository ~617 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:00:57Z,no,size_or_capacity
+github.com/samugit83/redamon,redamon,https://github.com/samugit83/redamon,,repository ~400 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:00:57Z,no,size_or_capacity
+github.com/security-onion-solutions/securityonion,Security Onion,https://github.com/security-onion-solutions/securityonion,license: restricted,ecosystems=[] hooks=0 secrets=0,2026-12-07T06:01:07Z,yes,license
+github.com/sentinel-hub/eo-learn,eo-eo-learn,https://github.com/sentinel-hub/eo-learn,,repository ~561 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:00:59Z,no,size_or_capacity
+github.com/sgl-project/sglang,SGLang,https://github.com/sgl-project/sglang,,repository ~586 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/shapely/shapely,Shapely,https://github.com/shapely/shapely,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sharpai/deepcamera,DeepCamera,https://github.com/sharpai/deepcamera,,repository ~528 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/shelpuk-ai-technology-consulting/kindly-web-search-mcp-server,Kindly Web Search MCP,https://github.com/shelpuk-ai-technology-consulting/kindly-web-search-mcp-server,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/shroudedcode/apk-mitm,apk-mitm,https://github.com/shroudedcode/apk-mitm,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/shuffle/shuffle,Shuffle,https://github.com/shuffle/shuffle,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sigmahq/sigma,Sigma,https://github.com/sigmahq/sigma,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sigmahq/sigma-cli,Sigma CLI,https://github.com/sigmahq/sigma-cli,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/simplifaisoul/osiris,osiris,https://github.com/simplifaisoul/osiris,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/simsong/bulk_extractor,bulk_extractor,https://github.com/simsong/bulk_extractor,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sjkim1127/reversecore_mcp,Reversecore MCP,https://github.com/sjkim1127/reversecore_mcp,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sk-cert/taranis-ng,Taranis NG,https://github.com/sk-cert/taranis-ng,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/skylot/jadx,JADX,https://github.com/skylot/jadx,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sleuthkit/autopsy,Autopsy,https://github.com/sleuthkit/autopsy,,repository ~2402 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sleuthkit/scalpel,Scalpel,https://github.com/sleuthkit/scalpel,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sleuthkit/sleuthkit,The Sleuth Kit,https://github.com/sleuthkit/sleuthkit,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/smarks26/digital-research-skills,Digital Research Skills,https://github.com/smarks26/digital-research-skills,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/snakers4/silero-vad,Silero VAD,https://github.com/snakers4/silero-vad,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/snort3/snort3,Snort 3,https://github.com/snort3/snort3,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/socai-io/jev-social,Jev Social,https://github.com/socai-io/jev-social,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/socai-io/socai,socai,https://github.com/socai-io/socai,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sosintops/claudii-exploratores,Claudii Exploratores,https://github.com/sosintops/claudii-exploratores,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/soxoj/claude-osint-deploy,Claude OSINT Deploy,https://github.com/soxoj/claude-osint-deploy,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/soxoj/commipiste,CommiPiste,https://github.com/soxoj/commipiste,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/soxoj/gitcolombo,Gitcolombo,https://github.com/soxoj/gitcolombo,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/soxoj/kronikier,kronikier,https://github.com/soxoj/kronikier,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/soxoj/sharetrace,sharetrace,https://github.com/soxoj/sharetrace,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/specterops/bloodhound,BloodHound,https://github.com/specterops/bloodhound,,repository ~3469 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/speechbrain/speechbrain,SpeechBrain,https://github.com/speechbrain/speechbrain,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/spences10/mcp-omnisearch,MCP Omnisearch,https://github.com/spences10/mcp-omnisearch,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/spinkham/skipfish,Skipfish,https://github.com/spinkham/skipfish,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/spix0r/robofinder,Robofinder,https://github.com/spix0r/robofinder,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/spupuz/vibenvr,VibeNVR,https://github.com/spupuz/vibenvr,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/spyboy-productions/cloakquest3r,CloakQuest3r,https://github.com/spyboy-productions/cloakquest3r,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sqlite/sqlite,SQLite,https://github.com/sqlite/sqlite,,repository ~595 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sqlmapproject/sqlmap,sqlmap,https://github.com/sqlmapproject/sqlmap,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/stac-utils/pystac-client,pystac-client,https://github.com/stac-utils/pystac-client,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/stackstorm/st2,StackStorm,https://github.com/stackstorm/st2,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/stamparm/maltrail,Maltrail,https://github.com/stamparm/maltrail,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/stanfordnlp/dspy,DSPy,https://github.com/stanfordnlp/dspy,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/steel-dev/steel-browser,Steel Browser,https://github.com/steel-dev/steel-browser,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sullo/nikto,Nikto,https://github.com/sullo/nikto,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/swe-agent/swe-agent,SWE-agent,https://github.com/swe-agent/swe-agent,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/sylphxai/anymd,PDF Reader MCP,https://github.com/sylphxai/anymd,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/tanaikech/goris,goris,https://github.com/tanaikech/goris,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/tavily-ai/tavily-mcp,Tavily MCP,https://github.com/tavily-ai/tavily-mcp,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/temporalio/temporal,Temporal,https://github.com/temporalio/temporal,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/tesseract-ocr/tesseract,Tesseract,https://github.com/tesseract-ocr/tesseract,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/testssl/testssl.sh,testssl.sh,https://github.com/testssl/testssl.sh,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/the-tcpdump-group/tcpdump,tcpdump,https://github.com/the-tcpdump-group/tcpdump,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/thehive-project/cortex,Cortex,https://github.com/thehive-project/cortex,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/thehive-project/thehive,TheHive,https://github.com/thehive-project/thehive,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/thetechrobo/discord-urls-extractor,discord-urls-extractor,https://github.com/thetechrobo/discord-urls-extractor,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/threatrecall/zettelforge,ZettelForge,https://github.com/threatrecall/zettelforge,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/thumpersecure/telespot,Telespot,https://github.com/thumpersecure/telespot,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/thumpersecure/telespotter,Telespotter,https://github.com/thumpersecure/telespotter,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/tinyhumansai/openhuman,OpenHuman,https://github.com/tinyhumansai/openhuman,,repository ~445 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/toblerity/fiona,Fiona,https://github.com/toblerity/fiona,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/tolboy/telegram-mcp-tdlib,Telegram MCP TDLib,https://github.com/tolboy/telegram-mcp-tdlib,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/topdu/openocr,OpenOCR,https://github.com/topdu/openocr,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/transilienceai/communitytools,Transilience Community Tools,https://github.com/transilienceai/communitytools,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/trufflesecurity/trufflehog,TruffleHog,https://github.com/trufflesecurity/trufflehog,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/tyrrrz/discordchatexporter,DiscordChatExporter,https://github.com/tyrrrz/discordchatexporter,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/u14app/deep-research,Deep Research,https://github.com/u14app/deep-research,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/unclecode/crawl4ai,Crawl4AI,https://github.com/unclecode/crawl4ai,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/unicorn-engine/unicorn,Unicorn Engine,https://github.com/unicorn-engine/unicorn,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/unionai-oss/pandera,Pandera,https://github.com/unionai-oss/pandera,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/unstructured-io/unstructured,Unstructured,https://github.com/unstructured-io/unstructured,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/uphiago/recon-skills,Recon Skills,https://github.com/uphiago/recon-skills,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/upx/upx,UPX,https://github.com/upx/upx,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/urchade/gliner,GLiNER,https://github.com/urchade/gliner,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/useosint/skills,OSINT Skills,https://github.com/useosint/skills,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/velocidex/velociraptor,Velociraptor,https://github.com/velocidex/velociraptor,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/videolan/vlc,VLC,https://github.com/videolan/vlc,,repository ~689 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/vidithq/vidit,Vidit,https://github.com/vidithq/vidit,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/virustotal/yara,YARA,https://github.com/virustotal/yara,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/virustotal/yara-x,YARA-X,https://github.com/virustotal/yara-x,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/visgl/deck.gl,deck.gl,https://github.com/visgl/deck.gl,,repository ~1879 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/vitaly-kamluk/bitscout,bitscout,https://github.com/vitaly-kamluk/bitscout,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/vladkens/twscrape,twscrape,https://github.com/vladkens/twscrape,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/vladmandic/human,Human,https://github.com/vladmandic/human,,repository ~570 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/vllm-project/vllm,vLLM,https://github.com/vllm-project/vllm,,repository ~398 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/volatilityfoundation/volatility3,Volatility 3,https://github.com/volatilityfoundation/volatility3,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/vorota-ai/shodan-mcp,Shodan MCP by Vorota,https://github.com/vorota-ai/shodan-mcp,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/w0h1v/mcp-shodan,Shodan MCP,https://github.com/w0h1v/mcp-shodan,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/w0h1v/mcp-virustotal,VirusTotal MCP,https://github.com/w0h1v/mcp-virustotal,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/wapiti-scanner/wapiti,Wapiti,https://github.com/wapiti-scanner/wapiti,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/wazuh/wazuh,Wazuh,https://github.com/wazuh/wazuh,,repository ~580 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/wazuh/wazuh-ruleset,Wazuh Ruleset,https://github.com/wazuh/wazuh-ruleset,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/webrecorder/archiveweb.page,ArchiveWeb.page,https://github.com/webrecorder/archiveweb.page,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/webrecorder/browsertrix,Browsertrix,https://github.com/webrecorder/browsertrix,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:22Z,no,size_or_capacity
+github.com/webrecorder/browsertrix-crawler,Browsertrix Crawler,https://github.com/webrecorder/browsertrix-crawler,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/webrecorder/pywb,pywb,https://github.com/webrecorder/pywb,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/webrecorder/replayweb.page,ReplayWeb.page,https://github.com/webrecorder/replayweb.page,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/werwolv/imhex,ImHex,https://github.com/werwolv/imhex,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/wheattoast11/openrouter-deep-research-mcp,OpenRouter Deep Research MCP,https://github.com/wheattoast11/openrouter-deep-research-mcp,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/wireshark/wireshark,Wireshark,https://github.com/wireshark/wireshark,,repository ~1599 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/withsecurelabs/chainsaw,Chainsaw,https://github.com/withsecurelabs/chainsaw,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/x64dbg/x64dbg,x64dbg,https://github.com/x64dbg/x64dbg,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/xemle/home-gallery,HomeGallery,https://github.com/xemle/home-gallery,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/xmendez/wfuzz,WFuzz,https://github.com/xmendez/wfuzz,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/xunhe730/zotpilot,ZotPilot,https://github.com/xunhe730/zotpilot,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/y0oshi/project-eyes-on,Project Eyes On,https://github.com/y0oshi/project-eyes-on,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/yamato-security/hayabusa,Hayabusa,https://github.com/yamato-security/hayabusa,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/yamato-security/hayabusa-rules,Hayabusa Rules,https://github.com/yamato-security/hayabusa-rules,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/yamato-security/wela,WELA,https://github.com/yamato-security/wela,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/yara-rules/rules,YARA Rules,https://github.com/yara-rules/rules,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/yeti-platform/yeti,Yeti,https://github.com/yeti-platform/yeti,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/yogeshojha/rengine,reNgine,https://github.com/yogeshojha/rengine,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/yogsoth-ai/de-anthropocentric-research-engine,De-Anthropocentric Research Engine,https://github.com/yogsoth-ai/de-anthropocentric-research-engine,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/ytisf/thezoo,TheZoo,https://github.com/ytisf/thezoo,,repository ~1093 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/zabbix/zabbix,Zabbix,https://github.com/zabbix/zabbix,,repository ~2123 MB exceeds this host's per-repo cap 300 MB; deferred,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/zapdos-labs/unblink,unblink,https://github.com/zapdos-labs/unblink,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/zaproxy/zaproxy,OWASP ZAP,https://github.com/zaproxy/zaproxy,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/zeek/zeek,Zeek,https://github.com/zeek/zeek,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/zmap/zgrab2,zgrab2,https://github.com/zmap/zgrab2,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/zmap/zmap,ZMap,https://github.com/zmap/zmap,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/zoharbabin/web-researcher-mcp,Web Researcher MCP,https://github.com/zoharbabin/web-researcher-mcp,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/zoneminder/zoneminder,ZoneMinder,https://github.com/zoneminder/zoneminder,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+github.com/zongmin-yu/semantic-scholar-skills,Semantic Scholar Skills,https://github.com/zongmin-yu/semantic-scholar-skills,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+gitlab.com/guardianproject/proofmode/proofmode-android,ProofMode,https://gitlab.com/guardianproject/proofmode/proofmode-android,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+gitlab.com/opendata.ch/openparldatach/web-archive,openParlData.ch Web Archive,https://gitlab.com/opendata.ch/openparldatach/web-archive,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity
+gitlab.com/varg.alejandro25/amanu,Amanu,https://gitlab.com/varg.alejandro25/amanu,,deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage,2026-12-07T06:02:23Z,no,size_or_capacity

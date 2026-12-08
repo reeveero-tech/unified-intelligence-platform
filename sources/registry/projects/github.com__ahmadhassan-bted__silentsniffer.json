@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "3568dfcabe95cbc8318beaa35042a9e2ee6a3bb2",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/AhmadHassan-BTed/SilentSniffer.git",
+  "store_size_mb": 5.8,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -2,7 +2,8 @@
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-SKIP = {"node_modules", "collection", "_store", "licenses", "projects", "dist", ".pytest_cache", "__pycache__", "data"}
+SKIP = {"node_modules", "collection", "_store", "licenses", "projects", "dist", ".pytest_cache", "__pycache__", "data",
+        "runs"}  # machine-generated data: per-run import records, documented in sources/runs/README.md
 
 
 def files(ext):

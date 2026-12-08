@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "acd577a375a397d228b28c84a8c1a9e2d6e3c89d",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/aegisceo/phone-osint-framework.git",
+  "store_size_mb": 17.7,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

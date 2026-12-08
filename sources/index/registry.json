@@ -529,6 +529,16 @@
     "state": "needs_review",
     "at": "2026-12-07T05:47:25Z",
     "note": "repository ~332 MB exceeds this host's per-repo cap 300 MB; deferred"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:37:19Z",
+    "note": "repository ~332 MB exceeds this host's per-repo cap 150 MB; deferred"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "repository ~332 MB exceeds this host's per-repo cap 200 MB; deferred"
    }
   ],
   "canonical_url": "https://github.com/abrignoni/iLEAPP",
@@ -1853,6 +1863,11 @@
     "state": "needs_review",
     "at": "2026-12-07T05:47:25Z",
     "note": "repository ~697 MB exceeds this host's per-repo cap 300 MB; deferred"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "repository ~697 MB exceeds this host's per-repo cap 200 MB; deferred"
    }
   ],
   "canonical_url": "https://github.com/airbytehq/airbyte",
@@ -2152,6 +2167,11 @@
     "state": "needs_review",
     "at": "2026-12-07T05:47:25Z",
     "note": "repository ~721 MB exceeds this host's per-repo cap 300 MB; deferred"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:36Z",
+    "note": "repository ~721 MB exceeds this host's per-repo cap 200 MB; deferred"
    }
   ],
   "canonical_url": "https://github.com/OpenHands/OpenHands",
@@ -3325,6 +3345,11 @@
     "state": "needs_review",
     "at": "2026-12-07T05:47:25Z",
     "note": "repository ~823 MB exceeds this host's per-repo cap 300 MB; deferred"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "repository ~823 MB exceeds this host's per-repo cap 200 MB; deferred"
    }
   ],
   "canonical_url": "https://github.com/apache/airflow",
@@ -3366,6 +3391,11 @@
     "state": "needs_review",
     "at": "2026-12-07T05:47:25Z",
     "note": "repository ~1115 MB exceeds this host's per-repo cap 300 MB; deferred"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "repository ~1115 MB exceeds this host's per-repo cap 200 MB; deferred"
    }
   ],
   "canonical_url": "https://github.com/apache/beam",
@@ -41279,7 +41309,90 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:17Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:37:19Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:37:19Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:37:19Z",
+    "note": "ecosystems=['python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/0x4m4/hexstrike-ai",
+  "pinned_commit": "d689933ff579d839c676c82b231f8e98326c5f04",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/0x4m4/hexstrike-ai.git",
+  "ref_count": 197,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 14,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "d689933ff579d839c676c82b231f8e98326c5f04",
+    "bytes": 1099,
+    "sha256": "53c8aba3da4c01bea9f848e7ca19b9efa48ada268b1b688114a465989831f2b0"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "python": [
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "python_requirements": [
+   "flask>=2.3.0,<4.0.0             # Web framework for API server (flask import)",
+   "requests>=2.31.0,<3.0.0         # HTTP library (requests import)",
+   "psutil>=5.9.0,<6.0.0            # System utilities (psutil import)",
+   "fastmcp>=0.2.0,<1.0.0           # MCP framework (from mcp.server.fastmcp import FastMCP)",
+   "beautifulsoup4>=4.12.0,<5.0.0   # HTML parsing (from bs4 import BeautifulSoup)",
+   "selenium>=4.15.0,<5.0.0         # Browser automation (selenium imports)",
+   "webdriver-manager>=4.0.0,<5.0.0 # ChromeDriver management (referenced in code)",
+   "aiohttp>=3.8.0,<4.0.0           # Async HTTP (aiohttp import)",
+   "mitmproxy>=9.0.0,<11.0.0        # HTTP proxy (mitmproxy imports)",
+   "pwntools>=4.10.0,<5.0.0         # Binary exploitation (from pwn import *)",
+   "angr>=9.2.0,<10.0.0             # Binary analysis (import angr)",
+   "bcrypt==4.0.1                   # Pin bcrypt version for passlib compatibility (fixes pwntools dependency issue)"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "0be3cfdebd3b2b941e2154212bde910747c4d862"
+  ],
+  "store_size_mb": 11.8,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/0x5477/ingram-pro": {
   "id": "github.com/0x5477/ingram-pro",
@@ -41291,7 +41404,79 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "needs_review",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:17Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:37:17Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:37:17Z",
+    "note": "license status no_license_file: not confirmed open source"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:37:17Z",
+    "note": "ecosystems=['python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/0x5477/Ingram-Pro",
+  "pinned_commit": "df63e84e22a7dac341aca7e8bd0723e8602c04c6",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/0x5477/Ingram-Pro.git",
+  "ref_count": 1,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 73,
+  "legal_files": [],
+  "license_files": [],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "python": [
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "python_requirements": [
+   "colorama",
+   "gevent",
+   "IPy",
+   "loguru",
+   "lxml",
+   "pycryptodome",
+   "pyOpenSSL",
+   "requests",
+   "tzlocal"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "df63e84e22a7dac341aca7e8bd0723e8602c04c6"
+  ],
+  "store_size_mb": 0.1,
+  "lfs_bytes": 0,
+  "license_spdx": [],
+  "review_reasons": [
+   "license: no_license_file"
+  ]
  },
  "github.com/0xayb3rk/torscraper": {
   "id": "github.com/0xayb3rk/torscraper",
@@ -41303,7 +41488,76 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:17Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:37:18Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:37:18Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:37:18Z",
+    "note": "ecosystems=['go'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/0xAyb3rK/TorScraper",
+  "pinned_commit": "9fd773d2831d5e15b92bc36e53bfca49e7c59ead",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/0xAyb3rK/TorScraper.git",
+  "ref_count": 1,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 13,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "9fd773d2831d5e15b92bc36e53bfca49e7c59ead",
+    "bytes": 1074,
+    "sha256": "224cea73fbbd4aca183a35cdc8e84288e1e82bffcfbe4d2b6bd7bb52f1584e85"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "go": [
+    "go.mod"
+   ]
+  },
+  "ecosystems": [
+   "go"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "5f74d2f7266814eddda2e072704dd2305f354f01"
+  ],
+  "store_size_mb": 0.1,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/0xinfection/tidos-framework": {
   "id": "github.com/0xinfection/tidos-framework",
@@ -41315,7 +41569,117 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:17Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:37:20Z",
+    "note": "mirror, 21 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:37:20Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:37:20Z",
+    "note": "ecosystems=['container', 'python'] hooks=0 secrets=1"
+   }
+  ],
+  "canonical_url": "https://github.com/0xInfection/TIDoS-Framework",
+  "pinned_commit": "4098187c28236b0b72b6b8102992e259d280dbc9",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/0xInfection/TIDoS-Framework.git",
+  "ref_count": 58,
+  "branch_count": 3,
+  "tags": 21,
+  "tag_count": 21,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 1138,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "4098187c28236b0b72b6b8102992e259d280dbc9",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "container": [
+    "core/docker/Dockerfile"
+   ],
+   "python": [
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "container",
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "python_requirements": [
+   "argparse",
+   "texttable",
+   "sslyze",
+   "tldextract",
+   "lxml",
+   "pillow",
+   "colorama",
+   "scapy",
+   "pexpect",
+   "idna",
+   "bs4",
+   "six",
+   "tld",
+   "shodan",
+   "requests",
+   "python-nmap",
+   "google",
+   "emailprotectionslib",
+   "builtwith",
+   "mechanize",
+   "mysql",
+   "mysql-connector-python-rf",
+   "ptyprocess",
+   "dnslib",
+   "PyQt5",
+   "photon"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": [
+    {
+     "rule": "google_api_key",
+     "file": "files/API_KEYS.py"
+    }
+   ]
+  },
+  "root_commits": [
+   "43bd7a7f0b9e333d26dc4109bb280758debe6ad3",
+   "20c5fb0905eff8b9244f9e3d287ad3ebdd33664d"
+  ],
+  "store_size_mb": 26.4,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "AGPL-3.0"
+  ],
+  "review_reasons": [
+   "secret-like strings in tree"
+  ]
  },
  "github.com/0xjacky/nginx-ui": {
   "id": "github.com/0xjacky/nginx-ui",
@@ -41327,7 +41691,96 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:17Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:37:35Z",
+    "note": "mirror, 242 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:37:36Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:37:36Z",
+    "note": "ecosystems=['c_cpp', 'container', 'go', 'node'] hooks=1 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/0xJacky/nginx-ui",
+  "pinned_commit": "4d175851b47adfee071fd50aded0254471dd244c",
+  "default_branch": "dev",
+  "store_path": "collection/_store/github.com/0xJacky/nginx-ui.git",
+  "ref_count": 1103,
+  "branch_count": 18,
+  "tags": 242,
+  "tag_count": 242,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 3336,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "4d175851b47adfee071fd50aded0254471dd244c",
+    "bytes": 34523,
+    "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "container": [
+    ".devcontainer/Dockerfile",
+    ".devcontainer/docker-compose.yml",
+    "Dockerfile"
+   ],
+   "node": [
+    "app/package.json",
+    "cloudflare/package.json",
+    "docs/package.json",
+    "e2e/package.json",
+    "package.json"
+   ],
+   "go": [
+    "go.mod"
+   ],
+   "c_cpp": [
+    "packaging/openwrt/Makefile"
+   ]
+  },
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "go",
+   "node"
+  ],
+  "install_hooks_flagged": [
+   "install.sh"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "dcc992c93d1d68e4a7ee172ee34a414de15f595a"
+  ],
+  "store_size_mb": 173.4,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "AGPL-3.0"
+  ]
  },
  "github.com/0xmassi/webclaw": {
   "id": "github.com/0xmassi/webclaw",
@@ -41339,7 +41792,97 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:17Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:37:19Z",
+    "note": "mirror, 86 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:37:19Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:37:19Z",
+    "note": "ecosystems=['container', 'node', 'python', 'rust'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/0xMassi/webclaw",
+  "pinned_commit": "ebfdf51afd61751db4948fe0f182104b95b9dc20",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/0xMassi/webclaw.git",
+  "ref_count": 321,
+  "branch_count": 38,
+  "tags": 86,
+  "tag_count": 86,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 399,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "ebfdf51afd61751db4948fe0f182104b95b9dc20",
+    "bytes": 34523,
+    "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "rust": [
+    "Cargo.toml",
+    "crates/webclaw-cli/Cargo.toml",
+    "crates/webclaw-core/Cargo.toml",
+    "crates/webclaw-fetch/Cargo.toml",
+    "crates/webclaw-llm/Cargo.toml",
+    "crates/webclaw-mcp/Cargo.toml",
+    "crates/webclaw-pdf/Cargo.toml",
+    "crates/webclaw-server/Cargo.toml"
+   ],
+   "container": [
+    "Dockerfile",
+    "docker-compose.yml"
+   ],
+   "node": [
+    "packages/create-webclaw/package.json",
+    "packages/webclaw-mcp/package.json"
+   ],
+   "python": [
+    "python/pyproject.toml"
+   ]
+  },
+  "ecosystems": [
+   "container",
+   "node",
+   "python",
+   "rust"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "c99ec684fa2d782241934f40d996f5904c3374c4"
+  ],
+  "store_size_mb": 11.7,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "AGPL-3.0"
+  ]
  },
  "github.com/0xrawsec/whids": {
   "id": "github.com/0xrawsec/whids",
@@ -41417,7 +41960,62 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "needs_review",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:17Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:37:18Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:37:18Z",
+    "note": "license status no_license_file: not confirmed open source"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:37:18Z",
+    "note": "ecosystems=[] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/0xSobky/HackVault",
+  "pinned_commit": "750f5ead903a8f0c2213d913543d148b26ac1f3b",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/0xSobky/HackVault.git",
+  "ref_count": 2,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 7,
+  "legal_files": [],
+  "license_files": [],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {},
+  "ecosystems": [],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "3ba5c3c5f289bf56e40c4e3e7050ab063256e7c7"
+  ],
+  "store_size_mb": 0.1,
+  "lfs_bytes": 0,
+  "license_spdx": [],
+  "review_reasons": [
+   "license: no_license_file"
+  ]
  },
  "github.com/1panel-dev/maxkb": {
   "id": "github.com/1panel-dev/maxkb",
@@ -41429,7 +42027,84 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:18Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:37:31Z",
+    "note": "mirror, 78 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:37:32Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:37:32Z",
+    "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/1Panel-dev/MaxKB",
+  "pinned_commit": "c1a6eb9c7c1715efce19e60d49c1d374d1447e83",
+  "default_branch": "v2",
+  "store_path": "collection/_store/github.com/1Panel-dev/MaxKB.git",
+  "ref_count": 5118,
+  "branch_count": 36,
+  "tags": 78,
+  "tag_count": 78,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 2213,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "c1a6eb9c7c1715efce19e60d49c1d374d1447e83",
+    "bytes": 35148,
+    "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "container": [
+    "installer/Dockerfile"
+   ],
+   "python": [
+    "pyproject.toml"
+   ],
+   "node": [
+    "ui/package.json"
+   ]
+  },
+  "ecosystems": [
+   "container",
+   "node",
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "bce0046cf2aaef0518c3f3256b4373b4544d87f6"
+  ],
+  "store_size_mb": 141.2,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "AGPL-3.0"
+  ]
  },
  "github.com/3441293738/creatorhub": {
   "id": "github.com/3441293738/creatorhub",
@@ -41441,7 +42116,102 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "needs_review",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:18Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:37:22Z",
+    "note": "mirror, 23 tags, fsck=ok"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:37:22Z",
+    "note": "license status unrecognized: not confirmed open source"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:37:22Z",
+    "note": "ecosystems=['node', 'python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/3441293738/creatorhub",
+  "pinned_commit": "957349be35b4e51f9d5331c288d0738bf1b76a90",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/3441293738/creatorhub.git",
+  "ref_count": 49,
+  "branch_count": 2,
+  "tags": 23,
+  "tag_count": 23,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 477,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "957349be35b4e51f9d5331c288d0738bf1b76a90",
+    "bytes": 5947,
+    "sha256": "a4e67e853e737fdb22a893307113e5767b7e1d731d6b6a49fdc7a84309947eab"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "node": [
+    "package-lock.json",
+    "package.json"
+   ],
+   "python": [
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "node",
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "python_requirements": [
+   "fastapi==0.115.6",
+   "uvicorn[standard]==0.34.0",
+   "httpx[socks]==0.28.1     # [socks]=socksio,支持 SOCKS5 代理(多账号隔离用)",
+   "pyyaml==6.0.3",
+   "tzdata>=2025.2          # Windows 上为 zoneinfo 提供 IANA 时区数据库",
+   "sqlmodel==0.0.22",
+   "patchright==1.61.2",
+   "xhshow>=0.2.0          # 小红书请求签名(X-S/X-T/x-S-Common)纯算法库",
+   "curl_cffi>=0.15.0      # 小红书 API 会话复用与 discard_cookies 隔离",
+   "python-multipart>=0.0.9   # 发布:上传图集/视频文件",
+   "openpyxl>=3.1.5          # 监控报告:Excel 导出",
+   "PyExecJS>=1.5.1           # 发布:运行小红书创作平台签名 JS(需 Node.js)",
+   "Pillow>=12.3.0            # 发布:真实图片格式/尺寸与有界元信息校验",
+   "cryptography>=42.0.0      # 视频号本机 HTTPS 代理根证书生成与签发",
+   "websockets>=13.0",
+   "yt-dlp>=2026.10.21       # 通用分享链接解析/下载（抖音、B站、YouTube 等及通用媒体页）",
+   "yt-dlp-ejs>=0.8.0        # yt-dlp YouTube JS 挑战求解脚本（配合内置 Node 解锁 1080p/4K 高清流）",
+   "imageio-ffmpeg>=0.5.1    # 内置 ffmpeg 兜底：仅音频提取与分离音视频流合并"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "5321aaa153c0dbc9d0b45db204116e0418e6b1be"
+  ],
+  "store_size_mb": 32.1,
+  "lfs_bytes": 0,
+  "license_spdx": [],
+  "review_reasons": [
+   "license: unrecognized"
+  ]
  },
  "github.com/6abd/horus": {
   "id": "github.com/6abd/horus",
@@ -41453,7 +42223,91 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:19Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:37:20Z",
+    "note": "mirror, 8 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:37:20Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:37:20Z",
+    "note": "ecosystems=['python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/6abd/horus",
+  "pinned_commit": "310bc10845935a295178fe3dd57345d925546d62",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/6abd/horus.git",
+  "ref_count": 31,
+  "branch_count": 2,
+  "tags": 8,
+  "tag_count": 8,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 47,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "310bc10845935a295178fe3dd57345d925546d62",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "python": [
+    "pyproject.toml",
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "python_requirements": [
+   "colorama==0.4.6",
+   "cryptography==48.0.1",
+   "Requests==2.33.0",
+   "shodan==1.31.0",
+   "pytest==9.0.3",
+   "exif==1.6.0",
+   "pytube==15.0.0",
+   "pyshark==0.6",
+   "python-nmap==0.7.1",
+   "whois==1.20240129.2",
+   "dnspython==2.6.1",
+   "onionshare_cli==2.6"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "f4b460aaf5b6c90f39323923e7944b9eb1673d09"
+  ],
+  "store_size_mb": 0.4,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "AGPL-3.0"
+  ]
  },
  "github.com/activepieces/activepieces": {
   "id": "github.com/activepieces/activepieces",
@@ -41465,7 +42319,106 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:37:20Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:30Z",
+    "note": "mirror, 416 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:41:36Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:41:36Z",
+    "note": "ecosystems=['container', 'node'] hooks=1 secrets=3"
+   }
+  ],
+  "canonical_url": "https://github.com/activepieces/activepieces",
+  "pinned_commit": "6ca2e085901c7193666a799147d7460aeea4b968",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/activepieces/activepieces.git",
+  "ref_count": 20883,
+  "branch_count": 6238,
+  "tags": 416,
+  "tag_count": 416,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 38295,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "6ca2e085901c7193666a799147d7460aeea4b968",
+    "bytes": 1629,
+    "sha256": "d490fc48488c4f5a721d354f0a5cce0972c7e3de768ac3e0c5851c3de79f3c9b"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "container": [
+    ".devcontainer/Dockerfile",
+    ".devcontainer/docker-compose.yml",
+    "Dockerfile",
+    "benchmark/docker-compose.yml",
+    "docker-compose.yml"
+   ],
+   "node": [
+    "deploy/pulumi/package.json",
+    "package.json",
+    "packages/cli/package.json",
+    "packages/tests-e2e/package.json",
+    "packages/web/package.json"
+   ]
+  },
+  "ecosystems": [
+   "container",
+   "node"
+  ],
+  "install_hooks_flagged": [
+   "package.json#prepare"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": [
+    {
+     "rule": "aws_access_key",
+     "file": "docs/admin-guide/guides/secret-managers/aws.mdx"
+    },
+    {
+     "rule": "aws_access_key",
+     "file": "packages/pieces/community/shippo/src/lib/triggers/new-shipping-label.ts"
+    },
+    {
+     "rule": "slack_token",
+     "file": "packages/pieces/community/slack/test/bulk-dm-runtime.test.ts"
+    }
+   ]
+  },
+  "root_commits": [
+   "3d5af7da63cf542a891f10ae3832a8e011e493df"
+  ],
+  "store_size_mb": 1511.5,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ],
+  "review_reasons": [
+   "secret-like strings in tree"
+  ]
  },
  "github.com/adithya-s-k/omniparse": {
   "id": "github.com/adithya-s-k/omniparse",
@@ -41477,7 +42430,81 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:26Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/adithya-s-k/omniparse",
+  "pinned_commit": "9d1ae83c46de777427e67b48f82eaca45ad7994a",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/adithya-s-k/omniparse.git",
+  "ref_count": 35,
+  "branch_count": 4,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 63,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "9d1ae83c46de777427e67b48f82eaca45ad7994a",
+    "bytes": 35082,
+    "sha256": "8e9d5fc5794e1f63ab7e77e5e7576f5def5a1ccd21395a0677cd387616229aa5"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "container": [
+    "Dockerfile"
+   ],
+   "python": [
+    "pyproject.toml",
+    "python-sdk/pyproject.toml"
+   ]
+  },
+  "ecosystems": [
+   "container",
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "578edc9646dea491e2e320cdc2cf86ef572c305e"
+  ],
+  "store_size_mb": 0.9,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "AGPL-3.0"
+  ]
  },
  "github.com/aegisceo/phone-osint-framework": {
   "id": "github.com/aegisceo/phone-osint-framework",
@@ -41489,7 +42516,106 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:26Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "ecosystems=['python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/aegisceo/phone-osint-framework",
+  "pinned_commit": "acd577a375a397d228b28c84a8c1a9e2d6e3c89d",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/aegisceo/phone-osint-framework.git",
+  "ref_count": 1,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 66,
+  "legal_files": [
+   "LICENSE",
+   "LICENSE.chromedriver"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE.chromedriver",
+    "commit": "acd577a375a397d228b28c84a8c1a9e2d6e3c89d",
+    "bytes": 326542,
+    "sha256": "1f951656f7fa63b525ea2df99ab8b3ef4ef5756474d5c47d1bee72a676479e93"
+   },
+   {
+    "path": "LICENSE",
+    "commit": "acd577a375a397d228b28c84a8c1a9e2d6e3c89d",
+    "bytes": 4705,
+    "sha256": "a839d4499ed49185f0d0acb4120d7a2fa5968324e5cc7c1146b0a6ffecf645d2"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "python": [
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "python_requirements": [
+   "requests==2.31.0",
+   "beautifulsoup4==4.12.2",
+   "lxml==4.9.3  # For faster XML parsing (Yandex API responses)",
+   "dnspython==2.4.2  # For email DNS MX validation",
+   "pandas==2.1.3",
+   "selenium==4.15.2",
+   "undetected-chromedriver>=3.5.4  # For TruePeopleSearch CAPTCHA bypass",
+   "phonenumbers==8.13.24",
+   "google==3.0.0",
+   "googlesearch-python==1.2.3",
+   "python-dotenv==1.0.0",
+   "redis==5.0.1",
+   "ratelimit==2.2.1",
+   "jinja2==3.1.2",
+   "folium==0.15.0",
+   "matplotlib==3.8.2",
+   "seaborn==0.13.0",
+   "colorama==0.4.6",
+   "twilio==8.10.1",
+   "flask==3.0.0",
+   "PySocks==1.7.1  # For SOCKS5 proxy support"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "5fa533a48740eb3cfe63f8543487e6419b32b5dc"
+  ],
+  "store_size_mb": 17.7,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/agentdeskai/browser-tools-mcp": {
   "id": "github.com/agentdeskai/browser-tools-mcp",
@@ -41501,7 +42627,91 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:26Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "mirror, 7 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "ecosystems=['node'] hooks=0 secrets=2"
+   }
+  ],
+  "canonical_url": "https://github.com/AgentDeskAI/browser-tools-mcp",
+  "pinned_commit": "2b30d11677e73e09bfab72c479be83f2836da425",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/AgentDeskAI/browser-tools-mcp.git",
+  "ref_count": 103,
+  "branch_count": 20,
+  "tags": 7,
+  "tag_count": 7,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 132,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "2b30d11677e73e09bfab72c479be83f2836da425",
+    "bytes": 1070,
+    "sha256": "15b272e3e907bab1469eec10fccdd743f4bf74a268d352f719555ac0778b33e2"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "node": [
+    "browser-tools-mcp/package.json",
+    "browser-tools-server/package.json",
+    "package-lock.json",
+    "package.json"
+   ]
+  },
+  "ecosystems": [
+   "node"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": [
+    {
+     "rule": "github_token",
+     "file": "browser-tools-mcp/test/unit/tab-extension.test.ts"
+    },
+    {
+     "rule": "github_token",
+     "file": "browser-tools-mcp/test/unit/tab-listing.test.ts"
+    }
+   ]
+  },
+  "root_commits": [
+   "d5ed2ef2d74a43bfad54587567b45b311a397d91"
+  ],
+  "store_size_mb": 1.4,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ],
+  "review_reasons": [
+   "secret-like strings in tree"
+  ]
  },
  "github.com/agents365-ai/drawio-skill": {
   "id": "github.com/agents365-ai/drawio-skill",
@@ -41513,7 +42723,70 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:26Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "mirror, 48 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "ecosystems=[] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/Agents365-ai/drawio-skill",
+  "pinned_commit": "4b05df22fe83e7c709c1b6516747ae07f10a2fcb",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/Agents365-ai/drawio-skill.git",
+  "ref_count": 186,
+  "branch_count": 1,
+  "tags": 48,
+  "tag_count": 48,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 198,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "4b05df22fe83e7c709c1b6516747ae07f10a2fcb",
+    "bytes": 1069,
+    "sha256": "0d43b46456eda48a9054fbfa915ac80e150f5db5cf90714eda710c02e1df461a"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {},
+  "ecosystems": [],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "3addf7a7c351e5a19f1fcb1c8afe8ce481e9b4ec"
+  ],
+  "store_size_mb": 7.4,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/agordon/ios_backup_decode": {
   "id": "github.com/agordon/ios_backup_decode",
@@ -41525,7 +42798,62 @@
   "source_lists": [
    "list-600-projects.md"
   ],
-  "import_state": "discovered"
+  "import_state": "needs_review",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:26Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "license status no_license_file: not confirmed open source"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:38:26Z",
+    "note": "ecosystems=[] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/agordon/iOS_backup_decode",
+  "pinned_commit": "da00c6df124ca41a034719fa6c42ed813312e4b5",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/agordon/iOS_backup_decode.git",
+  "ref_count": 1,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 6,
+  "legal_files": [],
+  "license_files": [],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {},
+  "ecosystems": [],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "bb7c96294e3729b17d9f262985ba76cbb2c468fd"
+  ],
+  "store_size_mb": 0.0,
+  "lfs_bytes": 0,
+  "license_spdx": [],
+  "review_reasons": [
+   "license: no_license_file"
+  ]
  },
  "github.com/ahmadhassan-bted/noria": {
   "id": "github.com/ahmadhassan-bted/noria",
@@ -41537,7 +42865,101 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:26Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:28Z",
+    "note": "mirror, 1 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:28Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:28Z",
+    "note": "ecosystems=['c_cpp', 'container', 'node', 'python'] hooks=2 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/AhmadHassan-BTed/Noria",
+  "pinned_commit": "b519ca018ac614ba3b7f9bcc6e0b03dddae0d5aa",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/AhmadHassan-BTed/Noria.git",
+  "ref_count": 28,
+  "branch_count": 7,
+  "tags": 1,
+  "tag_count": 1,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 127,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "b519ca018ac614ba3b7f9bcc6e0b03dddae0d5aa",
+    "bytes": 1096,
+    "sha256": "823e28ac1921db9c431a46f91d62610267415fce47955ca98a5429d7b1372e04"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "c_cpp": [
+    "Makefile"
+   ],
+   "container": [
+    "docker/Dockerfile",
+    "docker/docker-compose.yml"
+   ],
+   "node": [
+    "package-lock.json",
+    "package.json"
+   ],
+   "python": [
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "node",
+   "python"
+  ],
+  "install_hooks_flagged": [
+   "Makefile",
+   "package.json#prepare"
+  ],
+  "python_requirements": [
+   "streamlit>=1.35.0",
+   "qrcode>=7.4.2",
+   "pillow>=10.3.0",
+   "phonenumbers>=8.13.0",
+   "pycountry>=23.12.11",
+   "emoji-country-flag>=0.3.0"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "ca95eaa3c771ce9245cc534936bbbf238aa29a53"
+  ],
+  "store_size_mb": 22.4,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/ahmadhassan-bted/silentsniffer": {
   "id": "github.com/ahmadhassan-bted/silentsniffer",
@@ -41549,7 +42971,77 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:26Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "ecosystems=['node'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/AhmadHassan-BTed/SilentSniffer",
+  "pinned_commit": "3568dfcabe95cbc8318beaa35042a9e2ee6a3bb2",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/AhmadHassan-BTed/SilentSniffer.git",
+  "ref_count": 2,
+  "branch_count": 2,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 80,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "3568dfcabe95cbc8318beaa35042a9e2ee6a3bb2",
+    "bytes": 1428,
+    "sha256": "62ce19a0d533dd2fecb0f75616ea021fe476c9fda2dc61c02b0b12797ccc6252"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "node": [
+    "package-lock.json",
+    "package.json"
+   ]
+  },
+  "ecosystems": [
+   "node"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "2d6d54cd281fce0e0de9e970a842a9c52c8d49c9"
+  ],
+  "store_size_mb": 5.8,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/ahmia/ahmia-crawler": {
   "id": "github.com/ahmia/ahmia-crawler",
@@ -41561,7 +43053,85 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:26Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "BSD-3-Clause"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "ecosystems=['python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/ahmia/ahmia-crawler",
+  "pinned_commit": "9fcee8fcfe0df6a0f3c5c3b09570ac3d21c6cd85",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/ahmia/ahmia-crawler.git",
+  "ref_count": 50,
+  "branch_count": 2,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 24,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "9fcee8fcfe0df6a0f3c5c3b09570ac3d21c6cd85",
+    "bytes": 1543,
+    "sha256": "55426ddec0f3caf6092e3752b1107f5a7786cb7460747012a342c9b6718031e9"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "python": [
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "python_requirements": [
+   "Scrapy>=2.15.0",
+   "cssselect>=1.2.0",
+   "html2text>=2025.4.15",
+   "python-decouple>=3.8",
+   "igraph>=0.11.4",
+   "pyOpenSSL>=23.2.0",
+   "elasticsearch==8.17.1"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "a72d69cd4919fd3db12ed2f72a8bbb3bdb134fdf"
+  ],
+  "store_size_mb": 0.5,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "BSD-3-Clause"
+  ]
  },
  "github.com/ahmyth/ahmyth-android-rat": {
   "id": "github.com/ahmyth/ahmyth-android-rat",
@@ -41573,7 +43143,83 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:27Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:30Z",
+    "note": "mirror, 1 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:33Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:33Z",
+    "note": "ecosystems=['java', 'node'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/AhMyth/AhMyth-Android-RAT",
+  "pinned_commit": "97465b123d08f42c433c68d6a7b51acd36891ec3",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/AhMyth/AhMyth-Android-RAT.git",
+  "ref_count": 63,
+  "branch_count": 7,
+  "tags": 1,
+  "tag_count": 1,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 8437,
+  "legal_files": [
+   "LICENSE.md"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE.md",
+    "commit": "97465b123d08f42c433c68d6a7b51acd36891ec3",
+    "bytes": 35142,
+    "sha256": "8646559c866597b7bf28d110cde63de18f6d97354bf22559053301bc3ca492c5"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "java": [
+    "AhMyth-Client/app/build.gradle",
+    "AhMyth-Client/build.gradle"
+   ],
+   "node": [
+    "AhMyth-Server/app/package.json",
+    "AhMyth-Server/package-lock.json",
+    "AhMyth-Server/package.json"
+   ]
+  },
+  "ecosystems": [
+   "java",
+   "node"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "43e42776a1c9c04fcc0c07bf82298d28d4006553"
+  ],
+  "store_size_mb": 62.2,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "AGPL-3.0"
+  ]
  },
  "github.com/aim-uofa/adelaidet": {
   "id": "github.com/aim-uofa/adelaidet",
@@ -41585,7 +43231,87 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:27Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "BSD-2-Clause"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=1 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/aim-uofa/AdelaiDet",
+  "pinned_commit": "5e19cb172b8363820b409ed1a2754fb19ad3acb8",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/aim-uofa/AdelaiDet.git",
+  "ref_count": 101,
+  "branch_count": 6,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 239,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "5e19cb172b8363820b409ed1a2754fb19ad3acb8",
+    "bytes": 1416,
+    "sha256": "c222d6bed4a5f4fcb512e77a39ae5f6394617954cfa3762da14d99e9f515b748"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "container": [
+    "docker/Dockerfile"
+   ],
+   "c_cpp": [
+    "docs/Makefile"
+   ],
+   "python": [
+    "docs/requirements.txt",
+    "setup.py"
+   ]
+  },
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "python"
+  ],
+  "install_hooks_flagged": [
+   "setup.py"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "33ff4335479c885361958e94325d091a0b4613fb"
+  ],
+  "store_size_mb": 0.9,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "BSD-2-Clause"
+  ]
  },
  "github.com/al-255/awesome-camera-hacking": {
   "id": "github.com/al-255/awesome-camera-hacking",
@@ -41597,7 +43323,70 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:27Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:27Z",
+    "note": "ecosystems=[] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/AL-255/Awesome-Camera-Hacking",
+  "pinned_commit": "ec6892b2c354994ef1e3bc48373c4c9ab69252e0",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/AL-255/Awesome-Camera-Hacking.git",
+  "ref_count": 1,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 3,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "ec6892b2c354994ef1e3bc48373c4c9ab69252e0",
+    "bytes": 1077,
+    "sha256": "d0b0384ffb2991e100e400aa68bde74e414d7dec96c11b09dfc15ef54c665c74"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {},
+  "ecosystems": [],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "ebeaade6031fa5f0956abcf1ca75dcefa5e820be"
+  ],
+  "store_size_mb": 0.0,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/alectrocute/ipcrawl": {
   "id": "github.com/alectrocute/ipcrawl",
@@ -41609,7 +43398,79 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:38:27Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:38:28Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:38:28Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:38:28Z",
+    "note": "ecosystems=['node'] hooks=1 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/alectrocute/ipcrawl",
+  "pinned_commit": "a74541df9f0fcd091fcefdd937b7801bb850f86c",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/alectrocute/ipcrawl.git",
+  "ref_count": 3,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 190,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "a74541df9f0fcd091fcefdd937b7801bb850f86c",
+    "bytes": 1072,
+    "sha256": "3d88d528b09fdd479c10e6d218dd08f81f122057c804ac58cbf69c1b74a34c3a"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "node": [
+    "package.json",
+    "pnpm-lock.yaml"
+   ]
+  },
+  "ecosystems": [
+   "node"
+  ],
+  "install_hooks_flagged": [
+   "package.json#postinstall"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "78944d19a749a2802a5738681b30e09a60f28d58"
+  ],
+  "store_size_mb": 9.3,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/alexx-cyber3/numberinfo": {
   "id": "github.com/alexx-cyber3/numberinfo",
@@ -41621,7 +43482,70 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:36Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "LGPL-2.1"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "ecosystems=[] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/Alexx-cyber3/numberinfo",
+  "pinned_commit": "d35468d9c8ac7f22501ee72ac62729cadf1aafed",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/Alexx-cyber3/numberinfo.git",
+  "ref_count": 1,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 3,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "d35468d9c8ac7f22501ee72ac62729cadf1aafed",
+    "bytes": 26526,
+    "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {},
+  "ecosystems": [],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "2aab0e8cfdfe4c23aa71b985c8be92986503a8af"
+  ],
+  "store_size_mb": 0.0,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "LGPL-2.1"
+  ]
  },
  "github.com/alirezamika/autoscraper": {
   "id": "github.com/alirezamika/autoscraper",
@@ -41633,7 +43557,78 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:36Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "mirror, 16 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "ecosystems=['python'] hooks=1 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/alirezamika/autoscraper",
+  "pinned_commit": "68a818158c673bf320a8569da10a8b979c1d23fe",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/alirezamika/autoscraper.git",
+  "ref_count": 55,
+  "branch_count": 1,
+  "tags": 16,
+  "tag_count": 16,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 20,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "68a818158c673bf320a8569da10a8b979c1d23fe",
+    "bytes": 1069,
+    "sha256": "2bf957b69cadaff1fea15609739cfc78460148f69c616d5775a0293ddd2f1d66"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "python": [
+    "setup.py"
+   ]
+  },
+  "ecosystems": [
+   "python"
+  ],
+  "install_hooks_flagged": [
+   "setup.py"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "5bfef1553dfc99304435fd3e4e1289b1b9bb5c2b"
+  ],
+  "store_size_mb": 0.2,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/alpkeskin/mosint": {
   "id": "github.com/alpkeskin/mosint",
@@ -41645,7 +43640,80 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:36Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "mirror, 8 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "ecosystems=['container', 'go'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/alpkeskin/mosint",
+  "pinned_commit": "dd331ba3df1e60b27bc80fdbe6e15cd91804a113",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/alpkeskin/mosint.git",
+  "ref_count": 32,
+  "branch_count": 1,
+  "tags": 8,
+  "tag_count": 8,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 28,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "dd331ba3df1e60b27bc80fdbe6e15cd91804a113",
+    "bytes": 1066,
+    "sha256": "b6544e78bbb803097ff9bba48e144d47d3b240b4136085e5702fa11019e73eee"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "container": [
+    "Dockerfile"
+   ],
+   "go": [
+    "v3/go.mod"
+   ]
+  },
+  "ecosystems": [
+   "container",
+   "go"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "760c6f97ade09f5a8c51fd25ae2096d8585fa9a3"
+  ],
+  "store_size_mb": 0.8,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/alw1ez/pano": {
   "id": "github.com/alw1ez/pano",
@@ -41657,7 +43725,95 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "needs_review",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:36Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "license status unrecognized: not confirmed open source"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "ecosystems=['python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/ALW1EZ/PANO",
+  "pinned_commit": "4471ac67a9a30de70b6d84adb35381699af1ecda",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/ALW1EZ/PANO.git",
+  "ref_count": 6,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 66,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "4471ac67a9a30de70b6d84adb35381699af1ecda",
+    "bytes": 19347,
+    "sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "python": [
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "python_requirements": [
+   "PySide6",
+   "networkx",
+   "qasync",
+   "scipy",
+   "aiofiles",
+   "requests",
+   "bs4",
+   "googlesearch-python",
+   "geopy",
+   "ghunt",
+   "googletrans",
+   "markdown2",
+   "g4f",
+   "pydeck",
+   "opencv-python",
+   "numpy"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "b57896fd136a06b4bbaa500f2adc112c613f7b32"
+  ],
+  "store_size_mb": 0.6,
+  "lfs_bytes": 0,
+  "license_spdx": [],
+  "review_reasons": [
+   "license: unrecognized"
+  ]
  },
  "github.com/anakin-inc/anakin": {
   "id": "github.com/anakin-inc/anakin",
@@ -41669,7 +43825,104 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:36Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "mirror, 2 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:41:37Z",
+    "note": "ecosystems=['c_cpp', 'container', 'go', 'node', 'python'] hooks=1 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/Anakin-Inc/anakin",
+  "pinned_commit": "a842fc2f1fe5c22b80cd81e3f0760335ee21ed29",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/Anakin-Inc/anakin.git",
+  "ref_count": 169,
+  "branch_count": 10,
+  "tags": 2,
+  "tag_count": 2,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 108,
+  "legal_files": [
+   "LICENSE",
+   "NOTICE"
+  ],
+  "license_files": [
+   {
+    "path": "NOTICE",
+    "commit": "a842fc2f1fe5c22b80cd81e3f0760335ee21ed29",
+    "bytes": 1029,
+    "sha256": "5ce960934ec679bdaa13a6476dc7b98b4b312c5c8d8e792a82fd5051b0fd33ab"
+   },
+   {
+    "path": "LICENSE",
+    "commit": "a842fc2f1fe5c22b80cd81e3f0760335ee21ed29",
+    "bytes": 34523,
+    "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "c_cpp": [
+    "Makefile"
+   ],
+   "container": [
+    "browser-service/Dockerfile",
+    "docker-compose.yml",
+    "server/Dockerfile"
+   ],
+   "python": [
+    "browser-service/requirements.txt"
+   ],
+   "go": [
+    "server/go.mod"
+   ],
+   "node": [
+    "webapp/package-lock.json",
+    "webapp/package.json"
+   ]
+  },
+  "ecosystems": [
+   "c_cpp",
+   "container",
+   "go",
+   "node",
+   "python"
+  ],
+  "install_hooks_flagged": [
+   "Makefile"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "6a6186e42bbb54707f31ec8c2c7c9e118ef625d3"
+  ],
+  "store_size_mb": 0.8,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "AGPL-3.0"
+  ]
  },
  "github.com/andrewrathbun/dfirartifactmuseum": {
   "id": "github.com/andrewrathbun/dfirartifactmuseum",
@@ -41681,7 +43934,17 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "validated",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:36Z",
+    "note": null
+   }
+  ],
+  "canonical_url": "https://github.com/AndrewRathbun/DFIRArtifactMuseum",
+  "pinned_commit": "b26e860e0168a47870da9ce8e7681b87691c7ab7",
+  "default_branch": "main"
  },
  "github.com/andrewrathbun/dfirmindmaps": {
   "id": "github.com/andrewrathbun/dfirmindmaps",
@@ -41693,7 +43956,70 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:37Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:39Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:41:39Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:41:39Z",
+    "note": "ecosystems=[] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/AndrewRathbun/DFIRMindMaps",
+  "pinned_commit": "98bdad4831fbd2dc01bc46a27e49dd53373656c1",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/AndrewRathbun/DFIRMindMaps.git",
+  "ref_count": 6,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 74,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "98bdad4831fbd2dc01bc46a27e49dd53373656c1",
+    "bytes": 1071,
+    "sha256": "3cd6ea126ce18b06d3499bc71bc67c134afd41db553a8909fddf1e93ffd4256f"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {},
+  "ecosystems": [],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "86a126a4bd787a4f5ac64e491c4cc2ebef36fed3"
+  ],
+  "store_size_mb": 34.0,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/andreyglauzer/vigilantonion": {
   "id": "github.com/andreyglauzer/vigilantonion",
@@ -41705,7 +44031,89 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "needs_review",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:37Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "license status no_license_file: not confirmed open source"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "ecosystems=['python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/andreyglauzer/VigilantOnion",
+  "pinned_commit": "6c98216222e00a47d595fc41d06bf2df1e2ac6da",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/andreyglauzer/VigilantOnion.git",
+  "ref_count": 17,
+  "branch_count": 3,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 32,
+  "legal_files": [],
+  "license_files": [],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "python": [
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "python_requirements": [
+   "beautifulsoup",
+   "bs4==0.0.1",
+   "cachetools==3.1.0",
+   "certifi==2022.12.7",
+   "chardet==3.0.4",
+   "configparser==3.7.3",
+   "gunicorn==19.9.0",
+   "idna==2.8",
+   "lxml==4.9.1",
+   "pyasn1==0.4.5",
+   "pyasn1-modules==0.2.4",
+   "pytz==2018.9",
+   "PyYAML==5.4",
+   "requests==2.21.0",
+   "rsa==4.7",
+   "six==1.12.0",
+   "soupsieve==1.8",
+   "uritemplate==3.0.0",
+   "urllib3"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "eb8c14f17394cb0caa4a913bbed4c4257aac9beb"
+  ],
+  "store_size_mb": 8.0,
+  "lfs_bytes": 0,
+  "license_spdx": [],
+  "review_reasons": [
+   "license: no_license_file"
+  ]
  },
  "github.com/ang13t/satintel": {
   "id": "github.com/ang13t/satintel",
@@ -41717,7 +44125,77 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "needs_review",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:37Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "license status no_license_file: not confirmed open source"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "ecosystems=['go'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/ANG13T/SatIntel",
+  "pinned_commit": "dbd28b5227830ac18abbd87c67a435cceb16bc0f",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/ANG13T/SatIntel.git",
+  "ref_count": 8,
+  "branch_count": 1,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 24,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "dbd28b5227830ac18abbd87c67a435cceb16bc0f",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "go": [
+    "go.mod"
+   ]
+  },
+  "ecosystems": [
+   "go"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "1c4d171095d342dde70514329df955946328f40c"
+  ],
+  "store_size_mb": 4.3,
+  "lfs_bytes": 0,
+  "license_spdx": [],
+  "review_reasons": [
+   "license: no_license_file"
+  ]
  },
  "github.com/anoncatalyst/ominis-osint": {
   "id": "github.com/anoncatalyst/ominis-osint",
@@ -41729,7 +44207,93 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:37Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:39Z",
+    "note": "mirror, 27 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:41:39Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:41:39Z",
+    "note": "ecosystems=['container', 'python'] hooks=2 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/AnonCatalyst/Ominis-OSINT",
+  "pinned_commit": "0cebd2d0508c2c0360304a640037a1151fa2a092",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/AnonCatalyst/Ominis-OSINT.git",
+  "ref_count": 167,
+  "branch_count": 8,
+  "tags": 27,
+  "tag_count": 27,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 129,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "0cebd2d0508c2c0360304a640037a1151fa2a092",
+    "bytes": 1069,
+    "sha256": "d5088400bbe6e71d107c7ddaff0059a5b21261b61c1a89966210101439e115d0"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "container": [
+    "Dockerfile"
+   ],
+   "python": [
+    "requirements.txt",
+    "setup.py"
+   ]
+  },
+  "ecosystems": [
+   "container",
+   "python"
+  ],
+  "install_hooks_flagged": [
+   "install.sh",
+   "setup.py"
+  ],
+  "python_requirements": [
+   "beautifulsoup4==4.15.0",
+   "colorama==0.4.6",
+   "httpx[http2,socks]==0.29.0",
+   "aiohttp==3.14.5",
+   "urllib3==2.8.0",
+   "validators==0.35.0; python_version < \"3.11\"",
+   "validators==0.36.0; python_version >= \"3.11\""
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "1e9a9ad649345b7424e79a169283567a65566187"
+  ],
+  "store_size_mb": 23.6,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "MIT"
+  ]
  },
  "github.com/anssi-fr/adtimeline": {
   "id": "github.com/anssi-fr/adtimeline",
@@ -41741,7 +44305,70 @@
   "source_lists": [
    "list-external-expansion-2026-12.md"
   ],
-  "import_state": "discovered"
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:37Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T04:41:38Z",
+    "note": "ecosystems=[] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/ANSSI-FR/ADTimeline",
+  "pinned_commit": "4982db51fec46c6b0251eb5f5c59af3ee3223140",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/ANSSI-FR/ADTimeline.git",
+  "ref_count": 11,
+  "branch_count": 2,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 40,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "license_files": [
+   {
+    "path": "LICENSE",
+    "commit": "4982db51fec46c6b0251eb5f5c59af3ee3223140",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+   }
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {},
+  "ecosystems": [],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "5437a06767b36a10c610cef64630cad6231def5f"
+  ],
+  "store_size_mb": 1.2,
+  "lfs_bytes": 0,
+  "license_spdx": [
+   "AGPL-3.0"
+  ]
  },
  "github.com/antoniaci/blackbird": {
   "id": "github.com/antoniaci/blackbird",
@@ -41753,7 +44380,95 @@
   "source_lists": [
    "list-owner-message-osint-tools.md"
   ],
-  "import_state": "discovered"
+  "import_state": "needs_review",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T04:41:38Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T04:41:40Z",
+    "note": "mirror, 0 tags, fsck=ok"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:40Z",
+    "note": "license status no_license_file: not confirmed open source"
+   },
+   {
+    "state": "needs_review",
+    "at": "2026-12-08T04:41:40Z",
+    "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/antoniaci/blackbird",
+  "pinned_commit": "471ef970b4cd45378de1270c1b2b06687aa158b7",
+  "default_branch": "main",
+  "store_path": "collection/_store/github.com/antoniaci/blackbird.git",
+  "ref_count": 159,
+  "branch_count": 35,
+  "tags": 0,
+  "tag_count": 0,
+  "commit_count": 1,
+  "integrity": "ok",
+  "integrity_check": "git fsck --full --strict --no-reflogs",
+  "pinned_commit_present": true,
+  "pinned_tree_file_count": 69,
+  "legal_files": [],
+  "license_files": [],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "container": [
+    "Dockerfile"
+   ],
+   "python": [
+    "requirements.txt"
+   ]
+  },
+  "ecosystems": [
+   "container",
+   "python"
+  ],
+  "install_hooks_flagged": [],
+  "python_requirements": [
+   "aiohappyeyeballs==2.6.1",
+   "aiohttp==3.12.13",
+   "aiosignal==1.3.2",
+   "attrs==25.3.0",
+   "certifi==2025.6.15",
+   "chardet==5.2.0",
+   "charset-normalizer==3.4.2",
+   "frozenlist==1.7.0",
+   "idna==3.10",
+   "markdown-it-py==3.0.0",
+   "mdurl==0.1.2",
+   "multidict==6.6.2",
+   "pillow==11.3.0",
+   "propcache==0.3.2",
+   "Pygments==2.19.2",
+   "python-dotenv==1.1.1",
+   "reportlab==4.4.2",
+   "requests==2.32.4",
+   "rich==14.0.0",
+   "urllib3==2.5.0",
+   "yarl==1.20.1"
+  ],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "0ff5526c4da54d94d8516bafabb3a5837f2ecf34"
+  ],
+  "store_size_mb": 15.4,
+  "lfs_bytes": 0,
+  "license_spdx": [],
+  "review_reasons": [
+   "license: no_license_file"
+  ]
  },
  "github.com/apache/nutch": {
   "id": "github.com/apache/nutch",

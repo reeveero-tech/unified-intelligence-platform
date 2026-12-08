@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "2b30d11677e73e09bfab72c479be83f2836da425",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/AgentDeskAI/browser-tools-mcp.git",
+  "store_size_mb": 1.4,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

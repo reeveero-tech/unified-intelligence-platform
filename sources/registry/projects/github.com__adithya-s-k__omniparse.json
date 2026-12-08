@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "9d1ae83c46de777427e67b48f82eaca45ad7994a",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/adithya-s-k/omniparse.git",
+  "store_size_mb": 0.9,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

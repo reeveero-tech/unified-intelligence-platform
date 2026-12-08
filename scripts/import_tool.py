@@ -272,6 +272,19 @@ def main() -> None:
     ap.add_argument("--only")
     ap.add_argument("--workers", type=int, default=6)
     a = ap.parse_args()
+    run_id = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())
+    runs_dir = ROOT / "sources" / "runs"
+    runs_dir.mkdir(parents=True, exist_ok=True)
+    started_at = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    free_gb_start = shutil.disk_usage(STORE.parent if STORE.parent.exists() else ROOT).free / 1e9
+    (runs_dir / f"{run_id}.json").write_text(json.dumps({
+        "run_id": run_id, "status": "running", "started_at": started_at,
+        "importer_commit_sha": subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True,
+                                              text=True).stdout.strip() or None,
+        "arguments": {"batch_size": a.batch_size, "max_batches": a.max_batches, "max_repo_mb": a.max_repo_mb,
+                      "workers": a.workers, "only": a.only},
+        "free_gb_at_start": round(free_gb_start, 1),
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
     index = json.loads((IDX / "source_index.json").read_text())
     val = {json.loads(l)["id"]: json.loads(l) for l in (IDX / "validation.jsonl").read_text().splitlines() if l.strip()}
     meta = json.loads((IDX / "github_metadata.json").read_text()) if (IDX / "github_metadata.json").exists() else {}
@@ -302,7 +315,29 @@ def main() -> None:
         with cf.ThreadPoolExecutor(a.workers) as ex:
             list(ex.map(work, batch))
         log({"batch": b, "projects": batch, "state": "batch_complete"})
-    print(json.dumps({"processed": min(len(pending), a.max_batches * a.batch_size), "remaining": max(0, len(pending) - a.max_batches * a.batch_size)}))
+    done = min(len(pending), a.max_batches * a.batch_size)
+    # a run record per execution: without it nobody can tell which arguments produced which states
+    run = {
+        "run_id": run_id,
+        "status": "finished",
+        "started_at": started_at,
+        "finished_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "importer_commit_sha": subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True,
+                                              text=True).stdout.strip() or None,
+        "arguments": {"batch_size": a.batch_size, "max_batches": a.max_batches, "max_repo_mb": a.max_repo_mb,
+                      "workers": a.workers, "only": a.only},
+        "source_index_sha256": hashlib.sha256((IDX / "source_index.json").read_bytes()).hexdigest(),
+        "pending_at_start": len(pending),
+        "processed": done,
+        "remaining": max(0, len(pending) - done),
+        "free_gb_at_start": round(free_gb_start, 1),
+        "free_gb_at_end": round(shutil.disk_usage(STORE.parent if STORE.parent.exists() else ROOT).free / 1e9, 1),
+        "store_mb_at_end": round(sum(p.stat().st_size for p in STORE.rglob("*") if p.is_file()) / 1e6, 1)
+        if STORE.exists() else 0,
+    }
+    (runs_dir / f"{run_id}.json").write_text(json.dumps(run, ensure_ascii=False, indent=1))
+    print(json.dumps({"run_id": run_id, "processed": done, "remaining": run["remaining"],
+                      "free_gb_after": run["free_gb_at_end"]}))
 
 
 if __name__ == "__main__":

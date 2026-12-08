@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "d689933ff579d839c676c82b231f8e98326c5f04",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/0x4m4/hexstrike-ai.git",
+  "store_size_mb": 11.8,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

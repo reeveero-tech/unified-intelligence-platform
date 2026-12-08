@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "4b05df22fe83e7c709c1b6516747ae07f10a2fcb",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/Agents365-ai/drawio-skill.git",
+  "store_size_mb": 7.4,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "68a818158c673bf320a8569da10a8b979c1d23fe",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/alirezamika/autoscraper.git",
+  "store_size_mb": 0.2,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

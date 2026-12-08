@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "98bdad4831fbd2dc01bc46a27e49dd53373656c1",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/AndrewRathbun/DFIRMindMaps.git",
+  "store_size_mb": 34.0,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

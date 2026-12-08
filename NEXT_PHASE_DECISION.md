@@ -16,14 +16,19 @@
 1. **P0-01 durable artifact store — blocked on infrastructure.** No object store, no credentials, no restore target.
    `MIRROR_LOCKFILE.json` is the schema the durable job will consume. Needs: an S3/MinIO endpoint + credentials, and a
    clean worker for the restore test.
-2. **P0-02 full import — not done.** 472 `discovered` remain. Importing them needs disk (18 GB free here) and hours;
-   it is a batch job, not a code change. The state machine and resumability exist; the capacity decision is yours.
+2. **P0-02 full import — partly done, then capacity stopped it.** 437 `discovered` + 208 deferred-by-size remain.
+   Measured on this host: 34 mirrors in 4 minutes at 6 workers, 2.59 GB for that sample (~76 MB each). The remaining set
+   needs ≈33 GB against 16 GB free — so it cannot finish here whatever the batch size. Each run now writes
+   `sources/runs/<run_id>.json` with its arguments and free-space readings.
 3. **P0-04 three failed submodules — not retried.** They need a larger temp volume (`tmp_pack` failures) and, for
    `SAST-Core`, an authorised credential. Until then their parents will now land in `partial_submodules` instead of
    silently reaching `dependencies_analyzed`.
 4. **P1-01 branch protection / required checks — not done.** This needs repository admin rights that the credential
    available to me does not have. Someone with admin must enable it after the first workflow run appears.
-5. **P1-08 first real external adapter — not started.** It requires a hardened runner plus the egress proxy wired
+5. **Per-record triage is now published** (`EXCLUSIONS.csv`, `NEEDS_REVIEW.csv`): 15 non-repository sources, 19
+   archived upstreams, 6 confirmed 404, 11 rejected, and `needs_review` split into 208 capacity / 33 license /
+   1 transient clone failure. No current source is left with an unexplained state.
+6. **P1-08 first real external adapter — not started.** It requires a hardened runner plus the egress proxy wired
    into the tool worker's network namespace; the sandbox here has no Docker daemon, so isolation cannot be tested.
    Writing an adapter I cannot run would violate the "no ready without evidence" rule you set.
 6. **P1-02 CI run — not yet.** The workflow has never executed: it was moved into place in this change. The first

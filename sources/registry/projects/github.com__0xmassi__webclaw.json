@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "ebfdf51afd61751db4948fe0f182104b95b9dc20",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/0xMassi/webclaw.git",
+  "store_size_mb": 11.7,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

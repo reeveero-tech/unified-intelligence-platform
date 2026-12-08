@@ -23,12 +23,12 @@
   ]
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "needs_review",
+  "pinned_commit": "df63e84e22a7dac341aca7e8bd0723e8602c04c6",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/0x5477/Ingram-Pro.git",
+  "store_size_mb": 0.1,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

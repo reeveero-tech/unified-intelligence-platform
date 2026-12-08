@@ -23,12 +23,12 @@
   ]
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "needs_review",
+  "pinned_commit": "da00c6df124ca41a034719fa6c42ed813312e4b5",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/agordon/iOS_backup_decode.git",
+  "store_size_mb": 0.0,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -1,9 +1,9 @@
 {
- "snapshot_id": "5e69faebe74af2bb",
- "generated_at": "2026-12-08T01:39:45Z",
+ "snapshot_id": "7ccbf4bbcf53e703",
+ "generated_at": "2026-12-08T04:41:54Z",
  "source_index_sha256": "07abc456f64641d67320d2d49ce1a62fa65faf1a1d4dbe390d66f5fedd2192c5",
  "validation_sha256": "d5e0ea96829941478b109e78f624b3c566cddb77de1bf1d89ab76624bd955001",
- "registry_sha256": "018dbc82120833986a850b7a99cf9a882c078f80cc7baf87b55d83c4621c2472",
+ "registry_sha256": "19597e773575f3959c62e01256e65f071a4f21f1287b8bfa782684e10c22d5eb",
  "checks": {
   "index_records": 1067,
   "inventory_records": 1067,
@@ -14,12 +14,13 @@
   "legacy_registry_records": 11
  },
  "import_state_counts": {
-  "dependencies_analyzed": 350,
-  "discovered": 472,
-  "needs_review": 234,
-  "rejected": 11
+  "dependencies_analyzed": 376,
+  "discovered": 437,
+  "needs_review": 242,
+  "rejected": 11,
+  "validated": 1
  },
- "mirrors_recorded": 375,
+ "mirrors_recorded": 409,
  "mirrors_present_in_repo": 0,
  "ready_external": 0,
  "assertions": {
@@ -41,5 +42,10 @@
   "github.com/onvif/onvif-device-manager",
   "github.com/quarkslab/quarklysis",
   "github.com/shinobi-systems/shinobi"
- ]
+ ],
+ "exclusions_by_class": {
+  "not_a_git_repository": 15,
+  "archived_upstream": 19,
+  "unavailable_404": 6
+ }
 }

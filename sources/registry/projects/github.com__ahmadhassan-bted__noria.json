@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "b519ca018ac614ba3b7f9bcc6e0b03dddae0d5aa",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/AhmadHassan-BTed/Noria.git",
+  "store_size_mb": 22.4,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

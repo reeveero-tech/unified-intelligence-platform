@@ -2028,3 +2028,147 @@
 {"id": "github.com/0xrawsec/whids", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T00:56:30Z"}
 {"id": "github.com/0xrawsec/whids", "state": "dependencies_analyzed", "note": "ecosystems=['go'] hooks=0 secrets=0", "at": "2026-12-08T00:56:30Z"}
 {"batch": 0, "projects": ["github.com/0xrawsec/whids"], "state": "batch_complete", "at": "2026-12-08T00:56:30Z"}
+{"id": "github.com/0x4m4/hexstrike-ai", "state": "validated", "note": null, "at": "2026-12-08T04:37:17Z"}
+{"id": "github.com/0x5477/ingram-pro", "state": "validated", "note": null, "at": "2026-12-08T04:37:17Z"}
+{"id": "github.com/0xayb3rk/torscraper", "state": "validated", "note": null, "at": "2026-12-08T04:37:17Z"}
+{"id": "github.com/0xinfection/tidos-framework", "state": "validated", "note": null, "at": "2026-12-08T04:37:17Z"}
+{"id": "github.com/0xjacky/nginx-ui", "state": "validated", "note": null, "at": "2026-12-08T04:37:17Z"}
+{"id": "github.com/0xmassi/webclaw", "state": "validated", "note": null, "at": "2026-12-08T04:37:17Z"}
+{"id": "github.com/0x5477/ingram-pro", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:37:17Z"}
+{"id": "github.com/0x5477/ingram-pro", "state": "needs_review", "note": "license status no_license_file: not confirmed open source", "at": "2026-12-08T04:37:17Z"}
+{"id": "github.com/0x5477/ingram-pro", "state": "needs_review", "note": "ecosystems=['python'] hooks=0 secrets=0", "at": "2026-12-08T04:37:17Z"}
+{"id": "github.com/0xsobky/hackvault", "state": "validated", "note": null, "at": "2026-12-08T04:37:17Z"}
+{"id": "github.com/0xayb3rk/torscraper", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:37:18Z"}
+{"id": "github.com/0xayb3rk/torscraper", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:37:18Z"}
+{"id": "github.com/0xayb3rk/torscraper", "state": "dependencies_analyzed", "note": "ecosystems=['go'] hooks=0 secrets=0", "at": "2026-12-08T04:37:18Z"}
+{"id": "github.com/1panel-dev/maxkb", "state": "validated", "note": null, "at": "2026-12-08T04:37:18Z"}
+{"id": "github.com/0xsobky/hackvault", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:37:18Z"}
+{"id": "github.com/0xsobky/hackvault", "state": "needs_review", "note": "license status no_license_file: not confirmed open source", "at": "2026-12-08T04:37:18Z"}
+{"id": "github.com/0xsobky/hackvault", "state": "needs_review", "note": "ecosystems=[] hooks=0 secrets=0", "at": "2026-12-08T04:37:18Z"}
+{"id": "github.com/3441293738/creatorhub", "state": "validated", "note": null, "at": "2026-12-08T04:37:18Z"}
+{"id": "github.com/0xmassi/webclaw", "state": "imported", "note": "mirror, 86 tags, fsck=ok", "at": "2026-12-08T04:37:19Z"}
+{"id": "github.com/0x4m4/hexstrike-ai", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:37:19Z"}
+{"id": "github.com/0x4m4/hexstrike-ai", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:37:19Z"}
+{"id": "github.com/0x4m4/hexstrike-ai", "state": "dependencies_analyzed", "note": "ecosystems=['python'] hooks=0 secrets=0", "at": "2026-12-08T04:37:19Z"}
+{"id": "github.com/0xmassi/webclaw", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T04:37:19Z"}
+{"id": "github.com/0xmassi/webclaw", "state": "dependencies_analyzed", "note": "ecosystems=['container', 'node', 'python', 'rust'] hooks=0 secrets=0", "at": "2026-12-08T04:37:19Z"}
+{"id": "github.com/6abd/horus", "state": "validated", "note": null, "at": "2026-12-08T04:37:19Z"}
+{"id": "github.com/abrignoni/ileapp", "state": "needs_review", "note": "repository ~332 MB exceeds this host's per-repo cap 150 MB; deferred", "at": "2026-12-08T04:37:19Z"}
+{"id": "github.com/activepieces/activepieces", "state": "validated", "note": null, "at": "2026-12-08T04:37:20Z"}
+{"id": "github.com/6abd/horus", "state": "imported", "note": "mirror, 8 tags, fsck=ok", "at": "2026-12-08T04:37:20Z"}
+{"id": "github.com/6abd/horus", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T04:37:20Z"}
+{"id": "github.com/6abd/horus", "state": "dependencies_analyzed", "note": "ecosystems=['python'] hooks=0 secrets=0", "at": "2026-12-08T04:37:20Z"}
+{"id": "github.com/0xinfection/tidos-framework", "state": "imported", "note": "mirror, 21 tags, fsck=ok", "at": "2026-12-08T04:37:20Z"}
+{"id": "github.com/0xinfection/tidos-framework", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T04:37:20Z"}
+{"id": "github.com/0xinfection/tidos-framework", "state": "dependencies_analyzed", "note": "ecosystems=['container', 'python'] hooks=0 secrets=1", "at": "2026-12-08T04:37:20Z"}
+{"id": "github.com/3441293738/creatorhub", "state": "imported", "note": "mirror, 23 tags, fsck=ok", "at": "2026-12-08T04:37:22Z"}
+{"id": "github.com/3441293738/creatorhub", "state": "needs_review", "note": "license status unrecognized: not confirmed open source", "at": "2026-12-08T04:37:22Z"}
+{"id": "github.com/3441293738/creatorhub", "state": "needs_review", "note": "ecosystems=['node', 'python'] hooks=0 secrets=0", "at": "2026-12-08T04:37:22Z"}
+{"id": "github.com/1panel-dev/maxkb", "state": "imported", "note": "mirror, 78 tags, fsck=ok", "at": "2026-12-08T04:37:31Z"}
+{"id": "github.com/1panel-dev/maxkb", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T04:37:32Z"}
+{"id": "github.com/1panel-dev/maxkb", "state": "dependencies_analyzed", "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=0", "at": "2026-12-08T04:37:32Z"}
+{"id": "github.com/0xjacky/nginx-ui", "state": "imported", "note": "mirror, 242 tags, fsck=ok", "at": "2026-12-08T04:37:35Z"}
+{"id": "github.com/0xjacky/nginx-ui", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T04:37:36Z"}
+{"id": "github.com/0xjacky/nginx-ui", "state": "dependencies_analyzed", "note": "ecosystems=['c_cpp', 'container', 'go', 'node'] hooks=1 secrets=0", "at": "2026-12-08T04:37:36Z"}
+{"id": "github.com/abrignoni/ileapp", "state": "needs_review", "note": "repository ~332 MB exceeds this host's per-repo cap 200 MB; deferred", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/adithya-s-k/omniparse", "state": "validated", "note": null, "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/aegisceo/phone-osint-framework", "state": "validated", "note": null, "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/agentdeskai/browser-tools-mcp", "state": "validated", "note": null, "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/agordon/ios_backup_decode", "state": "validated", "note": null, "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/agents365-ai/drawio-skill", "state": "validated", "note": null, "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/adithya-s-k/omniparse", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/agordon/ios_backup_decode", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/adithya-s-k/omniparse", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/adithya-s-k/omniparse", "state": "dependencies_analyzed", "note": "ecosystems=['container', 'python'] hooks=0 secrets=0", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/agordon/ios_backup_decode", "state": "needs_review", "note": "license status no_license_file: not confirmed open source", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/agordon/ios_backup_decode", "state": "needs_review", "note": "ecosystems=[] hooks=0 secrets=0", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/ahmadhassan-bted/noria", "state": "validated", "note": null, "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/ahmadhassan-bted/silentsniffer", "state": "validated", "note": null, "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/agents365-ai/drawio-skill", "state": "imported", "note": "mirror, 48 tags, fsck=ok", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/agents365-ai/drawio-skill", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/agents365-ai/drawio-skill", "state": "dependencies_analyzed", "note": "ecosystems=[] hooks=0 secrets=0", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/aegisceo/phone-osint-framework", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/ahmia/ahmia-crawler", "state": "validated", "note": null, "at": "2026-12-08T04:38:26Z"}
+{"id": "github.com/agentdeskai/browser-tools-mcp", "state": "imported", "note": "mirror, 7 tags, fsck=ok", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/aegisceo/phone-osint-framework", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/aegisceo/phone-osint-framework", "state": "dependencies_analyzed", "note": "ecosystems=['python'] hooks=0 secrets=0", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/ahmyth/ahmyth-android-rat", "state": "validated", "note": null, "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/agentdeskai/browser-tools-mcp", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/agentdeskai/browser-tools-mcp", "state": "dependencies_analyzed", "note": "ecosystems=['node'] hooks=0 secrets=2", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/aim-uofa/adelaidet", "state": "validated", "note": null, "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/ahmia/ahmia-crawler", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/ahmadhassan-bted/silentsniffer", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/ahmia/ahmia-crawler", "state": "license_verified", "note": "BSD-3-Clause", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/ahmia/ahmia-crawler", "state": "dependencies_analyzed", "note": "ecosystems=['python'] hooks=0 secrets=0", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/airbytehq/airbyte", "state": "needs_review", "note": "repository ~697 MB exceeds this host's per-repo cap 200 MB; deferred", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/al-255/awesome-camera-hacking", "state": "validated", "note": null, "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/ahmadhassan-bted/silentsniffer", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/ahmadhassan-bted/silentsniffer", "state": "dependencies_analyzed", "note": "ecosystems=['node'] hooks=0 secrets=0", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/alectrocute/ipcrawl", "state": "validated", "note": null, "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/aim-uofa/adelaidet", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/aim-uofa/adelaidet", "state": "license_verified", "note": "BSD-2-Clause", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/aim-uofa/adelaidet", "state": "dependencies_analyzed", "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=1 secrets=0", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/al-255/awesome-camera-hacking", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/al-255/awesome-camera-hacking", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/al-255/awesome-camera-hacking", "state": "dependencies_analyzed", "note": "ecosystems=[] hooks=0 secrets=0", "at": "2026-12-08T04:38:27Z"}
+{"id": "github.com/alectrocute/ipcrawl", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:38:28Z"}
+{"id": "github.com/alectrocute/ipcrawl", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:38:28Z"}
+{"id": "github.com/alectrocute/ipcrawl", "state": "dependencies_analyzed", "note": "ecosystems=['node'] hooks=1 secrets=0", "at": "2026-12-08T04:38:28Z"}
+{"id": "github.com/ahmadhassan-bted/noria", "state": "imported", "note": "mirror, 1 tags, fsck=ok", "at": "2026-12-08T04:38:28Z"}
+{"id": "github.com/ahmadhassan-bted/noria", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:38:28Z"}
+{"id": "github.com/ahmadhassan-bted/noria", "state": "dependencies_analyzed", "note": "ecosystems=['c_cpp', 'container', 'node', 'python'] hooks=2 secrets=0", "at": "2026-12-08T04:38:28Z"}
+{"id": "github.com/ahmyth/ahmyth-android-rat", "state": "imported", "note": "mirror, 1 tags, fsck=ok", "at": "2026-12-08T04:38:30Z"}
+{"id": "github.com/ahmyth/ahmyth-android-rat", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T04:38:33Z"}
+{"id": "github.com/ahmyth/ahmyth-android-rat", "state": "dependencies_analyzed", "note": "ecosystems=['java', 'node'] hooks=0 secrets=0", "at": "2026-12-08T04:38:33Z"}
+{"id": "github.com/activepieces/activepieces", "state": "imported", "note": "mirror, 416 tags, fsck=ok", "at": "2026-12-08T04:41:30Z"}
+{"id": "github.com/activepieces/activepieces", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:41:36Z"}
+{"id": "github.com/activepieces/activepieces", "state": "dependencies_analyzed", "note": "ecosystems=['container', 'node'] hooks=1 secrets=3", "at": "2026-12-08T04:41:36Z"}
+{"batch": 0, "projects": ["github.com/abrignoni/ileapp", "github.com/activepieces/activepieces", "github.com/adithya-s-k/omniparse", "github.com/aegisceo/phone-osint-framework", "github.com/agentdeskai/browser-tools-mcp", "github.com/agents365-ai/drawio-skill", "github.com/agordon/ios_backup_decode", "github.com/ahmadhassan-bted/noria", "github.com/ahmadhassan-bted/silentsniffer", "github.com/ahmia/ahmia-crawler", "github.com/ahmyth/ahmyth-android-rat", "github.com/aim-uofa/adelaidet", "github.com/airbytehq/airbyte", "github.com/al-255/awesome-camera-hacking", "github.com/alectrocute/ipcrawl"], "state": "batch_complete", "at": "2026-12-08T04:41:36Z"}
+{"id": "github.com/alirezamika/autoscraper", "state": "validated", "note": null, "at": "2026-12-08T04:41:36Z"}
+{"id": "github.com/alexx-cyber3/numberinfo", "state": "validated", "note": null, "at": "2026-12-08T04:41:36Z"}
+{"id": "github.com/all-hands-ai/openhands", "state": "needs_review", "note": "repository ~721 MB exceeds this host's per-repo cap 200 MB; deferred", "at": "2026-12-08T04:41:36Z"}
+{"id": "github.com/alpkeskin/mosint", "state": "validated", "note": null, "at": "2026-12-08T04:41:36Z"}
+{"id": "github.com/alw1ez/pano", "state": "validated", "note": null, "at": "2026-12-08T04:41:36Z"}
+{"id": "github.com/anakin-inc/anakin", "state": "validated", "note": null, "at": "2026-12-08T04:41:36Z"}
+{"id": "github.com/andrewrathbun/dfirartifactmuseum", "state": "validated", "note": null, "at": "2026-12-08T04:41:36Z"}
+{"id": "github.com/alirezamika/autoscraper", "state": "imported", "note": "mirror, 16 tags, fsck=ok", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alexx-cyber3/numberinfo", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alirezamika/autoscraper", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alirezamika/autoscraper", "state": "dependencies_analyzed", "note": "ecosystems=['python'] hooks=1 secrets=0", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/andrewrathbun/dfirmindmaps", "state": "validated", "note": null, "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alexx-cyber3/numberinfo", "state": "license_verified", "note": "LGPL-2.1", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alexx-cyber3/numberinfo", "state": "dependencies_analyzed", "note": "ecosystems=[] hooks=0 secrets=0", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alw1ez/pano", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/andreyglauzer/vigilantonion", "state": "validated", "note": null, "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alpkeskin/mosint", "state": "imported", "note": "mirror, 8 tags, fsck=ok", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alw1ez/pano", "state": "needs_review", "note": "license status unrecognized: not confirmed open source", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alw1ez/pano", "state": "needs_review", "note": "ecosystems=['python'] hooks=0 secrets=0", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/ang13t/satintel", "state": "validated", "note": null, "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alpkeskin/mosint", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/alpkeskin/mosint", "state": "dependencies_analyzed", "note": "ecosystems=['container', 'go'] hooks=0 secrets=0", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/anoncatalyst/ominis-osint", "state": "validated", "note": null, "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/anakin-inc/anakin", "state": "imported", "note": "mirror, 2 tags, fsck=ok", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/anakin-inc/anakin", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/anakin-inc/anakin", "state": "dependencies_analyzed", "note": "ecosystems=['c_cpp', 'container', 'go', 'node', 'python'] hooks=1 secrets=0", "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/anssi-fr/adtimeline", "state": "validated", "note": null, "at": "2026-12-08T04:41:37Z"}
+{"id": "github.com/ang13t/satintel", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/ang13t/satintel", "state": "needs_review", "note": "license status no_license_file: not confirmed open source", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/ang13t/satintel", "state": "needs_review", "note": "ecosystems=['go'] hooks=0 secrets=0", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/anssi-fr/adtimeline", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/andreyglauzer/vigilantonion", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/antoniaci/blackbird", "state": "validated", "note": null, "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/anssi-fr/adtimeline", "state": "license_verified", "note": "AGPL-3.0", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/anssi-fr/adtimeline", "state": "dependencies_analyzed", "note": "ecosystems=[] hooks=0 secrets=0", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/apache/airflow", "state": "needs_review", "note": "repository ~823 MB exceeds this host's per-repo cap 200 MB; deferred", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/apache/beam", "state": "needs_review", "note": "repository ~1115 MB exceeds this host's per-repo cap 200 MB; deferred", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/andreyglauzer/vigilantonion", "state": "needs_review", "note": "license status no_license_file: not confirmed open source", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/andreyglauzer/vigilantonion", "state": "needs_review", "note": "ecosystems=['python'] hooks=0 secrets=0", "at": "2026-12-08T04:41:38Z"}
+{"id": "github.com/anoncatalyst/ominis-osint", "state": "imported", "note": "mirror, 27 tags, fsck=ok", "at": "2026-12-08T04:41:39Z"}
+{"id": "github.com/andrewrathbun/dfirmindmaps", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:41:39Z"}
+{"id": "github.com/anoncatalyst/ominis-osint", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:41:39Z"}
+{"id": "github.com/anoncatalyst/ominis-osint", "state": "dependencies_analyzed", "note": "ecosystems=['container', 'python'] hooks=2 secrets=0", "at": "2026-12-08T04:41:39Z"}
+{"id": "github.com/andrewrathbun/dfirmindmaps", "state": "license_verified", "note": "MIT", "at": "2026-12-08T04:41:39Z"}
+{"id": "github.com/andrewrathbun/dfirmindmaps", "state": "dependencies_analyzed", "note": "ecosystems=[] hooks=0 secrets=0", "at": "2026-12-08T04:41:39Z"}
+{"id": "github.com/antoniaci/blackbird", "state": "imported", "note": "mirror, 0 tags, fsck=ok", "at": "2026-12-08T04:41:40Z"}
+{"id": "github.com/antoniaci/blackbird", "state": "needs_review", "note": "license status no_license_file: not confirmed open source", "at": "2026-12-08T04:41:40Z"}
+{"id": "github.com/antoniaci/blackbird", "state": "needs_review", "note": "ecosystems=['container', 'python'] hooks=0 secrets=0", "at": "2026-12-08T04:41:40Z"}

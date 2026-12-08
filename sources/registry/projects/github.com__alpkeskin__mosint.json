@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "dd331ba3df1e60b27bc80fdbe6e15cd91804a113",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/alpkeskin/mosint.git",
+  "store_size_mb": 0.8,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

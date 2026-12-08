@@ -25,12 +25,12 @@
   ]
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "needs_review",
+  "pinned_commit": "dbd28b5227830ac18abbd87c67a435cceb16bc0f",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/ANG13T/SatIntel.git",
+  "store_size_mb": 4.3,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

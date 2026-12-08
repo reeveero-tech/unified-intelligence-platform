@@ -23,12 +23,12 @@
   ]
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "needs_review",
+  "pinned_commit": "471ef970b4cd45378de1270c1b2b06687aa158b7",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/antoniaci/blackbird.git",
+  "store_size_mb": 15.4,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

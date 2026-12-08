@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "9fcee8fcfe0df6a0f3c5c3b09570ac3d21c6cd85",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/ahmia/ahmia-crawler.git",
+  "store_size_mb": 0.5,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

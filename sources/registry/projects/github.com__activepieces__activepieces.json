@@ -23,12 +23,12 @@
   "issues": []
  },
  "import": {
-  "state": "discovered",
-  "pinned_commit": null,
-  "pinned_commit_present": null,
-  "store_path": null,
-  "store_size_mb": null,
-  "integrity": null,
+  "state": "dependencies_analyzed",
+  "pinned_commit": "6ca2e085901c7193666a799147d7460aeea4b968",
+  "pinned_commit_present": true,
+  "store_path": "collection/_store/github.com/activepieces/activepieces.git",
+  "store_size_mb": 1511.5,
+  "integrity": "ok",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,
