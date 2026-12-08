@@ -10,5 +10,12 @@ __pycache__/
 .pytest_cache/
 *.tsbuildinfo
 
+# local virtualenvs (developer/agent environments - never part of the repository)
+.venv/
+venv/
+.venv*/
+*.egg-info/
+dump.rdb
+
 # upstream mirrors (source store) - restored by scripts/import_tool.py from registry pins
 collection/_store/

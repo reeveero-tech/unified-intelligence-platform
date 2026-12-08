@@ -9,218 +9,6 @@
    "description": "Copy to .env and fill in. Never commit .env. There are deliberately no working defaults."
   },
   {
-   "path": ".git/COMMIT_EDITMSG",
-   "description": "Phase 3: source registry 600 -> 1067 verified, fix rate-limit false negatives"
-  },
-  {
-   "path": ".git/HEAD",
-   "description": "ref: refs/heads/main"
-  },
-  {
-   "path": ".git/config",
-   "description": "[core]"
-  },
-  {
-   "path": ".git/description",
-   "description": "Unnamed repository; edit this file 'description' to name the repository."
-  },
-  {
-   "path": ".git/hooks/applypatch-msg.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/commit-msg.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/fsmonitor-watchman.sample",
-   "description": "usr/bin/perl"
-  },
-  {
-   "path": ".git/hooks/post-update.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-applypatch.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-commit.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-merge-commit.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-push.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-rebase.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-receive.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/prepare-commit-msg.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/push-to-checkout.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/sendemail-validate.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/update.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/index",
-   "description": "DIRC\u0000\u0000\u0000\u0002\u0000\u0000\u0005rk\u0017TT\u0016k\u0017TT\u0016\u0000\u0000 \u0000\u000e\"\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0003\u0000\u0000\u0000}\u001f\u0006PXh귓uJVxKM\u0000"
-  },
-  {
-   "path": ".git/info/exclude",
-   "description": "git ls-files --others --exclude-from=.git/info/exclude"
-  },
-  {
-   "path": ".git/logs/HEAD",
-   "description": "0000000000000000000000000000000000000000 7377af53ed538b5f7e8e96c477fa44d09c71cba2 genspark_dev <genspark_dev@genspark.ai> 1796691028 +0000\tclone: from https://g"
-  },
-  {
-   "path": ".git/logs/refs/heads/main",
-   "description": "0000000000000000000000000000000000000000 7377af53ed538b5f7e8e96c477fa44d09c71cba2 genspark_dev <genspark_dev@genspark.ai> 1796691028 +0000\tclone: from https://g"
-  },
-  {
-   "path": ".git/logs/refs/remotes/origin/HEAD",
-   "description": "0000000000000000000000000000000000000000 7377af53ed538b5f7e8e96c477fa44d09c71cba2 genspark_dev <genspark_dev@genspark.ai> 1796691028 +0000\tclone: from https://g"
-  },
-  {
-   "path": ".git/logs/refs/remotes/origin/main",
-   "description": "7377af53ed538b5f7e8e96c477fa44d09c71cba2 2a880c840fc7e102242f76cc63e3bb2be446019e genspark_dev <genspark_dev@genspark.ai> 1796691368 +0000\tupdate by push"
-  },
-  {
-   "path": ".git/objects/00/5e9fef7b1d16c701ba4f5eb7d3b3a5f1bc2efe",
-   "description": "x\u0001+)JMU063e040031QHI,.L/(JM.)+d(Ru\u0010e/y\u0014f"
-  },
-  {
-   "path": ".git/objects/01/df8bbe657f742cf35e15465647ab09a8419657",
-   "description": "x\u0001+)JMU065c040031Q\brutuMax]\u0017|\u0012qni\u0001\u0013\u0003 PKI`ْ>\\֏\u001b"
-  },
-  {
-   "path": ".git/objects/0b/b3857213c552b16832cce48f5451d163d9f3c7",
-   "description": "x\u0001՝Ks"
-  },
-  {
-   "path": ".git/objects/1d/cdc7f5e9221217e247b446c953dcd659eb2621",
-   "description": "x\u0001Ys\u0011"
-  },
-  {
-   "path": ".git/objects/21/237a178461b28733506b65063a5171e29208be",
-   "description": "x\u0001+)JMU40a040031QKON-L/Je\u0016vzDƫߗzU{)L+KH-Ie|ʹz\u001a1>3+\u0005SY\u00025uw5vݩ\u0013CU9\u00069{x:\u0006{Fe\u001517)ǎ\u0014\u001fdE/7Flz[qۏ}nv\u0018͡|\u0013S2NB9Pjy[ll~\trutu\u0005\u0019o\u0006W\u001fW.9Yq\t\u0013\u0003 PHJ\u0004\u0006S"
-  },
-  {
-   "path": ".git/objects/2a/880c840fc7e102242f76cc63e3bb2be446019e",
-   "description": "x\u0001TKs\"7\u0010Ι_G<\u0001J%1Ujs\u0012R\u000f("
-  },
-  {
-   "path": ".git/objects/33/27e088dc4667d92bc44ec95ceafd4785405c66",
-   "description": "x\u0001+)JMU00`040031Qp"
-  },
-  {
-   "path": ".git/objects/41/1e71b2f8449c9220e5eb87d19d64ab417e8d16",
-   "description": "x\u0001Un0\u0010E+,5\u0002_\u0013b<\u001fJPM *9s|g8?\u0016\u0007_~sA\u0003ZfQ^"
-  },
-  {
-   "path": ".git/objects/46/03aad429e9c628450113c850dfaad06b5d3c44",
-   "description": "x\u0001ԽYw\u001bG]M4\u0007JrTeY~-ww}o^Z1%&DaD>\u0018\b\t2$"
-  },
-  {
-   "path": ".git/objects/48/ae5ff2ec03039339de8c38b38a153bb45e0288",
-   "description": "x\u0001}˒Fӝ\u00147\u0002S}\u001bw"
-  },
-  {
-   "path": ".git/objects/63/bbc2dac950614d7c19506e0bcf27e07191d3d1",
-   "description": "x\u0001+)JMU020f040031Q(I-.OM/J-./(ʯ+djai;;^CV[_T\u0012_Y"
-  },
-  {
-   "path": ".git/objects/6c/b46bef5718daf8f7b02ae380bfe0e2fc2a8fde",
-   "description": "x\u0001+)JMU056g040031QH)-LN,I-*cvݶgmy&J&ݙI\u001aR\u0014\u0006(o3Ty5F,\"+w3K2JsSK\u0012S\u0012K\u0012!N~7no9\u0017\u0013ģ"
-  },
-  {
-   "path": ".git/objects/7b/60bff4b6da2d366d2dbf53a540dbc15dbb2543",
-   "description": "x\u0001+)JMU047d040031Q,.530-(JM.)MaX\u0017"
-  },
-  {
-   "path": ".git/objects/96/045af5905a8c99678d41f76cb08632629f03b8",
-   "description": "x\u0001\\n"
-  },
-  {
-   "path": ".git/objects/97/a3132c9870b58ac789373f6bcf08c6017f8063",
-   "description": "x\u0001Yn\u0015_A \\-?:;,$w7&\b\u001a%$EV\u0011ER\u000ff\u0000,\u0006f0H6\u0013ornQda[&Ϲ:u_\u001a'f"
-  },
-  {
-   "path": ".git/objects/9f/0e4d2702650d67e666890331fe0eb97ad0adcb",
-   "description": "x\u0001Zr۸\u0015o=\u0005ʝtFd'6ڪ\u0019ǫ$q"
-  },
-  {
-   "path": ".git/objects/bf/5f4d4f3391b26887f8b8644f7baff3e199073c",
-   "description": "x\u0001՝r#G}=OQ!=l\u0000/-)&-&dc\t4\b\u0014ɚ\u0006Q\u0018\u0014"
-  },
-  {
-   "path": ".git/objects/c6/5c6deda35a4be5bf99b2d2e792a7b23726b815",
-   "description": "x\u0001+)JMU07`040031Qp"
-  },
-  {
-   "path": ".git/objects/d1/2de3a6342a0b22a2b448171f38a9bb68cb2cee",
-   "description": "x\u0001}]S"
-  },
-  {
-   "path": ".git/objects/db/e162ece3dad332733e8362f1ca33339fccb735",
-   "description": "x\u0001ĽisH{?էs͆"
-  },
-  {
-   "path": ".git/objects/e2/3eb3e60fe92e4d62b9321dead0598b36e92bb6",
-   "description": "x\u0001+)JMU041b01\u0000\u0002Ĕ\"}R\u0006_6c\u0015+׎_7E\u0019%%E"
-  },
-  {
-   "path": ".git/objects/e3/1e3a555591516b55718e8290f91ba576de7b25",
-   "description": "x\u0001+)JMU041e040031QHK+I-.+dxA*u]{Z\u0003\u0013\u0003 P+IM/J,cT'[]w*_LT"
-  },
-  {
-   "path": ".git/objects/pack/pack-c6db07d2d84964302cff9bd2a567461b7a41a300.idx",
-   "description": "tOc\u0000\u0000\u0000\u0002\u0000\u0000\u0000"
-  },
-  {
-   "path": ".git/objects/pack/pack-c6db07d2d84964302cff9bd2a567461b7a41a300.pack",
-   "description": "PACK\u0000\u0000\u0000\u0002\u0000\u0000\u0007\u0015\u0015x[N0\u0014Yy9Ph\u0018\u0006LBi\u0007\u0002%Ad\u0016|7\u0017I\u0000UlaZ}]\u0003kYf\u0007[Z-s[6a\u00130(_u\u000e6nX\u0019t7v\u0018oV=d/ܖh="
-  },
-  {
-   "path": ".git/objects/pack/pack-c6db07d2d84964302cff9bd2a567461b7a41a300.rev",
-   "description": "RIDX\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\u0000\u0000\u0003\u0013\u0000\u0000\u0000\u0000\u0000\u0003q\u0000\u0000\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001$\u0000\u0000\u0005\u0000\u0000\u0004\u0000\u0000\u0006\u0000\u0000\u0004\u0000\u0000\u0000\u0005G\u0000\u0000\u0005C\u0000\u0000\u0004\u0000\u0000\u0005/\u0000\u0000\u0001\u0000\u0000\u0004\u0018\u0000\u0000\u00022\u0000\u0000\u0001\u0000\u0000\u0006\u0000\u0000\u0004\u0000\u0000\u0005\u0000\u0000\u0006\u0000\u0000\u0000\u0016\u0000\u0000\u0005\u0000\u0000\u0001\u0000\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000}\u0000\u0000\u0002\u0000\u0000\u0002 \u0000\u0000\u0005\u0000\u0000\u0001\u0000\u0000\u0003d\u0000\u0000\u0004\u0000\u0000\u0002&\u0000\u0000\u0000\u0013\u0000\u0000\u0005\u0000\u0000\u0003\u0004\u0000\u0000\u0003\u0000\u0000\u00026\u0000\u0000\u0002_\u0000\u0000\u0002"
-  },
-  {
-   "path": ".git/packed-refs",
-   "description": "pack-refs with: peeled fully-peeled sorted"
-  },
-  {
-   "path": ".git/refs/heads/main",
-   "description": "2a880c840fc7e102242f76cc63e3bb2be446019e"
-  },
-  {
-   "path": ".git/refs/remotes/origin/HEAD",
-   "description": "ref: refs/remotes/origin/main"
-  },
-  {
-   "path": ".git/refs/remotes/origin/main",
-   "description": "2a880c840fc7e102242f76cc63e3bb2be446019e"
-  },
-  {
    "path": ".gitignore",
    "description": "Ignore runtime data, envs, build output and secrets"
   },
@@ -347,6 +135,50 @@
   {
    "path": "backend/app/core/user_management.py",
    "description": "CRUD for users, roles and memberships."
+  },
+  {
+   "path": "backend/app/data/__init__.py",
+   "description": "Package: data. See docs/architecture/COMPONENTS_OVERVIEW.md#data. Modules: ingestion, normalization, validation, transformation, entity_extraction, entity_resol"
+  },
+  {
+   "path": "backend/app/data/deduplication.py",
+   "description": "Exact and fuzzy dedup of records and artifacts (content hashes)."
+  },
+  {
+   "path": "backend/app/data/entity_extraction.py",
+   "description": "Extracts typed entities (person, username, email, phone, domain, IP, location, image) from records."
+  },
+  {
+   "path": "backend/app/data/entity_resolution.py",
+   "description": "Merges candidates into canonical entities with confidence scores."
+  },
+  {
+   "path": "backend/app/data/ingestion.py",
+   "description": "raw output -> raw_results; provenance row (tool, version, manifest hash, inputs hash, attempt);"
+  },
+  {
+   "path": "backend/app/data/normalization.py",
+   "description": "Normalizes values (emails, phones E.164, URLs, usernames, timestamps UTC)."
+  },
+  {
+   "path": "backend/app/data/provenance.py",
+   "description": "Tracks origin of every datum: tool, version, run, input, timestamp."
+  },
+  {
+   "path": "backend/app/data/relationship_detection.py",
+   "description": "Derives relationships between entities from co-occurrence and tool semantics."
+  },
+  {
+   "path": "backend/app/data/transformation.py",
+   "description": "Declarative transforms between record shapes."
+  },
+  {
+   "path": "backend/app/data/validation.py",
+   "description": "Schema validation of normalized records; quarantines invalid data."
+  },
+  {
+   "path": "backend/app/data/versioning.py",
+   "description": "Versioned entity/record history (append-only revisions)."
   },
   {
    "path": "backend/app/integrations/__init__.py",
@@ -1258,7 +1090,7 @@
   },
   {
    "path": "scripts/generate_file_map.py",
-   "description": "Regenerate docs/architecture/FILE_MAP.md and ARCHITECTURE_INDEX.json from the file tree, taking each file's"
+   "description": "Regenerate docs/architecture/FILE_MAP.md and ARCHITECTURE_INDEX.json from the git-tracked tree, taking each"
   },
   {
    "path": "scripts/import_report.py",
@@ -1341,6 +1173,1878 @@
    "description": "Input sources"
   },
   {
+   "path": "sources/licenses/codeberg.org__consenttheater__playbill/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/codeberg.org__mikf__gallery-dl/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__003random__getjs/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__0xrawsec__whids/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__504ensicslabs__lime/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__abdulhalimaltuntas__jsharvest/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__abelcheung__rifiuti2/LICENSE",
+   "description": "BSD 3-Clause License"
+  },
+  {
+   "path": "sources/licenses/github.com__abrignoni__aleapp/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__adbar__trafilatura/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__aff4__pyaff4/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__ageitgey__face_recognition/AUTHORS.rst",
+   "description": "======="
+  },
+  {
+   "path": "sources/licenses/github.com__ageitgey__face_recognition/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__agentset-ai__agentset/LICENSE.md",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__ahmia__ahmia-site/LICENSE",
+   "description": "BSD 3-Clause \"New\" or \"Revised\" license (BSD-3-Clause)"
+  },
+  {
+   "path": "sources/licenses/github.com__aide__aide/AUTHORS",
+   "description": "If you have any questions about aide, its use or applications please send"
+  },
+  {
+   "path": "sources/licenses/github.com__aide__aide/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__aider-ai__aider/LICENSE.txt",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__ail-project__ail-framework/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__ail-project__onion-lookup/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__alephdata__followthemoney/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__alexandreborges__malwoverview/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__alexxit__go2rtc/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__alphacep__vosk-api/COPYING",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__amal-david__keyleak-detector/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__amundsen-io__amundsen/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__amundsen-io__amundsen/NOTICE",
+   "description": "Amundsen"
+  },
+  {
+   "path": "sources/licenses/github.com__anchore__grype/COPYRIGHT",
+   "description": "Copyright (c) Anchore, Inc."
+  },
+  {
+   "path": "sources/licenses/github.com__anchore__grype/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__anchore__syft/COPYRIGHT",
+   "description": "Copyright (c) Anchore, Inc."
+  },
+  {
+   "path": "sources/licenses/github.com__anchore__syft/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__androguard__androguard/LICENCE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__andybrandt__mcp-simple-pubmed/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__angr__angr-management/LICENSE",
+   "description": "Copyright (c) 2017, The Regents of the University of California"
+  },
+  {
+   "path": "sources/licenses/github.com__angr__angr/COPYRIGHT",
+   "description": "Microsoft Corporation owns the partial copyright to the following files in this"
+  },
+  {
+   "path": "sources/licenses/github.com__angr__angr/LICENSE",
+   "description": "Copyright (c) 2017, The Arizona Board of Regents"
+  },
+  {
+   "path": "sources/licenses/github.com__ansible__ansible/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__antirez__dump1090/LICENSE",
+   "description": "Copyright (c) 2012-present, Salvatore Sanfilippo <antirez@gmail.com>"
+  },
+  {
+   "path": "sources/licenses/github.com__aorimn__dislocker/LICENSE.txt",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__apache__camel-k/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__apache__camel-k/NOTICE",
+   "description": "========================================================================="
+  },
+  {
+   "path": "sources/licenses/github.com__apache__pdfbox/LICENSE.txt",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__apache__pdfbox/NOTICE.txt",
+   "description": "Apache PDFBox"
+  },
+  {
+   "path": "sources/licenses/github.com__apify__apify-mcp-server/LICENSE.md",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__apify__crawlee/LICENSE.md",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__aquasecurity__cloudsploit/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__aquasecurity__kube-bench/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__aquasecurity__kube-bench/NOTICE",
+   "description": "kube-bench"
+  },
+  {
+   "path": "sources/licenses/github.com__aquasecurity__kube-hunter/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__aquasecurity__kube-hunter/NOTICE",
+   "description": "kube-hunter"
+  },
+  {
+   "path": "sources/licenses/github.com__aquasecurity__tracee/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__aquasecurity__tracee/NOTICE",
+   "description": "tracee"
+  },
+  {
+   "path": "sources/licenses/github.com__arachni__arachni/LICENSE.md",
+   "description": "License"
+  },
+  {
+   "path": "sources/licenses/github.com__archivebox__abx-dl/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__archivebox__archivebox/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__arcmira__arcmira/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__argoproj__argo-cd/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__argoproj__argo-workflows/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__aristocratos__btop/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__arkime__arkime/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__arkime__arkime/NOTICE",
+   "description": "capture/thirdparty/http_parser.* - MIT - https://github.com/joyent/http-parser/"
+  },
+  {
+   "path": "sources/licenses/github.com__arpsyndicate__puncia/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__arunhax__ah-osint/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__assafelovic__gpt-researcher/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__assafkip__investigators-copilot/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__avast__retdec/LICENSE",
+   "description": "The MIT License (MIT)"
+  },
+  {
+   "path": "sources/licenses/github.com__avast__retdec/LICENSE-PELIB",
+   "description": "The zlib/libpng License"
+  },
+  {
+   "path": "sources/licenses/github.com__avast__retdec/LICENSE-THIRD-PARTY",
+   "description": "RetDec uses third-party libraries or other resources that may be"
+  },
+  {
+   "path": "sources/licenses/github.com__barretlee__agent-pulse/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bellingcat__adsb-history/LICENSE",
+   "description": "Copyright (c) 2025 Bellingcat"
+  },
+  {
+   "path": "sources/licenses/github.com__bellingcat__auto-archiver/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bellingcat__councilsearcher/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bellingcat__geoclustering/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bellingcat__name-variant-search/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bellingcat__octosuite/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bellingcat__osm-search/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bellingcat__sugartrail/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bellingcat__wayback-google-analytics/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bendobrown__dark-light-viewer/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bettercap__bettercap/LICENSE.md",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__betterleaks__betterleaks/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__blakeblackshear__frigate/LICENSE",
+   "description": "The MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__blechschmidt__massdns/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__blockchain-etl__ethereum-etl/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bluenviron__mediamtx/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bogdanp__dramatiq/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__bogdanp__dramatiq/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__bonetrees__osint-mcp-gateway/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__brave__brave-search-mcp-server/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__brcrusoe72__agent-search/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bridgecrewio__checkov/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__brightdata__brightdata-mcp/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__browser-use__browser-use/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__browserbase__stagehand/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__bytedance__deer-flow/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__cameraui__camera.ui/LICENSE.md",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__celery__celery/LICENSE",
+   "description": "Copyright (c) 2017-2026 Asif Saif Uddin, core team & contributors. All rights reserved."
+  },
+  {
+   "path": "sources/licenses/github.com__cgsecurity__testdisk/AUTHORS",
+   "description": "TestDisk and PhotoRec are written and maintained by Christophe GRENIER <grenier@cgsecurity.org>"
+  },
+  {
+   "path": "sources/licenses/github.com__cgsecurity__testdisk/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__chadi0x__thebigbrother/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__champmq__thescrapper/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__chylex__discord-history-tracker/LICENSE.md",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__cilium__tetragon/AUTHORS",
+   "description": "The following people, in alphabetical order, have either authored or signed"
+  },
+  {
+   "path": "sources/licenses/github.com__cilium__tetragon/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__cisco-ai-defense__mcp-scanner/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__cisco-talos__clamav/COPYING.txt",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__cisofy__lynis/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__claude-world__notebooklm-skill/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__codingo__nosqlmap/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__commixproject__commix/LICENSE.txt",
+   "description": "Copyright (c) 2014-2026 Anastasios Stasinopoulos"
+  },
+  {
+   "path": "sources/licenses/github.com__comodosecurity__openedr/LICENSE.md",
+   "description": "COMODO AVAILABLE SOURCE LICENSE (CASL) AGREEMENT"
+  },
+  {
+   "path": "sources/licenses/github.com__coyasong__youtube-mcp-server/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__crossplane__crossplane/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__cs-si__eodag/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__cs-si__eodag/NOTICE",
+   "description": "Earth Observation Data Access Gateway (EODAG) Copyright 2018 CS GROUP - France"
+  },
+  {
+   "path": "sources/licenses/github.com__cuckoosandbox__cuckoo/LICENSE",
+   "description": "Cuckoo Sandbox is copyrighted by the Cuckoo Foundation and is licensed under"
+  },
+  {
+   "path": "sources/licenses/github.com__cyanheads__internet-archive-mcp-server/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__d4vinci__scrapling/LICENSE",
+   "description": "BSD 3-Clause License"
+  },
+  {
+   "path": "sources/licenses/github.com__d60__twikit/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__damionrashford__rivalsearchmcp/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__datacommonsorg__agent-toolkit/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__datalab-to__marker/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__dataresearchcenter__memorious/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__dataresearchcenter__memorious/NOTICE",
+   "description": "This is a hard fork from https://github.com/alephdata/memorious"
+  },
+  {
+   "path": "sources/licenses/github.com__dave-theunsub__clamtk/LICENSE",
+   "description": "COPYRIGHT AND LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__dbt-labs__dbt-core/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__decalage2__oletools/LICENSE.md",
+   "description": "This license applies to the python-oletools package, apart from the thirdparty folder which contains third-party files"
+  },
+  {
+   "path": "sources/licenses/github.com__deniscarriere__geocoder/AUTHORS.rst",
+   "description": "Authors"
+  },
+  {
+   "path": "sources/licenses/github.com__deniscarriere__geocoder/LICENSE",
+   "description": "The MIT License (MIT)"
+  },
+  {
+   "path": "sources/licenses/github.com__derailed__k9s/COPYING",
+   "description": "Copyright © 2019, Imhotep Software LLC <fernand@imhotep.io> and other contributors."
+  },
+  {
+   "path": "sources/licenses/github.com__derailed__k9s/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__dessant__search-by-image/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__dfir-orc__dfir-orc/AUTHORS.txt",
+   "description": "Developers:"
+  },
+  {
+   "path": "sources/licenses/github.com__dfir-orc__dfir-orc/LICENSE.txt",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__dirkjanm__ldapdomaindump/LICENSE",
+   "description": "The MIT License (MIT)"
+  },
+  {
+   "path": "sources/licenses/github.com__dirkjanm__mitm6/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__dissectmalware__xlmmacrodeobfuscator/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__django__django/AUTHORS",
+   "description": "Django was originally created in late 2003 at World Online, the web division"
+  },
+  {
+   "path": "sources/licenses/github.com__django__django/LICENSE",
+   "description": "Copyright (c) Django Software Foundation and individual contributors."
+  },
+  {
+   "path": "sources/licenses/github.com__django__django/LICENSE.python",
+   "description": "Django is licensed under the three-clause BSD license; see the file"
+  },
+  {
+   "path": "sources/licenses/github.com__docling-project__docling-mcp/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__drolbr__overpass-api/COPYING",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__dwisiswant0__apkleaks/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__dzhng__deep-research/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__egnake__leakrecon/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__enablesecurity__wafw00f/LICENSE",
+   "description": "Copyright (c) 2009-2026, WAFW00F Developers"
+  },
+  {
+   "path": "sources/licenses/github.com__encod3d-sec__torch/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__encode__starlette/LICENSE.md",
+   "description": "Copyright © 2018, [Encode OSS Ltd](https://www.encode.io/)."
+  },
+  {
+   "path": "sources/licenses/github.com__epi052__feroxbuster/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__eu-cdse__copernicus-browser/LICENSE.md",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__exa-labs__exa-mcp-server/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__explodinggradients__ragas/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__falco-talon__falco-talon/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__falcosecurity__falco/COPYING",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__falcosecurity__falco/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__fastapi__fastapi/LICENSE",
+   "description": "The MIT License (MIT)"
+  },
+  {
+   "path": "sources/licenses/github.com__felt__tippecanoe/LICENSE.md",
+   "description": "Copyright (c) 2022, Protomaps LLC"
+  },
+  {
+   "path": "sources/licenses/github.com__ffuf__ffuf/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__firecrawl__firecrawl-mcp-server/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__firecrawl__firecrawl/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__flowiseai__flowise/LICENSE.md",
+   "description": "Copyright (c) 2023-present FlowiseAI, Inc."
+  },
+  {
+   "path": "sources/licenses/github.com__fluxcd__flux2/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__forrest-orr__moneta/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__fortra__impacket/LICENSE",
+   "description": "Licencing"
+  },
+  {
+   "path": "sources/licenses/github.com__fox-it__dissect/COPYRIGHT",
+   "description": "Dissect is released as open source by Fox-IT (https://www.fox-it.com) part of NCC Group Plc (https://www.nccgroup.com)"
+  },
+  {
+   "path": "sources/licenses/github.com__fox-it__dissect/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__frida__frida/COPYING",
+   "description": "wxWindows Library Licence, Version 3.1"
+  },
+  {
+   "path": "sources/licenses/github.com__gacut__opentrace/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__gallopsled__pwntools/LICENSE-pwntools.txt",
+   "description": "TL;DR version:"
+  },
+  {
+   "path": "sources/licenses/github.com__gboeing__osmnx/LICENSE.txt",
+   "description": "The MIT License (MIT)"
+  },
+  {
+   "path": "sources/licenses/github.com__geiserx__telegram-archive/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__genymobile__scrcpy/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__geopandas__geopandas/LICENSE.txt",
+   "description": "Copyright (c) 2013-2022, GeoPandas developers."
+  },
+  {
+   "path": "sources/licenses/github.com__geopy__geopy/AUTHORS",
+   "description": "Adam Tygart <mozes@ksu.edu>"
+  },
+  {
+   "path": "sources/licenses/github.com__geopy__geopy/LICENSE",
+   "description": "Copyright (c) 2006-2018 geopy authors (see AUTHORS)"
+  },
+  {
+   "path": "sources/licenses/github.com__getmaxun__maxun/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__ggml-org__whisper.cpp/AUTHORS",
+   "description": "date: Tue Feb  4 13:03:35 EET 2025"
+  },
+  {
+   "path": "sources/licenses/github.com__ggml-org__whisper.cpp/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__giasip__giasip-skills/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__giovabal__pulpit/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__giskard-ai__giskard/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__gitleaks__gitleaks-action/LICENSE.txt",
+   "description": "GITLEAKS-ACTION END-USER LICENSE AGREEMENT"
+  },
+  {
+   "path": "sources/licenses/github.com__gitleaks__gitleaks/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__google__grr/AUTHORS",
+   "description": "GRR Rapid Response Framework"
+  },
+  {
+   "path": "sources/licenses/github.com__google__grr/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__google__rekall/AUTHORS.md",
+   "description": "Rekall Authors and contributors."
+  },
+  {
+   "path": "sources/licenses/github.com__google__rekall/LICENSE.txt",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__google__timesketch/AUTHORS",
+   "description": "Timesketch - Collaborative timeline analysis"
+  },
+  {
+   "path": "sources/licenses/github.com__google__timesketch/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__gorkemguler__metascout/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__gosom__google-maps-scraper/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__greenbone__gvmd/COPYING",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__greenbone__openvas-scanner/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__greenbone__openvas-scanner/license-details.md",
+   "description": "License information about openvas-scanner"
+  },
+  {
+   "path": "sources/licenses/github.com__guardicore__monkey/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__guidobartoli__sherloq/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__hackplayers__evil-winrm/LICENSE",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__hackunderway__tokintel/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__hahwul__dalfox/LICENSE.txt",
+   "description": "The MIT License (MIT)"
+  },
+  {
+   "path": "sources/licenses/github.com__hasherezade__hollows_hunter/LICENSE",
+   "description": "BSD 2-Clause License"
+  },
+  {
+   "path": "sources/licenses/github.com__hasherezade__pe-sieve/LICENSE",
+   "description": "BSD 2-Clause License"
+  },
+  {
+   "path": "sources/licenses/github.com__hashicorp__packer/LICENSE",
+   "description": "License text copyright (c) 2020 MariaDB Corporation Ab, All Rights Reserved."
+  },
+  {
+   "path": "sources/licenses/github.com__hashicorp__terraform-plugin-sdk/LICENSE",
+   "description": "Copyright IBM Corp. 2019, 2026"
+  },
+  {
+   "path": "sources/licenses/github.com__hashicorp__vagrant/LICENSE",
+   "description": "Copyright IBM Corp. 2026"
+  },
+  {
+   "path": "sources/licenses/github.com__helm__helm/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__horsicq__detect-it-easy/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__icij__extract/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__icinga__icinga2/AUTHORS",
+   "description": "Aaron Bishop <erroneous@gmail.com>"
+  },
+  {
+   "path": "sources/licenses/github.com__icinga__icinga2/LICENSE.md",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__ilyagusev__academia_mcp/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__iojw__socialscan/LICENSE",
+   "description": "Mozilla Public License Version 2.0"
+  },
+  {
+   "path": "sources/licenses/github.com__iterative__dvc/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__itzcrazykns__vane/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__jarryshaw__darc/LICENSE",
+   "description": "BSD 3-Clause License"
+  },
+  {
+   "path": "sources/licenses/github.com__jgm__pandoc/AUTHORS.md",
+   "description": "Contributors"
+  },
+  {
+   "path": "sources/licenses/github.com__jgm__pandoc/COPYING.md",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__jgm__pandoc/COPYRIGHT",
+   "description": "Pandoc"
+  },
+  {
+   "path": "sources/licenses/github.com__jlowin__fastmcp/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__johannesbuchner__imagehash/LICENSE",
+   "description": "Copyright (c) 2013-2022, Johannes Buchner"
+  },
+  {
+   "path": "sources/licenses/github.com__jsvine__pdfplumber/LICENSE.txt",
+   "description": "The MIT License (MIT)"
+  },
+  {
+   "path": "sources/licenses/github.com__junzis__pymodes/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__jupyter__notebook/LICENSE",
+   "description": "BSD 3-Clause License"
+  },
+  {
+   "path": "sources/licenses/github.com__kaiyangzhou__deep-person-reid/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__kaldi-asr__kaldi/COPYING",
+   "description": "Update to legal notice, made Feb 2012, modified Sep 2013.  We would like to"
+  },
+  {
+   "path": "sources/licenses/github.com__kedro-org__kedro/LICENSE.md",
+   "description": "```"
+  },
+  {
+   "path": "sources/licenses/github.com__keplergl__kepler.gl/LICENSE",
+   "description": "Copyright contributors to the kepler.gl project"
+  },
+  {
+   "path": "sources/licenses/github.com__kerberos-io__agent/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__kestra-io__kestra/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__kevoreilly__capev2/LICENSE",
+   "description": "Cuckoo Sandbox is copyrighted by the Cuckoo Foundation and is licensed under"
+  },
+  {
+   "path": "sources/licenses/github.com__kevthehermit__ratdecoders/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__keystone-engine__keystone/AUTHORS.TXT",
+   "description": "Nguyen Anh Quynh <aquynh -at- gmail.com>"
+  },
+  {
+   "path": "sources/licenses/github.com__keystone-engine__keystone/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__keystone-engine__keystone/LICENSE-COM.TXT",
+   "description": "The commercial license of Keystone allows you to use Keystone libraries & tools"
+  },
+  {
+   "path": "sources/licenses/github.com__kiminewt__pyshark/LICENSE.txt",
+   "description": "The MIT License (MIT)"
+  },
+  {
+   "path": "sources/licenses/github.com__kirozaku__wiwok/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__kvos__coastsat/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__kyverno__kyverno/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__kyverno__kyverno/NOTICE",
+   "description": "Kyverno"
+  },
+  {
+   "path": "sources/licenses/github.com__leakix__leakix-mcp/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__lgandx__responder/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libgeos__geos/AUTHORS",
+   "description": "2006-Present"
+  },
+  {
+   "path": "sources/licenses/github.com__libgeos__geos/COPYING",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libimobiledevice__libimobiledevice/AUTHORS",
+   "description": "Bastien Nocera"
+  },
+  {
+   "path": "sources/licenses/github.com__libimobiledevice__libimobiledevice/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libimobiledevice__libimobiledevice/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libimobiledevice__usbmuxd/AUTHORS",
+   "description": "Aaron Burghardt"
+  },
+  {
+   "path": "sources/licenses/github.com__libimobiledevice__usbmuxd/COPYING.GPLv2",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libimobiledevice__usbmuxd/COPYING.GPLv3",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__librosa__librosa/AUTHORS.md",
+   "description": "Contributors"
+  },
+  {
+   "path": "sources/licenses/github.com__librosa__librosa/LICENSE.md",
+   "description": "ISC License"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libbde/AUTHORS",
+   "description": "Acknowledgements: libbde"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libbde/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libbde/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libesedb/AUTHORS",
+   "description": "Acknowledgements: libesedb"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libesedb/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libesedb/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libevtx/AUTHORS",
+   "description": "Acknowledgements: libevtx"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libevtx/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libevtx/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libewf/AUTHORS",
+   "description": "Acknowledgements: libewf"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libewf/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libewf/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libfsntfs/AUTHORS",
+   "description": "Acknowledgements: libfsntfs"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libfsntfs/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libfsntfs/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libqcow/AUTHORS",
+   "description": "Acknowledgements: libqcow"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libqcow/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libqcow/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libregf/AUTHORS",
+   "description": "Acknowledgements: libregf"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libregf/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libregf/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libvmdk/AUTHORS",
+   "description": "Acknowledgements: libvmdk"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libvmdk/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libvmdk/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libvshadow/AUTHORS",
+   "description": "Acknowledgements: libvshadow"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libvshadow/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__libyal__libvshadow/COPYING.LESSER",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__lief-project__lief/AUTHORS",
+   "description": "Authors:"
+  },
+  {
+   "path": "sources/licenses/github.com__lief-project__lief/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__linkwarden__linkwarden/LICENSE.md",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__linux-audit__audit-userspace/AUTHORS",
+   "description": "This program was started by Rik Faith."
+  },
+  {
+   "path": "sources/licenses/github.com__linux-audit__audit-userspace/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__linux-audit__audit-userspace/COPYING.LIB",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__log2timeline__dfvfs/AUTHORS",
+   "description": "Names should be added to this file with this pattern:"
+  },
+  {
+   "path": "sources/licenses/github.com__log2timeline__dfvfs/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__log2timeline__plaso/AUTHORS",
+   "description": "Names should be added to this file with this pattern:"
+  },
+  {
+   "path": "sources/licenses/github.com__log2timeline__plaso/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__lookyloo__lookyloo/LICENSE",
+   "description": "BSD 3-Clause License"
+  },
+  {
+   "path": "sources/licenses/github.com__lucksi__darkus/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__ly4k__certipy/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__m-bain__whisperx/LICENSE",
+   "description": "BSD 2-Clause License"
+  },
+  {
+   "path": "sources/licenses/github.com__magentron__chkrootkit/COPYRIGHT",
+   "description": "@(#)COPYRIGHT\t1.2 (Pangeia Informatica) 2/21/97"
+  },
+  {
+   "path": "sources/licenses/github.com__mahuttha__offensive-recon/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__malwaredb__malwaredb-rs/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__mandiant__capa/LICENSE.txt",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__mandiant__flare-fakenet-ng/AUTHORS",
+   "description": "Core Developers"
+  },
+  {
+   "path": "sources/licenses/github.com__mandiant__flare-fakenet-ng/LICENSE.txt",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__mandiant__flare-floss/LICENSE.txt",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__mandiant__speakeasy/LICENSE.txt",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__marc-shade__world-intel-mcp/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__mark3labs__mcp-go/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__mediaarea__mediainfo/LICENSE",
+   "description": "BSD 2-Clause License"
+  },
+  {
+   "path": "sources/licenses/github.com__mediaarea__mediainfo/License.html",
+   "description": "DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">"
+  },
+  {
+   "path": "sources/licenses/github.com__megadose__ignorant/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__megadose__onionsearch/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__megadose__toutatis/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__meltano__meltano/LICENSE",
+   "description": "Copyright Arch Data, Inc."
+  },
+  {
+   "path": "sources/licenses/github.com__microsoft__autogen/LICENSE",
+   "description": "Attribution 4.0 International"
+  },
+  {
+   "path": "sources/licenses/github.com__microsoft__autogen/LICENSE-CODE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__microsoft__avml/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__microsoft__markitdown/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__microsoft__planetary-computer-sdk-for-python/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__microsoft__semantic-kernel/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__microsoft__sysmonforlinux/LICENSE.txt",
+   "description": "Copyright (c) Microsoft Corporation."
+  },
+  {
+   "path": "sources/licenses/github.com__mifi__lossless-cut/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__mintplex-labs__anything-llm/LICENSE",
+   "description": "The MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__misp__misp-galaxy/LICENSE.md",
+   "description": "The MISP galaxy (JSON files) are dual-licensed under:"
+  },
+  {
+   "path": "sources/licenses/github.com__misp__misp-modules/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__misp__misp-taxonomies/LICENSE.md",
+   "description": "The MISP taxonomies (JSON files) are dual-licensed under:"
+  },
+  {
+   "path": "sources/licenses/github.com__misp__misp/AUTHORS",
+   "description": "Developers"
+  },
+  {
+   "path": "sources/licenses/github.com__misp__misp/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__mitmproxy__mitmproxy/LICENSE",
+   "description": "Copyright (c) 2013, Aldo Cortesi. All rights reserved."
+  },
+  {
+   "path": "sources/licenses/github.com__mitre__caldera/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__mitre__caldera/NOTICE",
+   "description": "Apache Caldera"
+  },
+  {
+   "path": "sources/licenses/github.com__mltframework__shotcut/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__modelcontextprotocol__csharp-sdk/LICENSE",
+   "description": "The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 (\"Apache-2.0\"). All new code and specification cont"
+  },
+  {
+   "path": "sources/licenses/github.com__modelcontextprotocol__python-sdk/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__modelcontextprotocol__rust-sdk/LICENSE",
+   "description": "The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 (\"Apache-2.0\"). All new code and specification cont"
+  },
+  {
+   "path": "sources/licenses/github.com__modelcontextprotocol__typescript-sdk/LICENSE",
+   "description": "The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 (\"Apache-2.0\"). All new code and specification cont"
+  },
+  {
+   "path": "sources/licenses/github.com__moj-analytical-services__splink/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__motion-project__motion/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__motioneye-project__motioneye/AUTHORS",
+   "description": "A list with contributors can be found here: https://github.com/motioneye-project/motioneye/graphs/contributors"
+  },
+  {
+   "path": "sources/licenses/github.com__motioneye-project__motioneye/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__mpv-player__mpv/Copyright",
+   "description": "mpv is a fork of mplayer2, which is a fork of MPlayer."
+  },
+  {
+   "path": "sources/licenses/github.com__mpv-player__mpv/LICENSE.GPL",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__mpv-player__mpv/LICENSE.LGPL",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__muckrock__documentcloud/license.md",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__mukul975__cve-mcp-server/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__mukul975__malware-sandbox-mcp/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__mukul975__threatswarm/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__mvt-project__mvt/LICENSE",
+   "description": "MVT License 1.1"
+  },
+  {
+   "path": "sources/licenses/github.com__nabla-c0d3__sslyze/LICENSE.txt",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__nagiosenterprises__nagioscore/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__naibowang__easyspider/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__nats-io__nats-server/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__nccgroup__scoutsuite/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__netbox-community__netbox/LICENSE.txt",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__netbox-community__netbox/NOTICE",
+   "description": "Copyrighted and licensed under Apache License 2.0 by DigitalOcean, LLC."
+  },
+  {
+   "path": "sources/licenses/github.com__nicolargo__glances/AUTHORS",
+   "description": "=========="
+  },
+  {
+   "path": "sources/licenses/github.com__nicolargo__glances/COPYING",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__nmap__nmap/LICENSE",
+   "description": "Nmap Public Source License Version 0.95"
+  },
+  {
+   "path": "sources/licenses/github.com__node-red__node-red/LICENSE",
+   "description": "Copyright OpenJS Foundation and other contributors, https://openjsf.org/"
+  },
+  {
+   "path": "sources/licenses/github.com__nowsecure__r2frida/LICENSE",
+   "description": "The MIT License (MIT)"
+  },
+  {
+   "path": "sources/licenses/github.com__ntop__ndpi/COPYING",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__nvidia__garak/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__ocrmypdf__ocrmypdf/LICENSE",
+   "description": "Mozilla Public License Version 2.0"
+  },
+  {
+   "path": "sources/licenses/github.com__octagonai__octagon-mcp-server/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__oetiker__smokeping/COPYRIGHT",
+   "description": "SmokePing -  a ICMP latency logging and graphing"
+  },
+  {
+   "path": "sources/licenses/github.com__oetiker__smokeping/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__oisf__suricata/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__oisf__suricata/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__oj__gobuster/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__oksure__openalex-research-mcp/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__ollama__ollama/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__omkarcloud__google-maps-scraper/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__open-jarvis__openjarvis/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__open-policy-agent__gatekeeper/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__open-policy-agent__gatekeeper/NOTICE",
+   "description": "Gatekeeper"
+  },
+  {
+   "path": "sources/licenses/github.com__open-telemetry__opentelemetry-collector/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__openai__whisper/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__openalpr__openalpr/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__openarchive__save-app-ios/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__opencost__opencost/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__opencost__opencost/NOTICE",
+   "description": "OpenCost"
+  },
+  {
+   "path": "sources/licenses/github.com__opendataloader-project__opendataloader-pdf/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__opendataloader-project__opendataloader-pdf/NOTICE",
+   "description": "OpenDataLoader PDF"
+  },
+  {
+   "path": "sources/licenses/github.com__opendronemap__odm/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__opendronemap__webodm/LICENSE.md",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__opengeos__geoai/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__opengeos__geolibre/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__openrelik__openrelik-worker-plaso/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__openrelik__openrelik/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__openscap__openscap/AUTHORS",
+   "description": "Alexander Bergmann <abergmann@suse.com>"
+  },
+  {
+   "path": "sources/licenses/github.com__openscap__openscap/COPYING",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__openskynetwork__opensky-api/LICENSE.txt",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__opentofu__opentofu/LICENSE",
+   "description": "Copyright (c) The OpenTofu Authors"
+  },
+  {
+   "path": "sources/licenses/github.com__orizon-eu__claude-code-pentest/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__osint-experts-society__consensus-osint/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__osintshifu__filegrail/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__osm2pgsql-dev__osm2pgsql/AUTHORS",
+   "description": "osm2pgsql was written by Jon Burgess, Artem Pavlenko, Martijn van Oosterhout,"
+  },
+  {
+   "path": "sources/licenses/github.com__osm2pgsql-dev__osm2pgsql/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__osmcode__osmium-tool/LICENSE.txt",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__osquery__osquery/LICENSE",
+   "description": "License"
+  },
+  {
+   "path": "sources/licenses/github.com__osquery__osquery/LICENSE-Apache-2.0",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__osquery__osquery/LICENSE-GPL-2.0",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__ossec__ossec-hids/LICENSE",
+   "description": "Copyright (C) 2003 - 2013 Trend Micro Inc. All rights reserved."
+  },
+  {
+   "path": "sources/licenses/github.com__pallets__flask/LICENSE.txt",
+   "description": "Copyright 2010 Pallets"
+  },
+  {
+   "path": "sources/licenses/github.com__panniantong__agent-reach/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__pathintegral-institute__mcp.science/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__pennyw0rth__netexec/LICENSE",
+   "description": "Copyright (c) 2025, Marshall-Hallenbeck, NeffIsBack, zblurx, mpgn_x64"
+  },
+  {
+   "path": "sources/licenses/github.com__photonixapp__photonix/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__pikepdf__pikepdf/LICENSE.txt",
+   "description": "Mozilla Public License Version 2.0"
+  },
+  {
+   "path": "sources/licenses/github.com__pminervini__deep-research-mcp/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__praetorian-inc__pius/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__prefecthq__prefect/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__projectdiscovery__httpx/LICENSE.md",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__projectdiscovery__katana/LICENSE.md",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__projectdiscovery__naabu/LICENSE.md",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__prometheus__prometheus/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__prometheus__prometheus/NOTICE",
+   "description": "The Prometheus systems and service monitoring server"
+  },
+  {
+   "path": "sources/licenses/github.com__proxidize__x-scraper/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__proxzima__darkspider/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__py4n6__pytsk/AUTHORS",
+   "description": "Copyright 2010, Michael Cohen <scudette@gmail.com>."
+  },
+  {
+   "path": "sources/licenses/github.com__py4n6__pytsk/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__pyannote__pyannote-audio/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__pycqa__bandit/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__pyproj4__pyproj/LICENSE",
+   "description": "Copyright (c) 2006-2018, Jeffrey Whitaker."
+  },
+  {
+   "path": "sources/licenses/github.com__pyproj4__pyproj/LICENSE_proj",
+   "description": "All source, data files and other contents of the PROJ.4 package are"
+  },
+  {
+   "path": "sources/licenses/github.com__pytroll__satpy/AUTHORS.md",
+   "description": "Project Contributors"
+  },
+  {
+   "path": "sources/licenses/github.com__pytroll__satpy/LICENSE.txt",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__qilingframework__qiling/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__qpd-v__mcp-deepwebresearch/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__quark-engine__quark-engine/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__rabbitmq__rabbitmq-server/LICENSE",
+   "description": "RabbitMQ server and its tier 1 (core) plugins source code is licensed under the MPL 2.0. For"
+  },
+  {
+   "path": "sources/licenses/github.com__rabbitmq__rabbitmq-server/LICENSE-APACHE2",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__rabbitmq__rabbitmq-server/LICENSE-MPL-RabbitMQ",
+   "description": "Mozilla Public License Version 2.0"
+  },
+  {
+   "path": "sources/licenses/github.com__radareorg__radare2/COPYING.md",
+   "description": "Radare2 License"
+  },
+  {
+   "path": "sources/licenses/github.com__radiantearth__stac-browser/LICENSE",
+   "description": "Copyright 2018-2018 Radiant Earth Foundation"
+  },
+  {
+   "path": "sources/licenses/github.com__rasterio__rasterio/AUTHORS.txt",
+   "description": "Authors"
+  },
+  {
+   "path": "sources/licenses/github.com__rasterio__rasterio/LICENSE.txt",
+   "description": "Copyright (c) 2013-2021, Mapbox"
+  },
+  {
+   "path": "sources/licenses/github.com__rbsec__sslscan/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__rednaga__apkid/AUTHORS.txt",
+   "description": "Caleb Fenton <calebjfenton -at- gmail.com> <caleb -at- sentinelone.com>"
+  },
+  {
+   "path": "sources/licenses/github.com__rednaga__apkid/LICENSE.COMMERCIAL",
+   "description": "The commercial license of APKiD allows you to use APKiD and accompanying rules in commercial products."
+  },
+  {
+   "path": "sources/licenses/github.com__rednaga__apkid/LICENSE.GPL",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__refirmlabs__binwalk/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__rfxn__linux-malware-detect/COPYING.GPL",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__rishvinreddy__mbox-viewer/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__ritchiemwewa__pyahmia/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__rizinorg__cutter/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__robertdavidgraham__masscan/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__roflcoopter__viseron/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__ropnop__kerbrute/LICENSE",
+   "description": "Apache License"
+  },
+  {
+   "path": "sources/licenses/github.com__roryclear__clearcam/LICENSE.md",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__royhills__arp-scan/AUTHORS",
+   "description": "Roy Hills"
+  },
+  {
+   "path": "sources/licenses/github.com__royhills__arp-scan/COPYING",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__rq__rq/LICENSE",
+   "description": "Copyright 2012 Vincent Driessen. All rights reserved."
+  },
+  {
+   "path": "sources/licenses/github.com__rustscan__rustscan/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__s0md3v__arjun/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__s0md3v__xsstrike/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__sansan0__trendradar/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__scaso01__monster-search/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__scottlamb__moonfire-nvr/AUTHORS",
+   "description": "Scott Lamb <slamb@slamb.org>"
+  },
+  {
+   "path": "sources/licenses/github.com__scottlamb__moonfire-nvr/LICENSE.txt",
+   "description": "Moonfire NVR is licensed under the GPLv3 (reproduced below). The"
+  },
+  {
+   "path": "sources/licenses/github.com__scottmartinanderson__clearfront/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__scrapegraphai__scrapegraph-ai/LICENSE",
+   "description": "Copyright 2024 Scrapgraph-ai team"
+  },
+  {
+   "path": "sources/licenses/github.com__scrapy__scrapy/AUTHORS",
+   "description": "Scrapy was brought to life by Shane Evans while hacking a scraping framework"
+  },
+  {
+   "path": "sources/licenses/github.com__scrapy__scrapy/LICENSE",
+   "description": "Copyright (c) Scrapy developers."
+  },
+  {
+   "path": "sources/licenses/github.com__searxng__searxng/AUTHORS.rst",
+   "description": "searxng is a fork from `searx <https://github.com/searx/searx>`_ and is"
+  },
+  {
+   "path": "sources/licenses/github.com__searxng__searxng/LICENSE",
+   "description": "GNU AFFERO GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__secdev__scapy/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__security-onion-solutions__securityonion/LICENSE",
+   "description": "Elastic License 2.0 (ELv2)"
+  },
+  {
+   "path": "sources/licenses/github.com__semgrep__semgrep/COPYRIGHT",
+   "description": "Semgrep"
+  },
+  {
+   "path": "sources/licenses/github.com__semgrep__semgrep/LICENSE",
+   "description": "GNU LESSER GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__sensepost__objection/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__sentinel-hub__sentinelhub-py/LICENSE.md",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__sentryshot__sentryshot/LICENSE",
+   "description": "GNU GENERAL PUBLIC LICENSE"
+  },
+  {
+   "path": "sources/licenses/github.com__serengil__deepface/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__serengil__retinaface/LICENSE",
+   "description": "MIT License"
+  },
+  {
+   "path": "sources/licenses/github.com__sg4dylan__efficientir/LICENSE",
+   "description": "Apache License"
+  },
+  {
    "path": "sources/lists/list-600-projects.md",
    "description": "600 مشروع وأداة"
   },
@@ -1351,6 +3055,2406 @@
   {
    "path": "sources/lists/list-owner-message-osint-tools.md",
    "description": "أدوات ومشاريع وردت في رسالة المالك (مدققة 2026-12-08)"
+  },
+  {
+   "path": "sources/registry/projects/codeberg.org__consenttheater__playbill.json",
+   "description": "id\": \"codeberg.org/consenttheater/playbill\","
+  },
+  {
+   "path": "sources/registry/projects/codeberg.org__mikf__gallery-dl.json",
+   "description": "id\": \"codeberg.org/mikf/gallery-dl\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__504ensicslabs__lime.json",
+   "description": "id\": \"github.com/504ensicslabs/lime\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__abdulhalimaltuntas__jsharvest.json",
+   "description": "id\": \"github.com/abdulhalimaltuntas/jsharvest\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__abelcheung__rifiuti2.json",
+   "description": "id\": \"github.com/abelcheung/rifiuti2\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__abrignoni__aleapp.json",
+   "description": "id\": \"github.com/abrignoni/aleapp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__abrignoni__ileapp.json",
+   "description": "id\": \"github.com/abrignoni/ileapp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__abusech__malwarebazaar.json",
+   "description": "id\": \"github.com/abusech/malwarebazaar\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__adbar__trafilatura.json",
+   "description": "id\": \"github.com/adbar/trafilatura\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aff4__afflib.json",
+   "description": "id\": \"github.com/aff4/afflib\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aff4__pyaff4.json",
+   "description": "id\": \"github.com/aff4/pyaff4\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ageitgey__face_recognition.json",
+   "description": "id\": \"github.com/ageitgey/face_recognition\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__agentset-ai__agentset.json",
+   "description": "id\": \"github.com/agentset-ai/agentset\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ahmia__ahmia-site.json",
+   "description": "id\": \"github.com/ahmia/ahmia-site\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aide__aide.json",
+   "description": "id\": \"github.com/aide/aide\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aider-ai__aider.json",
+   "description": "id\": \"github.com/aider-ai/aider\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ail-project__ail-framework.json",
+   "description": "id\": \"github.com/ail-project/ail-framework\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ail-project__onion-lookup.json",
+   "description": "id\": \"github.com/ail-project/onion-lookup\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__airbytehq__airbyte.json",
+   "description": "id\": \"github.com/airbytehq/airbyte\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__alephdata__followthemoney.json",
+   "description": "id\": \"github.com/alephdata/followthemoney\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__alexandreborges__malwoverview.json",
+   "description": "id\": \"github.com/alexandreborges/malwoverview\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__alexxit__go2rtc.json",
+   "description": "id\": \"github.com/alexxit/go2rtc\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__all-hands-ai__openhands.json",
+   "description": "id\": \"github.com/all-hands-ai/openhands\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__alphacep__vosk-api.json",
+   "description": "id\": \"github.com/alphacep/vosk-api\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__amal-david__keyleak-detector.json",
+   "description": "id\": \"github.com/amal-david/keyleak-detector\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__amundsen-io__amundsen.json",
+   "description": "id\": \"github.com/amundsen-io/amundsen\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__anchore__grype.json",
+   "description": "id\": \"github.com/anchore/grype\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__anchore__syft.json",
+   "description": "id\": \"github.com/anchore/syft\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__andresriancho__w3af.json",
+   "description": "id\": \"github.com/andresriancho/w3af\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__androguard__androguard.json",
+   "description": "id\": \"github.com/androguard/androguard\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__andybrandt__mcp-simple-pubmed.json",
+   "description": "id\": \"github.com/andybrandt/mcp-simple-pubmed\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__angr__angr-management.json",
+   "description": "id\": \"github.com/angr/angr-management\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__angr__angr.json",
+   "description": "id\": \"github.com/angr/angr\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ansible__ansible.json",
+   "description": "id\": \"github.com/ansible/ansible\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__antirez__dump1090.json",
+   "description": "id\": \"github.com/antirez/dump1090\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aorimn__dislocker.json",
+   "description": "id\": \"github.com/aorimn/dislocker\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__airflow.json",
+   "description": "id\": \"github.com/apache/airflow\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__beam.json",
+   "description": "id\": \"github.com/apache/beam\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__camel-k.json",
+   "description": "id\": \"github.com/apache/camel-k\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__camel.json",
+   "description": "id\": \"github.com/apache/camel\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__flink.json",
+   "description": "id\": \"github.com/apache/flink\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__kafka.json",
+   "description": "id\": \"github.com/apache/kafka\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__nifi.json",
+   "description": "id\": \"github.com/apache/nifi\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__pdfbox.json",
+   "description": "id\": \"github.com/apache/pdfbox\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__spark.json",
+   "description": "id\": \"github.com/apache/spark\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__superset.json",
+   "description": "id\": \"github.com/apache/superset\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apache__tika.json",
+   "description": "id\": \"github.com/apache/tika\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apify__apify-mcp-server.json",
+   "description": "id\": \"github.com/apify/apify-mcp-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__apify__crawlee.json",
+   "description": "id\": \"github.com/apify/crawlee\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aquasecurity__cloudsploit.json",
+   "description": "id\": \"github.com/aquasecurity/cloudsploit\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aquasecurity__kube-bench.json",
+   "description": "id\": \"github.com/aquasecurity/kube-bench\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aquasecurity__kube-hunter.json",
+   "description": "id\": \"github.com/aquasecurity/kube-hunter\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aquasecurity__tracee.json",
+   "description": "id\": \"github.com/aquasecurity/tracee\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aquasecurity__trivy.json",
+   "description": "id\": \"github.com/aquasecurity/trivy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__arachni__arachni.json",
+   "description": "id\": \"github.com/arachni/arachni\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__archivebox__abx-dl.json",
+   "description": "id\": \"github.com/archivebox/abx-dl\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__archivebox__archivebox.json",
+   "description": "id\": \"github.com/archivebox/archivebox\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__arcmira__arcmira.json",
+   "description": "id\": \"github.com/arcmira/arcmira\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__argoproj__argo-cd.json",
+   "description": "id\": \"github.com/argoproj/argo-cd\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__argoproj__argo-workflows.json",
+   "description": "id\": \"github.com/argoproj/argo-workflows\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__aristocratos__btop.json",
+   "description": "id\": \"github.com/aristocratos/btop\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__arize-ai__phoenix.json",
+   "description": "id\": \"github.com/arize-ai/phoenix\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__arkime__arkime.json",
+   "description": "id\": \"github.com/arkime/arkime\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__arpsyndicate__puncia.json",
+   "description": "id\": \"github.com/arpsyndicate/puncia\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__arunhax__ah-osint.json",
+   "description": "id\": \"github.com/arunhax/ah-osint\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__assafelovic__gpt-researcher.json",
+   "description": "id\": \"github.com/assafelovic/gpt-researcher\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__assafkip__investigators-copilot.json",
+   "description": "id\": \"github.com/assafkip/investigators-copilot\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__avast__retdec.json",
+   "description": "id\": \"github.com/avast/retdec\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__barretlee__agent-pulse.json",
+   "description": "id\": \"github.com/barretlee/agent-pulse\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bellingcat__adsb-history.json",
+   "description": "id\": \"github.com/bellingcat/adsb-history\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bellingcat__auto-archiver.json",
+   "description": "id\": \"github.com/bellingcat/auto-archiver\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bellingcat__councilsearcher.json",
+   "description": "id\": \"github.com/bellingcat/councilsearcher\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bellingcat__geoclustering.json",
+   "description": "id\": \"github.com/bellingcat/geoclustering\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bellingcat__name-variant-search.json",
+   "description": "id\": \"github.com/bellingcat/name-variant-search\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bellingcat__octosuite.json",
+   "description": "id\": \"github.com/bellingcat/octosuite\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bellingcat__osm-search.json",
+   "description": "id\": \"github.com/bellingcat/osm-search\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bellingcat__sugartrail.json",
+   "description": "id\": \"github.com/bellingcat/sugartrail\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bellingcat__wayback-google-analytics.json",
+   "description": "id\": \"github.com/bellingcat/wayback-google-analytics\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bendobrown__dark-light-viewer.json",
+   "description": "id\": \"github.com/bendobrown/dark-light-viewer\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__berriai__litellm.json",
+   "description": "id\": \"github.com/berriai/litellm\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bettercap__bettercap.json",
+   "description": "id\": \"github.com/bettercap/bettercap\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__betterleaks__betterleaks.json",
+   "description": "id\": \"github.com/betterleaks/betterleaks\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bitdefender__drakvuf.json",
+   "description": "id\": \"github.com/bitdefender/drakvuf\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__blakeblackshear__frigate.json",
+   "description": "id\": \"github.com/blakeblackshear/frigate\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__blechschmidt__massdns.json",
+   "description": "id\": \"github.com/blechschmidt/massdns\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__blockchain-etl__ethereum-etl.json",
+   "description": "id\": \"github.com/blockchain-etl/ethereum-etl\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bluenviron__mediamtx.json",
+   "description": "id\": \"github.com/bluenviron/mediamtx\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bogdanp__dramatiq.json",
+   "description": "id\": \"github.com/bogdanp/dramatiq\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bonetrees__osint-mcp-gateway.json",
+   "description": "id\": \"github.com/bonetrees/osint-mcp-gateway\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__brave__brave-search-mcp-server.json",
+   "description": "id\": \"github.com/brave/brave-search-mcp-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__brcrusoe72__agent-search.json",
+   "description": "id\": \"github.com/brcrusoe72/agent-search\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bridgecrewio__checkov.json",
+   "description": "id\": \"github.com/bridgecrewio/checkov\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__brightdata__brightdata-mcp.json",
+   "description": "id\": \"github.com/brightdata/brightdata-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__browser-use__browser-use.json",
+   "description": "id\": \"github.com/browser-use/browser-use\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__browserbase__stagehand.json",
+   "description": "id\": \"github.com/browserbase/stagehand\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__bytedance__deer-flow.json",
+   "description": "id\": \"github.com/bytedance/deer-flow\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cacti__cacti.json",
+   "description": "id\": \"github.com/cacti/cacti\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cameraui__camera.ui.json",
+   "description": "id\": \"github.com/cameraui/camera.ui\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__capstone-engine__capstone.json",
+   "description": "id\": \"github.com/capstone-engine/capstone\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__celery__celery.json",
+   "description": "id\": \"github.com/celery/celery\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cesiumgs__cesium.json",
+   "description": "id\": \"github.com/cesiumgs/cesium\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cgsecurity__testdisk.json",
+   "description": "id\": \"github.com/cgsecurity/testdisk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__chadi0x__thebigbrother.json",
+   "description": "id\": \"github.com/chadi0x/thebigbrother\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__champmq__thescrapper.json",
+   "description": "id\": \"github.com/champmq/thescrapper\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__checkmk__checkmk.json",
+   "description": "id\": \"github.com/checkmk/checkmk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__chylex__discord-history-tracker.json",
+   "description": "id\": \"github.com/chylex/discord-history-tracker\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cilium__tetragon.json",
+   "description": "id\": \"github.com/cilium/tetragon\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cisco-ai-defense__mcp-scanner.json",
+   "description": "id\": \"github.com/cisco-ai-defense/mcp-scanner\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cisco-talos__clamav.json",
+   "description": "id\": \"github.com/cisco-talos/clamav\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cisofy__lynis.json",
+   "description": "id\": \"github.com/cisofy/lynis\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__claude-world__notebooklm-skill.json",
+   "description": "id\": \"github.com/claude-world/notebooklm-skill\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__clickhouse__clickhouse.json",
+   "description": "id\": \"github.com/clickhouse/clickhouse\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cline__cline.json",
+   "description": "id\": \"github.com/cline/cline\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__codingo__nosqlmap.json",
+   "description": "id\": \"github.com/codingo/nosqlmap\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__commixproject__commix.json",
+   "description": "id\": \"github.com/commixproject/commix\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__comodosecurity__openedr.json",
+   "description": "id\": \"github.com/comodosecurity/openedr\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__continuedev__continue.json",
+   "description": "id\": \"github.com/continuedev/continue\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__coyasong__youtube-mcp-server.json",
+   "description": "id\": \"github.com/coyasong/youtube-mcp-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__crewaiinc__crewai.json",
+   "description": "id\": \"github.com/crewaiinc/crewai\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__crossplane__crossplane.json",
+   "description": "id\": \"github.com/crossplane/crossplane\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cs-si__eodag.json",
+   "description": "id\": \"github.com/cs-si/eodag\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cuckoosandbox__cuckoo.json",
+   "description": "id\": \"github.com/cuckoosandbox/cuckoo\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__cyanheads__internet-archive-mcp-server.json",
+   "description": "id\": \"github.com/cyanheads/internet-archive-mcp-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__d4vinci__scrapling.json",
+   "description": "id\": \"github.com/d4vinci/scrapling\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__d60__twikit.json",
+   "description": "id\": \"github.com/d60/twikit\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dagster-io__dagster.json",
+   "description": "id\": \"github.com/dagster-io/dagster\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__damionrashford__rivalsearchmcp.json",
+   "description": "id\": \"github.com/damionrashford/rivalsearchmcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__darthnull__iosbackup.json",
+   "description": "id\": \"github.com/darthnull/iosbackup\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__datacommonsorg__agent-toolkit.json",
+   "description": "id\": \"github.com/datacommonsorg/agent-toolkit\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__datahub-project__datahub.json",
+   "description": "id\": \"github.com/datahub-project/datahub\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__datalab-to__marker.json",
+   "description": "id\": \"github.com/datalab-to/marker\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dataresearchcenter__memorious.json",
+   "description": "id\": \"github.com/dataresearchcenter/memorious\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dave-theunsub__clamtk.json",
+   "description": "id\": \"github.com/dave-theunsub/clamtk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dbt-labs__dbt-core.json",
+   "description": "id\": \"github.com/dbt-labs/dbt-core\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__decalage2__oletools.json",
+   "description": "id\": \"github.com/decalage2/oletools\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__deepset-ai__haystack.json",
+   "description": "id\": \"github.com/deepset-ai/haystack\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__deniscarriere__geocoder.json",
+   "description": "id\": \"github.com/deniscarriere/geocoder\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__derailed__k9s.json",
+   "description": "id\": \"github.com/derailed/k9s\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dessant__search-by-image.json",
+   "description": "id\": \"github.com/dessant/search-by-image\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dfir-orc__dfir-orc.json",
+   "description": "id\": \"github.com/dfir-orc/dfir-orc\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__didierstevens__didierstevenssuite.json",
+   "description": "id\": \"github.com/didierstevens/didierstevenssuite\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dirkjanm__ldapdomaindump.json",
+   "description": "id\": \"github.com/dirkjanm/ldapdomaindump\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dirkjanm__mitm6.json",
+   "description": "id\": \"github.com/dirkjanm/mitm6\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dissectmalware__xlmmacrodeobfuscator.json",
+   "description": "id\": \"github.com/dissectmalware/xlmmacrodeobfuscator\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__django__django.json",
+   "description": "id\": \"github.com/django/django\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__docling-project__docling-mcp.json",
+   "description": "id\": \"github.com/docling-project/docling-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__docling-project__docling.json",
+   "description": "id\": \"github.com/docling-project/docling\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__drolbr__overpass-api.json",
+   "description": "id\": \"github.com/drolbr/overpass-api\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__duckdb__duckdb.json",
+   "description": "id\": \"github.com/duckdb/duckdb\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dwisiswant0__apkleaks.json",
+   "description": "id\": \"github.com/dwisiswant0/apkleaks\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__dzhng__deep-research.json",
+   "description": "id\": \"github.com/dzhng/deep-research\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__egnake__leakrecon.json",
+   "description": "id\": \"github.com/egnake/leakrecon\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__enablesecurity__wafw00f.json",
+   "description": "id\": \"github.com/enablesecurity/wafw00f\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__encod3d-sec__torch.json",
+   "description": "id\": \"github.com/encod3d-sec/torch\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__encode__starlette.json",
+   "description": "id\": \"github.com/encode/starlette\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__epi052__feroxbuster.json",
+   "description": "id\": \"github.com/epi052/feroxbuster\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__erocarrera__pefile.json",
+   "description": "id\": \"github.com/erocarrera/pefile\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__eu-cdse__copernicus-browser.json",
+   "description": "id\": \"github.com/eu-cdse/copernicus-browser\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__exa-labs__exa-mcp-server.json",
+   "description": "id\": \"github.com/exa-labs/exa-mcp-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__exadel-inc__compreface.json",
+   "description": "id\": \"github.com/exadel-inc/compreface\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__explodinggradients__ragas.json",
+   "description": "id\": \"github.com/explodinggradients/ragas\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__falco-talon__falco-talon.json",
+   "description": "id\": \"github.com/falco-talon/falco-talon\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__falcosecurity__falco.json",
+   "description": "id\": \"github.com/falcosecurity/falco\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__fastapi__fastapi.json",
+   "description": "id\": \"github.com/fastapi/fastapi\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__felt__tippecanoe.json",
+   "description": "id\": \"github.com/felt/tippecanoe\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ffmpeg__ffmpeg.json",
+   "description": "id\": \"github.com/ffmpeg/ffmpeg\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ffuf__ffuf.json",
+   "description": "id\": \"github.com/ffuf/ffuf\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__firecrawl__firecrawl-mcp-server.json",
+   "description": "id\": \"github.com/firecrawl/firecrawl-mcp-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__firecrawl__firecrawl.json",
+   "description": "id\": \"github.com/firecrawl/firecrawl\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__fleetdm__fleet.json",
+   "description": "id\": \"github.com/fleetdm/fleet\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__flowiseai__flowise.json",
+   "description": "id\": \"github.com/flowiseai/flowise\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__fluxcd__flux2.json",
+   "description": "id\": \"github.com/fluxcd/flux2\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__forrest-orr__moneta.json",
+   "description": "id\": \"github.com/forrest-orr/moneta\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__fortra__impacket.json",
+   "description": "id\": \"github.com/fortra/impacket\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__fox-it__dissect.json",
+   "description": "id\": \"github.com/fox-it/dissect\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__freedesktop__poppler.json",
+   "description": "id\": \"github.com/freedesktop/poppler\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__frida__frida.json",
+   "description": "id\": \"github.com/frida/frida\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__gacut__opentrace.json",
+   "description": "id\": \"github.com/gacut/opentrace\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__gallopsled__pwntools.json",
+   "description": "id\": \"github.com/gallopsled/pwntools\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__gboeing__osmnx.json",
+   "description": "id\": \"github.com/gboeing/osmnx\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__geiserx__telegram-archive.json",
+   "description": "id\": \"github.com/geiserx/telegram-archive\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__genymobile__scrcpy.json",
+   "description": "id\": \"github.com/genymobile/scrcpy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__geopandas__geopandas.json",
+   "description": "id\": \"github.com/geopandas/geopandas\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__geopy__geopy.json",
+   "description": "id\": \"github.com/geopy/geopy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__geoserver__geoserver.json",
+   "description": "id\": \"github.com/geoserver/geoserver\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__getmaxun__maxun.json",
+   "description": "id\": \"github.com/getmaxun/maxun\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ggml-org__llama.cpp.json",
+   "description": "id\": \"github.com/ggml-org/llama.cpp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ggml-org__whisper.cpp.json",
+   "description": "id\": \"github.com/ggml-org/whisper.cpp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__giasip__giasip-skills.json",
+   "description": "id\": \"github.com/giasip/giasip-skills\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__giovabal__pulpit.json",
+   "description": "id\": \"github.com/giovabal/pulpit\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__giskard-ai__giskard.json",
+   "description": "id\": \"github.com/giskard-ai/giskard\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__gitleaks__gitleaks-action.json",
+   "description": "id\": \"github.com/gitleaks/gitleaks-action\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__gitleaks__gitleaks.json",
+   "description": "id\": \"github.com/gitleaks/gitleaks\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__google__grr.json",
+   "description": "id\": \"github.com/google/grr\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__google__rekall.json",
+   "description": "id\": \"github.com/google/rekall\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__google__timesketch.json",
+   "description": "id\": \"github.com/google/timesketch\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__gorkemguler__metascout.json",
+   "description": "id\": \"github.com/gorkemguler/metascout\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__gosom__google-maps-scraper.json",
+   "description": "id\": \"github.com/gosom/google-maps-scraper\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__grafana__grafana.json",
+   "description": "id\": \"github.com/grafana/grafana\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__grafana__loki.json",
+   "description": "id\": \"github.com/grafana/loki\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__greatexpectations__great_expectations.json",
+   "description": "id\": \"github.com/greatexpectations/great_expectations\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__greenbone__gvmd.json",
+   "description": "id\": \"github.com/greenbone/gvmd\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__greenbone__openvas-scanner.json",
+   "description": "id\": \"github.com/greenbone/openvas-scanner\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__gstreamer__gstreamer.json",
+   "description": "id\": \"github.com/gstreamer/gstreamer\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__guardicore__monkey.json",
+   "description": "id\": \"github.com/guardicore/monkey\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__guidobartoli__sherloq.json",
+   "description": "id\": \"github.com/guidobartoli/sherloq\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__guymager__guymager.json",
+   "description": "id\": \"github.com/guymager/guymager\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__hackplayers__evil-winrm.json",
+   "description": "id\": \"github.com/hackplayers/evil-winrm\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__hackunderway__tokintel.json",
+   "description": "id\": \"github.com/hackunderway/tokintel\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__hahwul__dalfox.json",
+   "description": "id\": \"github.com/hahwul/dalfox\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__hasherezade__hollows_hunter.json",
+   "description": "id\": \"github.com/hasherezade/hollows_hunter\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__hasherezade__pe-sieve.json",
+   "description": "id\": \"github.com/hasherezade/pe-sieve\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__hashicorp__packer.json",
+   "description": "id\": \"github.com/hashicorp/packer\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__hashicorp__terraform-plugin-sdk.json",
+   "description": "id\": \"github.com/hashicorp/terraform-plugin-sdk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__hashicorp__vagrant.json",
+   "description": "id\": \"github.com/hashicorp/vagrant\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__helm__helm.json",
+   "description": "id\": \"github.com/helm/helm\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__horsicq__detect-it-easy.json",
+   "description": "id\": \"github.com/horsicq/detect-it-easy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__huggingface__transformers.json",
+   "description": "id\": \"github.com/huggingface/transformers\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ibotpeaches__apktool.json",
+   "description": "id\": \"github.com/ibotpeaches/apktool\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__icij__datashare.json",
+   "description": "id\": \"github.com/icij/datashare\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__icij__extract.json",
+   "description": "id\": \"github.com/icij/extract\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__icinga__icinga2.json",
+   "description": "id\": \"github.com/icinga/icinga2\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ilyagusev__academia_mcp.json",
+   "description": "id\": \"github.com/ilyagusev/academia_mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__iojw__socialscan.json",
+   "description": "id\": \"github.com/iojw/socialscan\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__iterative__dvc.json",
+   "description": "id\": \"github.com/iterative/dvc\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__itzcrazykns__vane.json",
+   "description": "id\": \"github.com/itzcrazykns/vane\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__jarryshaw__darc.json",
+   "description": "id\": \"github.com/jarryshaw/darc\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__jgm__pandoc.json",
+   "description": "id\": \"github.com/jgm/pandoc\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__jlowin__fastmcp.json",
+   "description": "id\": \"github.com/jlowin/fastmcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__johannesbuchner__imagehash.json",
+   "description": "id\": \"github.com/johannesbuchner/imagehash\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__jsvine__pdfplumber.json",
+   "description": "id\": \"github.com/jsvine/pdfplumber\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__junzis__pymodes.json",
+   "description": "id\": \"github.com/junzis/pymodes\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__jupyter__notebook.json",
+   "description": "id\": \"github.com/jupyter/notebook\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__jupyterlab__jupyterlab.json",
+   "description": "id\": \"github.com/jupyterlab/jupyterlab\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kaiyangzhou__deep-person-reid.json",
+   "description": "id\": \"github.com/kaiyangzhou/deep-person-reid\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kaldi-asr__kaldi.json",
+   "description": "id\": \"github.com/kaldi-asr/kaldi\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kde__kdenlive.json",
+   "description": "id\": \"github.com/kde/kdenlive\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kedro-org__kedro.json",
+   "description": "id\": \"github.com/kedro-org/kedro\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__keplergl__kepler.gl.json",
+   "description": "id\": \"github.com/keplergl/kepler.gl\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kerberos-io__agent.json",
+   "description": "id\": \"github.com/kerberos-io/agent\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kestra-io__kestra.json",
+   "description": "id\": \"github.com/kestra-io/kestra\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kevoreilly__capev2.json",
+   "description": "id\": \"github.com/kevoreilly/capev2\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kevthehermit__ratdecoders.json",
+   "description": "id\": \"github.com/kevthehermit/ratdecoders\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__keydet89__regripper.json",
+   "description": "id\": \"github.com/keydet89/regripper\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__keystone-engine__keystone.json",
+   "description": "id\": \"github.com/keystone-engine/keystone\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kiminewt__pyshark.json",
+   "description": "id\": \"github.com/kiminewt/pyshark\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kirozaku__wiwok.json",
+   "description": "id\": \"github.com/kirozaku/wiwok\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kubernetes__kubernetes.json",
+   "description": "id\": \"github.com/kubernetes/kubernetes\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kvos__coastsat.json",
+   "description": "id\": \"github.com/kvos/coastsat\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__kyverno__kyverno.json",
+   "description": "id\": \"github.com/kyverno/kyverno\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__langchain-ai__langchain.json",
+   "description": "id\": \"github.com/langchain-ai/langchain\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__langchain-ai__langgraph.json",
+   "description": "id\": \"github.com/langchain-ai/langgraph\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__leakix__leakix-mcp.json",
+   "description": "id\": \"github.com/leakix/leakix-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__lgandx__coercer.json",
+   "description": "id\": \"github.com/lgandx/coercer\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__lgandx__responder.json",
+   "description": "id\": \"github.com/lgandx/responder\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libgeos__geos.json",
+   "description": "id\": \"github.com/libgeos/geos\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libimobiledevice__libimobiledevice.json",
+   "description": "id\": \"github.com/libimobiledevice/libimobiledevice\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libimobiledevice__usbmuxd.json",
+   "description": "id\": \"github.com/libimobiledevice/usbmuxd\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__librenms__librenms.json",
+   "description": "id\": \"github.com/librenms/librenms\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__librosa__librosa.json",
+   "description": "id\": \"github.com/librosa/librosa\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libyal__libbde.json",
+   "description": "id\": \"github.com/libyal/libbde\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libyal__libesedb.json",
+   "description": "id\": \"github.com/libyal/libesedb\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libyal__libevtx.json",
+   "description": "id\": \"github.com/libyal/libevtx\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libyal__libewf.json",
+   "description": "id\": \"github.com/libyal/libewf\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libyal__libfsntfs.json",
+   "description": "id\": \"github.com/libyal/libfsntfs\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libyal__libqcow.json",
+   "description": "id\": \"github.com/libyal/libqcow\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libyal__libregf.json",
+   "description": "id\": \"github.com/libyal/libregf\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libyal__libvmdk.json",
+   "description": "id\": \"github.com/libyal/libvmdk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__libyal__libvshadow.json",
+   "description": "id\": \"github.com/libyal/libvshadow\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__lief-project__lief.json",
+   "description": "id\": \"github.com/lief-project/lief\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__linkwarden__linkwarden.json",
+   "description": "id\": \"github.com/linkwarden/linkwarden\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__linux-audit__audit-userspace.json",
+   "description": "id\": \"github.com/linux-audit/audit-userspace\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__log2timeline__dfvfs.json",
+   "description": "id\": \"github.com/log2timeline/dfvfs\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__log2timeline__plaso.json",
+   "description": "id\": \"github.com/log2timeline/plaso\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__lookyloo__hashlookup.json",
+   "description": "id\": \"github.com/lookyloo/hashlookup\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__lookyloo__lookyloo.json",
+   "description": "id\": \"github.com/lookyloo/lookyloo\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__lookyloo__passivedns.json",
+   "description": "id\": \"github.com/lookyloo/passivedns\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__lucksi__darkus.json",
+   "description": "id\": \"github.com/lucksi/darkus\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ly4k__certipy.json",
+   "description": "id\": \"github.com/ly4k/certipy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__m-bain__whisperx.json",
+   "description": "id\": \"github.com/m-bain/whisperx\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__magentron__chkrootkit.json",
+   "description": "id\": \"github.com/magentron/chkrootkit\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mahuttha__offensive-recon.json",
+   "description": "id\": \"github.com/mahuttha/offensive-recon\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__malwaredb__malwaredb-rs.json",
+   "description": "id\": \"github.com/malwaredb/malwaredb-rs\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mandiant__capa.json",
+   "description": "id\": \"github.com/mandiant/capa\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mandiant__flare-fakenet-ng.json",
+   "description": "id\": \"github.com/mandiant/flare-fakenet-ng\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mandiant__flare-floss.json",
+   "description": "id\": \"github.com/mandiant/flare-floss\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mandiant__speakeasy.json",
+   "description": "id\": \"github.com/mandiant/speakeasy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__maplibre__maplibre-gl-js.json",
+   "description": "id\": \"github.com/maplibre/maplibre-gl-js\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__maplibre__maplibre-native.json",
+   "description": "id\": \"github.com/maplibre/maplibre-native\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__marc-shade__world-intel-mcp.json",
+   "description": "id\": \"github.com/marc-shade/world-intel-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mark3labs__mcp-go.json",
+   "description": "id\": \"github.com/mark3labs/mcp-go\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__maurosoria__dirsearch.json",
+   "description": "id\": \"github.com/maurosoria/dirsearch\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mediaarea__mediainfo.json",
+   "description": "id\": \"github.com/mediaarea/mediainfo\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__megadose__ignorant.json",
+   "description": "id\": \"github.com/megadose/ignorant\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__megadose__onionsearch.json",
+   "description": "id\": \"github.com/megadose/onionsearch\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__megadose__toutatis.json",
+   "description": "id\": \"github.com/megadose/toutatis\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__meltano__meltano.json",
+   "description": "id\": \"github.com/meltano/meltano\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__metabase__metabase.json",
+   "description": "id\": \"github.com/metabase/metabase\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__micmacign__micmac.json",
+   "description": "id\": \"github.com/micmacign/micmac\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__microsoft__autogen.json",
+   "description": "id\": \"github.com/microsoft/autogen\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__microsoft__avml.json",
+   "description": "id\": \"github.com/microsoft/avml\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__microsoft__markitdown.json",
+   "description": "id\": \"github.com/microsoft/markitdown\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__microsoft__planetary-computer-sdk-for-python.json",
+   "description": "id\": \"github.com/microsoft/planetary-computer-sdk-for-python\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__microsoft__semantic-kernel.json",
+   "description": "id\": \"github.com/microsoft/semantic-kernel\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__microsoft__sysmonforlinux.json",
+   "description": "id\": \"github.com/microsoft/sysmonforlinux\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mifi__lossless-cut.json",
+   "description": "id\": \"github.com/mifi/lossless-cut\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mindee__doctr.json",
+   "description": "id\": \"github.com/mindee/doctr\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mintplex-labs__anything-llm.json",
+   "description": "id\": \"github.com/mintplex-labs/anything-llm\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__misp__misp-galaxy.json",
+   "description": "id\": \"github.com/misp/misp-galaxy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__misp__misp-modules.json",
+   "description": "id\": \"github.com/misp/misp-modules\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__misp__misp-taxonomies.json",
+   "description": "id\": \"github.com/misp/misp-taxonomies\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__misp__misp.json",
+   "description": "id\": \"github.com/misp/misp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mitmproxy__mitmproxy.json",
+   "description": "id\": \"github.com/mitmproxy/mitmproxy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mitre__caldera.json",
+   "description": "id\": \"github.com/mitre/caldera\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mlflow__mlflow.json",
+   "description": "id\": \"github.com/mlflow/mlflow\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mltframework__shotcut.json",
+   "description": "id\": \"github.com/mltframework/shotcut\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mobsf__mobile-security-framework-mobsf.json",
+   "description": "id\": \"github.com/mobsf/mobile-security-framework-mobsf\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__modelcontextprotocol__csharp-sdk.json",
+   "description": "id\": \"github.com/modelcontextprotocol/csharp-sdk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__modelcontextprotocol__python-sdk.json",
+   "description": "id\": \"github.com/modelcontextprotocol/python-sdk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__modelcontextprotocol__rust-sdk.json",
+   "description": "id\": \"github.com/modelcontextprotocol/rust-sdk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__modelcontextprotocol__typescript-sdk.json",
+   "description": "id\": \"github.com/modelcontextprotocol/typescript-sdk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__moj-analytical-services__splink.json",
+   "description": "id\": \"github.com/moj-analytical-services/splink\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__motion-project__motion.json",
+   "description": "id\": \"github.com/motion-project/motion\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__motioneye-project__motioneye.json",
+   "description": "id\": \"github.com/motioneye-project/motioneye\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mpv-player__mpv.json",
+   "description": "id\": \"github.com/mpv-player/mpv\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__muckrock__documentcloud.json",
+   "description": "id\": \"github.com/muckrock/documentcloud\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mukul975__cve-mcp-server.json",
+   "description": "id\": \"github.com/mukul975/cve-mcp-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mukul975__malware-sandbox-mcp.json",
+   "description": "id\": \"github.com/mukul975/malware-sandbox-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mukul975__threatswarm.json",
+   "description": "id\": \"github.com/mukul975/threatswarm\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__mvt-project__mvt.json",
+   "description": "id\": \"github.com/mvt-project/mvt\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nabla-c0d3__sslyze.json",
+   "description": "id\": \"github.com/nabla-c0d3/sslyze\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nagiosenterprises__nagioscore.json",
+   "description": "id\": \"github.com/nagiosenterprises/nagioscore\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__naibowang__easyspider.json",
+   "description": "id\": \"github.com/naibowang/easyspider\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nationalsecurityagency__ghidra.json",
+   "description": "id\": \"github.com/nationalsecurityagency/ghidra\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nats-io__nats-server.json",
+   "description": "id\": \"github.com/nats-io/nats-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nautobot__nautobot.json",
+   "description": "id\": \"github.com/nautobot/nautobot\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nccgroup__scoutsuite.json",
+   "description": "id\": \"github.com/nccgroup/scoutsuite\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__netbox-community__netbox.json",
+   "description": "id\": \"github.com/netbox-community/netbox\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__netdata__netdata.json",
+   "description": "id\": \"github.com/netdata/netdata\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nickelc__android-platform-tools.json",
+   "description": "id\": \"github.com/nickelc/android-platform-tools\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nicolargo__glances.json",
+   "description": "id\": \"github.com/nicolargo/glances\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nmap__nmap.json",
+   "description": "id\": \"github.com/nmap/nmap\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__node-red__node-red.json",
+   "description": "id\": \"github.com/node-red/node-red\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nowsecure__r2frida.json",
+   "description": "id\": \"github.com/nowsecure/r2frida\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ntop__ndpi.json",
+   "description": "id\": \"github.com/ntop/ndpi\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ntop__ntopng.json",
+   "description": "id\": \"github.com/ntop/ntopng\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__nvidia__garak.json",
+   "description": "id\": \"github.com/nvidia/garak\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ocrmypdf__ocrmypdf.json",
+   "description": "id\": \"github.com/ocrmypdf/ocrmypdf\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__octagonai__octagon-mcp-server.json",
+   "description": "id\": \"github.com/octagonai/octagon-mcp-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__oetiker__smokeping.json",
+   "description": "id\": \"github.com/oetiker/smokeping\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__oisf__suricata.json",
+   "description": "id\": \"github.com/oisf/suricata\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__oj__gobuster.json",
+   "description": "id\": \"github.com/oj/gobuster\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__oksure__openalex-research-mcp.json",
+   "description": "id\": \"github.com/oksure/openalex-research-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ollama__ollama.json",
+   "description": "id\": \"github.com/ollama/ollama\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__omkarcloud__google-maps-scraper.json",
+   "description": "id\": \"github.com/omkarcloud/google-maps-scraper\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__onvif__onvif-device-manager.json",
+   "description": "id\": \"github.com/onvif/onvif-device-manager\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__open-jarvis__openjarvis.json",
+   "description": "id\": \"github.com/open-jarvis/openjarvis\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__open-metadata__openmetadata.json",
+   "description": "id\": \"github.com/open-metadata/openmetadata\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__open-policy-agent__gatekeeper.json",
+   "description": "id\": \"github.com/open-policy-agent/gatekeeper\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__open-policy-agent__opa.json",
+   "description": "id\": \"github.com/open-policy-agent/opa\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__open-telemetry__opentelemetry-collector-contrib.json",
+   "description": "id\": \"github.com/open-telemetry/opentelemetry-collector-contrib\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__open-telemetry__opentelemetry-collector.json",
+   "description": "id\": \"github.com/open-telemetry/opentelemetry-collector\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__open-webui__open-webui.json",
+   "description": "id\": \"github.com/open-webui/open-webui\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__openai__whisper.json",
+   "description": "id\": \"github.com/openai/whisper\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__openalpr__openalpr.json",
+   "description": "id\": \"github.com/openalpr/openalpr\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__openarchive__save-app-ios.json",
+   "description": "id\": \"github.com/openarchive/save-app-ios\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opencost__opencost.json",
+   "description": "id\": \"github.com/opencost/opencost\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opencti-platform__connectors.json",
+   "description": "id\": \"github.com/opencti-platform/connectors\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opencti-platform__opencti.json",
+   "description": "id\": \"github.com/opencti-platform/opencti\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opencv__opencv.json",
+   "description": "id\": \"github.com/opencv/opencv\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opendataloader-project__opendataloader-pdf.json",
+   "description": "id\": \"github.com/opendataloader-project/opendataloader-pdf\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opendronemap__odm.json",
+   "description": "id\": \"github.com/opendronemap/odm\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opendronemap__webodm.json",
+   "description": "id\": \"github.com/opendronemap/webodm\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opengeos__geoai.json",
+   "description": "id\": \"github.com/opengeos/geoai\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opengeos__geolibre.json",
+   "description": "id\": \"github.com/opengeos/geolibre\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opennms__opennms.json",
+   "description": "id\": \"github.com/opennms/opennms\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__openrefine__openrefine.json",
+   "description": "id\": \"github.com/openrefine/openrefine\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__openrelik__openrelik-worker-plaso.json",
+   "description": "id\": \"github.com/openrelik/openrelik-worker-plaso\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__openrelik__openrelik.json",
+   "description": "id\": \"github.com/openrelik/openrelik\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__openscap__openscap.json",
+   "description": "id\": \"github.com/openscap/openscap\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opensearch-project__opensearch-dashboards.json",
+   "description": "id\": \"github.com/opensearch-project/opensearch-dashboards\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opensearch-project__opensearch.json",
+   "description": "id\": \"github.com/opensearch-project/opensearch\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__openshot__openshot-qt.json",
+   "description": "id\": \"github.com/openshot/openshot-qt\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__openskynetwork__opensky-api.json",
+   "description": "id\": \"github.com/openskynetwork/opensky-api\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__opentofu__opentofu.json",
+   "description": "id\": \"github.com/opentofu/opentofu\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__orfeotoolbox__otb.json",
+   "description": "id\": \"github.com/orfeotoolbox/otb\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__orizon-eu__claude-code-pentest.json",
+   "description": "id\": \"github.com/orizon-eu/claude-code-pentest\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__osgeo__gdal.json",
+   "description": "id\": \"github.com/osgeo/gdal\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__osint-experts-society__consensus-osint.json",
+   "description": "id\": \"github.com/osint-experts-society/consensus-osint\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__osintshifu__filegrail.json",
+   "description": "id\": \"github.com/osintshifu/filegrail\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__osm2pgsql-dev__osm2pgsql.json",
+   "description": "id\": \"github.com/osm2pgsql-dev/osm2pgsql\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__osmcode__osmium-tool.json",
+   "description": "id\": \"github.com/osmcode/osmium-tool\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__osquery__osquery.json",
+   "description": "id\": \"github.com/osquery/osquery\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ossec__ossec-hids.json",
+   "description": "id\": \"github.com/ossec/ossec-hids\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__p0f__p0f.json",
+   "description": "id\": \"github.com/p0f/p0f\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__paddlepaddle__paddleocr.json",
+   "description": "id\": \"github.com/paddlepaddle/paddleocr\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pallets__flask.json",
+   "description": "id\": \"github.com/pallets/flask\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__panniantong__agent-reach.json",
+   "description": "id\": \"github.com/panniantong/agent-reach\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pathintegral-institute__mcp.science.json",
+   "description": "id\": \"github.com/pathintegral-institute/mcp.science\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pennyw0rth__netexec.json",
+   "description": "id\": \"github.com/pennyw0rth/netexec\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__photonixapp__photonix.json",
+   "description": "id\": \"github.com/photonixapp/photonix\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__phpipam__phpipam.json",
+   "description": "id\": \"github.com/phpipam/phpipam\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pikepdf__pikepdf.json",
+   "description": "id\": \"github.com/pikepdf/pikepdf\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pminervini__deep-research-mcp.json",
+   "description": "id\": \"github.com/pminervini/deep-research-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__postgis__postgis.json",
+   "description": "id\": \"github.com/postgis/postgis\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__postgres__postgres.json",
+   "description": "id\": \"github.com/postgres/postgres\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__praetorian-inc__pius.json",
+   "description": "id\": \"github.com/praetorian-inc/pius\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__prefecthq__prefect.json",
+   "description": "id\": \"github.com/prefecthq/prefect\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__preludeorg__labs.json",
+   "description": "id\": \"github.com/preludeorg/labs\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__projectdiscovery__httpx.json",
+   "description": "id\": \"github.com/projectdiscovery/httpx\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__projectdiscovery__katana.json",
+   "description": "id\": \"github.com/projectdiscovery/katana\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__projectdiscovery__naabu.json",
+   "description": "id\": \"github.com/projectdiscovery/naabu\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__prometheus__prometheus.json",
+   "description": "id\": \"github.com/prometheus/prometheus\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__promptfoo__promptfoo.json",
+   "description": "id\": \"github.com/promptfoo/promptfoo\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__prowler-cloud__prowler.json",
+   "description": "id\": \"github.com/prowler-cloud/prowler\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__proxidize__x-scraper.json",
+   "description": "id\": \"github.com/proxidize/x-scraper\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__proxzima__darkspider.json",
+   "description": "id\": \"github.com/proxzima/darkspider\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pulumi__pulumi.json",
+   "description": "id\": \"github.com/pulumi/pulumi\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__py4n6__pytsk.json",
+   "description": "id\": \"github.com/py4n6/pytsk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pyannote__pyannote-audio.json",
+   "description": "id\": \"github.com/pyannote/pyannote-audio\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pycqa__bandit.json",
+   "description": "id\": \"github.com/pycqa/bandit\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pydantic__pydantic.json",
+   "description": "id\": \"github.com/pydantic/pydantic\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pymupdf__pymupdf.json",
+   "description": "id\": \"github.com/pymupdf/pymupdf\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pyproj4__pyproj.json",
+   "description": "id\": \"github.com/pyproj4/pyproj\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__pytroll__satpy.json",
+   "description": "id\": \"github.com/pytroll/satpy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__qgis__qgis.json",
+   "description": "id\": \"github.com/qgis/qgis\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__qilingframework__qiling.json",
+   "description": "id\": \"github.com/qilingframework/qiling\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__qpd-v__mcp-deepwebresearch.json",
+   "description": "id\": \"github.com/qpd-v/mcp-deepwebresearch\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__quark-engine__quark-engine.json",
+   "description": "id\": \"github.com/quark-engine/quark-engine\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__quarkslab__quarklysis.json",
+   "description": "id\": \"github.com/quarkslab/quarklysis\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rabbitmq__rabbitmq-server.json",
+   "description": "id\": \"github.com/rabbitmq/rabbitmq-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__radareorg__radare2.json",
+   "description": "id\": \"github.com/radareorg/radare2\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__radiantearth__stac-browser.json",
+   "description": "id\": \"github.com/radiantearth/stac-browser\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rasterio__rasterio.json",
+   "description": "id\": \"github.com/rasterio/rasterio\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rbsec__sslscan.json",
+   "description": "id\": \"github.com/rbsec/sslscan\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__redcanaryco__atomic-red-team.json",
+   "description": "id\": \"github.com/redcanaryco/atomic-red-team\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rednaga__apkid.json",
+   "description": "id\": \"github.com/rednaga/apkid\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__refirmlabs__binwalk.json",
+   "description": "id\": \"github.com/refirmlabs/binwalk\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rfxn__linux-malware-detect.json",
+   "description": "id\": \"github.com/rfxn/linux-malware-detect\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rishvinreddy__mbox-viewer.json",
+   "description": "id\": \"github.com/rishvinreddy/mbox-viewer\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ritchiemwewa__pyahmia.json",
+   "description": "id\": \"github.com/ritchiemwewa/pyahmia\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rizinorg__cutter.json",
+   "description": "id\": \"github.com/rizinorg/cutter\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rizinorg__rizin.json",
+   "description": "id\": \"github.com/rizinorg/rizin\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__robertdavidgraham__masscan.json",
+   "description": "id\": \"github.com/robertdavidgraham/masscan\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__roflcoopter__viseron.json",
+   "description": "id\": \"github.com/roflcoopter/viseron\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rogerbinns__nmon.json",
+   "description": "id\": \"github.com/rogerbinns/nmon\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__roocodeinc__roo-code.json",
+   "description": "id\": \"github.com/roocodeinc/roo-code\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rootkit-hunter__rootkit_hunter.json",
+   "description": "id\": \"github.com/rootkit-hunter/rootkit_hunter\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ropnop__kerbrute.json",
+   "description": "id\": \"github.com/ropnop/kerbrute\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__roryclear__clearcam.json",
+   "description": "id\": \"github.com/roryclear/clearcam\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__royhills__arp-scan.json",
+   "description": "id\": \"github.com/royhills/arp-scan\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rq__rq.json",
+   "description": "id\": \"github.com/rq/rq\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__run-llama__llama_index.json",
+   "description": "id\": \"github.com/run-llama/llama_index\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__rustscan__rustscan.json",
+   "description": "id\": \"github.com/rustscan/rustscan\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__s0md3v__arjun.json",
+   "description": "id\": \"github.com/s0md3v/arjun\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__s0md3v__xsstrike.json",
+   "description": "id\": \"github.com/s0md3v/xsstrike\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__saltstack__salt.json",
+   "description": "id\": \"github.com/saltstack/salt\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__samugit83__redamon.json",
+   "description": "id\": \"github.com/samugit83/redamon\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sansan0__trendradar.json",
+   "description": "id\": \"github.com/sansan0/trendradar\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__scaso01__monster-search.json",
+   "description": "id\": \"github.com/scaso01/monster-search\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__scottlamb__moonfire-nvr.json",
+   "description": "id\": \"github.com/scottlamb/moonfire-nvr\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__scottmartinanderson__clearfront.json",
+   "description": "id\": \"github.com/scottmartinanderson/clearfront\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__scrapegraphai__scrapegraph-ai.json",
+   "description": "id\": \"github.com/scrapegraphai/scrapegraph-ai\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__scrapy__scrapy.json",
+   "description": "id\": \"github.com/scrapy/scrapy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__searxng__searxng.json",
+   "description": "id\": \"github.com/searxng/searxng\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__secdev__scapy.json",
+   "description": "id\": \"github.com/secdev/scapy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__security-onion-solutions__securityonion.json",
+   "description": "id\": \"github.com/security-onion-solutions/securityonion\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__semgrep__semgrep.json",
+   "description": "id\": \"github.com/semgrep/semgrep\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sensepost__objection.json",
+   "description": "id\": \"github.com/sensepost/objection\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sentinel-hub__eo-learn.json",
+   "description": "id\": \"github.com/sentinel-hub/eo-learn\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sentinel-hub__sentinelhub-py.json",
+   "description": "id\": \"github.com/sentinel-hub/sentinelhub-py\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sentryshot__sentryshot.json",
+   "description": "id\": \"github.com/sentryshot/sentryshot\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__serengil__deepface.json",
+   "description": "id\": \"github.com/serengil/deepface\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__serengil__retinaface.json",
+   "description": "id\": \"github.com/serengil/retinaface\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sg4dylan__efficientir.json",
+   "description": "id\": \"github.com/sg4dylan/efficientir\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sgl-project__sglang.json",
+   "description": "id\": \"github.com/sgl-project/sglang\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__shapely__shapely.json",
+   "description": "id\": \"github.com/shapely/shapely\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sharpai__deepcamera.json",
+   "description": "id\": \"github.com/sharpai/deepcamera\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__shelpuk-ai-technology-consulting__kindly-web-search-mcp-server.json",
+   "description": "id\": \"github.com/shelpuk-ai-technology-consulting/kindly-web-search-mcp-server\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__shinobi-systems__shinobi.json",
+   "description": "id\": \"github.com/shinobi-systems/shinobi\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__shroudedcode__apk-mitm.json",
+   "description": "id\": \"github.com/shroudedcode/apk-mitm\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__shuffle__shuffle.json",
+   "description": "id\": \"github.com/shuffle/shuffle\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sigmahq__sigma-cli.json",
+   "description": "id\": \"github.com/sigmahq/sigma-cli\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sigmahq__sigma.json",
+   "description": "id\": \"github.com/sigmahq/sigma\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__simplifaisoul__osiris.json",
+   "description": "id\": \"github.com/simplifaisoul/osiris\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__simsong__bulk_extractor.json",
+   "description": "id\": \"github.com/simsong/bulk_extractor\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sjkim1127__reversecore_mcp.json",
+   "description": "id\": \"github.com/sjkim1127/reversecore_mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sk-cert__taranis-ng.json",
+   "description": "id\": \"github.com/sk-cert/taranis-ng\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__skylot__jadx.json",
+   "description": "id\": \"github.com/skylot/jadx\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sleuthkit__autopsy.json",
+   "description": "id\": \"github.com/sleuthkit/autopsy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sleuthkit__scalpel.json",
+   "description": "id\": \"github.com/sleuthkit/scalpel\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sleuthkit__sleuthkit.json",
+   "description": "id\": \"github.com/sleuthkit/sleuthkit\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__smarks26__digital-research-skills.json",
+   "description": "id\": \"github.com/smarks26/digital-research-skills\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__snakers4__silero-vad.json",
+   "description": "id\": \"github.com/snakers4/silero-vad\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__snort3__snort3.json",
+   "description": "id\": \"github.com/snort3/snort3\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__socai-io__jev-social.json",
+   "description": "id\": \"github.com/socai-io/jev-social\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__socai-io__socai.json",
+   "description": "id\": \"github.com/socai-io/socai\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sosintops__claudii-exploratores.json",
+   "description": "id\": \"github.com/sosintops/claudii-exploratores\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__soxoj__claude-osint-deploy.json",
+   "description": "id\": \"github.com/soxoj/claude-osint-deploy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__soxoj__commipiste.json",
+   "description": "id\": \"github.com/soxoj/commipiste\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__soxoj__gitcolombo.json",
+   "description": "id\": \"github.com/soxoj/gitcolombo\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__soxoj__kronikier.json",
+   "description": "id\": \"github.com/soxoj/kronikier\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__soxoj__sharetrace.json",
+   "description": "id\": \"github.com/soxoj/sharetrace\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__specterops__bloodhound.json",
+   "description": "id\": \"github.com/specterops/bloodhound\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__speechbrain__speechbrain.json",
+   "description": "id\": \"github.com/speechbrain/speechbrain\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__spences10__mcp-omnisearch.json",
+   "description": "id\": \"github.com/spences10/mcp-omnisearch\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__spinkham__skipfish.json",
+   "description": "id\": \"github.com/spinkham/skipfish\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__spix0r__robofinder.json",
+   "description": "id\": \"github.com/spix0r/robofinder\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__spupuz__vibenvr.json",
+   "description": "id\": \"github.com/spupuz/vibenvr\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__spyboy-productions__cloakquest3r.json",
+   "description": "id\": \"github.com/spyboy-productions/cloakquest3r\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sqlite__sqlite.json",
+   "description": "id\": \"github.com/sqlite/sqlite\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sqlmapproject__sqlmap.json",
+   "description": "id\": \"github.com/sqlmapproject/sqlmap\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__stac-utils__pystac-client.json",
+   "description": "id\": \"github.com/stac-utils/pystac-client\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__stackstorm__st2.json",
+   "description": "id\": \"github.com/stackstorm/st2\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__stamparm__maltrail.json",
+   "description": "id\": \"github.com/stamparm/maltrail\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__stanfordnlp__dspy.json",
+   "description": "id\": \"github.com/stanfordnlp/dspy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__steel-dev__steel-browser.json",
+   "description": "id\": \"github.com/steel-dev/steel-browser\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sullo__nikto.json",
+   "description": "id\": \"github.com/sullo/nikto\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__swe-agent__swe-agent.json",
+   "description": "id\": \"github.com/swe-agent/swe-agent\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__sylphxai__anymd.json",
+   "description": "id\": \"github.com/sylphxai/anymd\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__tanaikech__goris.json",
+   "description": "id\": \"github.com/tanaikech/goris\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__tavily-ai__tavily-mcp.json",
+   "description": "id\": \"github.com/tavily-ai/tavily-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__temporalio__temporal.json",
+   "description": "id\": \"github.com/temporalio/temporal\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__tesseract-ocr__tesseract.json",
+   "description": "id\": \"github.com/tesseract-ocr/tesseract\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__testssl__testssl.sh.json",
+   "description": "id\": \"github.com/testssl/testssl.sh\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__the-tcpdump-group__tcpdump.json",
+   "description": "id\": \"github.com/the-tcpdump-group/tcpdump\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__thehive-project__cortex.json",
+   "description": "id\": \"github.com/thehive-project/cortex\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__thehive-project__thehive.json",
+   "description": "id\": \"github.com/thehive-project/thehive\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__thetechrobo__discord-urls-extractor.json",
+   "description": "id\": \"github.com/thetechrobo/discord-urls-extractor\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__threatrecall__zettelforge.json",
+   "description": "id\": \"github.com/threatrecall/zettelforge\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__thumpersecure__telespot.json",
+   "description": "id\": \"github.com/thumpersecure/telespot\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__thumpersecure__telespotter.json",
+   "description": "id\": \"github.com/thumpersecure/telespotter\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__tinyhumansai__openhuman.json",
+   "description": "id\": \"github.com/tinyhumansai/openhuman\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__toblerity__fiona.json",
+   "description": "id\": \"github.com/toblerity/fiona\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__tolboy__telegram-mcp-tdlib.json",
+   "description": "id\": \"github.com/tolboy/telegram-mcp-tdlib\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__topdu__openocr.json",
+   "description": "id\": \"github.com/topdu/openocr\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__transilienceai__communitytools.json",
+   "description": "id\": \"github.com/transilienceai/communitytools\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__trufflesecurity__trufflehog.json",
+   "description": "id\": \"github.com/trufflesecurity/trufflehog\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__tyrrrz__discordchatexporter.json",
+   "description": "id\": \"github.com/tyrrrz/discordchatexporter\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__u14app__deep-research.json",
+   "description": "id\": \"github.com/u14app/deep-research\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__unclecode__crawl4ai.json",
+   "description": "id\": \"github.com/unclecode/crawl4ai\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__unicorn-engine__unicorn.json",
+   "description": "id\": \"github.com/unicorn-engine/unicorn\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__unionai-oss__pandera.json",
+   "description": "id\": \"github.com/unionai-oss/pandera\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__unstructured-io__unstructured.json",
+   "description": "id\": \"github.com/unstructured-io/unstructured\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__uphiago__recon-skills.json",
+   "description": "id\": \"github.com/uphiago/recon-skills\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__upx__upx.json",
+   "description": "id\": \"github.com/upx/upx\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__urchade__gliner.json",
+   "description": "id\": \"github.com/urchade/gliner\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__useosint__skills.json",
+   "description": "id\": \"github.com/useosint/skills\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__velocidex__velociraptor.json",
+   "description": "id\": \"github.com/velocidex/velociraptor\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__videolan__vlc.json",
+   "description": "id\": \"github.com/videolan/vlc\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__vidithq__vidit.json",
+   "description": "id\": \"github.com/vidithq/vidit\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__virustotal__yara-x.json",
+   "description": "id\": \"github.com/virustotal/yara-x\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__virustotal__yara.json",
+   "description": "id\": \"github.com/virustotal/yara\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__visgl__deck.gl.json",
+   "description": "id\": \"github.com/visgl/deck.gl\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__vitaly-kamluk__bitscout.json",
+   "description": "id\": \"github.com/vitaly-kamluk/bitscout\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__vladkens__twscrape.json",
+   "description": "id\": \"github.com/vladkens/twscrape\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__vladmandic__human.json",
+   "description": "id\": \"github.com/vladmandic/human\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__vllm-project__vllm.json",
+   "description": "id\": \"github.com/vllm-project/vllm\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__volatilityfoundation__volatility3.json",
+   "description": "id\": \"github.com/volatilityfoundation/volatility3\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__vorota-ai__shodan-mcp.json",
+   "description": "id\": \"github.com/vorota-ai/shodan-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__w0h1v__mcp-shodan.json",
+   "description": "id\": \"github.com/w0h1v/mcp-shodan\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__w0h1v__mcp-virustotal.json",
+   "description": "id\": \"github.com/w0h1v/mcp-virustotal\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__wapiti-scanner__wapiti.json",
+   "description": "id\": \"github.com/wapiti-scanner/wapiti\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__wazuh__wazuh-ruleset.json",
+   "description": "id\": \"github.com/wazuh/wazuh-ruleset\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__wazuh__wazuh.json",
+   "description": "id\": \"github.com/wazuh/wazuh\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__webrecorder__archiveweb.page.json",
+   "description": "id\": \"github.com/webrecorder/archiveweb.page\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__webrecorder__browsertrix-crawler.json",
+   "description": "id\": \"github.com/webrecorder/browsertrix-crawler\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__webrecorder__browsertrix.json",
+   "description": "id\": \"github.com/webrecorder/browsertrix\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__webrecorder__pywb.json",
+   "description": "id\": \"github.com/webrecorder/pywb\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__webrecorder__replayweb.page.json",
+   "description": "id\": \"github.com/webrecorder/replayweb.page\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__werwolv__imhex.json",
+   "description": "id\": \"github.com/werwolv/imhex\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__wheattoast11__openrouter-deep-research-mcp.json",
+   "description": "id\": \"github.com/wheattoast11/openrouter-deep-research-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__wireshark__wireshark.json",
+   "description": "id\": \"github.com/wireshark/wireshark\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__withsecurelabs__chainsaw.json",
+   "description": "id\": \"github.com/withsecurelabs/chainsaw\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__x64dbg__x64dbg.json",
+   "description": "id\": \"github.com/x64dbg/x64dbg\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__xemle__home-gallery.json",
+   "description": "id\": \"github.com/xemle/home-gallery\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__xmendez__wfuzz.json",
+   "description": "id\": \"github.com/xmendez/wfuzz\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__xunhe730__zotpilot.json",
+   "description": "id\": \"github.com/xunhe730/zotpilot\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__y0oshi__project-eyes-on.json",
+   "description": "id\": \"github.com/y0oshi/project-eyes-on\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__yamato-security__hayabusa-rules.json",
+   "description": "id\": \"github.com/yamato-security/hayabusa-rules\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__yamato-security__hayabusa.json",
+   "description": "id\": \"github.com/yamato-security/hayabusa\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__yamato-security__wela.json",
+   "description": "id\": \"github.com/yamato-security/wela\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__yara-rules__rules.json",
+   "description": "id\": \"github.com/yara-rules/rules\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__yeti-platform__yeti.json",
+   "description": "id\": \"github.com/yeti-platform/yeti\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__yogeshojha__rengine.json",
+   "description": "id\": \"github.com/yogeshojha/rengine\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__yogsoth-ai__de-anthropocentric-research-engine.json",
+   "description": "id\": \"github.com/yogsoth-ai/de-anthropocentric-research-engine\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__ytisf__thezoo.json",
+   "description": "id\": \"github.com/ytisf/thezoo\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__zabbix__zabbix.json",
+   "description": "id\": \"github.com/zabbix/zabbix\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__zapdos-labs__unblink.json",
+   "description": "id\": \"github.com/zapdos-labs/unblink\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__zaproxy__zaproxy.json",
+   "description": "id\": \"github.com/zaproxy/zaproxy\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__zeek__zeek.json",
+   "description": "id\": \"github.com/zeek/zeek\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__zmap__zgrab2.json",
+   "description": "id\": \"github.com/zmap/zgrab2\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__zmap__zmap.json",
+   "description": "id\": \"github.com/zmap/zmap\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__zoharbabin__web-researcher-mcp.json",
+   "description": "id\": \"github.com/zoharbabin/web-researcher-mcp\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__zoneminder__zoneminder.json",
+   "description": "id\": \"github.com/zoneminder/zoneminder\","
+  },
+  {
+   "path": "sources/registry/projects/github.com__zongmin-yu__semantic-scholar-skills.json",
+   "description": "id\": \"github.com/zongmin-yu/semantic-scholar-skills\","
+  },
+  {
+   "path": "sources/registry/projects/gitlab.com__guardianproject__proofmode__proofmode-android.json",
+   "description": "id\": \"gitlab.com/guardianproject/proofmode/proofmode-android\","
+  },
+  {
+   "path": "sources/registry/projects/gitlab.com__opendata.ch__openparldatach__web-archive.json",
+   "description": "id\": \"gitlab.com/opendata.ch/openparldatach/web-archive\","
+  },
+  {
+   "path": "sources/registry/projects/gitlab.com__varg.alejandro25__amanu.json",
+   "description": "id\": \"gitlab.com/varg.alejandro25/amanu\","
+  },
+  {
+   "path": "sources/registry/projects/gnu.org__software__ddrescue.json",
+   "description": "id\": \"gnu.org/software/ddrescue\","
   },
   {
    "path": "sources/reports/import_summary.json",
@@ -1418,11 +5522,11 @@
   },
   {
    "path": "tests/structural/test_file_map.py",
-   "description": "Structural test: ARCHITECTURE_INDEX.json lists exactly the tracked repository files (generated dirs excluded).\"\"\""
+   "description": "Structural test: ARCHITECTURE_INDEX.json lists exactly the git-tracked repository files."
   },
   {
    "path": "tests/structural/test_headers.py",
-   "description": "Structural test: every source file starts with a descriptive header (docstring/comment). Every JSON file has a .md sidecar.\"\"\""
+   "description": "Structural test: every tracked source file starts with a descriptive header (docstring/comment). Every tracked JSON file has a .md sidecar."
   },
   {
    "path": "tests/structural/test_json_valid.py",
