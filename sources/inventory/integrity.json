@@ -1,15 +1,19 @@
 {
- "snapshot_id": "5e69faebe74af2bb",
- "generated_at": "2026-12-08T01:39:45Z",
+ "snapshot_id": "8fc39427648b77ba",
+ "generated_at": "2026-12-08T02:00:42Z",
  "source_index_sha256": "07abc456f64641d67320d2d49ce1a62fa65faf1a1d4dbe390d66f5fedd2192c5",
  "validation_sha256": "d5e0ea96829941478b109e78f624b3c566cddb77de1bf1d89ab76624bd955001",
  "registry_sha256": "018dbc82120833986a850b7a99cf9a882c078f80cc7baf87b55d83c4621c2472",
+ "repo_descriptions_sha256": "cf2ea5e07d028491918ef608ba6819c0aa04b5aa77f1123bb481b8ab424eb17c",
+ "taxonomy_sha256": "f919cc4eb777216b990ae69e670c66ab07fcc85aa148ea60910674d5263e35fd",
+ "source_identity_sha256": "08c6d0ac0046f01efc1da387394747eff335e9cfc93581c14d8338e548bcdd8f",
  "checks": {
   "index_records": 1067,
   "inventory_records": 1067,
   "catalog_records": 1067,
   "csv_rows": 1067,
-  "per_project_files": 1067,
+  "per_project_files_expected": 1067,
+  "legacy_project_files": 11,
   "validation_records_current": 1067,
   "legacy_registry_records": 11
  },
@@ -19,6 +23,36 @@
   "needs_review": 234,
   "rejected": 11
  },
+ "source_partition": {
+  "git_active": 1027,
+  "git_archived": 19,
+  "not_a_git_repository": 15,
+  "unavailable": 6,
+  "unclassified": 0,
+  "git_reachable": 1046
+ },
+ "license_status_counts": {
+  "needs_review": 15,
+  "no_license_file": 77,
+  "restricted": 6,
+  "unknown": 6,
+  "unrecognized": 30,
+  "verified": 933
+ },
+ "identity": {
+  "legacy_ids": 11,
+  "confirmed": 4,
+  "pending_review": 7,
+  "by_relationship_type": {
+   "community_fork": 2,
+   "host_migration": 1,
+   "official_successor": 1,
+   "renamed": 2,
+   "similar_alternative": 2,
+   "transferred": 1,
+   "upstream_relocated": 2
+  }
+ },
  "mirrors_recorded": 375,
  "mirrors_present_in_repo": 0,
  "ready_external": 0,
@@ -27,6 +61,10 @@
   "inventory_matches_index": true,
   "csv_matches_index": true,
   "state_counts_sum_matches": true,
+  "partition_matches_index": true,
+  "git_reachable_plus_non_git_plus_unavailable_matches": true,
+  "license_status_counts_match": true,
+  "legacy_identity_rows_complete": true,
   "no_ready_without_adapter": true
  },
  "legacy_ids": [

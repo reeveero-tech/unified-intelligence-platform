@@ -167,6 +167,17 @@ def analyze(rec: dict, repo: Path, commit: str) -> None:
     rec["root_commits"] = git("rev-list", "--max-parents=0", commit, cwd=repo).stdout.split()[:5]
 
 
+def parse_count(stdout: str) -> int:
+    """Parse a single-integer git count (`rev-list --all --count`).
+
+    `len(stdout.split())` is not a count: the command prints one integer, so len() is always 1.
+    """
+    txt = stdout.strip()
+    if not txt.isdigit():
+        raise ValueError(f"unexpected count output: {txt[:80]!r}")
+    return int(txt)
+
+
 def submodule_gate(submodules: list[dict]) -> tuple[bool, str]:
     """A parent tree is incomplete when a required submodule did not mirror.
 
@@ -218,7 +229,12 @@ def process(rec: dict, val: dict, max_mb: int) -> None:
     rec["branch_count"] = len(git("for-each-ref", "--format=%(refname)", "refs/heads", cwd=dest).stdout.splitlines())
     rec["tags"] = len(git("tag", cwd=dest).stdout.split())
     rec["tag_count"] = rec["tags"]
-    rec["commit_count"] = len(git("rev-list", "--all", "--count", cwd=dest).stdout.split() or [])
+    try:
+        rec["commit_count"] = parse_count(git("rev-list", "--all", "--count", cwd=dest).stdout)
+    except ValueError as exc:
+        rec["last_error"] = str(exc)
+        state("needs_review", f"mirror produced an unparseable commit count: {exc}")
+        return
     # full object integrity: --connectivity-only proves reachability, not object contents
     fsck = git("fsck", "--full", "--strict", "--no-reflogs", "--no-progress", cwd=dest, timeout=3600)
     rec["integrity"] = "ok" if fsck.returncode == 0 else f"fsck failed: {fsck.stderr[-200:]}"

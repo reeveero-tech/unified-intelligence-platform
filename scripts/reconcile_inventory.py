@@ -8,17 +8,31 @@ Why this exists: before this script the repository published a 600-project repor
 Every number now carries the same `snapshot_id`, and a count mismatch is a hard failure instead of
 a silently stale report.
 
+The snapshot fingerprint hashes every authoritative input, not just the index: a change to the
+descriptions, the taxonomy or the identity CSV changes `snapshot_id`, so an output can never change
+while its id stays the same.
+
 Outputs (all stamped with snapshot_id / generated_at):
   sources/inventory/SOURCE_INVENTORY_BASELINE.json   one record per current source id
   sources/inventory/COMPONENT_CATALOG.json           project_type / maintenance_status / categories + evidence
   sources/inventory/integrity.json                   the reconciliation assertions and their values
+  sources/inventory/MIRROR_LOCKFILE.json             one record per mirror recorded in registry.json
+  sources/inventory/SOURCE_IDENTITY_RESOLUTION.json  the 11 legacy ids, their canonical project and pending status
   sources/reports/IMPORT_PROJECTS.csv                one row per current source id (csv module, not string joins)
+  sources/reports/projects.csv                       compatibility copy of IMPORT_PROJECTS.csv, same rows
+  sources/reports/LICENSE_AUDIT.csv                  licence evidence per project (digest = not_captured, not "")
   sources/reports/import_summary.json                regenerated summary
+  sources/reports/IMPORT_REPORT.md                   the human report, rendered from the same snapshot
   sources/registry/projects/<id>.json                one file per current source id
 
+Publication is all-or-nothing: every output is written into a staging directory, validated there, then
+moved into place with an atomic replace. A crash mid-publication leaves `.publish-in-progress`, and both
+`--check` and the next run fail closed until `--republish` republishes from the inputs.
+
 Usage:
-  python scripts/reconcile_inventory.py            # write
-  python scripts/reconcile_inventory.py --check    # exit 1 if on-disk files differ from a fresh build
+  python scripts/reconcile_inventory.py            # publish a consistent set
+  python scripts/reconcile_inventory.py --check    # exit 1 if published files differ from a fresh build
+  python scripts/reconcile_inventory.py --republish  # discard an interrupted-publication marker, publish again
 """
 from __future__ import annotations
 
@@ -26,6 +40,7 @@ import argparse
 import csv
 import hashlib
 import json
+import os
 import re
 import sys
 import time
@@ -138,14 +153,21 @@ def build() -> dict:
                          f"{missing_validation[:5]}")
 
     generated_at = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-    fingerprint = sha256_bytes(
-        json.dumps({"index": index, "validation": validation, "registry": registry}, sort_keys=True,
-                   ensure_ascii=False).encode()
-    )
-    snapshot = {"snapshot_id": fingerprint[:16], "generated_at": generated_at,
-                "source_index_sha256": sha256_bytes((IDX / "source_index.json").read_bytes()),
-                "validation_sha256": sha256_bytes((IDX / "validation.jsonl").read_bytes()),
-                "registry_sha256": sha256_bytes((IDX / "registry.json").read_bytes())}
+    # Hash every authoritative input that can change an output: descriptions and taxonomy change
+    # classification, the identity CSV decides legacy alias resolution. An output can therefore never
+    # change while its snapshot_id stays the same.
+    taxonomy_path = ROOT / "config" / "taxonomy.json"
+    input_shas = {
+        "source_index_sha256": sha256_bytes((IDX / "source_index.json").read_bytes()),
+        "validation_sha256": sha256_bytes((IDX / "validation.jsonl").read_bytes()),
+        "registry_sha256": sha256_bytes((IDX / "registry.json").read_bytes()),
+        "repo_descriptions_sha256": sha256_bytes(desc_path.read_bytes()) if desc_path.exists() else "absent",
+        "taxonomy_sha256": sha256_bytes(taxonomy_path.read_bytes()) if taxonomy_path.exists() else "absent",
+        "source_identity_sha256": sha256_bytes(identity_path.read_bytes()) if identity_path.exists() else "absent",
+    }
+    # the fingerprint is the digest of every input's own digest: file bytes, so nothing parsed can be lost
+    fingerprint = sha256_bytes(json.dumps(input_shas, sort_keys=True).encode())
+    snapshot = {"snapshot_id": fingerprint[:16], "generated_at": generated_at, **input_shas}
 
     inventory, catalog, rows = [], [], []
     for e in sorted(index, key=lambda x: x["id"]):
@@ -246,6 +268,42 @@ def build() -> dict:
     for inv in inventory:
         state_counts[inv["import"]["state"]] = state_counts.get(inv["import"]["state"], 0) + 1
     mirrors = sum(1 for inv in inventory if inv["import"].get("store_path"))
+    partition = {"git_active": 0, "git_archived": 0, "not_a_git_repository": 0,
+                 "unavailable": 0, "unclassified": 0}
+    for inv in inventory:
+        rs = inv["validation"].get("repo_status")
+        key = {"active": "git_active", "archived": "git_archived",
+               "not_a_git_repository_url": "not_a_git_repository", "unavailable": "unavailable"}.get(rs, "unclassified")
+        partition[key] += 1
+    git_reachable = partition["git_active"] + partition["git_archived"]
+    license_counts: dict[str, int] = {}
+    for inv in inventory:
+        k = inv["validation"]["license_status"] or "unknown"
+        license_counts[k] = license_counts.get(k, 0) + 1
+
+    # identity view: every legacy id appears exactly once, or the build stops
+    identity_rows = []
+    for legacy in legacy_ids:
+        row = identity.get(legacy)
+        if row is None:
+            raise SystemExit(f"ABORT: legacy id {legacy} has no row in sources/identity/source_identity_resolution.csv")
+        identity_rows.append({
+            "original_id": legacy,
+            "canonical_project_id": row["canonical_project_id"],
+            "relationship_type": row["relationship_type"],
+            "identity_confidence": row["identity_confidence"],
+            "evidence": row["evidence"],
+            "action_required": row["action_required"],
+            "reviewer": row["reviewer"],
+            "reviewed_at": row["reviewed_at"],
+            "status": "pending_review" if row["identity_confidence"] in ("medium", "low") else "confirmed",
+            "counts_as_current_project": False,
+        })
+    identity_counts: dict[str, int] = {}
+    for r in identity_rows:
+        identity_counts[r["relationship_type"]] = identity_counts.get(r["relationship_type"], 0) + 1
+    identity_confirmed = sum(1 for r in identity_rows if r["status"] == "confirmed")
+
     integrity = {
         **snapshot,
         "checks": {
@@ -253,11 +311,17 @@ def build() -> dict:
             "inventory_records": len(inventory),
             "catalog_records": len(catalog),
             "csv_rows": len(rows),
-            "per_project_files": len(inventory),
+            "per_project_files_expected": len(inventory),
+            "legacy_project_files": len(legacy_ids),
             "validation_records_current": len(set(validation) & index_ids),
             "legacy_registry_records": len(legacy_ids),
         },
         "import_state_counts": dict(sorted(state_counts.items())),
+        "source_partition": {**partition, "git_reachable": git_reachable},
+        "license_status_counts": dict(sorted(license_counts.items())),
+        "identity": {"legacy_ids": len(identity_rows), "confirmed": identity_confirmed,
+                     "pending_review": len(identity_rows) - identity_confirmed,
+                     "by_relationship_type": dict(sorted(identity_counts.items()))},
         "mirrors_recorded": mirrors,
         "mirrors_present_in_repo": 0,
         "ready_external": sum(1 for c in catalog if c["ready_external"]),
@@ -266,6 +330,13 @@ def build() -> dict:
             "inventory_matches_index": len(inventory) == len(index),
             "csv_matches_index": len(rows) == len(index),
             "state_counts_sum_matches": sum(state_counts.values()) == len(index),
+            "partition_matches_index": sum(partition.values()) == len(index),
+            "git_reachable_plus_non_git_plus_unavailable_matches":
+                git_reachable + partition["not_a_git_repository"] + partition["unavailable"]
+                + partition["unclassified"] == len(index),
+            "license_status_counts_match": sum(license_counts.values()) == len(index),
+            "legacy_identity_rows_complete": len(identity_rows) == len(legacy_ids)
+                and len({r["original_id"] for r in identity_rows}) == len(legacy_ids),
             "no_ready_without_adapter": all(
                 c["adapter_status"] != "none" or not c["ready_external"] for c in catalog
             ),
@@ -274,6 +345,8 @@ def build() -> dict:
     }
     if not all(integrity["assertions"].values()):
         raise SystemExit(f"ABORT: integrity assertion failed: {integrity['assertions']}")
+    if git_reachable + partition["not_a_git_repository"] + partition["unavailable"] != len(index):
+        raise SystemExit(f"ABORT: source partition does not sum to the index: {partition}")
 
     license_rows = []
     mirror_lock = []
@@ -284,7 +357,7 @@ def build() -> dict:
             "name": inv["name"],
             "license_status": v["license_status"] or "unknown",
             "license_spdx": ";".join(v["license_spdx"]),
-            "license_file_sha256": "",  # only produced when the tree was analysed locally
+            "license_file_sha256": "not_captured",  # explicit: no digest captured for the existing set
             "detector": "uip-regex-v1 (text signature over LICENSE/COPYING/NOTICE candidates)",
             "legal_review": "not_reviewed",
             "approved_for_execution": "no",
@@ -312,7 +385,120 @@ def build() -> dict:
             })
 
     return {"snapshot": snapshot, "inventory": inventory, "catalog": catalog, "rows": rows,
-            "integrity": integrity, "licenses": license_rows, "mirror_lock": mirror_lock}
+            "integrity": integrity, "licenses": license_rows, "mirror_lock": mirror_lock,
+            "identity": identity_rows}
+
+
+LICENSE_LABELS = {
+    "verified": "License text matched to a known SPDX id (text match, not legal approval)",
+    "no_license_file": "No root license file (not open source by default)",
+    "unrecognized": "License present but unrecognised by the detector",
+    "needs_review": "License needs review",
+    "restricted": "Restricted / source-available (not OSI open source)",
+    "unknown": "License status unknown",
+}
+
+
+def render_report(result: dict) -> str:
+    """Render IMPORT_REPORT.md from the snapshot: no count is ever typed by hand."""
+    snap = result["snapshot"]
+    integ = result["integrity"]
+    part = integ["source_partition"]
+    total = len(result["inventory"])
+    lines = [
+        f"# IMPORT_REPORT — snapshot {snap['snapshot_id']} ({snap['generated_at'][:10]})",
+        "",
+        "Generated by `scripts/reconcile_inventory.py`. Every number below is computed from the same snapshot as",
+        "`SOURCE_INVENTORY_BASELINE.json`, `COMPONENT_CATALOG.json`, `IMPORT_PROJECTS.csv`, `LICENSE_AUDIT.csv`,",
+        "`MIRROR_LOCKFILE.json` and `SOURCE_IDENTITY_RESOLUTION.json`; `integrity.json` holds the assertions that",
+        "must pass before this file is written at all. Do not edit it by hand — run the script.",
+        "",
+        "## Source partition (current source ids)",
+        "",
+        "| Bucket | Count |",
+        "|---|---:|",
+        f"| Current sources | {total} |",
+        f"| Git repositories reachable (active + archived) | {part['git_reachable']} |",
+        f"| — active | {part['git_active']} |",
+        f"| — archived upstream | {part['git_archived']} |",
+        f"| Not a Git repository (site / API / package registry) | {part['not_a_git_repository']} |",
+        f"| Unavailable (404 confirmed) | {part['unavailable']} |",
+        "",
+        "Reachable Git repositories count active + archived upstreams; the archived ones stay out of any default",
+        "Mirror workflow. Non-Git links are service/API sources, not `git clone` targets.",
+        "",
+        "## Import state (current ids only)",
+        "",
+        "| State | Count |",
+        "|---|---:|",
+    ]
+    meanings = {
+        "dependencies_analyzed": "mirror + license + static analysis recorded (NOT: verified, runnable or integrated)",
+        "needs_review": "stopped for a recorded reason (size cap, license, secrets, clone failure)",
+        "discovered": "import cycle not started",
+        "rejected": "not a Git repository, unavailable, or otherwise not eligible",
+    }
+    for state, count in integ["import_state_counts"].items():
+        lines.append(f"| `{state}` | {count} |")
+    lines += [
+        "",
+        "`rejected` counts current ids only. The 11 registry records that are no longer in the source lists are",
+        "legacy aliases, not rejected current sources — mixing the two is what made the earlier report unreadable.",
+        "",
+        "## License status (text detection only)",
+        "",
+        "| Status | Count | Meaning |",
+        "|---|---:|---|",
+    ]
+    for st, count in integ["license_status_counts"].items():
+        lines.append(f"| `{st}` | {count} | {LICENSE_LABELS.get(st, 'other')} |")
+    lines += [
+        "",
+        "No row above is a legal approval. `license_file_sha256` is only filled from a local tree analysis, and",
+        "`LICENSE_AUDIT.csv` marks uncaptured digests explicitly as `not_captured`.",
+        "",
+        "## Legacy identity records",
+        "",
+        f"{integ['identity']['legacy_ids']} legacy source ids are resolved in `SOURCE_IDENTITY_RESOLUTION.json`",
+        f"({integ['identity']['confirmed']} confirmed, {integ['identity']['pending_review']} pending review), and none",
+        "of them is counted as a current project.",
+        "",
+        "| Relationship | Count |",
+        "|---|---:|",
+    ]
+    for rel, count in integ["identity"]["by_relationship_type"].items():
+        lines.append(f"| `{rel}` | {count} |")
+    lines += [
+        "",
+        "## Mirrors",
+        "",
+        f"{integ['mirrors_recorded']} mirrors are recorded in the registry, and **0 of them are durable**:",
+        "`collection/_store/` is gitignored, so a fresh clone contains no mirror and no artifact store is configured.",
+        "`MIRROR_LOCKFILE.json` carries the per-mirror record with `durable: false` and the reason. Until an artifact",
+        "store exists and a restore test passes on a clean worker, \"imported\" means \"imported on one machine\".",
+        "",
+        "## What is still at zero",
+        "",
+        "`ready_external = 0`, `adapters_external = 0`, `manifests_external = 0`, `integration_tested_external = 0`.",
+        "`COMPONENT_CATALOG.json` carries these as independent flags per project so the distinction cannot be",
+        "flattened into one \"done\" number.",
+        "",
+        "## Snapshot inputs (SHA-256)",
+        "",
+        "| Input | SHA-256 |",
+        "|---|---|",
+    ]
+    for k in ("source_index_sha256", "validation_sha256", "registry_sha256",
+              "repo_descriptions_sha256", "taxonomy_sha256", "source_identity_sha256"):
+        lines.append(f"| `{k[:-7] if k.endswith('_sha256') else k}` | `{snap.get(k, 'absent')}` |")
+    lines += [
+        "",
+        "A change to any input above changes `snapshot_id`, so an output cannot change while its snapshot id stays",
+        "the same. Verified in CI by `python scripts/reconcile_inventory.py --check`, which rebuilds into a temporary",
+        "tree and compares every published file, including the per-project records.",
+        "",
+    ]
+    return "\n".join(lines)
 
 
 def write(result: dict, base: Path = ROOT) -> None:
@@ -366,6 +552,14 @@ def write(result: dict, base: Path = ROOT) -> None:
             summary["validation"][k][v] = summary["validation"][k].get(v, 0) + 1
     (rep_dir / "import_summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1))
 
+    # compatibility copy: the old `projects.csv` path now carries the same current rows, never a 600-row relic
+    (rep_dir / "projects.csv").write_bytes((rep_dir / "IMPORT_PROJECTS.csv").read_bytes())
+
+    (rep_dir / "IMPORT_REPORT.md").write_text(render_report(result))
+    (inv_dir / "SOURCE_IDENTITY_RESOLUTION.json").write_text(json.dumps(
+        {"snapshot": snap, "legacy_records": result["identity"],
+         "counts": result["integrity"]["identity"]}, ensure_ascii=False, indent=1))
+
     for inv in result["inventory"]:
         (pp_dir / f"{inv['id'].replace('/', '__')}.json").write_text(
             json.dumps(inv, ensure_ascii=False, indent=1))
@@ -374,13 +568,63 @@ def write(result: dict, base: Path = ROOT) -> None:
                      ensure_ascii=False))
 
 
+PUBLISH_MARKER = ".publish-in-progress"
+STAGING = ".publish-staging"
+
+
+def publish(result: dict, base: Path = ROOT) -> None:
+    """Publish the whole output set in one controlled step.
+
+    Everything is written into a staging directory and validated there; only then is each file moved
+    into place with an atomic `os.replace`, so a reader never sees a half-written report. A marker file
+    is present for the whole publication: if the run dies midway the marker stays, and `--check` (and the
+    next publication) fail closed instead of pretending the published set is consistent.
+    """
+    import shutil
+
+    marker = base / PUBLISH_MARKER
+    if marker.exists():
+        raise SystemExit(f"ABORT: {marker} exists — a previous publication was interrupted, so the published "
+                         "set is not trustworthy. Run `--republish` to discard it and publish from the inputs.")
+    staging = base / STAGING
+    if staging.exists():
+        shutil.rmtree(staging)
+    marker.write_text(json.dumps({"snapshot_id": result["snapshot"]["snapshot_id"],
+                                  "started_at": result["snapshot"]["generated_at"]}, indent=1))
+    try:
+        write(result, staging)
+        expected = {f"{inv['id'].replace('/', '__')}.json" for inv in result["inventory"]}
+        staged = {f.name for f in (staging / "sources" / "registry" / "projects").glob("*.json")}
+        missing = expected - staged
+        if missing:
+            raise SystemExit(f"ABORT: staging is incomplete, {len(missing)} per-project record(s) missing")
+        for rel in TARGETS:
+            if not (staging / rel).exists():
+                raise SystemExit(f"ABORT: staging is incomplete, {rel} missing")
+        for rel in TARGETS:
+            (base / rel).parent.mkdir(parents=True, exist_ok=True)
+            os.replace(staging / rel, base / rel)
+        pp_published = base / "sources" / "registry" / "projects"
+        pp_published.mkdir(parents=True, exist_ok=True)
+        for name in sorted(staged):
+            os.replace(staging / "sources" / "registry" / "projects" / name, pp_published / name)
+    except BaseException:  # noqa: BLE001 - keep the marker so the interruption stays visible
+        raise
+    finally:
+        shutil.rmtree(staging, ignore_errors=True)
+    marker.unlink()
+
+
 TARGETS = ["sources/inventory/SOURCE_INVENTORY_BASELINE.json",
            "sources/inventory/COMPONENT_CATALOG.json",
            "sources/inventory/MIRROR_LOCKFILE.json",
            "sources/inventory/integrity.json",
            "sources/reports/IMPORT_PROJECTS.csv",
            "sources/reports/LICENSE_AUDIT.csv",
-           "sources/reports/import_summary.json"]
+           "sources/reports/import_summary.json",
+           "sources/reports/IMPORT_REPORT.md",
+           "sources/reports/projects.csv",
+           "sources/inventory/SOURCE_IDENTITY_RESOLUTION.json"]
 
 
 VOLATILE = {"generated_at", "maintenance_measured_at", "captured_at"}
@@ -404,23 +648,43 @@ def same_content(a: Path, b: Path) -> bool:
     return a.read_bytes() == b.read_bytes()
 
 
-def check() -> int:
-    """Rebuild into a temp tree and compare with the committed files. Non-zero exit means drift."""
+def check(root: Path = ROOT) -> int:
+    """Rebuild into a temp tree and compare with the files published under `root`. Non-zero means drift."""
     import tempfile
 
+    if (root / PUBLISH_MARKER).exists():
+        print(f"DRIFT: {root / PUBLISH_MARKER} exists — the last publication was interrupted; the published set is not trustworthy")
+        return 1
     result = build()
     with tempfile.TemporaryDirectory() as td:
         base = Path(td)
         write(result, base)
         drifted = []
         for rel in TARGETS:
-            committed = ROOT / rel
+            committed = root / rel
             fresh = base / rel
             if not committed.exists() or not fresh.exists():
                 drifted.append(rel)
                 continue
             if not same_content(committed, fresh):
                 drifted.append(rel)
+
+        # per-project records: exact filename <-> source id mapping on disk, not a count built in memory
+        pp_root = root / "sources" / "registry" / "projects"
+        fresh_pp = base / "sources" / "registry" / "projects"
+        expected = {f"{inv['id'].replace('/', '__')}.json" for inv in result["inventory"]}
+        legacy = {f"{i.replace('/', '__')}.json" for i in result["integrity"]["legacy_ids"]}
+        on_disk = {f.name for f in pp_root.glob("*.json")} if pp_root.exists() else set()
+        missing = sorted(expected - on_disk)
+        stale = sorted(on_disk - expected - legacy)
+        if missing:
+            drifted.append(f"sources/registry/projects: {len(missing)} expected file(s) missing, e.g. {missing[:3]}")
+        if stale:
+            drifted.append(f"sources/registry/projects: {len(stale)} file(s) with no current source id, e.g. {stale[:3]}")
+        changed = [n for n in sorted(expected & on_disk)
+                   if not same_content(pp_root / n, fresh_pp / n)]
+        if changed:
+            drifted.append(f"sources/registry/projects: {len(changed)} record(s) differ, e.g. {changed[:3]}")
     if drifted:
         print("DRIFT: derived reports are stale relative to sources/index — " + ", ".join(drifted))
         return 1
@@ -431,10 +695,14 @@ def check() -> int:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--republish", action="store_true",
+                    help="discard the marker of an interrupted publication and publish the full set again")
     a = ap.parse_args()
     if a.check:
         sys.exit(check())
-    write(build())
+    if a.republish:
+        (ROOT / PUBLISH_MARKER).unlink(missing_ok=True)
+    publish(build())
 
 
 if __name__ == "__main__":

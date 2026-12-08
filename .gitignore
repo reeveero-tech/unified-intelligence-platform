@@ -12,3 +12,7 @@ __pycache__/
 
 # upstream mirrors (source store) - restored by scripts/import_tool.py from registry pins
 collection/_store/
+
+# reconcile_inventory.py publication staging / interruption marker
+.publish-in-progress
+.publish-staging/

@@ -108,3 +108,96 @@ def test_gate_blocks_when_there_are_no_submodules_at_all():
     # no submodules is a pass; an empty list must not be mistaken for failure
     ok, note = import_tool.submodule_gate([])
     assert ok and note == ""
+
+
+# ------------------------------------------------------- drift detection over published outputs
+def _published(tmp_path):
+    ri.write(ri.build(), tmp_path)
+    return tmp_path
+
+
+def test_check_passes_on_a_freshly_written_tree(tmp_path):
+    root = _published(tmp_path)
+    assert ri.check(root) == 0
+
+
+def test_check_fails_when_a_per_project_file_is_missing(tmp_path):
+    root = _published(tmp_path)
+    victim = next((root / "sources" / "registry" / "projects").glob("*.json"))
+    victim.unlink()
+    assert ri.check(root) == 1
+
+
+def test_check_fails_on_a_stale_per_project_file(tmp_path):
+    root = _published(tmp_path)
+    (root / "sources" / "registry" / "projects" / "github.com__ghost__project.json").write_text("{}")
+    assert ri.check(root) == 1
+
+
+def test_check_fails_when_a_per_project_record_changed(tmp_path):
+    root = _published(tmp_path)
+    victim = next((root / "sources" / "registry" / "projects").glob("*.json"))
+    rec = json.loads(victim.read_text())
+    rec["import"]["state"] = "ready"
+    victim.write_text(json.dumps(rec))
+    assert ri.check(root) == 1
+
+
+def test_check_fails_when_the_compatibility_csv_keeps_a_stale_row_count(tmp_path):
+    root = _published(tmp_path)
+    rows = (root / "sources" / "reports" / "projects.csv").read_text().splitlines()
+    (root / "sources" / "reports" / "projects.csv").write_text("\n".join(rows[:601]) + "\n")
+    assert ri.check(root) == 1
+
+
+def test_report_partition_and_counts_come_from_the_snapshot():
+    rep = ri.render_report(ri.build())
+    integ = ri.build()["integrity"]
+    assert f"| Git repositories reachable (active + archived) | {integ['source_partition']['git_reachable']} |" in rep
+    assert f"| {integ['source_partition']['git_active']} |" in rep
+    assert "1,032" not in rep and "1032" not in rep
+
+
+def test_identity_view_covers_every_legacy_id_once():
+    result = ri.build()
+    ids = [r["original_id"] for r in result["identity"]]
+    assert len(ids) == len(set(ids)) == result["integrity"]["checks"]["legacy_registry_records"]
+    assert all(r["counts_as_current_project"] is False for r in result["identity"])
+
+
+def test_interrupted_publication_fails_closed(tmp_path):
+    root = _published(tmp_path)
+    (root / ri.PUBLISH_MARKER).write_text("{}")
+    assert ri.check(root) == 1
+    with pytest.raises(SystemExit):
+        ri.publish(ri.build(), root)
+
+
+# --------------------------------------------------------------------- mirror counting helpers
+def _git_repo_with_commits(tmp_path, n):
+    import subprocess
+
+    repo = tmp_path / f"repo{n}"
+    repo.mkdir()
+    env = {"GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@example.com",
+           "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@example.com",
+           "PATH": "/usr/local/bin:/usr/bin:/bin", "HOME": str(tmp_path)}
+    subprocess.run(["git", "init", "-q"], cwd=repo, check=True, env=env, capture_output=True)
+    for i in range(n):
+        (repo / "f.txt").write_text(str(i))
+        subprocess.run(["git", "add", "f.txt"], cwd=repo, check=True, env=env, capture_output=True)
+        subprocess.run(["git", "commit", "-qm", f"c{i}"], cwd=repo, check=True, env=env, capture_output=True)
+    out = subprocess.run(["git", "rev-list", "--all", "--count"], cwd=repo, check=True,
+                         env=env, capture_output=True, text=True).stdout
+    return out
+
+
+def test_commit_count_parses_the_integer_not_the_token_count(tmp_path):
+    assert import_tool.parse_count(_git_repo_with_commits(tmp_path, 1)) == 1
+    assert import_tool.parse_count(_git_repo_with_commits(tmp_path, 3)) == 3
+
+
+def test_commit_count_fails_closed_on_unparseable_output():
+    for bad in ("", "   ", "fatal: not a git repository", "1 2"):
+        with pytest.raises(ValueError):
+            import_tool.parse_count(bad)

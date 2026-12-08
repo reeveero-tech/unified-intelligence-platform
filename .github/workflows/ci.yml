@@ -102,13 +102,19 @@ jobs:
             "$(python3 -c 'import os,base64;print(base64.b64encode(os.urandom(32)).decode())')" > .env
       - run: docker compose build
       - run: docker compose up -d
-      - name: wait for readiness
+      - name: wait for readiness (/ready through nginx, must report ready=true)
         run: |
+          # /health is process liveness; /ready is dependency readiness (PostgreSQL + schema + Redis).
+          # The route is proxied by frontend/nginx.conf as location = /ready -> http://api:8000.
           for i in $(seq 1 60); do
-            curl -fsS http://127.0.0.1:8080/api/ready && exit 0
+            body="$(curl -fsS http://127.0.0.1:8080/ready 2>/dev/null || true)"
+            if printf '%s' "$body" | python3 -c 'import json,sys; sys.exit(0 if json.load(sys.stdin).get("ready") is True else 1)' 2>/dev/null; then
+              echo "ready: $body"
+              exit 0
+            fi
             sleep 2
           done
-          echo "api did not become ready"; docker compose logs --tail=200; exit 1
+          echo "api did not report ready=true on /ready"; docker compose logs --tail=200; exit 1
       - name: teardown
         if: always()
         run: docker compose down -v
