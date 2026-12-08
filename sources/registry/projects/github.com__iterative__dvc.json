@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "b59add99ee667f2b352cc1be337619f965fe3fea",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/treeverse/dvc.git",
   "store_size_mb": 36.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

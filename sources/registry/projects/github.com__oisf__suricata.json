@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "ed942d69ce7756ed8e33c44fc7a99d2077cac0c7",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/OISF/suricata.git",
   "store_size_mb": 189.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

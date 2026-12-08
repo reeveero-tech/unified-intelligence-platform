@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/Aider-AI/aider.git",
   "store_size_mb": 313.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d5fa0cde316877fc008d36982625160956a08804",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/dataresearchcenter/memorious.git",
   "store_size_mb": 4.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

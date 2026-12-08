@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "dcb5c8754c6eeda37a64c862ef4d1cf823ee9e09",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/arcmira/arcmira.git",
   "store_size_mb": 1.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

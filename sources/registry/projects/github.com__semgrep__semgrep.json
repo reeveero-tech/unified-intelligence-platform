@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "f769b01a94fbe8cb4f71bc71a6590f37c0596b0a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/semgrep/semgrep.git",
   "store_size_mb": 215.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d6ef09fcb917fa24b752c013ceeee372a4cb127f",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/AlexxIT/go2rtc.git",
   "store_size_mb": 161.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

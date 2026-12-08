@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d0eb1248e59eb46d44cc39cfb232adc3cb0e18b9",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/helm/helm.git",
   "store_size_mb": 160.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

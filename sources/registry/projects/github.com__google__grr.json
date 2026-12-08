@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4054999a5eff57ecfbcde95dfd7f2aa4787704ce",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/google/grr.git",
   "store_size_mb": 365.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

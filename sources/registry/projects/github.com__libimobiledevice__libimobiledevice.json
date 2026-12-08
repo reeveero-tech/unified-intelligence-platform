@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "a7c6a134fec64be56bf689032d0487f728e22d84",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/libimobiledevice/libimobiledevice.git",
   "store_size_mb": 5.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

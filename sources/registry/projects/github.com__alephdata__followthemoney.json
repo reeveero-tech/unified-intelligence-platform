@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "c70a89ffa59ea785956f6095643310da3735b7fb",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/alephdata/followthemoney.git",
   "store_size_mb": 28.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

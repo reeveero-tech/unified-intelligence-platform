@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "16487d1c3c2be9b4c0d19a73a32f0b1a872b737d",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/apify/crawlee.git",
   "store_size_mb": 243.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

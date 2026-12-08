@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "4b3778c5dc0fae32f31791a564f16c76b237f26b",
   "pinned_commit_present": null,
   "store_path": null,
   "store_size_mb": null,
   "integrity": null,
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "eb17d45a4cd54233eaa8eebd528df47cea1efea2",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/Security-Onion-Solutions/securityonion.git",
   "store_size_mb": 85.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

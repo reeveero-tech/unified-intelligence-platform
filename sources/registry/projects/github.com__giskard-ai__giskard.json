@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "6855c57f5e9245f490f9c18ae4b7ab9b58b6522f",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/Giskard-AI/giskard-oss.git",
   "store_size_mb": 260.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

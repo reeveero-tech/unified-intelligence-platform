@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "09289ffa5779f0b1bf757c9977e4f4e43803b9f9",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/osintshifu/filegrail.git",
   "store_size_mb": 2.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

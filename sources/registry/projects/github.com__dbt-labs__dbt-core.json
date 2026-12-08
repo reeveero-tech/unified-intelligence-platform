@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "66eddba6bb05b30fb34422e5bcd121623a1223a0",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/dbt-labs/dbt.git",
   "store_size_mb": 193.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

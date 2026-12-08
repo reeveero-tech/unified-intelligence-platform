@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "06dd724d5ea980f03a25de87a02f5d25c68addd3",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/microsoft/markitdown.git",
   "store_size_mb": 461.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "93866afde387aac6528dda262bf48b9ff998bae5",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/keplergl/kepler.gl.git",
   "store_size_mb": 294.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "660c2331df5c69fd70ab1b602ad9162c3f5649db",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ArunHax/AH-OSINT.git",
   "store_size_mb": 0.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

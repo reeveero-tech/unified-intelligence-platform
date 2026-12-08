@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "99e9f215133d2e2dc7241756b3b1e7f231ff9770",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/GeiserX/Telegram-Archive.git",
   "store_size_mb": 106.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

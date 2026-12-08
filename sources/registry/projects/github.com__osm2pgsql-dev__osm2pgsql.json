@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "5c55f4cb43ba379445418529067a122188a032b2",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/osm2pgsql-dev/osm2pgsql.git",
   "store_size_mb": 56.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

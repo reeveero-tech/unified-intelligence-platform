@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "88f0893c85f498468904bd9e40f33ee1e090d647",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/radareorg/radare2.git",
   "store_size_mb": 332.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

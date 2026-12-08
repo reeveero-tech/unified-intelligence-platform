@@ -1,9 +1,9 @@
 {
- "snapshot_id": "8fc39427648b77ba",
- "generated_at": "2026-12-08T02:00:42Z",
+ "snapshot_id": "9db7069ce0a84598",
+ "generated_at": "2026-12-08T04:31:04Z",
  "source_index_sha256": "07abc456f64641d67320d2d49ce1a62fa65faf1a1d4dbe390d66f5fedd2192c5",
  "validation_sha256": "d5e0ea96829941478b109e78f624b3c566cddb77de1bf1d89ab76624bd955001",
- "registry_sha256": "018dbc82120833986a850b7a99cf9a882c078f80cc7baf87b55d83c4621c2472",
+ "registry_sha256": "daeebf4baa0db84d30953096b960baad6932ec208f5065fa409c25dd45298923",
  "repo_descriptions_sha256": "cf2ea5e07d028491918ef608ba6819c0aa04b5aa77f1123bb481b8ab424eb17c",
  "taxonomy_sha256": "f919cc4eb777216b990ae69e670c66ab07fcc85aa148ea60910674d5263e35fd",
  "source_identity_sha256": "08c6d0ac0046f01efc1da387394747eff335e9cfc93581c14d8338e548bcdd8f",
@@ -18,9 +18,10 @@
   "legacy_registry_records": 11
  },
  "import_state_counts": {
-  "dependencies_analyzed": 350,
+  "dependencies_analyzed": 347,
   "discovered": 472,
   "needs_review": 234,
+  "partial_submodules": 3,
   "rejected": 11
  },
  "source_partition": {
@@ -30,6 +31,11 @@
   "unavailable": 6,
   "unclassified": 0,
   "git_reachable": 1046
+ },
+ "mirror_integrity": {
+  "by_status": {
+   "not_rechecked": 375
+  }
  },
  "license_status_counts": {
   "needs_review": 15,
@@ -65,6 +71,7 @@
   "git_reachable_plus_non_git_plus_unavailable_matches": true,
   "license_status_counts_match": true,
   "legacy_identity_rows_complete": true,
+  "no_partial_project_claims_completion": true,
   "no_ready_without_adapter": true
  },
  "legacy_ids": [

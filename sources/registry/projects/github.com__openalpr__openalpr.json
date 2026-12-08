@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "736ab0e608cf9b20d92f36a873bb1152240daa98",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/openalpr/openalpr.git",
   "store_size_mb": 85.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

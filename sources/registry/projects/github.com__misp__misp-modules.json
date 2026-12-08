@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "0defa129e8ab4cfdc96a547cb7154b77c452f039",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/MISP/misp-modules.git",
   "store_size_mb": 31.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

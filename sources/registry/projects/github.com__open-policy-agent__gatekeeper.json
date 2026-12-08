@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "52235e00d5930ea8fc7511e03d72d12a1c73a025",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/open-policy-agent/gatekeeper.git",
   "store_size_mb": 252.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

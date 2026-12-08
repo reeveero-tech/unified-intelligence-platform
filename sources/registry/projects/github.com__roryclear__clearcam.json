@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "f178cafaec7a745755b9cd0fbb25999e27a7b298",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/roryclear/clearcam.git",
   "store_size_mb": 100.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

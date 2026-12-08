@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "discovered",
+  "state_reason": "",
   "pinned_commit": null,
   "pinned_commit_present": null,
   "store_path": null,
   "store_size_mb": null,
   "integrity": null,
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

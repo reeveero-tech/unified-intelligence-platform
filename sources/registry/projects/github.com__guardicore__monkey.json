@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "bea2f415c8966de235798bbf9d2dbcd06fd37ae4",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/guardicore/monkey.git",
   "store_size_mb": 104.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

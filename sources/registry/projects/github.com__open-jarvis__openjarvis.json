@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "6d5f2efb44c6871d0c0bb036574f3a0eebb4ddc6",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/open-jarvis/OpenJarvis.git",
   "store_size_mb": 156.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

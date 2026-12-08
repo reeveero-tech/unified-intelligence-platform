@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "36dae39778c48b02326228751b9c5e4d8652e23f",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/microsoft/semantic-kernel.git",
   "store_size_mb": 503.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

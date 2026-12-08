@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "9dfa8620e2577f56bfcfd912ef2fc668d99639a4",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/coyaSONG/youtube-mcp-server.git",
   "store_size_mb": 0.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "c5da269f74017c2d9bd2ded318782ef41090275c",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/hashicorp/terraform-plugin-sdk.git",
   "store_size_mb": 24.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

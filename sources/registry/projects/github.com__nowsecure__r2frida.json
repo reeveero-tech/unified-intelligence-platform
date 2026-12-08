@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "69b719ed39ad0532ffd388819e3d74f7339dea4a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/nowsecure/r2frida.git",
   "store_size_mb": 28.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

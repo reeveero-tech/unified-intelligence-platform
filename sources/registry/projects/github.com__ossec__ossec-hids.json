@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d1fd6301377ad3b77f719907c85b2a616aa63c2f",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ossec/ossec-hids.git",
   "store_size_mb": 33.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

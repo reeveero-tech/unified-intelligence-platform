@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4bf083284c0d9878ca0c88f16b9b5f6514ca194a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/junzis/pyModeS.git",
   "store_size_mb": 4.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

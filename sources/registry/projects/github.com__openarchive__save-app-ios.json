@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "b780c298229f6c4e2e3a784e42991dfa8d263dd4",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/OpenArchive/Save-app-ios.git",
   "store_size_mb": 51.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

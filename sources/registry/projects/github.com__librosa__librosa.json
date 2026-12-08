@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "68fab985170d68b6b82df8ad64c7c4c80efcb32b",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/librosa/librosa.git",
   "store_size_mb": 421.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

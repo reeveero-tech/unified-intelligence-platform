@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "59c027da0864d5f39adea97385c4e0078558a9a5",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/lief-project/LIEF.git",
   "store_size_mb": 222.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

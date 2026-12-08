@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "acf34ecbf184fdb9e68be176d9e2e4435bb44f1e",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/aquasecurity/kube-bench.git",
   "store_size_mb": 22.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

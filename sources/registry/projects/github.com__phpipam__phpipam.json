@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "dc274a1bcf0d71db99feff67f379a9868d6c33db",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/phpipam/phpipam.git",
   "store_size_mb": 66.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

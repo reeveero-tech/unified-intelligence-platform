@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "7ea1ba3f39b3e83267e4481e14fa5af6a88f0689",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/WebODM/WebODM.git",
   "store_size_mb": 251.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 2,
   "submodules_failed": 0,

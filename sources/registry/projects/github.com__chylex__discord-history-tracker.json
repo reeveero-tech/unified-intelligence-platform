@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "23a59c733ed217f5034c2d5d67a0da09b46aa5ff",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/chylex/Discord-History-Tracker.git",
   "store_size_mb": 16.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

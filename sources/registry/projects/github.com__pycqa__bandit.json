@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "cc4f8e86a50b6c9b7ca45d94125830e2d8432633",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/PyCQA/bandit.git",
   "store_size_mb": 9.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

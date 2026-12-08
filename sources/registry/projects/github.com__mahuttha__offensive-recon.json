@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d5fe5e31ae0d376b7bf6c3bc34d88310f86d2ce8",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/mahuttha/offensive-recon.git",
   "store_size_mb": 0.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

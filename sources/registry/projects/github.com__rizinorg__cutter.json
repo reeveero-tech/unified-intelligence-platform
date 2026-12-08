@@ -23,12 +23,14 @@
   "issues": []
  },
  "import": {
-  "state": "dependencies_analyzed",
+  "state": "partial_submodules",
+  "state_reason": "1/2 submodules not mirrored",
   "pinned_commit": "5d44c1dee00c614258aca7f7c62edff0c3e2e73d",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/rizinorg/cutter.git",
   "store_size_mb": 34.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 2,
   "submodules_failed": 1,

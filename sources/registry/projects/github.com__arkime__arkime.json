@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "9bd2827ed5cf46adf3cfffd76c0b839098c02dc4",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/arkime/arkime.git",
   "store_size_mb": 191.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

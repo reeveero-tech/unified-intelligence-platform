@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "f8cd150fdf77e8d9e1ed143b7f308c2c609ded50",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/KaiyangZhou/deep-person-reid.git",
   "store_size_mb": 115.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

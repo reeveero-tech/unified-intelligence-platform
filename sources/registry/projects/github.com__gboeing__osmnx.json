@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "af346c03401c3f6960ae84617061fa5108533183",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/gboeing/osmnx.git",
   "store_size_mb": 269.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

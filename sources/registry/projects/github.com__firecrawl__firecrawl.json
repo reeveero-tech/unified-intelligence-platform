@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "60e708c9588cdd027f24cd1b6de29abc0c6c3cb0",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/firecrawl/firecrawl.git",
   "store_size_mb": 620.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

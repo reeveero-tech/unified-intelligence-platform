@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "fea98b62b152d0d364033d133970aec94098e741",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/cameraui/camera.ui.git",
   "store_size_mb": 90.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 7,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "51b3cf3062e88fb3aec5223ef8ec6e47bf58dac9",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/browser-use/browser-use.git",
   "store_size_mb": 145.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

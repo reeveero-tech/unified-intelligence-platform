@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "8abcadf56bc1875b7ef36ae69069cbb9783ec1b2",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/bettercap/bettercap.git",
   "store_size_mb": 32.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "049fc8a3ff9c36a6830f2edcc17f87bee7e9ae35",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/nmap/nmap.git",
   "store_size_mb": 589.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

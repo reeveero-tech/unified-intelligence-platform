@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "cd22e5252243a87aaa6d0ddea47cf58dacfe00a9",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/andresriancho/w3af.git",
   "store_size_mb": 186.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "30b36f203afbe5106c61812832bcd302d16c38fb",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ComodoSecurity/openedr.git",
   "store_size_mb": 155.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "38bfe6814ef48dd9b8787b5f851a3c18236848ef",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/assafelovic/gpt-researcher.git",
   "store_size_mb": 96.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

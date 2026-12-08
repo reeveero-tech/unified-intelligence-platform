@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "96f268eeb1845a5d269a2081bcfb3bef34b438ac",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/mitmproxy/mitmproxy.git",
   "store_size_mb": 110.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

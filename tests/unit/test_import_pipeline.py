@@ -179,3 +179,76 @@ def test_http_gives_up_after_attempts(monkeypatch):
     st, _, _ = validate_sources.http("https://github.com/o/repo", attempts=3)
     assert st == 429
     assert calls["n"] == 3
+
+
+# ------------------------------------------------------- submodule URLs: nothing is dropped silently
+@pytest.mark.parametrize(
+    "parent,raw,expected",
+    [
+        ("https://github.com/a/b", "git@github.com:c/SAST-Core.git", "https://github.com/c/SAST-Core"),
+        ("https://github.com/a/b", "https://github.com/x/y.git", "https://github.com/x/y"),
+        ("https://github.com/a/b", "ssh://git@example.com:2222/o/r.git", "https://example.com/o/r"),
+        ("https://github.com/a/b", "../sib.git", "https://github.com/a/sib"),
+        ("https://github.com/a/b", "./sub/dir.git", "https://github.com/a/b/sub/dir"),
+        ("https://github.com/a/b", "/abs/path.git", "https://github.com/abs/path"),
+    ],
+)
+def test_submodule_urls_normalise(parent, raw, expected):
+    from scripts import import_tool
+
+    assert import_tool.normalize_submodule_url(parent, raw) == (expected, None)
+
+
+@pytest.mark.parametrize("raw", ["git://example.com/o/r.git", "file:///tmp/x", "not a url", ""])
+def test_unsupported_submodule_urls_are_rejected_with_a_reason(raw):
+    from scripts import import_tool
+
+    url, why = import_tool.normalize_submodule_url("https://github.com/a/b", raw)
+    assert url is None and why
+
+
+def test_an_unresolved_submodule_blocks_the_gate():
+    from scripts import import_tool
+
+    subs = [{"path": "ok", "mirrored": True},
+            {"path": "weird", "mirrored": False, "error": "unsupported url scheme hg://"}]
+    ok, note = import_tool.submodule_gate(subs, declared=2)
+    assert ok is False and "weird" in note
+
+
+def test_gate_fails_when_fewer_submodules_were_evaluated_than_declared():
+    from scripts import import_tool
+
+    ok, note = import_tool.submodule_gate([], declared=2)
+    assert ok is False and "2/2" in note
+
+
+# ------------------------------------------------------------- LFS: a failed fetch blocks completion
+def test_lfs_failure_returns_the_partial_state(monkeypatch):
+    from scripts import import_tool
+
+    rec = {"id": "x", "uses_lfs": True}
+    monkeypatch.setattr(import_tool, "fetch_lfs", lambda r, repo: "failed")
+    assert import_tool.lfs_gate(rec, None) == "partial_lfs"
+
+
+def test_no_lfs_is_not_a_blocker(monkeypatch):
+    from scripts import import_tool
+
+    monkeypatch.setattr(import_tool, "fetch_lfs", lambda r, repo: pytest.fail("must not fetch"))
+    assert import_tool.lfs_gate({"uses_lfs": False}, None) is None
+
+
+def test_fetch_lfs_records_the_command_and_the_failure(monkeypatch, tmp_path):
+    import subprocess as sp
+
+    from scripts import import_tool
+
+    def fake_run(argv, **kw):
+        assert argv[:3] == ["git", "lfs", "fetch"]
+        return sp.CompletedProcess(argv, 1, "", "smudge error")
+
+    monkeypatch.setattr(import_tool.subprocess, "run", fake_run)
+    rec = {"id": "x"}
+    assert import_tool.fetch_lfs(rec, tmp_path) == "failed"
+    assert rec["lfs_fetch_command"] == "git lfs fetch --all" and rec["lfs_fetch"].startswith("failed:")

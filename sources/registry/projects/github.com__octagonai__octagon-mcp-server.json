@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4b0db52621bd79cd43136a97f9405142d71d3bcd",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/OctagonAI/octagon-mcp-server.git",
   "store_size_mb": 0.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

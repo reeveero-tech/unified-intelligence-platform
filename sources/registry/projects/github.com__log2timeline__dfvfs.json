@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4699b0cb7b5804e4176530b88b66af2e12b5f07f",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/log2timeline/dfvfs.git",
   "store_size_mb": 108.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

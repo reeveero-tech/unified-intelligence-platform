@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d890731bd74d2da560df5d1e77e7004400fc1e82",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/scrapy/scrapy.git",
   "store_size_mb": 137.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

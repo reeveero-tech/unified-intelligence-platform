@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "fa6033887aae9acbe57b21c76b4f77883a6c6d62",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/anchore/grype.git",
   "store_size_mb": 22.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

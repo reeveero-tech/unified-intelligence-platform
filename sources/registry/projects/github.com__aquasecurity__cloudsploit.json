@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "cf9cd42d1e337aab9d1f697ddb0d2e8437a5d292",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/aquasecurity/cloudsploit.git",
   "store_size_mb": 38.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

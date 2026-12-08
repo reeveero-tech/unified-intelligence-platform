@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "8f06d2ac125ea46510ade35e7455d7ae8039730a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/aff4/pyaff4.git",
   "store_size_mb": 23.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

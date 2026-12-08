@@ -6,6 +6,7 @@ and a project with an unmirrored submodule cannot advance to an analysed/ready s
 from __future__ import annotations
 
 import json
+import pathlib
 
 import pytest
 
@@ -201,3 +202,61 @@ def test_commit_count_fails_closed_on_unparseable_output():
     for bad in ("", "   ", "fatal: not a git repository", "1 2"):
         with pytest.raises(ValueError):
             import_tool.parse_count(bad)
+
+
+# ------------------------------------------------ mirror integrity provenance, no retro-labeling
+def test_legacy_integrity_result_is_not_attributed_to_the_new_command():
+    mi = ri.mirror_integrity({"integrity": "ok"})  # what every one of the 375 old mirrors carries
+    assert mi["recorded_command"] is None and mi["recorded_result"] == "ok"
+    assert mi["evidence"] == "legacy_not_recorded"
+    assert mi["status"] == "not_rechecked" and mi["rechecked_under_current_standard"] is False
+    assert mi["current_standard"] == ri.CURRENT_FSCK
+
+
+def test_current_standard_needs_the_command_and_the_pinned_commit():
+    base = {"integrity": "ok", "integrity_check": ri.CURRENT_FSCK}
+    assert ri.mirror_integrity({**base, "pinned_commit_present": True})["status"] == "verified_current_standard"
+    assert ri.mirror_integrity({**base, "pinned_commit_present": None})["status"] == "not_rechecked"
+    assert ri.mirror_integrity({**base, "integrity": "failed: boom"})["status"] == "failed"
+
+
+def test_lockfile_never_names_a_check_it_did_not_run():
+    lock = json.loads((pathlib.Path(__file__).resolve().parents[2] /
+                       "sources/inventory/MIRROR_LOCKFILE.json").read_text())
+    assert lock["durable_mirrors"] == 0
+    assert lock["mirrors"], "expected the recorded mirrors"
+    for m in lock["mirrors"]:
+        integ = m["integrity"]
+        assert "integrity_check" not in m, "a bare command string is not evidence"
+        assert m["bundle_sha256"] is None and m["mirror_uri"] is None
+        if integ["recorded_command"] is None:
+            assert integ["rechecked_under_current_standard"] is False
+            assert integ["status"] != "verified_current_standard"
+
+
+# ------------------------------------------------------------- partial imports never look complete
+def test_failed_submodule_forces_partial_state():
+    state, why = ri.import_state({"import_state": "dependencies_analyzed",
+                                  "submodules": [{"mirrored": True}, {"mirrored": False}]})
+    assert state == "partial_submodules" and "1/2" in why
+
+
+def test_failed_lfs_fetch_forces_partial_state():
+    assert ri.import_state({"import_state": "dependencies_analyzed", "uses_lfs": True,
+                            "lfs_fetch": "failed: smudge"})[0] == "partial_lfs"
+
+
+def test_lfs_success_and_no_submodules_stay_analyzed():
+    ok = {"import_state": "dependencies_analyzed", "uses_lfs": True, "lfs_fetch": "ok", "submodules": []}
+    assert ri.import_state(ok)[0] == "dependencies_analyzed"
+
+
+def test_no_published_project_with_failed_submodules_is_analyzed():
+    root = pathlib.Path(__file__).resolve().parents[2]
+    base = json.loads((root / "sources/inventory/SOURCE_INVENTORY_BASELINE.json").read_text())
+    offenders = [(p["id"], p["import"]["state"]) for p in base["projects"]
+                 if p["import"]["submodules_failed"] and p["import"]["state"] == "dependencies_analyzed"]
+    assert offenders == []
+    partial = {p["id"] for p in base["projects"] if p["import"]["state"] == "partial_submodules"}
+    assert partial == {"github.com/bridgecrewio/checkov", "github.com/hasherezade/hollows_hunter",
+                       "github.com/rizinorg/cutter"}

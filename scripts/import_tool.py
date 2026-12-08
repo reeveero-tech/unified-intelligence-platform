@@ -96,6 +96,84 @@ def mirror(url: str, dest: Path) -> str | None:
     return None
 
 
+def normalize_submodule_url(parent_url: str, raw: str) -> tuple[str | None, str | None]:
+    """Resolve a submodule URL to the https URL we mirror, or return the reason it cannot be mirrored.
+
+    Every recorded submodule must produce an entry either way: a URL form the importer did not recognise used to
+    be dropped before `submodule_gate()`, so a parent with an unmirrored submodule could pass the gate.
+    """
+    from urllib.parse import urljoin, urlsplit
+
+    u = (raw or "").strip()
+    if not u:
+        return None, "empty submodule url"
+    if "://" in u:
+        scheme, rest = u.split("://", 1)
+        scheme = scheme.lower()
+        if scheme in ("http", "https"):
+            u = "https://" + rest
+        elif scheme == "ssh":
+            host_part, _, path = rest.partition("/")
+            host = host_part.rsplit("@", 1)[-1].split(":")[0]
+            if not host or not path:
+                return None, f"unparseable ssh:// url: {raw[:80]}"
+            u = f"https://{host}/{path}"
+        elif scheme == "git":
+            return None, f"unsupported git:// url (git protocol): {raw[:80]}"
+        else:
+            return None, f"unsupported url scheme {scheme}://: {raw[:80]}"
+    elif u.startswith("git@"):
+        host, sep, path = u[4:].partition(":")
+        if not sep or not host or not path:
+            return None, f"unparseable scp-style url: {raw[:80]}"
+        u = f"https://{host}/{path}"
+    elif u.startswith(("/", "../", "./")):
+        base = parent_url if "://" in parent_url else f"https://{parent_url}"
+        u = urljoin(base.rstrip("/") + "/", u)  # git resolves relative urls against the superproject url
+    elif ":" in u and "/" not in u.split(":", 1)[0]:
+        return None, f"unparseable submodule url: {raw[:80]}"
+    else:
+        return None, f"unsupported relative/other url: {raw[:80]}"
+
+    parts = urlsplit(u)
+    path = [x for x in parts.path.split("/") if x]
+    if parts.scheme != "https" or not parts.netloc or len(path) < 2:
+        return None, f"cannot resolve to https host/owner/repo: {raw[:80]}"
+    return f"https://{parts.netloc}/{'/'.join(path)}".removesuffix(".git"), None
+
+
+def fetch_lfs(rec: dict, repo: Path) -> str:
+    """Fetch LFS objects and verify them, recording the command and the result. Never a bare "ok"."""
+    rec["lfs_fetch_command"] = "git lfs fetch --all"
+    r = subprocess.run(["git", "lfs", "fetch", "--all"], cwd=repo, env=ENV, capture_output=True, text=True,
+                       timeout=1800)
+    if r.returncode != 0:
+        rec["lfs_fetch"] = f"failed: {r.stderr[-200:]}"
+        rec["lfs_fsck"] = "not_run"
+        return "failed"
+    chk = subprocess.run(["git", "lfs", "fsck"], cwd=repo, env=ENV, capture_output=True, text=True, timeout=1800)
+    rec["lfs_fsck_command"] = "git lfs fsck"
+    if chk.returncode == 0:
+        rec["lfs_fsck"] = "ok"
+        rec["lfs_fetch"] = "ok"
+        return "ok"
+    err = (chk.stderr or "")[-160:]
+    if chk.returncode == 2 or "unknown command" in err or "not a git-lfs command" in err:
+        rec["lfs_fsck"] = f"unavailable: this git-lfs has no fsck subcommand ({err.strip()[:80]})"
+        rec["lfs_fetch"] = "ok"
+        return "ok"
+    rec["lfs_fsck"] = "failed"
+    rec["lfs_fetch"] = f"failed: lfs fsck: {err}"
+    return "failed"
+
+
+def lfs_gate(rec: dict, repo: Path) -> str | None:
+    """The state a project must take when its LFS objects are missing, or None when LFS is not a blocker."""
+    if not rec.get("uses_lfs"):
+        return None
+    return None if fetch_lfs(rec, repo) == "ok" else "partial_lfs"
+
+
 def tree_files(repo: Path, commit: str) -> list[str]:
     r = git("ls-tree", "-r", "--name-only", commit, cwd=repo)
     return r.stdout.splitlines() if r.returncode == 0 else []
@@ -178,12 +256,17 @@ def parse_count(stdout: str) -> int:
     return int(txt)
 
 
-def submodule_gate(submodules: list[dict]) -> tuple[bool, str]:
+def submodule_gate(submodules: list[dict], declared: int | None = None) -> tuple[bool, str]:
     """A parent tree is incomplete when a required submodule did not mirror.
 
     Returning a failure here means the project may not advance to a "analysed/ready" state; it becomes
-    `partial_submodules` instead. Silent advance was the previous behaviour.
+    `partial_submodules` instead. Static-chained advance was the previous behaviour.
+
+    `declared` is how many submodules the project actually has. When fewer results come back than that, the
+    gate fails instead of passing on an empty list it never populated.
     """
+    if declared is not None and len(submodules) != declared:
+        return False, f"{declared - len(submodules)}/{declared} submodules were not evaluated at all"
     failed = [s for s in submodules if not s.get("mirrored")]
     if not failed:
         return True, ""
@@ -242,23 +325,23 @@ def process(rec: dict, val: dict, max_mb: int) -> None:
     rec["pinned_commit_present"] = bool(git("cat-file", "-e", f"{commit}^{{commit}}", cwd=dest).returncode == 0)
     state("imported", f"mirror, {rec['tag_count']} tags, fsck={rec['integrity'][:20]}")
     analyze(rec, dest, commit)
-    if rec["uses_lfs"]:
-        r = subprocess.run(["git", "lfs", "fetch", "--all"], cwd=dest, env=ENV, capture_output=True, text=True,
-                           timeout=1800)
-        rec["lfs_fetch"] = "ok" if r.returncode == 0 else f"failed: {r.stderr[-200:]}"
+    # LFS objects are part of the tree: a failed fetch or a failed LFS check leaves the mirror incomplete
+    lfs_state = lfs_gate(rec, dest)
+    if lfs_state:
+        rec["review_reasons"] = sorted(set(rec.get("review_reasons", []) + ["lfs fetch failed"]))
+        state(lfs_state, (rec.get("lfs_fetch") or "lfs fetch failed")[:200])
+        return
+    declared = len(rec["submodules"])
     subs = []
     for s in rec["submodules"]:
-        u = s["url"]
-        if u.startswith(("https://", "git@")) or u.startswith("../"):
-            if u.startswith("git@"):
-                u = "https://" + u[4:].replace(":", "/", 1)
-            if u.startswith("../"):
-                u = url.rsplit("/", 1)[0] + "/" + u[3:]
-            u = u.removesuffix(".git")
-            e = mirror(u, store_path(u)) if u.startswith("https://") and u.count("/") >= 4 else "unsupported url"
-            subs.append({**s, "mirrored": e is None, "error": e and e[:200]})
+        norm, why = normalize_submodule_url(url, s.get("url", ""))
+        if norm is None:
+            subs.append({**s, "resolved_url": None, "mirrored": False, "error": why[:200]})
+            continue
+        e = mirror(norm, store_path(norm))
+        subs.append({**s, "resolved_url": norm, "mirrored": e is None, "error": (e[:200] if e else None)})
     rec["submodules"] = subs
-    subs_ok, subs_note = submodule_gate(subs)
+    subs_ok, subs_note = submodule_gate(subs, declared=declared)
     # size must reflect what was actually fetched, i.e. after LFS objects and submodule mirrors land
     rec["store_size_mb"] = round(sum(p.stat().st_size for p in dest.rglob("*") if p.is_file()) / 1e6, 1)
     rec["lfs_bytes"] = rec["store_size_mb"] if rec.get("uses_lfs") else 0

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "ed9311ce39ff148aa86a0b3f09efe5db1af2125c",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/eu-cdse/copernicus-browser.git",
   "store_size_mb": 58.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

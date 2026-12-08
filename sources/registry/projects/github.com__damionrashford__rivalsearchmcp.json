@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4d031f7483f38c322271c828adee245019494879",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/damionrashford/RivalSearchMCP.git",
   "store_size_mb": 14.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

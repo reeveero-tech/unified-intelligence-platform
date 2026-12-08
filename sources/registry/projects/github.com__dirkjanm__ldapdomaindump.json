@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d559463eb29857f2660bf3867bfb9f8610d1ddb1",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/dirkjanm/ldapdomaindump.git",
   "store_size_mb": 0.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

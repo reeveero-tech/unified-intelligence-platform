@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "bb82d1079b1abd9a442197f62ae46172a63d88a0",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ritchiemwewa/pyahmia.git",
   "store_size_mb": 1.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

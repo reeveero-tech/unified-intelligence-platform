@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4beb282bca5fecb2675fd6c32ecf259e1e1b4146",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/fox-it/dissect.git",
   "store_size_mb": 0.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

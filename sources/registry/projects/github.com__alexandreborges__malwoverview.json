@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "439f3b79e1e8e95a26e2e196d68c5c81d74e682b",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/alexandreborges/malwoverview.git",
   "store_size_mb": 48.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

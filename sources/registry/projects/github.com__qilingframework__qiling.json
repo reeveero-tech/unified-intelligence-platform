@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "86c927cb329993b14e2586e04d1dd7a90deee5fb",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/qilingframework/qiling.git",
   "store_size_mb": 82.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

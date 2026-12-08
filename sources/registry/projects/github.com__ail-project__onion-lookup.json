@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "271ac88f58c1cf1822f6b9210e22ecaa5d7e58c9",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ail-project/onion-lookup.git",
   "store_size_mb": 0.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

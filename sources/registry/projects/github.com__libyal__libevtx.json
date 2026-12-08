@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "8947fb4974378dfe6e480100c280a7a3255dc226",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/libyal/libevtx.git",
   "store_size_mb": 4.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

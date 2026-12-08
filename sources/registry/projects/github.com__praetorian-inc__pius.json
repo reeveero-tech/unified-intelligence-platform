@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "10ec07103b940d68e66a74fb6045898e6841b1ea",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/praetorian-inc/pius.git",
   "store_size_mb": 23.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

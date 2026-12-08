@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "81b04e803e4b286f5be6b4a937d4d5904542b298",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ItzCrazyKns/Vane.git",
   "store_size_mb": 158.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

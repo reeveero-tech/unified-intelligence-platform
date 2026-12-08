@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "1928bc758189670917f70367c28da6cc3979b487",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/openrelik/openrelik-worker-plaso.git",
   "store_size_mb": 0.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

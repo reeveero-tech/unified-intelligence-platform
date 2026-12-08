@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "af4c1b149d736e876197c345a6b0378d17b3d189",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/jsvine/pdfplumber.git",
   "store_size_mb": 25.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

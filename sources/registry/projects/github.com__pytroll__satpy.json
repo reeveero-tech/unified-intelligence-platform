@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "46a429f32b1a37bc8322f708031693349efa6969",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/pytroll/satpy.git",
   "store_size_mb": 444.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

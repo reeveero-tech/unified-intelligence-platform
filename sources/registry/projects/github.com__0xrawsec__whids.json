@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "44a57e6023c222572a9daa4112c55f396259576f",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/0xrawsec/whids.git",
   "store_size_mb": 11.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

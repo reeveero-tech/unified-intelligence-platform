@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "78a75a31a6c016782a7aeb82cc14b331a7adbc83",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/libimobiledevice/usbmuxd.git",
   "store_size_mb": 1.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "44835a0d4b5dece9f2be556feecbf3d8c04704b5",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/PROxZIMA/DarkSpider.git",
   "store_size_mb": 8.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

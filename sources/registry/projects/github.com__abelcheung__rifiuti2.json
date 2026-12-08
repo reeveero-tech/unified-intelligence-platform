@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "40f185bb7535355c07d9fdef736b87af6b239c63",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/abelcheung/rifiuti2.git",
   "store_size_mb": 5.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

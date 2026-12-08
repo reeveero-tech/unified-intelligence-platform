@@ -274,7 +274,7 @@
   },
   {
    "path": "backend/app/monitoring/service_health.py",
-   "description": "Redis reachable, consumer group present, worker heartbeats (uip:workers:* keys with TTL) reported."
+   "description": "health = the API process is alive."
   },
   {
    "path": "backend/app/monitoring/system_notifications.py",
@@ -833,6 +833,10 @@
    "description": "Orchestration Design"
   },
   {
+   "path": "docs/architecture/READINESS_CONTRACT.md",
+   "description": "health and /ready — what each one proves"
+  },
+  {
    "path": "docs/architecture/SECURITY_DESIGN.md",
    "description": "Security Design"
   },
@@ -855,6 +859,10 @@
   {
    "path": "docs/audit/INDEPENDENT_REVIEW_2026-12-07.md",
    "description": "مراجعة مستقلة لآخر نسخة من Unified Intelligence Platform"
+  },
+  {
+   "path": "docs/audit/P0_REVIEW_FOLLOWUP_2026-12-08.md",
+   "description": "P0 review follow-up — data honesty, submodules, LFS, file map, readiness"
   },
   {
    "path": "docs/audit/PHASE_3_SOURCE_REGISTRY_AUDIT_2026-12-08.md",
@@ -1186,7 +1194,7 @@
   },
   {
    "path": "sources/inventory/integrity.json",
-   "description": "snapshot_id\": \"8fc39427648b77ba\","
+   "description": "snapshot_id\": \"9db7069ce0a84598\","
   },
   {
    "path": "sources/inventory/integrity.json.md",
@@ -1218,7 +1226,7 @@
   },
   {
    "path": "sources/reports/IMPORT_REPORT.md",
-   "description": "IMPORT_REPORT — snapshot 8fc39427648b77ba (2026-12-08)"
+   "description": "IMPORT_REPORT — snapshot 9db7069ce0a84598 (2026-12-08)"
   },
   {
    "path": "sources/reports/LICENSE_AUDIT.csv",
@@ -1226,7 +1234,7 @@
   },
   {
    "path": "sources/reports/import_summary.json",
-   "description": "snapshot_id\": \"8fc39427648b77ba\","
+   "description": "snapshot_id\": \"9db7069ce0a84598\","
   },
   {
    "path": "sources/reports/import_summary.json.md",
@@ -1290,7 +1298,7 @@
   },
   {
    "path": "tests/structural/test_file_map.py",
-   "description": "Structural test: ARCHITECTURE_INDEX.json lists exactly the tracked repository files (generated dirs excluded).\"\"\""
+   "description": "Structural test: ARCHITECTURE_INDEX.json lists exactly the repository files (generated dirs excluded)."
   },
   {
    "path": "tests/structural/test_headers.py",

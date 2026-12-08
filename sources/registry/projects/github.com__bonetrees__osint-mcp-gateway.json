@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4ca36a6baaf942e18d033d37d32e75b3c5ba306f",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/bonetrees/osint-mcp-gateway.git",
   "store_size_mb": 1.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

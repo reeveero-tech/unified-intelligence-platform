@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "86a8aa549286c57eeb13f1e6ac9051291dafa820",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/falcosecurity/falco.git",
   "store_size_mb": 104.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

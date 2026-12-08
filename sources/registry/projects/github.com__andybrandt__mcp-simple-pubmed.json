@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "18cb28b802ea7ab7a2adff649296668314b34755",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/andybrandt/mcp-simple-pubmed.git",
   "store_size_mb": 0.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

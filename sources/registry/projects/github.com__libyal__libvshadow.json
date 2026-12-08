@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "5f00f312f1ad46a6b207b68977f451a8f010d1e8",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/libyal/libvshadow.git",
   "store_size_mb": 2.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "20c11adb991c81bfea5b02071b15d577aeee81eb",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/opengeos/geoai.git",
   "store_size_mb": 70.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

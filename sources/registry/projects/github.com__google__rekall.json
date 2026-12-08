@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "55d1925f2df9759a989b35271b4fa48fc54a1c86",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/google/rekall.git",
   "store_size_mb": 150.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

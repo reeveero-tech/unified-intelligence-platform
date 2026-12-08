@@ -23,12 +23,14 @@
   "issues": []
  },
  "import": {
-  "state": "dependencies_analyzed",
+  "state": "partial_submodules",
+  "state_reason": "1/3 submodules not mirrored",
   "pinned_commit": "cd694375bbc810e9b0faa93530568953118278ce",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/hasherezade/hollows_hunter.git",
   "store_size_mb": 18.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 3,
   "submodules_failed": 1,

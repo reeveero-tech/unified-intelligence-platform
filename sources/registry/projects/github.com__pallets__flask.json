@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "49943b5a94413a530761350f04e896f76e8d620e",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/pallets/flask.git",
   "store_size_mb": 38.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

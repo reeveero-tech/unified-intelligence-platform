@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "64ad8058a370cf86a2f3a0b9dc3a18474656ffcd",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/pyproj4/pyproj.git",
   "store_size_mb": 32.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

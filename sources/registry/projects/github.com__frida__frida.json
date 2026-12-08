@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "ada423e3cf18b204ff5df3713a6622b4f511023a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/frida/frida.git",
   "store_size_mb": 41.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 12,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "40e32b63d22a56837556f5e14a31b33a80c884cf",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/netbox-community/netbox.git",
   "store_size_mb": 292.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

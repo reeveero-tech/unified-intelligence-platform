@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "90ce1c9add5d58989784a3cd0835ac40c9a0f6db",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ntop/nDPI.git",
   "store_size_mb": 418.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "f35eefb7f95a7fd508460fe93a89e37bc998ccb6",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ev-flow/quark-engine.git",
   "store_size_mb": 18.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "6ed6567ae89e11ebea82d3673b6461b1378d986a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/DidierStevens/DidierStevensSuite.git",
   "store_size_mb": 18.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

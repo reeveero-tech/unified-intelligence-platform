@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4a2ed42870059800500b7b28f16a25c417bb113b",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/IlyaGusev/academia_mcp.git",
   "store_size_mb": 0.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

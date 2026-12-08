@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "581f7a3251545a97f66ee92b674dd810ee380a00",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/androguard/androguard.git",
   "store_size_mb": 132.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

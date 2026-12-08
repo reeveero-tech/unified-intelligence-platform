@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "a0db4f392f744d5e1304331edbf542ef6d6ce2fa",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/drolbr/Overpass-API.git",
   "store_size_mb": 14.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

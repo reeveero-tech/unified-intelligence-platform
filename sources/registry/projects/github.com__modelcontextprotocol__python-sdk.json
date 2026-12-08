@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "77001c96f9507be0f4d009b83210a384a5e08bda",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/modelcontextprotocol/python-sdk.git",
   "store_size_mb": 69.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

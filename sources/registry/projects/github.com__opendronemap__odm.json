@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "95bc0d8aab78f8ac1bfb324000958f294479a8e6",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/OpenDroneMap/ODM.git",
   "store_size_mb": 1245.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

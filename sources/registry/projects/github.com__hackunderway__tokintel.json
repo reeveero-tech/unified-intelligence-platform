@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "0b6cb36bcc0b2a2ab5e43ba829cd3feaa9f0ab66",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/HackUnderway/TokIntel.git",
   "store_size_mb": 3.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

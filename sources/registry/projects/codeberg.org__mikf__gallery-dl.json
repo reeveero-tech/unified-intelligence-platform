@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "412bad29b34a9d31f9a109cc5d776014009c8488",
   "pinned_commit_present": null,
   "store_path": "collection/_store/codeberg.org/mikf/gallery-dl.git",
   "store_size_mb": 30.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

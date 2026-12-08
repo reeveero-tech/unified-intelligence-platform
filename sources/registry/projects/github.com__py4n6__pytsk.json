@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "6f38cfbffd1463582265410e282dca479a4d0dd1",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/py4n6/pytsk.git",
   "store_size_mb": 2.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

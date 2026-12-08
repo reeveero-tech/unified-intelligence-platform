@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "82395df1c1db761b02903e3a64d613abb12362a8",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/OSINT-Experts-Society/Consensus-OSINT.git",
   "store_size_mb": 9.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "82199b0fce86bf08571536cafe5b072a02d76475",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/bellingcat/adsb-history.git",
   "store_size_mb": 14.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

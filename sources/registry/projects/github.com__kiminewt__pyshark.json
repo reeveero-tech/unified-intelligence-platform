@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "91441d3eee47e50e552ac2436df2ec89abad07b0",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/KimiNewt/pyshark.git",
   "store_size_mb": 1.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

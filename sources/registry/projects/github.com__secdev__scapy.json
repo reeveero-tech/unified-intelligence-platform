@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "9192d1460fdf2770526394e3f26d2ea1e26f7409",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/secdev/scapy.git",
   "store_size_mb": 122.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

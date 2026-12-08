@@ -23,12 +23,14 @@
   "issues": []
  },
  "import": {
-  "state": "dependencies_analyzed",
+  "state": "partial_submodules",
+  "state_reason": "1/1 submodules not mirrored",
   "pinned_commit": "375ed1dc5ea2cf679e6fa60fd4777d62d18ca1cf",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/bridgecrewio/checkov.git",
   "store_size_mb": 151.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 1,

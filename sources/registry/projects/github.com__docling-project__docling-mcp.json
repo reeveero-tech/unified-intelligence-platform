@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "308891c935e1632231507e299b0decd1539903ed",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/docling-project/docling-mcp.git",
   "store_size_mb": 16.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

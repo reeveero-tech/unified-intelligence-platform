@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "de4b51d20bd80a147b9dde33f5e31d8fbabc3705",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/champmq/TheScrapper.git",
   "store_size_mb": 0.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

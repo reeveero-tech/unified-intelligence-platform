@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4f217dd53caaaf3108077bae5343adbd6204ea7e",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/barretlee/agent-pulse.git",
   "store_size_mb": 237.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

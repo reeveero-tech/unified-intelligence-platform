@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "320a83b425121f70ca5eaf7698536da6ce0e8d1e",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/JarryShaw/darc.git",
   "store_size_mb": 298.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

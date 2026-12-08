@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "e9239d3de3e5523d1e75e93cf2fab9b2e5b65e32",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/celery/celery.git",
   "store_size_mb": 84.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

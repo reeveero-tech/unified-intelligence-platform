@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4cab94590869f81263ea320ea2cd3ecfb9de199c",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/Lookyloo/lookyloo.git",
   "store_size_mb": 21.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

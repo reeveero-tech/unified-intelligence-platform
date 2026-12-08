@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "7511bffe797df9d87ae4db853ef123745cc5bc2c",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/jtsylve/LiME.git",
   "store_size_mb": 1.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

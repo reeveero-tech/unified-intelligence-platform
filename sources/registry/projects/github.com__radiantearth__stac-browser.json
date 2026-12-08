@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "16a90749568eb48e69d0dac0734bd3bd158a227e",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/radiantearth/stac-browser.git",
   "store_size_mb": 22.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

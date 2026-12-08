@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "c3b7220866f8582009fe2d1155b6fe92192a2711",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/d60/twikit.git",
   "store_size_mb": 8.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

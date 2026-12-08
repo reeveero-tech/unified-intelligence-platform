@@ -130,6 +130,63 @@ def infer_maintenance(val: dict, desc_meta: dict, import_rec: dict) -> tuple[str
     return "unknown", "no last-commit/release evidence captured (GitHub API not authenticated for 1k+ repos)"
 
 
+CURRENT_FSCK = "git fsck --full --strict --no-reflogs"
+
+
+def mirror_integrity(imp: dict) -> dict:
+    """What was actually checked on this mirror, at the time it was imported.
+
+    The importer once recorded `integrity: ok` from `git fsck --connectivity-only`, which does not prove object
+    contents; newer runs record the command and the pinned-commit check. A mirror is only called verified under
+    the current standard when the registry itself records that exact command, an ok result and a pinned-commit
+    result. Anything else is history, labelled as such — never the newer command.
+    """
+    command = imp.get("integrity_check")
+    result = imp.get("integrity")
+    pinned = imp.get("pinned_commit_present")
+    if command is None and result is None:
+        evidence = "none_recorded"
+    elif command is None:
+        evidence = "legacy_not_recorded"  # an older importer recorded a result without its command
+    elif command == CURRENT_FSCK:
+        evidence = "recorded_at_import"
+    else:
+        evidence = "other_command_recorded"
+    verified = command == CURRENT_FSCK and result == "ok" and pinned is True
+    if verified:
+        status = "verified_current_standard"
+    elif result is not None and result != "ok":
+        status = "failed"
+    else:
+        status = "not_rechecked"
+    return {
+        "recorded_command": command,
+        "recorded_result": result,
+        "recorded_at": imp.get("imported_at"),
+        "evidence": evidence,
+        "current_standard": CURRENT_FSCK,
+        "rechecked_under_current_standard": verified,
+        "status": status,
+    }
+
+
+def import_state(imp: dict) -> tuple[str, str]:
+    """The state a record may claim, given the evidence it carries.
+
+    A parent whose submodule or LFS fetch failed is not "analysis complete"; it is partial, and this is the one
+    place that decides it, so registry, baseline, catalog, CSV and the report cannot disagree.
+    """
+    state = imp.get("import_state") or "discovered"
+    subs = imp.get("submodules") or []
+    failed = [s for s in subs if not s.get("mirrored")]
+    if state in ("dependencies_analyzed", "imported", "partial_submodules", "partial_lfs") and failed:
+        return "partial_submodules", f"{len(failed)}/{len(subs)} submodules not mirrored"
+    if state in ("dependencies_analyzed", "imported") and imp.get("uses_lfs") \
+            and str(imp.get("lfs_fetch") or "").startswith("failed"):
+        return "partial_lfs", "git lfs fetch failed"
+    return state, ""
+
+
 # ------------------------------------------------------------------------------------------ build
 def build() -> dict:
     index = json.loads((IDX / "source_index.json").read_text())
@@ -203,12 +260,14 @@ def build() -> dict:
             },
             # import
             "import": {
-                "state": imp.get("import_state", "discovered"),
+                "state": import_state(imp)[0],
+                "state_reason": import_state(imp)[1],
                 "pinned_commit": imp.get("pinned_commit"),
                 "pinned_commit_present": imp.get("pinned_commit_present"),
                 "store_path": imp.get("store_path"),
                 "store_size_mb": imp.get("store_size_mb"),
                 "integrity": imp.get("integrity"),
+                "integrity_status": mirror_integrity(imp)["status"],
                 "wrapper_note": imp.get("wrapper_note"),
                 "submodules_total": len(imp.get("submodules") or []),
                 "submodules_failed": sum(1 for s in (imp.get("submodules") or []) if not s.get("mirrored")),
@@ -231,6 +290,8 @@ def build() -> dict:
             "maintenance_status": maint,
             "maintenance_status_reason": maint_why,
             "maintenance_measured_at": generated_at,
+            "import_state": import_state(imp)[0],
+            "import_state_reason": import_state(imp)[1],
             "license_status": val.get("license_status"),
             "license_spdx": lic_spdx,
             "license_approved_for_execution": False,
@@ -276,6 +337,11 @@ def build() -> dict:
                "not_a_git_repository_url": "not_a_git_repository", "unavailable": "unavailable"}.get(rs, "unclassified")
         partition[key] += 1
     git_reachable = partition["git_active"] + partition["git_archived"]
+    mirror_status_counts: dict[str, int] = {}
+    for rec in registry.values():
+        if rec.get("store_path"):
+            st = mirror_integrity(rec)["status"]
+            mirror_status_counts[st] = mirror_status_counts.get(st, 0) + 1
     license_counts: dict[str, int] = {}
     for inv in inventory:
         k = inv["validation"]["license_status"] or "unknown"
@@ -318,6 +384,7 @@ def build() -> dict:
         },
         "import_state_counts": dict(sorted(state_counts.items())),
         "source_partition": {**partition, "git_reachable": git_reachable},
+        "mirror_integrity": {"by_status": dict(sorted(mirror_status_counts.items()))},
         "license_status_counts": dict(sorted(license_counts.items())),
         "identity": {"legacy_ids": len(identity_rows), "confirmed": identity_confirmed,
                      "pending_review": len(identity_rows) - identity_confirmed,
@@ -337,6 +404,10 @@ def build() -> dict:
             "license_status_counts_match": sum(license_counts.values()) == len(index),
             "legacy_identity_rows_complete": len(identity_rows) == len(legacy_ids)
                 and len({r["original_id"] for r in identity_rows}) == len(legacy_ids),
+            "no_partial_project_claims_completion": all(
+                not (inv["import"]["submodules_failed"] and inv["import"]["state"] == "dependencies_analyzed")
+                for inv in inventory
+            ),
             "no_ready_without_adapter": all(
                 c["adapter_status"] != "none" or not c["ready_external"] for c in catalog
             ),
@@ -376,8 +447,7 @@ def build() -> dict:
                 "not_durable_reason": "no artifact store is configured; the mirror exists only at the importing host path",
                 "local_store_path": imp.get("store_path"),
                 "mirror_bytes_mb_recorded": imp.get("store_size_mb"),
-                "integrity_check": "git fsck --full --strict --no-reflogs" if imp.get("integrity") else None,
-                "integrity_result": imp.get("integrity"),
+                "integrity": mirror_integrity(imp),
                 "lfs_used": imp.get("uses_lfs"),
                 "submodules_total": imp.get("submodules_total"),
                 "submodules_failed": imp.get("submodules_failed"),
@@ -388,6 +458,15 @@ def build() -> dict:
             "integrity": integrity, "licenses": license_rows, "mirror_lock": mirror_lock,
             "identity": identity_rows}
 
+
+STATE_MEANINGS = {
+    "dependencies_analyzed": "mirror + license + static analysis recorded (NOT verified, runnable or integrated)",
+    "partial_submodules": "a submodule failed to mirror, so the tree is incomplete — not analysis complete",
+    "partial_lfs": "git lfs fetch failed, so required LFS objects are missing — not analysis complete",
+    "needs_review": "stopped for a recorded reason (size cap, license, secrets, clone failure)",
+    "discovered": "import cycle not started",
+    "rejected": "not a Git repository, unavailable, or otherwise not eligible",
+}
 
 LICENSE_LABELS = {
     "verified": "License text matched to a known SPDX id (text match, not legal approval)",
@@ -429,17 +508,11 @@ def render_report(result: dict) -> str:
         "",
         "## Import state (current ids only)",
         "",
-        "| State | Count |",
-        "|---|---:|",
+        "| State | Count | Meaning |",
+        "|---|---:|---|",
     ]
-    meanings = {
-        "dependencies_analyzed": "mirror + license + static analysis recorded (NOT: verified, runnable or integrated)",
-        "needs_review": "stopped for a recorded reason (size cap, license, secrets, clone failure)",
-        "discovered": "import cycle not started",
-        "rejected": "not a Git repository, unavailable, or otherwise not eligible",
-    }
     for state, count in integ["import_state_counts"].items():
-        lines.append(f"| `{state}` | {count} |")
+        lines.append(f"| `{state}` | {count} | {STATE_MEANINGS.get(state, 'other')} |")
     lines += [
         "",
         "`rejected` counts current ids only. The 11 registry records that are no longer in the source lists are",
@@ -472,10 +545,22 @@ def render_report(result: dict) -> str:
         "",
         "## Mirrors",
         "",
+        "| Mirror integrity evidence | Count |",
+        "|---|---:|",
+    ]
+    for status, count in integ["mirror_integrity"]["by_status"].items():
+        lines.append(f"| `{status}` | {count} |")
+    lines += [
+        "",
         f"{integ['mirrors_recorded']} mirrors are recorded in the registry, and **0 of them are durable**:",
         "`collection/_store/` is gitignored, so a fresh clone contains no mirror and no artifact store is configured.",
         "`MIRROR_LOCKFILE.json` carries the per-mirror record with `durable: false` and the reason. Until an artifact",
         "store exists and a restore test passes on a clean worker, \"imported\" means \"imported on one machine\".",
+        "",
+        "Integrity is reported the same way: the 375 recorded mirrors carry an integrity *result* from the import run,",
+        "but not the command that produced it, so it is labelled `legacy_not_recorded` and the mirror is `not_rechecked`",
+        "under the current standard (`git fsck --full --strict --no-reflogs`). No mirror is shown as having passed a",
+        "check that was never run on it.",
         "",
         "## What is still at zero",
         "",

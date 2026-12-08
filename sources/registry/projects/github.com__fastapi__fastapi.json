@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "0124309edd2a59c8413716739e267c4f4e6e2d14",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/fastapi/fastapi.git",
   "store_size_mb": 215.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

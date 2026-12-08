@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "35743e2a28bfc1d5882bb2f7eebedf3355fa9667",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ail-project/ail-framework.git",
   "store_size_mb": 114.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 3,
   "submodules_failed": 0,

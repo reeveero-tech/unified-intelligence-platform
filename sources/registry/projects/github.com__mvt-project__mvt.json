@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "829becf8e7a34af64b3db33089d5b84b0917fdd5",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/mvt-project/mvt.git",
   "store_size_mb": 7.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "40b3eb734ef3d55e6d16eb314e49dbf520fa1f64",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/megadose/ignorant.git",
   "store_size_mb": 0.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

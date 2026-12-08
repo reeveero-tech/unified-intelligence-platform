@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "194055e203afce41ed4e70365dbc416bad756115",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ScrapeGraphAI/Scrapegraph-ai.git",
   "store_size_mb": 19.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

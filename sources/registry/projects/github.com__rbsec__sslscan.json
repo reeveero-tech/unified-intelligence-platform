@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "27a166306f0b0a4fd6a1038df4e715b590782795",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/rbsec/sslscan.git",
   "store_size_mb": 1.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "ab27955d367432f944d8f29897e09c15356e76f7",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/s0md3v/XSStrike.git",
   "store_size_mb": 2.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

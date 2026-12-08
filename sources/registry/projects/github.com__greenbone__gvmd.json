@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "047a6dba979a14d738d0868063c5c8d6ce5ddc90",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/greenbone/gvmd.git",
   "store_size_mb": 162.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

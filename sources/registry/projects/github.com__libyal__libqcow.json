@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "aa211e4a160611f015f7a219bf0bb3d3bc467c3c",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/libyal/libqcow.git",
   "store_size_mb": 1.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

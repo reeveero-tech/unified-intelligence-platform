@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "312fe35f85fa9e5ff2d7aa9ab817bbce3d6a313d",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/microsoft/Sysmon-Linux.git",
   "store_size_mb": 8.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

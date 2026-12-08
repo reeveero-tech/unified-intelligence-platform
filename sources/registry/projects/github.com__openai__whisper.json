@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "86098128c0b4f24f0e2aa2994de830614b474227",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/openai/whisper.git",
   "store_size_mb": 114.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

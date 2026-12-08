@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d3bec72240c33df9d00985d6c1fc1c691502b834",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/abrignoni/ALEAPP.git",
   "store_size_mb": 102.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

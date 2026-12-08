@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "1211894333b37eb367f896ea7deb810ca58f8d63",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/argoproj/argo-cd.git",
   "store_size_mb": 621.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

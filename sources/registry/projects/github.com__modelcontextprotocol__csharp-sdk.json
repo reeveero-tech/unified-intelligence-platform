@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "77d62a99a04aa4f5aef7659ada8234cc6c202dd4",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/modelcontextprotocol/csharp-sdk.git",
   "store_size_mb": 22.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

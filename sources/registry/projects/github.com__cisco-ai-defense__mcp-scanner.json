@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d755830b5c1d707ab8cec01322f0f42819278a34",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/cisco-ai-defense/mcp-scanner.git",
   "store_size_mb": 11.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

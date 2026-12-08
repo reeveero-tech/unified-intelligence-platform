@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "2dc408da1d2250c63d2147a7d6ac22c912decc0e",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/bellingcat/octosuite.git",
   "store_size_mb": 5.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

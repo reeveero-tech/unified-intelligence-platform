@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "e4c5cfc80f443aab46bfa9d8f27fe1e0f7c1cb55",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/aide/aide.git",
   "store_size_mb": 2.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "c305dc45c9e78f75b69b5e55bacbd75c0decafa9",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/greenbone/openvas-scanner.git",
   "store_size_mb": 56.9,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

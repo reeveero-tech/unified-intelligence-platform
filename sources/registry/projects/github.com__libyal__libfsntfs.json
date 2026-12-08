@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "89644c602ba6e0de801579adda19e6a6f993cbc4",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/libyal/libfsntfs.git",
   "store_size_mb": 6.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

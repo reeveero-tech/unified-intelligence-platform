@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "5d3b29b70fe2d134dd7680cf14f802ae2873f4fd",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/falcosecurity/falco-talon.git",
   "store_size_mb": 3.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

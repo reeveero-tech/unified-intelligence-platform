@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "8202f045cc455278eafc4cb5b7327ae0f939f0de",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/PrefectHQ/fastmcp.git",
   "store_size_mb": 99.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

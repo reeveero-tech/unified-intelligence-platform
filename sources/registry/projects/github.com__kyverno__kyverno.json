@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "00200544956cc35669671dc229bd5dec758fb2b0",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/kyverno/kyverno.git",
   "store_size_mb": 440.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

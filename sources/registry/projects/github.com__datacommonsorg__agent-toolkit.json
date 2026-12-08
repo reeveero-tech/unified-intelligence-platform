@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "54c5936aa967561abb7c35a4f79a752c74ea1e27",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/datacommonsorg/agent-toolkit.git",
   "store_size_mb": 2.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

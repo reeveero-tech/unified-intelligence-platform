@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "8edacbbfe59c081a444ea86af2c3bf70ba4a8e1d",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/pyannote/pyannote-audio.git",
   "store_size_mb": 359.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

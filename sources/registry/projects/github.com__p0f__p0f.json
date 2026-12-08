@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "4abbd20ecd7421461e360c77a98dff98e08a8b10",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/p0f/p0f.git",
   "store_size_mb": 0.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

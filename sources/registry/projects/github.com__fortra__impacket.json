@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "80e06f078c4265b36ec3f8470254f1094a2d4ac7",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/fortra/impacket.git",
   "store_size_mb": 23.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

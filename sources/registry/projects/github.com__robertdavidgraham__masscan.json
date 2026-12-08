@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "8e6b3b0c07a81e8ea61d557c06134a21a6881614",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/robertdavidgraham/masscan.git",
   "store_size_mb": 18.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

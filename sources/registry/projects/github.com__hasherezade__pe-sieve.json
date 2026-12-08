@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "7517ed395b2cc26cff8069f2b819417aaf8d5d11",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/hasherezade/pe-sieve.git",
   "store_size_mb": 173.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 3,
   "submodules_failed": 0,

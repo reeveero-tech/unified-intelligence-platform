@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "15c105aab3c098f42f210e4c6cd4eedcd4a88c8d",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/adbar/trafilatura.git",
   "store_size_mb": 58.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

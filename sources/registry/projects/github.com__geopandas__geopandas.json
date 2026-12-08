@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "8619b6820b5352503ae1a4e0a308d18277661c7b",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/geopandas/geopandas.git",
   "store_size_mb": 113.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "4ec7ebb19cb86044357d0a4b1ccccdbd81cf5246",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/brave/brave-search-mcp-server.git",
   "store_size_mb": 1.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "0e10e0636c2d8303299dcb8719f66fa8c6ee7034",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/CS-SI/eodag.git",
   "store_size_mb": 155.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

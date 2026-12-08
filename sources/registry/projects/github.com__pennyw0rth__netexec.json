@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "b79fca967a857bccff516b21e5107b841181803a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/Pennyw0rth/NetExec.git",
   "store_size_mb": 50.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

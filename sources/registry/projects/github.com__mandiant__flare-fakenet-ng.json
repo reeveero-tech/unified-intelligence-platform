@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "7c8e006198b9df6e7b511140288fc5113c25d729",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/mandiant/flare-fakenet-ng.git",
   "store_size_mb": 45.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

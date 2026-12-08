@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "54e23d2e48841e1579853dd45d0ed934965ef80a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/oetiker/SmokePing.git",
   "store_size_mb": 4.1,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

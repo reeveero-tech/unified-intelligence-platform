@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "42dc77457ad1f12b6bb55524c696ab8eda27be82",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/PrefectHQ/prefect.git",
   "store_size_mb": 381.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 1,
   "submodules_failed": 0,

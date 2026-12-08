@@ -133,15 +133,18 @@ jobs:
         run: |
           # /health is process liveness; /ready is dependency readiness (PostgreSQL + schema + Redis).
           # The route is proxied by frontend/nginx.conf as location = /ready -> http://api:8000.
+          # compose sets UIP_READY_REQUIRE_WORKERS=true, so ready=true also means a live worker heartbeat
+          # and the task consumer group exist. Assert that explicitly rather than trusting the flag.
+          CHECK='import json,sys; d=json.load(sys.stdin); w=d.get("checks", {}).get("workers", {}); sys.exit(0 if (d.get("ready") is True and d.get("scope") == "control_plane" and w.get("status") == "ok" and bool(w.get("alive")) and d.get("checks", {}).get("consumer_group") == "ok") else 1)'
           for i in $(seq 1 60); do
             body="$(curl -fsS http://127.0.0.1:8080/ready 2>/dev/null || true)"
-            if printf '%s' "$body" | python3 -c 'import json,sys; sys.exit(0 if json.load(sys.stdin).get("ready") is True else 1)' 2>/dev/null; then
+            if printf '%s' "$body" | python3 -c "$CHECK" 2>/dev/null; then
               echo "ready: $body"
               exit 0
             fi
-            sleep 2
+            sleep 3
           done
-          echo "api did not report ready=true on /ready"; docker compose logs --tail=200; exit 1
+          echo "api did not report ready=true with live workers on /ready"; docker compose logs --tail=200; exit 1
       - name: teardown
         if: always()
         run: docker compose down -v

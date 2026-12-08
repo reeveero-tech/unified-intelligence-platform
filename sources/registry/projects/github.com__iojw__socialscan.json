@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "5ae42d0f82b0ebd717b3ae52b693b4ececa902b1",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/iojw/socialscan.git",
   "store_size_mb": 0.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

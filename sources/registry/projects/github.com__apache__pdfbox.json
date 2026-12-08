@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "c7ca04f021c3a32f10abde919a29b0f30e1b4133",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/apache/pdfbox.git",
   "store_size_mb": 157.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

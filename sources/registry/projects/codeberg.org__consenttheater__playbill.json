@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "8d4908e972b7bba71c6521d742643df648ec89cb",
   "pinned_commit_present": null,
   "store_path": "collection/_store/codeberg.org/ConsentTheater/playbill.git",
   "store_size_mb": 1.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

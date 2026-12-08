@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d6e00b408942c68fac21b83cc17c048b86ca9236",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/JohannesBuchner/imagehash.git",
   "store_size_mb": 9.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

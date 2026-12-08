@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "aa0480258e28be339e72b1e8d47a17b0a0814574",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/ARPSyndicate/puncia.git",
   "store_size_mb": 0.5,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

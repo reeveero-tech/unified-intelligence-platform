@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "39b9999ec70e61da9fa52fe9fe82a261ad70fa8b",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/DenisCarriere/geocoder.git",
   "store_size_mb": 3.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

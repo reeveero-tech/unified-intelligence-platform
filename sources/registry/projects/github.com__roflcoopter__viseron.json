@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "24c16e8ac5ddf8d8af88814871c842495628968a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/roflcoopter/viseron.git",
   "store_size_mb": 97.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

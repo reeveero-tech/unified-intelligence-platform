@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "f56d4a83ecafd2ac3259ddf4df528567f74d36eb",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/kedro-org/kedro.git",
   "store_size_mb": 297.2,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

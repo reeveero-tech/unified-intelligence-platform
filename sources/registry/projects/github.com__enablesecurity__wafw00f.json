@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "d32a732b11231e0744cb3feb671989497a31b7bb",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/EnableSecurity/wafw00f.git",
   "store_size_mb": 3.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

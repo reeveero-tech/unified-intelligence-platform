@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "14c6f017243d77cb1e7617a93fd903c59727d305",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/MISP/misp-taxonomies.git",
   "store_size_mb": 7.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

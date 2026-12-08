@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "b266d38a8be8f8978579e26bde820587c657298a",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/mandiant/speakeasy.git",
   "store_size_mb": 12.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 3,
   "submodules_failed": 0,

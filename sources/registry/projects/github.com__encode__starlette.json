@@ -26,11 +26,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "3b1f01ec1e1900837158b08651377a41d25e9817",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/Kludex/starlette.git",
   "store_size_mb": 68.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

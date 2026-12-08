@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "87bb1a5ef333916726085716af9234dd142c33fb",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/opendataloader-project/opendataloader-pdf.git",
   "store_size_mb": 108.0,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

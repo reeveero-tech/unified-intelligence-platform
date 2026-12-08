@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "a9527dc768f447bce71205fa3f2b0f78492844c0",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/CISOfy/lynis.git",
   "store_size_mb": 10.8,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

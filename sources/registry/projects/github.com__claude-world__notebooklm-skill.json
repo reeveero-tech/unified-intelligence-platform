@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "e6094355fb58d770b18312d57d3d045c425cb271",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/claude-world/notebooklm-skill.git",
   "store_size_mb": 0.3,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "30c380908b4f9afd0931d3d83f85884844831846",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/blechschmidt/massdns.git",
   "store_size_mb": 3.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

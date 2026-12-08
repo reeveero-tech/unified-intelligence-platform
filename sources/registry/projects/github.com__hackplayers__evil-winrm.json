@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "64d8e0f962d239643c4efadacce9f716bd5cb775",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/Hackplayers/evil-winrm.git",
   "store_size_mb": 3.4,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

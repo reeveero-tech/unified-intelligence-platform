@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "e02e35f0254bb033fab73d1df99fc34123e31d56",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/kaldi-asr/kaldi.git",
   "store_size_mb": 410.7,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,

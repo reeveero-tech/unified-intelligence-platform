@@ -24,11 +24,13 @@
  },
  "import": {
   "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "694833d27c800e7c3ac4ff6dd44f0b2e65025260",
   "pinned_commit_present": null,
   "store_path": "collection/_store/github.com/dave-theunsub/clamtk.git",
   "store_size_mb": 0.6,
   "integrity": "ok",
+  "integrity_status": "not_rechecked",
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,
