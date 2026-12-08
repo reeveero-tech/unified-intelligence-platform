@@ -1,0 +1,30 @@
+{
+  "id": "virustotal.yara",
+  "name": "YARA",
+  "trust": "verified",
+  "capabilities": ["file.scan", "malware.signature_match"],
+  "source": {"origin": "github.com/VirusTotal/yara", "repository_url": "https://github.com/VirusTotal/yara", "type": "git_repository", "commit": "4d25502506a3681f85ca7f281324878654512484", "category": "malware_analysis"},
+  "license": {"spdx": "BSD-3-Clause", "verified": true, "file": "COPYING"},
+  "version": {"installed": "4.6.0", "upstream_latest": null},
+  "language": ["c"],
+  "install": {"method": "git_build", "steps": ["./bootstrap.sh", "./configure --prefix=\"$UIP_RUNTIME_DIR/build/yara\" --disable-shared --enable-static CFLAGS=-O2", "make -j4", "make install"]},
+  "run": {"runtime": "cli", "entrypoint": "RUNTIME:/build/yara/bin/yara", "isolation": "process", "long_running": false},
+  "dependencies": {"source": "git@4d255025", "system": ["gcc", "make", "autoconf", "automake", "libtool"]},
+  "system_requirements": {"os": ["linux"], "min_memory_mb": 64, "gpu": false},
+  "interface": "cli",
+  "inputs": [
+    {"name": "rules", "type": "file", "required": true, "max_bytes": 1048576, "description": "YARA rule file"},
+    {"name": "target", "type": "file", "required": true, "max_bytes": 20971520, "description": "file to scan"},
+    {"name": "show_strings", "type": "boolean", "required": false, "description": "print matching strings (-s)"}
+  ],
+  "outputs": [{"name": "matches", "type": "text", "format": "text"}],
+  "adapter": {"type": "cli", "args": [{"flag": "-s", "input": "show_strings", "kind": "bool_flag"}, {"input": "rules"}, {"input": "target"}], "output": {"parser": "text_stdout", "artifacts": []}},
+  "resources": {"cpu_seconds": 120, "memory_mb": 256, "timeout_seconds": 120, "max_parallel": 2, "disk_mb": 64},
+  "retry": {"max_attempts": 1, "retry_on": ["worker_lost"], "backoff_seconds": 1},
+  "health_check": {"args": ["--version"], "expect_exit_code": 0},
+  "network": {"declared_destinations": [], "evidence": "code_review", "requires_internet": false, "telemetry": "none_found"},
+  "api_requirements": [],
+  "secrets": [],
+  "status": {"integration": "integrated", "runtime": "installed", "verification": "verified"},
+  "last_updated": "2026-12-08"
+}

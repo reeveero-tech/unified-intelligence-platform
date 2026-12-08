@@ -1,0 +1,234 @@
+{
+ "started_at": "2026-12-08T05:44:24Z",
+ "steps": [
+  {
+   "step": "auth_and_project",
+   "at": "2026-12-08T05:44:28Z",
+   "ok": true,
+   "detail": {
+    "project_id": "1ff36a7d-3fad-41fb-8fe7-0424f7f3e387"
+   }
+  },
+  {
+   "step": "catalog",
+   "at": "2026-12-08T05:44:28Z",
+   "ok": true,
+   "detail": {
+    "tools": [
+     "decalage2.oletools",
+     "uip.demo.echo",
+     "virustotal.yara"
+    ]
+   }
+  },
+  {
+   "step": "tool_detail",
+   "at": "2026-12-08T05:44:28Z",
+   "ok": true,
+   "detail": {
+    "resources": {
+     "disk_mb": 64,
+     "memory_mb": 256,
+     "cpu_seconds": 120,
+     "max_parallel": 2,
+     "timeout_seconds": 120
+    },
+    "system": {
+     "os": [
+      "linux"
+     ],
+     "gpu": false,
+     "min_memory_mb": 64
+    },
+    "network": {
+     "evidence": "code_review",
+     "telemetry": "none_found",
+     "requires_internet": false,
+     "declared_destinations": []
+    },
+    "secrets": []
+   }
+  },
+  {
+   "step": "run_yara",
+   "at": "2026-12-08T05:44:29Z",
+   "ok": true,
+   "task_id": "a2979355-3391-4c72-81c7-7a2e31782cd8",
+   "state": "succeeded",
+   "detail": {
+    "isolation": "netns",
+    "stdout": "ACCEPTANCE_MATCHER /home/user/repos/uip/data/work/a2979355-3391-4c72-81c7-7a2e31782cd8/1/inputs/sample.bin",
+    "exit_code": 0
+   }
+  },
+  {
+   "step": "run_oletools",
+   "at": "2026-12-08T05:44:29Z",
+   "ok": true,
+   "task_id": "a57c1287-7e83-4508-9d34-58e228d9adb5",
+   "state": "succeeded",
+   "detail": {
+    "stdout_head": "rtfobj 0.60.1 on Python 3.12.3 - http://decalage.info/python/oletools\nTHIS IS WORK IN PROGRESS - Check updates regularly!\nPlease report any issue at https://github.com/decalage2/oletools/issues\n\n===============================================================================\nFile: '/home/user/repos/u"
+   }
+  },
+  {
+   "step": "failure_path",
+   "at": "2026-12-08T05:44:30Z",
+   "ok": true,
+   "task_id": "5147d560-c5a0-49b1-9dba-2c57cad87345",
+   "state": "failed",
+   "detail": {
+    "error_code": "tool_exit_nonzero"
+   }
+  },
+  {
+   "step": "cancel_path",
+   "at": "2026-12-08T05:44:31Z",
+   "ok": true,
+   "task_id": "e143648c-45db-4d21-b338-7d6e2c511996",
+   "state": "cancelled",
+   "detail": {
+    "cancel_response": {
+     "result": "cancel_requested"
+    }
+   }
+  },
+  {
+   "step": "timeout_path",
+   "at": "2026-12-08T05:44:34Z",
+   "ok": true,
+   "task_id": "6797fcb6-835c-4029-b672-cbb738e91c80",
+   "state": "timed_out",
+   "detail": {
+    "error_code": "timeout"
+   }
+  },
+  {
+   "step": "workflow_run",
+   "at": "2026-12-08T05:44:35Z",
+   "ok": true,
+   "run_id": "d82f2b12-aa83-4729-9089-5b7b2011bdb3",
+   "state": "succeeded",
+   "detail": {
+    "steps": {
+     "scan": "succeeded",
+     "after": "succeeded",
+     "record": "succeeded"
+    },
+    "tasks": 3,
+    "output_passed_to_next_step": "ACCEPTANCE_MATCHER /home/user/repos/uip/data/work/4229a7c4-37f7-43cd-80b4-576b58d03944/1/inputs/wf.bin\n"
+   }
+  },
+  {
+   "step": "artifacts",
+   "at": "2026-12-08T05:44:35Z",
+   "ok": true,
+   "detail": {
+    "count": 1,
+    "kinds": [
+     "stdout"
+    ],
+    "download_status": 200,
+    "download_bytes": 107
+   }
+  },
+  {
+   "step": "capacity_and_metrics",
+   "at": "2026-12-08T05:44:35Z",
+   "ok": true,
+   "detail": {
+    "workers": [
+     "acc-worker-0-sbx-b84a9e1f-31848",
+     "acc-worker-1-sbx-b84a9e1f-31848"
+    ],
+    "tasks": {
+     "cancelled": 1,
+     "succeeded": 5,
+     "failed": 1,
+     "timed_out": 1
+    },
+    "queue": {
+     "length": 31,
+     "pending": 0
+    },
+    "host": {
+     "cpu_count": 4,
+     "load_1m": 0.47,
+     "mem_total_mb": 8027,
+     "mem_available_mb": 7148,
+     "disk_total_gb": 31.5,
+     "disk_free_gb": 17.5
+    },
+    "alerts": [],
+    "today": {
+     "by_tool_state": [
+      {
+       "tool_id": "uip.demo.echo",
+       "state": "succeeded",
+       "count": 2
+      },
+      {
+       "tool_id": "uip.demo.echo",
+       "state": "cancelled",
+       "count": 1
+      },
+      {
+       "tool_id": "decalage2.oletools",
+       "state": "succeeded",
+       "count": 1
+      },
+      {
+       "tool_id": "uip.demo.echo",
+       "state": "failed",
+       "count": 1
+      },
+      {
+       "tool_id": "virustotal.yara",
+       "state": "succeeded",
+       "count": 2
+      },
+      {
+       "tool_id": "uip.demo.echo",
+       "state": "timed_out",
+       "count": 1
+      }
+     ],
+     "duration_ms_p50": 37.0,
+     "duration_ms_p95": 1012.55
+    }
+   }
+  },
+  {
+   "step": "queue_drained",
+   "at": "2026-12-08T05:44:35Z",
+   "ok": true,
+   "detail": {
+    "active_tasks_left": 0
+   }
+  }
+ ],
+ "migration": {
+  "database": "uip_accept",
+  "head": "ok"
+ },
+ "ids": {
+  "project_id": "1ff36a7d-3fad-41fb-8fe7-0424f7f3e387",
+  "yara_task_id": "a2979355-3391-4c72-81c7-7a2e31782cd8",
+  "oletools_task_id": "a57c1287-7e83-4508-9d34-58e228d9adb5",
+  "workflow_run_id": "d82f2b12-aa83-4729-9089-5b7b2011bdb3",
+  "workflow_id": "3bb5f1cf-9ec0-4513-a973-9c32ccf5f41a"
+ },
+ "artifacts_after": {
+  "files": 16,
+  "bytes": 3720,
+  "root": "/home/user/repos/uip/data/artifacts"
+ },
+ "state_after_restart": {
+  "tasks": 8,
+  "runs": 1,
+  "artifacts": 12,
+  "raw_results": 10
+ },
+ "ok": true,
+ "finished_at": "2026-12-08T05:44:35Z"
+}

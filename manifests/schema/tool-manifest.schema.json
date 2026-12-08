@@ -239,7 +239,8 @@
               "string",
               "integer",
               "number",
-              "boolean"
+              "boolean",
+              "file"
             ]
           },
           "required": {
@@ -253,6 +254,10 @@
           },
           "description": {
             "type": "string"
+          },
+          "max_bytes": {
+            "type": "integer",
+            "minimum": 1
           }
         }
       }
@@ -489,6 +494,11 @@
                   },
                   "input": {
                     "type": "string"
+                  },
+                  "kind": {
+                    "enum": [
+                      "bool_flag"
+                    ]
                   }
                 },
                 "additionalProperties": false

@@ -8,7 +8,7 @@ Tests: tests/integration/test_contracts.py
 """
 from __future__ import annotations
 
-TYPES = {"string": str, "integer": int, "number": (int, float), "boolean": bool}
+TYPES = {"string": str, "integer": int, "number": (int, float), "boolean": bool, "file": dict}
 
 
 class InputError(ValueError):
@@ -27,6 +27,11 @@ def validate_inputs(spec: list[dict], inputs: dict) -> dict:
             continue
         v = inputs[name]
         t = TYPES[s["type"]]
+        if s["type"] == "file":
+            if not isinstance(v, dict) or not v.get("filename") or not (
+                    v.get("content_base64") is not None or v.get("content") is not None):
+                raise InputError(f"input {name} must be {{'filename', 'content_base64'|'content'}}")
+            continue
         if isinstance(v, bool) and s["type"] != "boolean" or not isinstance(v, t):
             raise InputError(f"input {name} must be {s['type']}")
         if "enum" in s and v not in s["enum"]:
@@ -47,6 +52,10 @@ def build_argv(arg_templates: list, inputs: dict) -> list[str]:
         if t["input"] not in inputs:
             continue
         v = inputs[t["input"]]
+        if t.get("kind") == "bool_flag":       # presence-only switch: `-s` is appended only when true
+            if v:
+                argv.append(t["flag"])
+            continue
         v = ("true" if v else "false") if isinstance(v, bool) else str(v)
         if "flag" in t:
             argv.append(t["flag"])

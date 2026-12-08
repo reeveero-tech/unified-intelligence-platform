@@ -1,0 +1,36 @@
+{
+ "backup": "/home/user/backups/uip-20261208-054439",
+ "target_db": "uip_restore_verified",
+ "row_counts_manifest": {
+  "tools": 3,
+  "task_runs": 8,
+  "raw_results": 10,
+  "artifacts": 12,
+  "runs": 1,
+  "audit_log": 24,
+  "entities": 0,
+  "provenance": 10
+ },
+ "row_counts_restored": {
+  "tools": 3,
+  "task_runs": 8,
+  "raw_results": 10,
+  "artifacts": 12,
+  "runs": 1,
+  "audit_log": 24,
+  "entities": 0,
+  "provenance": 10
+ },
+ "counts_match": true,
+ "artifacts_verified": 16,
+ "artifacts_ok": true,
+ "bad_artifacts": [],
+ "data_readable_after_restore": true,
+ "sample": {
+  "task_id": "473f4d29-ef93-4ff4-8ae0-bcfea543dd42",
+  "tool_id": "uip.demo.echo",
+  "raw_result": "0|44|79f6bc3499e30c342e45b1d8d19f50b9a20ee3ac21f1f2fa5a48748e4d0b3fda",
+  "provenance": "uip.demo.echo|1.0.0"
+ },
+ "ok": true
+}

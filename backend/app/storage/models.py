@@ -302,6 +302,22 @@ class NetworkRequest(Base):
     at: Mapped[datetime] = _ts()
 
 
+class Artifact(Base):
+    """Content-addressed output of a task (stdout/stderr/file) - see storage/artifacts.py."""
+    __tablename__ = "artifacts"
+    __table_args__ = (Index("ix_artifacts_task_kind", "task_id", "kind"),)
+    id: Mapped[uuid.UUID] = _uuid()
+    task_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("task_runs.id", ondelete="CASCADE"), nullable=True)
+    run_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("runs.id", ondelete="SET NULL"), nullable=True)
+    sha256: Mapped[str] = mapped_column(String(64), index=True)
+    size: Mapped[int] = mapped_column(BigInteger)
+    media_type: Mapped[str] = mapped_column(String(100))
+    name: Mapped[str] = mapped_column(String(255))
+    kind: Mapped[str] = mapped_column(String(40))          # stdout | stderr | output
+    created_at: Mapped[datetime] = _ts()
+    expires_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+
+
 class AuditLog(Base):
     __tablename__ = "audit_log"
     id: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)

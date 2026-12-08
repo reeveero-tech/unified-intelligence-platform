@@ -37,6 +37,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         app.state.sessionmaker = make_sessionmaker(app.state.engine)
         app.state.redis = make_redis(settings.redis_url.get_secret_value())
         app.state.queue = TaskQueue(app.state.redis, settings.stream_name, settings.consumer_group)
+        app.state.background = set()   # workflow runs driven by this API process
         try:
             await app.state.queue.ensure_group()
         except Exception as e:  # noqa: BLE001
@@ -45,6 +46,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             result = await sync_manifests(s, settings.manifests_dir)
             await s.commit()
         log.info("tools registered: %s invalid: %s", result["registered"], list(result["invalid"]))
+        from app.orchestration.workflow_service import resume_interrupted
+        resumed = await resume_interrupted(app.state)
+        if resumed:
+            log.info("resumed %d interrupted workflow run(s)", len(resumed))
         yield
         await app.state.redis.aclose()
         await app.state.engine.dispose()

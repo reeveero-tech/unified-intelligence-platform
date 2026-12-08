@@ -11,6 +11,8 @@ import sys
 from pathlib import Path
 
 from app.contracts.adapter import RuntimeSpec
+import os
+
 from app.core.config_manager import REPO_ROOT
 from app.runtime.base import ProcessRuntime
 
@@ -23,7 +25,8 @@ class PythonRuntime(ProcessRuntime):
     runtime_id = "python"
 
     def interpreter(self, tool_id: str, trust: str = "builtin") -> str:
-        venv = REPO_ROOT / "runtime" / "envs" / tool_id / "bin" / "python"
+        runtime_dir = Path(os.environ.get("UIP_RUNTIME_DIR", REPO_ROOT / "runtime"))
+        venv = runtime_dir / "envs" / tool_id / "bin" / "python"
         if venv.exists():
             return str(venv)
         if trust == "builtin":

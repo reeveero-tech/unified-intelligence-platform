@@ -28,6 +28,7 @@ from app.data.ingestion import store_result
 from app.orchestration.execution_state_manager import transition
 from app.orchestration.retry_manager import next_attempt_at, should_retry
 from app.security import secrets_manager
+from app.storage.artifacts import record_task_artifacts
 from app.storage.models import TaskRun
 from app.tools import tool_execution_manager
 from app.tools.tool_registry import ToolNotFound, get_tool
@@ -105,6 +106,10 @@ async def handle_message(ctx: WorkerContext, fields: dict) -> str:
             return "lease_lost"
         if outcome is not None:
             await store_result(db, task, manifest, outcome, result)
+            await record_task_artifacts(db, task, outcome,
+                                        ctx.settings.data_dir / "work" / str(task_id) / str(task.attempt),
+                                        ctx.settings.artifact_retention_days,
+                                        root=ctx.settings.effective_artifact_dir)
             await event_management.record_task_event(db, task, "task.result_stored", actor=ctx.worker_id,
                                                      payload={"raw_result_id": result.raw_result_id,
                                                               "provenance_id": result.provenance_id})
