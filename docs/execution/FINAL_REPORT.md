@@ -24,7 +24,7 @@ branch. Base commit of the programme: `bb76825`.
 | Capacity / metrics endpoints | running | `system/capacity`, `system/metrics` (host, queue, workers, alerts, p50/p95) |
 | State survives an application restart | tested | new app instance read 8 tasks, 1 run, 12 artifacts, 10 raw results |
 | Restore into a clean database | tested | `docs/execution/RESTORE_EVIDENCE.json`: counts match, 16 artifacts re-hashed, task readable |
-| Web UI | partial | 4 of 17 pages wired (Dashboard, Tool Center, Task Monitor, Results); **no workflow/run UI yet** |
+| Web UI | **running** for the operator journey | 7 pages wired: Dashboard, Tool Center (with per-tool requirements/limits), Task Monitor, Results (with artifact download), Workflows (definition editor + launch), Run detail (steps, tasks, trace, cancel), Operations (workers, queue, resources, alerts, percentiles) |
 
 Adapter types with a real implementation: **`cli`** (declarative args, text/json output) exercised by both imported
 tools, and the **`python` runtime path** (per-tool virtualenv). `http_api`, `service`, `docker`, `mcp` remain
@@ -97,9 +97,12 @@ canonical sources, one decision each**, counts summing exactly to the total.
 
 ## 6. Verification
 
-- Local suite on this branch: **180 passed** (structural + unit + integration) against real PostgreSQL 16 and Redis 7,
+- Backend suite: **180 passed** (structural + unit + integration) against real PostgreSQL 16 and Redis 7,
   including the real-tool readiness test (`tests/integration/test_real_tools.py`, skipped only where a tool is not
   built).
+- Frontend: `tsc -b` clean, `vite build` produces the bundle, **8 vitest tests** pass (login, task list, JSON
+  parsing/validation, run summary, tool requirements, run detail). The new pages were checked against the live API's
+  response shapes (`/tools/:id`, `/workflows`, `/runs`, `/runs/:id`, `/system/capacity`, `/system/metrics`).
 - Acceptance journey: `scripts/acceptance_journey.py` → `docs/execution/ACCEPTANCE.json`, 10 steps, all `ok`,
   queue drained at the end.
 - CI: workflow `ci` run [47997733576](https://github.com/reeveero-tech/unified-intelligence-platform/actions/runs/47997733576)
@@ -110,8 +113,9 @@ canonical sources, one decision each**, counts summing exactly to the total.
 
 ## 7. What is not done (no external blocker — software work remains)
 
-1. **UI**: workflow/run screens, queue and worker dashboards, admin/secrets pages. The API is complete enough for the
-   journey; the browser cannot start a workflow yet.
+1. **UI**: the workflow/run screens, queue/worker/resource dashboard and tool-requirement panel are now in place
+   (7 pages, `frontend/src/pages`); still missing are the admin/secrets pages, project/case management screens and
+   the entity/graph/timeline views that already exist as placeholders.
 2. **Adapters** for `http_api`, `service`, `mcp`, `docker` (each needs its own runner and tests).
 3. **Container isolation** for untrusted tools (needs Docker/podman, absent here, and a separate runner design).
 4. **Durable mirror store** (needs ≥40 GB external storage) and re-fsck of the 375 recorded mirrors.

@@ -42,7 +42,7 @@ report material only.
 | Observability | **partial**: structured logs, task events, `/system/capacity`, `/system/metrics`, alerts; no external metrics backend, no distributed tracing | `api_gateway.py` |
 | Secrets | works for the env-injection path (`secrets_manager.resolve`), encrypted at rest; no rotation UI | `tests/integration/test_security.py` |
 | Egress proxy | component works (unit-tested), **not yet wired** into the worker's network namespace | `tests/unit/test_egress_proxy.py` |
-| Frontend | **partial**: 4 of 17 pages wired to the API (Dashboard, Tool Center, Task Monitor, Results); the other 13 are placeholders; no workflow/run UI yet | `frontend/src/App.tsx` |
+| Frontend | **partial, broader**: 7 pages wired to the API — Dashboard, Tool Center (requirements/limits), Task Monitor, Results (artifact download), Workflows (editor + launch), Run detail (steps/tasks/trace/cancel), Operations (workers/queue/resources/alerts); 10 placeholders remain (projects, entities, graph, timelines, admin) | `frontend/src/App.tsx` |
 | Source registry | **data** (1,067 canonical sources + evidence per source), now closed with one decision each | `sources/reports/REGISTRY_CLOSURE.json` |
 | Mirror store | **data only, not durable**: 375 mirrors were recorded on a previous host and the store is gitignored; none are present here | `sources/reports/import_summary.json` |
 | Stub modules (no behaviour) | 23 modules of 28–30 lines under `tools/`, `storage/`, `runtime/`, `orchestration/` (e.g. `tool_catalog`, `backup_system`, `go_runtime`, `workflow_designer`) | line-count audit, this document's commit |
@@ -67,5 +67,6 @@ serves comes from `manifests/tools/*.json` through `tools/tool_registry.py`; bac
    policy; copyleft is allowed for local execution but flagged.
 5. **Single host**: the queue and worker roles are separate processes but share one machine; "multi-node" behaviour is
    proven only as worker-loss recovery, not as real horizontal scale.
-6. **UI gap**: the API covers the definition of done; the UI does not yet — a user cannot run a workflow from the
-   browser today.
+6. **UI gap (narrowed)**: the operator journey (find a tool → read its requirements → run it → follow a workflow →
+   read the trace → download artifacts) is now in the browser; what remains is project/case administration and the
+   entity/graph/timeline views.

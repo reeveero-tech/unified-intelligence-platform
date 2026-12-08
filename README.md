@@ -16,6 +16,13 @@ audit, isolation and network control. **Status is stated per component; nothing 
 | Egress proxy: deny-by-default allowlist per task, decisions logged with task/tool/project/user | working (component) | `tests/unit/test_egress_proxy.py` |
 | Compose: no Docker socket, `cap_drop: ALL`, `no-new-privileges`, default seccomp everywhere, custom seccomp only for tool-worker | working | `docs/implementation/PHASE_2_REMEDIATION_AND_IMPORT_REPORT.md` |
 | Source import pipeline (index → validate → mirror → license → deps → secret scan) | working, resumable | `sources/reports/import_summary.json` |
+| Registry closure: one documented decision per source | working | `sources/reports/REGISTRY_CLOSURE.json`, `tests/structural/test_registry_closure.py` |
+| Imported tool build + isolated verification (`scripts/tool_lifecycle.py`) | working | `docs/evidence/builds/*.json` |
+| Real tools run end to end: YARA, oletools/rtfobj | working | `docs/execution/ACCEPTANCE.json` |
+| Durable workflows: PG checkpoints, DAG steps as tasks, resume, cancel | working | `tests/integration/test_workflow_api.py` |
+| Resource manager: quota, global limit, queue backpressure, capacity, alerts | working | `tests/integration/test_resource_manager.py` |
+| Artifact store + API, backup and verified restore | working | `docs/execution/RESTORE_EVIDENCE.json` |
+| Operator UI: tools + requirements, tasks, results, workflows, runs, operations | working | `frontend/src/pages`, `frontend/src/__tests__` |
 
 ## Not done yet (see the report for details)
 Hardened runner for untrusted/imported tools (so **no imported external project is runnable yet**), egress proxy wired

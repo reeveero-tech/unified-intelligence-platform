@@ -997,6 +997,10 @@
    "description": "UI tests (jsdom, fetch stubbed at the network boundary): login posts credentials and stores the token;"
   },
   {
+   "path": "frontend/src/__tests__/workflow.test.tsx",
+   "description": "Workflow-screen tests: definition/inputs parsing and validation (pure), the run summary, and the tool"
+  },
+  {
    "path": "frontend/src/api/client.ts",
    "description": "API client: typed fetch wrapper for the backend /api/v1 routes. The session token lives in localStorage and is"
   },
@@ -1011,6 +1015,10 @@
   {
    "path": "frontend/src/hooks.ts",
    "description": "Data hooks: usePoll(fn, ms) re-fetches on an interval while mounted (task monitor/detail refresh every 1.5s)."
+  },
+  {
+   "path": "frontend/src/lib/workflow.ts",
+   "description": "Pure helpers for the workflow screens: JSON parsing with a readable error, step summaries and run progress."
   },
   {
    "path": "frontend/src/main.tsx",
@@ -1049,6 +1057,10 @@
    "description": "Application, tool and network logs."
   },
   {
+   "path": "frontend/src/pages/Operations.tsx",
+   "description": "and pending count, task counts per state, configured limits, alerts, and today's duration percentiles."
+  },
+  {
    "path": "frontend/src/pages/ProjectCatalog.tsx",
    "description": "Browse the collection/ catalog by category and source type."
   },
@@ -1059,6 +1071,10 @@
   {
    "path": "frontend/src/pages/ResultsViewer.tsx",
    "description": "artifacts, raw stdout/stderr per attempt, provenance, linked entities and the event log; cancel while active."
+  },
+  {
+   "path": "frontend/src/pages/RunDetail.tsx",
+   "description": "the tasks each step produced (linked to their full trace) and cancel while the run is active."
   },
   {
    "path": "frontend/src/pages/SecuritySettings.tsx",
@@ -1078,11 +1094,15 @@
   },
   {
    "path": "frontend/src/pages/ToolCenter.tsx",
-   "description": "Install/enable/configure actions arrive with the installation manager (phase 4)."
+   "description": "inputs, resource limits, system/network requirements, secrets, adapter, licence and verification status"
   },
   {
    "path": "frontend/src/pages/WorkflowDesigner.tsx",
    "description": "Visual DAG editor for workflows (step palette from catalog)."
+  },
+  {
+   "path": "frontend/src/pages/Workflows.tsx",
+   "description": "parts the browser can check), launching a run against a project, and the recent runs of that project."
   },
   {
    "path": "frontend/src/styles.css",
