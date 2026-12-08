@@ -901,6 +901,10 @@
    "description": "Phase 2 — Remediation and source import report"
   },
   {
+   "path": "docs/implementation/PHASE_3_EXECUTION_STATUS.md",
+   "description": "Phase 3 — Execution Status (honest, evidence-based)"
+  },
+  {
    "path": "dump.rdb",
    "description": "REDIS0012\tredis-ver\u00058.0.5"
   },
