@@ -105,10 +105,11 @@ canonical sources, one decision each**, counts summing exactly to the total.
   response shapes (`/tools/:id`, `/workflows`, `/runs`, `/runs/:id`, `/system/capacity`, `/system/metrics`).
 - Acceptance journey: `scripts/acceptance_journey.py` → `docs/execution/ACCEPTANCE.json`, 10 steps, all `ok`,
   queue drained at the end.
-- CI: workflow `ci` run [47997733576](https://github.com/reeveero-tech/unified-intelligence-platform/actions/runs/47997733576)
-  (pull_request) and [47997729164](https://github.com/reeveero-tech/unified-intelligence-platform/actions/runs/47997729164)
-  (push) on code commit `761ae5b` — all five jobs **success** (backend unit/structural/integration, import pipeline,
-  manifest schema, frontend, compose smoke). Any commit after `761ae5b` in this branch is documentation only.
+- CI: workflow `ci` **all five jobs success** on both the push and the pull_request event, on the two code commits of
+  this branch — `761ae5b` (platform: [47997733576](https://github.com/reeveero-tech/unified-intelligence-platform/actions/runs/47997733576))
+  and `040a18d` (UI: [47998800195](https://github.com/reeveero-tech/unified-intelligence-platform/actions/runs/47998800195)).
+  The compose job now also proves the console is served: `/` and deep links (`/workflows`, `/runs/:id`) return the
+  SPA, and `/api/v1/system/metrics` answers 401 (mounted, auth required) instead of 404.
 - Merge status: PR #2 open, stacked on PR #1; **merging is the owner's decision**, and PR #1 is still unmerged.
 
 ## 7. What is not done (no external blocker — software work remains)
