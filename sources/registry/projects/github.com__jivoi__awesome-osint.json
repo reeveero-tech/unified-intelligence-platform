@@ -36,18 +36,28 @@
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,
-  "uses_lfs": false,
+  "uses_lfs": null,
   "lfs": {
    "used": null,
    "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
    "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
    "fetch": null,
    "fetch_command": null,
    "integrity": null,
    "integrity_command": null,
    "integrity_status": "not_recorded",
    "bytes": null,
-   "bytes_source": null
+   "bytes_source": "not measured: the source was never imported"
   },
   "store_in_git": false
  },

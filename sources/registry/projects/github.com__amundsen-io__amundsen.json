@@ -37,15 +37,34 @@
   "uses_lfs": false,
   "lfs": {
    "used": false,
-   "detection_scope": "full_tree_api_scan",
-   "attributes_files": null,
+   "detection_scope": "full_tree_git_check_attr",
+   "detection": {
+    "method": "git ls-tree -r -z | git check-attr -z --stdin --source=<pinned commit> filter",
+    "at": "2026-12-08",
+    "paths_enumerated": 1883,
+    "semantics_verified_by_git": true,
+    "attributes_files": [
+     "frontend/.gitattributes",
+     "search/.gitattributes"
+    ],
+    "error": null,
+    "isolation": "GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, GIT_ATTR_NOSYSTEM=1",
+    "lfs_path_count": 0,
+    "lfs_paths_sample": []
+   },
+   "attributes_files": [
+    "frontend/.gitattributes",
+    "search/.gitattributes"
+   ],
+   "paths_enumerated": 1883,
+   "semantics_verified_by_git": true,
    "fetch": null,
    "fetch_command": null,
    "integrity": null,
    "integrity_command": null,
    "integrity_status": "not_recorded",
-   "bytes": null,
-   "bytes_source": null
+   "bytes": 0,
+   "bytes_source": "0: no path in the pinned commit resolves to filter=lfs (git check-attr)"
   },
   "store_in_git": false
  },

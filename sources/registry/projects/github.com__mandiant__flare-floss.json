@@ -37,8 +37,36 @@
   "uses_lfs": true,
   "lfs": {
    "used": true,
-   "detection_scope": "full_tree_api_scan",
-   "attributes_files": null,
+   "detection_scope": "full_tree_git_check_attr",
+   "detection": {
+    "method": "git ls-tree -r -z | git check-attr -z --stdin --source=<pinned commit> filter",
+    "at": "2026-12-08",
+    "paths_enumerated": 277,
+    "semantics_verified_by_git": true,
+    "attributes_files": [
+     ".gitattributes"
+    ],
+    "error": null,
+    "isolation": "GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, GIT_ATTR_NOSYSTEM=1",
+    "lfs_path_count": 90,
+    "lfs_paths_sample": [
+     "floss/sigs/1_flare_msvc_rtf_32_64.sig",
+     "floss/sigs/2_flare_msvc_atlmfc_32_64.sig",
+     "floss/sigs/3_flare_common_libs.sig",
+     "floss/tags/data/crt/msvc_v143.jsonl.gz",
+     "floss/tags/data/expert/capa.jsonl",
+     "floss/tags/data/gp/cwindb-dotnet.jsonl.gz",
+     "floss/tags/data/gp/cwindb-native.jsonl.gz",
+     "floss/tags/data/gp/gp-2026-hashes.bin",
+     "floss/tags/data/gp/gp-go-specific.bin",
+     "floss/tags/data/gp/gp-pyinstaller-specific.bin"
+    ]
+   },
+   "attributes_files": [
+    ".gitattributes"
+   ],
+   "paths_enumerated": 277,
+   "semantics_verified_by_git": true,
    "fetch": "ok",
    "fetch_command": null,
    "integrity": null,

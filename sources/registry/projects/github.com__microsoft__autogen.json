@@ -39,8 +39,40 @@
   "uses_lfs": true,
   "lfs": {
    "used": true,
-   "detection_scope": "full_tree_api_scan",
-   "attributes_files": null,
+   "detection_scope": "full_tree_git_check_attr",
+   "detection": {
+    "method": "git ls-tree -r -z | git check-attr -z --stdin --source=<pinned commit> filter",
+    "at": "2026-12-08",
+    "paths_enumerated": 1837,
+    "semantics_verified_by_git": true,
+    "attributes_files": [
+     ".gitattributes",
+     "dotnet/.gitattributes",
+     "dotnet/test/AutoGen.Anthropic.Tests/images/.gitattributes"
+    ],
+    "error": null,
+    "isolation": "GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, GIT_ATTR_NOSYSTEM=1",
+    "lfs_path_count": 48,
+    "lfs_paths_sample": [
+     "autogen-landing.jpg",
+     "dotnet/nuget/icon.png",
+     "dotnet/resource/images/background.png",
+     "dotnet/resource/images/square.png",
+     "dotnet/samples/dev-team/docs/images/github-sk-dev-team.png",
+     "dotnet/samples/dev-team/docs/images/new-codespace.png",
+     "dotnet/samples/dev-team/docs/images/overview.png",
+     "dotnet/samples/dev-team/docs/images/solution-explorer.png",
+     "dotnet/test/AutoGen.Anthropic.Tests/images/square.png",
+     "dotnet/test/AutoGen.Ollama.Tests/images/image.png"
+    ]
+   },
+   "attributes_files": [
+    ".gitattributes",
+    "dotnet/.gitattributes",
+    "dotnet/test/AutoGen.Anthropic.Tests/images/.gitattributes"
+   ],
+   "paths_enumerated": 1837,
+   "semantics_verified_by_git": true,
    "fetch": "ok",
    "fetch_command": null,
    "integrity": null,

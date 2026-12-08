@@ -185,57 +185,61 @@ def lfs_verify(rec: dict, repo: Path) -> str:
     return "failed"
 
 
-def _attribute_rules(text: str) -> list[tuple[str, dict]]:
-    """Parse one .gitattributes file into (pattern, {attr: value}) rules.
+GIT_ATTR_ISOLATION = {"GIT_CONFIG_NOSYSTEM": "1", "GIT_CONFIG_GLOBAL": os.devnull, "GIT_ATTR_NOSYSTEM": "1"}
 
-    Comments, blank lines and `[attr]` macro definitions are not path rules. `-filter` / `!filter` unset the
-    attribute, so a later line can cancel an earlier `filter=lfs`.
+
+def detect_lfs(repo: Path, commit: str) -> tuple[bool | None, dict]:
+    """Ask Git itself which paths in the pinned commit have `filter=lfs`.
+
+    The tree is enumerated with `git ls-tree -r -z` and every path is resolved with
+    `git check-attr -z --stdin --source=<commit> filter`, so attribute precedence, nested .gitattributes,
+    `[attr]` macros, `-filter`/`!filter` and special characters in paths are Git's answers, not an approximation.
+
+    Returns (used, info). `used` is True/False only when the whole tree was enumerated, check-attr succeeded and
+    every path was parsed; otherwise None — "not checked" is never reported as "does not use LFS".
+    No filter/smudge command is executed: check-attr only queries the attribute's value.
     """
-    rules = []
-    for raw in text.splitlines():
-        line = raw.strip()
-        if not line or line.startswith("#") or line.startswith("[attr]"):
-            continue
-        parts = line.split()
-        if len(parts) < 2:
-            continue
-        attrs: dict = {}
-        for token in parts[1:]:
-            if token in ("-filter", "!filter"):
-                attrs["filter"] = None
-            elif token.startswith("!") or token.startswith("-"):
-                continue
-            elif token == "filter" or token.startswith("filter="):
-                attrs["filter"] = token.split("=", 1)[1] if "=" in token else "set"
-        if "filter" in attrs:
-            rules.append((parts[0], attrs))
-    return rules
-
-
-def detect_lfs(repo: Path, commit: str) -> tuple[bool | None, list[str]]:
-    """Does the pinned tree use Git LFS? Scans EVERY .gitattributes in the tree, not only the root one.
-
-    Returns (used, attribute_files). `used` is None when the tree could not be listed — "not checked" is not
-    "does not use LFS", and the caller must not report it as such.
-      * files are read root-first, deeper directories later: the later rule wins, as git's precedence does
-      * a pattern whose last rule unsets `filter` does not count as LFS
-      * comments and `[attr]` macros never count
-    """
-    try:
-        tree = tree_files(repo, commit)
-    except OSError:  # the mirror could not even be read: that is "not checked", not "no LFS"
-        return None, []
-    if not tree:
-        return None, []
-    attrs = [f for f in tree if f == ".gitattributes" or f.endswith("/.gitattributes")]
-    if not attrs:
-        return False, []
-    rules: dict[tuple[str, str], object] = {}
-    for f in sorted(attrs, key=lambda x: (x.count("/"), x)):
-        directory = f.rsplit("/", 1)[0] if "/" in f else ""
-        for pattern, kv in _attribute_rules(show(repo, commit, f)):
-            rules[(directory, pattern)] = kv["filter"]
-    return any(v == "lfs" for v in rules.values()), attrs
+    env = {**ENV, **GIT_ATTR_ISOLATION}
+    info: dict = {
+        "method": "git ls-tree -r -z | git check-attr -z --stdin --source=<commit> filter",
+        "isolation": "GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, GIT_ATTR_NOSYSTEM=1",
+        "paths_enumerated": None,
+        "semantics_verified_by_git": False,
+        "attributes_files": [],
+        "lfs_path_count": 0,
+        "lfs_paths_sample": [],
+        "error": None,
+    }
+    ls = subprocess.run(["git", "-C", str(repo), "ls-tree", "-r", "-z", "--name-only", commit],
+                        env=env, capture_output=True, timeout=900)
+    if ls.returncode != 0:
+        info["error"] = f"git ls-tree failed: {ls.stderr[-180:]!r}"
+        return None, info
+    paths = [p for p in ls.stdout.split(b"\0") if p]
+    info["paths_enumerated"] = len(paths)
+    info["attributes_files"] = [p.decode("utf-8", "replace") for p in paths
+                                if p == b".gitattributes" or p.endswith(b"/.gitattributes")]
+    if not paths:
+        info["semantics_verified_by_git"] = True
+        return False, info
+    chk = subprocess.run(["git", "-C", str(repo), "check-attr", "-z", "--stdin", f"--source={commit}", "filter"],
+                         input=ls.stdout, env=env, capture_output=True, timeout=900)
+    if chk.returncode != 0:
+        info["error"] = f"git check-attr failed: {chk.stderr[-200:]!r}"
+        return None, info
+    fields = chk.stdout.split(b"\0")
+    if fields and fields[-1] == b"":
+        fields = fields[:-1]
+    if len(fields) != 3 * len(paths):
+        info["error"] = f"check-attr returned {len(fields)} fields for {len(paths)} paths"
+        return None, info
+    lfs_paths = [fields[i].decode("utf-8", "replace")
+                 for i in range(0, len(fields), 3)
+                 if fields[i + 1] == b"filter" and fields[i + 2] == b"lfs"]
+    info["semantics_verified_by_git"] = True
+    info["lfs_path_count"] = len(lfs_paths)
+    info["lfs_paths_sample"] = lfs_paths[:20]
+    return bool(lfs_paths), info
 
 
 def _lfs_reason(rec: dict, lfs_state: str) -> str:
@@ -249,7 +253,8 @@ def _lfs_reason(rec: dict, lfs_state: str) -> str:
         return f"LFS fetch failed: {fetch[8:][:180]}" if fetch.startswith("failed:") else \
             f"LFS fetch failed: {fetch[:180]}"
     if rec.get("lfs_integrity") == "not_checked":
-        return "LFS not checked: the pinned tree could not be listed, so LFS use and integrity are unproven"
+        err = (rec.get("lfs_detection") or {}).get("error") or "the pinned tree could not be resolved"
+        return f"LFS not checked: {err}, so LFS use and integrity are unproven"
     detail = fsck[14:][:160] if fsck.startswith("not_verified:") else fsck[:160]
     return f"LFS integrity not verified: fetch ok, but the check did not run ({detail})"
 
@@ -324,12 +329,13 @@ def analyze(rec: dict, repo: Path, commit: str) -> None:
     # submodules
     gm = show(repo, commit, ".gitmodules") if ".gitmodules" in top else ""
     rec["submodules"] = [{"path": p, "url": u} for p, u in re.findall(r"path\s*=\s*(\S+)\s*\n\s*url\s*=\s*(\S+)", gm)]
-    # LFS: every .gitattributes in the tree, not only the root one
-    used, attrs = detect_lfs(repo, commit)
+    # LFS: resolved by Git over every path in the pinned commit, not by reading attribute text
+    used, lfs_info = detect_lfs(repo, commit)
     rec["uses_lfs"] = used
-    rec["lfs_attributes_files"] = attrs
-    rec["lfs_detection_scope"] = ("full_tree" if used is not None else
-                                  "not_checked: the pinned tree could not be listed")
+    rec["lfs_detection"] = lfs_info
+    rec["lfs_attributes_files"] = lfs_info["attributes_files"]
+    rec["lfs_detection_scope"] = ("full_tree_git_check_attr" if lfs_info["semantics_verified_by_git"]
+                                  else "not_checked: LFS use could not be resolved by git")
     # dependencies per ecosystem (any depth <= 2, skipping vendored dirs)
     eco: dict[str, list[str]] = {}
     for f in files:

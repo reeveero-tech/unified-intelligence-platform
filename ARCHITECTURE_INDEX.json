@@ -1194,7 +1194,7 @@
   },
   {
    "path": "sources/inventory/integrity.json",
-   "description": "snapshot_id\": \"1503208d21269b8c\","
+   "description": "snapshot_id\": \"7f24e9ccec646ce0\","
   },
   {
    "path": "sources/inventory/integrity.json.md",
@@ -1226,7 +1226,7 @@
   },
   {
    "path": "sources/reports/IMPORT_REPORT.md",
-   "description": "IMPORT_REPORT — snapshot 1503208d21269b8c (2026-12-08)"
+   "description": "IMPORT_REPORT — snapshot 7f24e9ccec646ce0 (2026-12-08)"
   },
   {
    "path": "sources/reports/LICENSE_AUDIT.csv",
@@ -1234,7 +1234,7 @@
   },
   {
    "path": "sources/reports/import_summary.json",
-   "description": "snapshot_id\": \"1503208d21269b8c\","
+   "description": "snapshot_id\": \"7f24e9ccec646ce0\","
   },
   {
    "path": "sources/reports/import_summary.json.md",

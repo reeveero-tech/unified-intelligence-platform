@@ -289,7 +289,13 @@ def build() -> dict:
                     "used": imp.get("uses_lfs"),
                     "detection_scope": imp.get("lfs_detection_scope") or
                     ("root_only_not_full_tree" if imp.get("store_path") else "not_checked"),
-                    "attributes_files": imp.get("lfs_attributes_files"),
+                    "detection": imp.get("lfs_detection") or {},
+                    # the authoritative source is the structured detection record, not a flat field name
+                    "attributes_files": (imp.get("lfs_detection") or {}).get("attributes_files")
+                    or (imp.get("lfs_scan") or {}).get("attributes_files")
+                    or imp.get("lfs_attributes_files"),
+                    "paths_enumerated": (imp.get("lfs_detection") or {}).get("paths_enumerated", False),
+                    "semantics_verified_by_git": bool((imp.get("lfs_detection") or {}).get("semantics_verified_by_git")),
                     "fetch": imp.get("lfs_fetch"),
                     "fetch_command": imp.get("lfs_fetch_command"),
                     "integrity": imp.get("lfs_fsck"),
@@ -365,6 +371,8 @@ def build() -> dict:
                "not_a_git_repository_url": "not_a_git_repository", "unavailable": "unavailable"}.get(rs, "unclassified")
         partition[key] += 1
     git_reachable = partition["git_active"] + partition["git_archived"]
+    lfs_scopes: dict[str, int] = {}
+    lfs_use: dict[str, int] = {}
     mirror_status_counts: dict[str, int] = {}
     for rec in registry.values():
         if rec.get("store_path"):
@@ -398,6 +406,13 @@ def build() -> dict:
         identity_counts[r["relationship_type"]] = identity_counts.get(r["relationship_type"], 0) + 1
     identity_confirmed = sum(1 for r in identity_rows if r["status"] == "confirmed")
 
+    for inv in inventory:
+        scope = inv["import"]["lfs"]["detection_scope"]
+        lfs_scopes[scope] = lfs_scopes.get(scope, 0) + 1
+        used = inv["import"]["lfs"]["used"]
+        key = "unknown" if used is None else ("yes" if used else "no")
+        lfs_use[key] = lfs_use.get(key, 0) + 1
+
     integrity = {
         **snapshot,
         "checks": {
@@ -413,6 +428,7 @@ def build() -> dict:
         "import_state_counts": dict(sorted(state_counts.items())),
         "source_partition": {**partition, "git_reachable": git_reachable},
         "mirror_integrity": {"by_status": dict(sorted(mirror_status_counts.items()))},
+        "lfs": {"use": dict(sorted(lfs_use.items())), "detection_scope": dict(sorted(lfs_scopes.items()))},
         "license_status_counts": dict(sorted(license_counts.items())),
         "identity": {"legacy_ids": len(identity_rows), "confirmed": identity_confirmed,
                      "pending_review": len(identity_rows) - identity_confirmed,
@@ -430,6 +446,11 @@ def build() -> dict:
                 git_reachable + partition["not_a_git_repository"] + partition["unavailable"]
                 + partition["unclassified"] == len(index),
             "license_status_counts_match": sum(license_counts.values()) == len(index),
+            "no_unverified_no_lfs_claim": all(
+                not (inv["import"]["lfs"]["used"] is False
+                     and not inv["import"]["lfs"]["semantics_verified_by_git"])
+                for inv in inventory
+            ),
             "legacy_identity_rows_complete": len(identity_rows) == len(legacy_ids)
                 and len({r["original_id"] for r in identity_rows}) == len(legacy_ids),
             "no_partial_project_claims_completion": all(
@@ -590,28 +611,38 @@ def render_report(result: dict) -> str:
         "under the current standard (`git fsck --full --strict --no-reflogs`). No mirror is shown as having passed a",
         "check that was never run on it.",
         "",
-        "## Git LFS sources",
+        "## Git LFS",
         "",
-        "| Source | LFS detection scope | Git LFS integrity | LFS bytes | Import state |",
-        "|---|---|---|---|---|",
+        "| Source | LFS use | Resolved by | LFS integrity | LFS bytes | Import state |",
+        "|---|---|---|---|---|---|",
     ]
     for inv in result["inventory"]:
         lfs = inv["import"].get("lfs") or {}
         if inv["import"].get("uses_lfs"):
-            size = f"{lfs['bytes']} B" if isinstance(lfs.get("bytes"), int) and inv["import"]["uses_lfs"] else "`null` (reason recorded)"
-            lines.append(f"| `{inv['id']}` | `{lfs.get('detection_scope')}` | `{lfs.get('integrity_status')}` | {size} "
+            size = f"{lfs['bytes']} B" if isinstance(lfs.get("bytes"), int) else "`null` (reason recorded)"
+            how = "git check-attr" if lfs.get("semantics_verified_by_git") else f"`{lfs.get('detection_scope')}`"
+            lines.append(f"| `{inv['id']}` | yes | {how} | `{lfs.get('integrity_status')}` | {size} "
                          f"| `{inv['import']['state']}` |")
     lines += [
         "",
-        "`full_tree` = the importer read every `.gitattributes` in the pinned tree. `full_tree_api_scan` = every",
-        "attribute path in the pinned tree was enumerated and read through the GitHub trees API. `root_only_not_full_tree`",
-        "marks a mirror whose LFS use was detected from the root",
-        "`.gitattributes` alone: a nested attributes file could add LFS without being seen, so a project can only stop",
-        "being called \"no LFS\" after a re-import with full-tree detection. New imports scan every `.gitattributes`.",
+        "| LFS detection coverage | Count |",
+        "|---|---:|",
+    ]
+    for scope, count in integ["lfs"]["detection_scope"].items():
+        lines.append(f"| `{scope}` | {count} |")
+    lines += [
+        "",
+        f"LFS use is **{integ['lfs']['use'].get('yes', 0)} yes / {integ['lfs']['use'].get('no', 0)} no / "
+        f"{integ['lfs']['use'].get('unknown', 0)} unknown**. A project is only recorded as *not* using LFS when",
+        "`git check-attr` resolved every path of the pinned commit and returned `filter=lfs` for none; a tree that",
+        "was merely enumerated (GitHub trees API, or the old root-only scan) leaves the answer `unknown`, because",
+        "attribute macros or a nested file could change the result. `git check-attr` only reads the attribute — no",
+        "project filter or smudge command is executed.",
         "",
         "`verified` means `git lfs fsck` ran and passed. `not_verified` means the objects were fetched but the check",
         "could not run or was never recorded — that is not evidence that the objects are good, and not evidence that",
-        "they are corrupt. `bytes` is measured from `lfs/objects` only, never the mirror size.",
+        "they are corrupt. `bytes` is measured from `lfs/objects` only, never the mirror size; `0` appears only for a",
+        "project proven not to use LFS.",
         "",
         "## What is still at zero",
         "",

@@ -37,8 +37,29 @@
   "uses_lfs": true,
   "lfs": {
    "used": true,
-   "detection_scope": "full_tree_api_scan",
-   "attributes_files": null,
+   "detection_scope": "full_tree_git_check_attr",
+   "detection": {
+    "method": "git ls-tree -r -z | git check-attr -z --stdin --source=<pinned commit> filter",
+    "at": "2026-12-08",
+    "paths_enumerated": 244,
+    "semantics_verified_by_git": true,
+    "attributes_files": [
+     ".gitattributes"
+    ],
+    "error": null,
+    "isolation": "GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, GIT_ATTR_NOSYSTEM=1",
+    "lfs_path_count": 3,
+    "lfs_paths_sample": [
+     "vendor/google-chrome-stable_current_amd64.deb",
+     "vendor/jdk-11.0.18_linux-x64_bin.tar.gz",
+     "vendor/jdk-11.0.19_linux-x64_bin.tar.gz"
+    ]
+   },
+   "attributes_files": [
+    ".gitattributes"
+   ],
+   "paths_enumerated": 244,
+   "semantics_verified_by_git": true,
    "fetch": "ok",
    "fetch_command": null,
    "integrity": null,

@@ -234,6 +234,35 @@ def test_lockfile_never_names_a_check_it_did_not_run():
             assert integ["status"] != "verified_current_standard"
 
 
+def test_no_project_claims_no_lfs_without_git_semantics():
+    root = pathlib.Path(__file__).resolve().parents[2]
+    base = json.loads((root / "sources/inventory/SOURCE_INVENTORY_BASELINE.json").read_text())
+    for p in base["projects"]:
+        lfs = p["import"]["lfs"]
+        if lfs["used"] is False:
+            assert lfs["semantics_verified_by_git"] is True, p["id"]
+            assert lfs["detection"]["paths_enumerated"], p["id"]
+
+
+def test_attribute_paths_survive_the_registry_to_inventory_hop():
+    root = pathlib.Path(__file__).resolve().parents[2]
+    reg = json.loads((root / "sources/index/registry.json").read_text())
+    base = {p["id"]: p for p in json.loads(
+        (root / "sources/inventory/SOURCE_INVENTORY_BASELINE.json").read_text())["projects"]}
+    checked = 0
+    for rid, r in reg.items():
+        det = r.get("lfs_detection") or {}
+        expected = det.get("attributes_files") or (r.get("lfs_scan") or {}).get("attributes_files")
+        if expected and rid in base:
+            assert base[rid]["import"]["lfs"]["attributes_files"] == expected, rid
+            checked += 1
+    assert checked, "expected records with enumerated attribute files"
+    for rid, r in reg.items():
+        if (r.get("lfs_detection") or {}).get("semantics_verified_by_git"):
+            row = base[rid]["import"]["lfs"]
+            assert row["detection"]["method"].startswith("git ls-tree"), rid
+
+
 # ------------------------------------------------------------- partial imports never look complete
 def test_failed_submodule_forces_partial_state():
     state, why = ri.import_state({"import_state": "dependencies_analyzed",
@@ -274,7 +303,7 @@ def test_lfs_bytes_are_null_when_unmeasured():
     root = pathlib.Path(__file__).resolve().parents[2]
     reg = json.loads((root / "sources/index/registry.json").read_text())
     lfs = {k: r for k, r in reg.items() if r.get("uses_lfs")}
-    assert len(lfs) == 6, "the full-tree scan found a sixth LFS project (openedr)"
+    assert len(lfs) == 5, "git check-attr resolves LFS for five projects at their pinned commits"
     for rid, r in lfs.items():
         assert r.get("lfs_bytes") in (None, 0), rid
         if r.get("lfs_bytes") is None:
@@ -298,8 +327,8 @@ def test_published_lfs_records_carry_a_scope_and_a_byte_reason():
     base = json.loads((root / "sources/inventory/SOURCE_INVENTORY_BASELINE.json").read_text())
     for p in base["projects"]:
         lfs = p["import"]["lfs"]
-        assert lfs["detection_scope"] in ("full_tree", "full_tree_api_scan", "root_only_not_full_tree",
-                                          "not_checked"), p["id"]
+        assert lfs["detection_scope"] in ("full_tree_git_check_attr", "full_tree_api_scan",
+                                          "root_only_not_full_tree", "not_checked"), p["id"]
         if p["import"]["uses_lfs"]:
             assert lfs["bytes"] is None or isinstance(lfs["bytes"], int)
             if lfs["bytes"] is None:
@@ -307,4 +336,4 @@ def test_published_lfs_records_carry_a_scope_and_a_byte_reason():
         else:
             # 0 means "does not use LFS" only when LFS use was actually checked
             if lfs["bytes"] == 0:
-                assert lfs["detection_scope"] in ("full_tree", "full_tree_api_scan", "root_only_not_full_tree")
+                assert lfs["semantics_verified_by_git"] is True

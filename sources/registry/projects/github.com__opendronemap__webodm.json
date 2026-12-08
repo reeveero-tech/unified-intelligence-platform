@@ -36,18 +36,29 @@
   "wrapper_note": null,
   "submodules_total": 2,
   "submodules_failed": 0,
-  "uses_lfs": false,
+  "uses_lfs": null,
   "lfs": {
-   "used": false,
+   "used": null,
    "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
    "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
    "fetch": null,
    "fetch_command": null,
    "integrity": null,
    "integrity_command": null,
    "integrity_status": "not_recorded",
    "bytes": null,
-   "bytes_source": null
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
   },
   "store_in_git": false
  },

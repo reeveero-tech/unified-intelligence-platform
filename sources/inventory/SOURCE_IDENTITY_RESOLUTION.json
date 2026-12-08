@@ -1,10 +1,10 @@
 {
  "snapshot": {
-  "snapshot_id": "1503208d21269b8c",
-  "generated_at": "2026-12-08T04:54:54Z",
+  "snapshot_id": "7f24e9ccec646ce0",
+  "generated_at": "2026-12-08T05:24:12Z",
   "source_index_sha256": "07abc456f64641d67320d2d49ce1a62fa65faf1a1d4dbe390d66f5fedd2192c5",
   "validation_sha256": "d5e0ea96829941478b109e78f624b3c566cddb77de1bf1d89ab76624bd955001",
-  "registry_sha256": "13680feff48380792d9577245c597a99432d72720c379640fb96cfe1a4556ba8",
+  "registry_sha256": "9ded953ce11a844beaafecf90e8e8170b060a713baf350105c5633825127504f",
   "repo_descriptions_sha256": "cf2ea5e07d028491918ef608ba6819c0aa04b5aa77f1123bb481b8ab424eb17c",
   "taxonomy_sha256": "f919cc4eb777216b990ae69e670c66ab07fcc85aa148ea60910674d5263e35fd",
   "source_identity_sha256": "08c6d0ac0046f01efc1da387394747eff335e9cfc93581c14d8338e548bcdd8f"
