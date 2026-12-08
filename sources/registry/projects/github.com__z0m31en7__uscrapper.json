@@ -1,0 +1,63 @@
+{
+ "id": "github.com/z0m31en7/uscrapper",
+ "name": "Uscrapper Vanta",
+ "canonical_url": "https://github.com/z0m31en7/uscrapper",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-owner-message-osint-tools.md"
+ ],
+ "description": "Uscrapper Vanta: Dive deeper into the web with this powerful open-source tool. Extract valuable insights with ease and efficiency, from both surface and deep web sources. Empower your data mining a...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "da58cba891e07c3003d874924dd4b39d393ddd2c",
+  "checked_at": "2026-12-08T00:52:23Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "state_reason": "",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

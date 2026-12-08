@@ -1,0 +1,63 @@
+{
+ "id": "github.com/qybaihe/bla",
+ "name": "bla",
+ "canonical_url": "https://github.com/qybaihe/bla",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server &amp;amp; CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors &amp;amp; Android DEX aga...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "63f74a0b4b1f5191e852945b4895a9469ea009ea",
+  "checked_at": "2026-12-08T00:52:00Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "state_reason": "",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

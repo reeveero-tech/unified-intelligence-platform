@@ -1,132 +1,68 @@
 {
  "id": "github.com/pytroll/satpy",
  "name": "Satpy",
- "original_url": "https://github.com/pytroll/satpy",
- "owner": "pytroll",
- "repo": "satpy",
+ "canonical_url": "https://github.com/pytroll/satpy",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:59:35Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:59:49Z",
-   "note": "mirror 444.4 MB, 106 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:59:49Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:59:49Z",
-   "note": "ecosystems=['c_cpp', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/pytroll/satpy",
- "pinned_commit": "46a429f32b1a37bc8322f708031693349efa6969",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/pytroll/satpy.git",
- "store_size_mb": 444.4,
- "tags": 106,
- "integrity": "ok",
- "file_count": 800,
- "legal_files": [
-  "AUTHORS.md",
-  "LICENSE.txt"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "doc/Makefile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "2a796de6414237a07cd50f22cc8f0203f823420b",
-  "58a960a3b32e7b5c6666ad90027189b98a7b02e1",
-  "8f1257fc8880a931cfdc8192c6c847d3d9d52b51",
-  "9079e2586e75a901a415179f760247ad509f664f"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "satellite_air"
- ],
+ "description": "Python package for earth-observing satellite data processing - pytroll/satpy",
  "validation": {
-  "id": "github.com/pytroll/satpy",
-  "checked_at": "2026-12-07T05:33:11Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/pytroll/satpy",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "46a429f32b1a37bc8322f708031693349efa6969",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.txt",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/pytroll/satpy",
-  "name": "Satpy",
-  "original_url": "https://github.com/pytroll/satpy",
-  "canonical_url": "https://github.com/pytroll/satpy",
-  "owner": "pytroll",
-  "host": "github.com",
-  "categories": [
-   "satellite_air"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:11Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "46a429f32b1a37bc8322f708031693349efa6969",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 444.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "46a429f32b1a37bc8322f708031693349efa6969",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/pytroll/satpy.git",
+  "store_size_mb": 444.4,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [
+     ".gitattributes"
+    ],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": [
+    ".gitattributes"
+   ],
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

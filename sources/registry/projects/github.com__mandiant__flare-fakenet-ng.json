@@ -1,128 +1,64 @@
 {
  "id": "github.com/mandiant/flare-fakenet-ng",
  "name": "Fakenet-NG",
- "original_url": "https://github.com/mandiant/flare-fakenet-ng",
- "owner": "mandiant",
- "repo": "flare-fakenet-ng",
+ "canonical_url": "https://github.com/mandiant/flare-fakenet-ng",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:08Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:10Z",
-   "note": "mirror 45.4 MB, 8 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:48:10Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:48:10Z",
-   "note": "ecosystems=['python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/mandiant/flare-fakenet-ng",
- "pinned_commit": "7c8e006198b9df6e7b511140288fc5113c25d729",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/mandiant/flare-fakenet-ng.git",
- "store_size_mb": 45.4,
- "tags": 8,
- "integrity": "ok",
- "file_count": 80,
- "legal_files": [
-  "AUTHORS",
-  "LICENSE.txt"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "056a5add90308f664e7ca3ffc54501ca5ff58b98"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "FakeNet-NG - Next Generation Dynamic Network Analysis Tool - mandiant/flare-fakenet-ng",
  "validation": {
-  "id": "github.com/mandiant/flare-fakenet-ng",
-  "checked_at": "2026-12-07T05:33:04Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/mandiant/flare-fakenet-ng",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "7c8e006198b9df6e7b511140288fc5113c25d729",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.txt",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/mandiant/flare-fakenet-ng",
-  "name": "Fakenet-NG",
-  "original_url": "https://github.com/mandiant/flare-fakenet-ng",
-  "canonical_url": "https://github.com/mandiant/flare-fakenet-ng",
-  "owner": "mandiant",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:04Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "7c8e006198b9df6e7b511140288fc5113c25d729",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 45.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "7c8e006198b9df6e7b511140288fc5113c25d729",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/mandiant/flare-fakenet-ng.git",
+  "store_size_mb": 45.4,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

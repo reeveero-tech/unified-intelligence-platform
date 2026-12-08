@@ -1,162 +1,68 @@
 {
  "id": "github.com/mintplex-labs/anything-llm",
  "name": "AnythingLLM",
- "original_url": "https://github.com/Mintplex-Labs/anything-llm",
- "owner": "Mintplex-Labs",
- "repo": "anything-llm",
+ "canonical_url": "https://github.com/mintplex-labs/anything-llm",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:45Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:49:40Z",
-   "note": "mirror 320.3 MB, 40 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:49:41Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:49:41Z",
-   "note": "ecosystems=['container', 'node'] hooks=0 secrets=1"
-  }
- ],
- "canonical_url": "https://github.com/Mintplex-Labs/anything-llm",
- "pinned_commit": "e41240c4264681df90fc56b62f7900021b5c2a2e",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/Mintplex-Labs/anything-llm.git",
- "store_size_mb": 320.3,
- "tags": 40,
- "integrity": "ok",
- "file_count": 1627,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [
-  {
-   "path": "browser-extension",
-   "url": "https://github.com/Mintplex-Labs/anythingllm-extension.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "embed",
-   "url": "https://github.com/Mintplex-Labs/anythingllm-embed.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "cloud-deployments/huggingface-spaces/Dockerfile",
-   "cloud-deployments/openshift/Dockerfile",
-   "docker/Dockerfile",
-   "docker/docker-compose.yml"
-  ],
-  "node": [
-   "collector/package.json",
-   "collector/yarn.lock",
-   "frontend/package.json",
-   "frontend/yarn.lock",
-   "package.json",
-   "server/package.json",
-   "server/yarn.lock"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "openai_key",
-    "file": "frontend/src/components/VectorDBSelection/ChromaDBOptions/index.jsx"
-   }
-  ]
- },
- "root_commits": [
-  "27c58541bd555b8b9791ed6e2d8d7bdb252230ca"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "ai_agents",
-  "offensive_security"
- ],
+ "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience  - Mintplex-Labs/anything-llm",
  "validation": {
-  "id": "github.com/mintplex-labs/anything-llm",
-  "checked_at": "2026-12-07T05:33:05Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/Mintplex-Labs/anything-llm",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "e41240c4264681df90fc56b62f7900021b5c2a2e",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/mintplex-labs/anything-llm",
-  "name": "AnythingLLM",
-  "original_url": "https://github.com/Mintplex-Labs/anything-llm",
-  "canonical_url": "https://github.com/Mintplex-Labs/anything-llm",
-  "owner": "Mintplex-Labs",
-  "host": "github.com",
-  "categories": [
-   "ai_agents",
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:05Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "e41240c4264681df90fc56b62f7900021b5c2a2e",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/Mintplex-Labs/anything-llm.git",
   "store_size_mb": 320.3,
-  "submodules": 2,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 1,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 2,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [
+     ".gitattributes"
+    ],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": [
+    ".gitattributes"
+   ],
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

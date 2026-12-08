@@ -1,123 +1,64 @@
 {
  "id": "github.com/arpsyndicate/puncia",
  "name": "Puncia",
- "original_url": "https://github.com/ARPSyndicate/puncia",
- "owner": "ARPSyndicate",
- "repo": "puncia",
+ "canonical_url": "https://github.com/arpsyndicate/puncia",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:41:44Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:41:44Z",
-   "note": "mirror 0.5 MB, 27 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:41:44Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:41:44Z",
-   "note": "ecosystems=['python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/ARPSyndicate/puncia",
- "pinned_commit": "aa0480258e28be339e72b1e8d47a17b0a0814574",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/ARPSyndicate/puncia.git",
- "store_size_mb": 0.5,
- "tags": 27,
- "integrity": "ok",
- "file_count": 15,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "31b78de42950a830c92c1209f79ac796e8fb84bd"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "osint"
- ],
+ "description": "Panthera(P.)uncia - Official CLI utility for Subdomain Center &amp; Exploit Observer.  - ARPSyndicate/puncia",
  "validation": {
-  "id": "github.com/arpsyndicate/puncia",
-  "checked_at": "2026-12-07T05:32:53Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ARPSyndicate/puncia",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "aa0480258e28be339e72b1e8d47a17b0a0814574",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/arpsyndicate/puncia",
-  "name": "Puncia",
-  "original_url": "https://github.com/ARPSyndicate/puncia",
-  "canonical_url": "https://github.com/ARPSyndicate/puncia",
-  "owner": "ARPSyndicate",
-  "host": "github.com",
-  "categories": [
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:53Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "aa0480258e28be339e72b1e8d47a17b0a0814574",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "aa0480258e28be339e72b1e8d47a17b0a0814574",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ARPSyndicate/puncia.git",
+  "store_size_mb": 0.5,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

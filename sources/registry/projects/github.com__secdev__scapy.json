@@ -1,133 +1,72 @@
 {
  "id": "github.com/secdev/scapy",
  "name": "Scapy",
- "original_url": "https://github.com/secdev/scapy",
- "owner": "secdev",
- "repo": "scapy",
+ "canonical_url": "https://github.com/secdev/scapy",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:58Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:01:14Z",
-   "note": "mirror 122.6 MB, 537 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:01:14Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:01:14Z",
-   "note": "ecosystems=['c_cpp', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/secdev/scapy",
- "pinned_commit": "9192d1460fdf2770526394e3f26d2ea1e26f7409",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/secdev/scapy.git",
- "store_size_mb": 122.6,
- "tags": 537,
- "integrity": "ok",
- "file_count": 908,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "doc/scapy/Makefile"
-  ],
-  "python": [
-   "pyproject.toml",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "64d0d74ff34440e4453c82b1ad12e2ddbf59ca7e"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "network_infra"
- ],
+ "description": "Scapy: the Python-based interactive packet manipulation program &amp; library. - secdev/scapy",
  "validation": {
-  "id": "github.com/secdev/scapy",
-  "checked_at": "2026-12-07T05:33:13Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/secdev/scapy",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "9192d1460fdf2770526394e3f26d2ea1e26f7409",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/secdev/scapy",
-  "name": "Scapy",
-  "original_url": "https://github.com/secdev/scapy",
-  "canonical_url": "https://github.com/secdev/scapy",
-  "owner": "secdev",
-  "host": "github.com",
-  "categories": [
-   "network_infra"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:13Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "9192d1460fdf2770526394e3f26d2ea1e26f7409",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 122.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "9192d1460fdf2770526394e3f26d2ea1e26f7409",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/secdev/scapy.git",
+  "store_size_mb": 122.6,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "lfs": {
+   "used": false,
+   "detection_scope": "full_tree_git_check_attr",
+   "detection": {
+    "method": "git ls-tree -r -z | git check-attr -z --stdin --source=<pinned commit> filter",
+    "at": "2026-12-08",
+    "paths_enumerated": 908,
+    "semantics_verified_by_git": true,
+    "attributes_files": [
+     ".gitattributes",
+     "test/.gitattributes"
+    ],
+    "error": null,
+    "isolation": "GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, GIT_ATTR_NOSYSTEM=1",
+    "lfs_path_count": 0,
+    "lfs_paths_sample": []
+   },
+   "attributes_files": [
+    ".gitattributes",
+    "test/.gitattributes"
+   ],
+   "paths_enumerated": 908,
+   "semantics_verified_by_git": true,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": 0,
+   "bytes_source": "0: no path in the pinned commit resolves to filter=lfs (git check-attr)"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,137 +1,68 @@
 {
  "id": "github.com/guardicore/monkey",
  "name": "Infection Monkey",
- "original_url": "https://github.com/guardicore/monkey",
- "owner": "guardicore",
- "repo": "monkey",
+ "canonical_url": "https://github.com/guardicore/monkey",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:45:17Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:45:28Z",
-   "note": "mirror 104.7 MB, 25 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:45:30Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:45:30Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/guardicore/monkey",
- "pinned_commit": "bea2f415c8966de235798bbf9d2dbcd06fd37ae4",
- "default_branch": "develop",
- "store_path": "collection/_store/github.com/guardicore/monkey.git",
- "store_size_mb": 104.7,
- "tags": 25,
- "integrity": "ok",
- "file_count": 3149,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [
-  {
-   "path": "docs/themes/learn",
-   "url": "https://github.com/guardicode/hugo-theme-learn.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "build_scripts/docker/Dockerfile"
-  ],
-  "python": [
-   "monkey/infection_monkey/Pipfile",
-   "monkey/monkey_island/Pipfile",
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "73b4647c2384ad0a5d69ec88d79289763dafc6d6"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "offensive_security"
- ],
+ "description": "Infection Monkey - An open-source adversary emulation platform - guardicore/monkey",
  "validation": {
-  "id": "github.com/guardicore/monkey",
-  "checked_at": "2026-12-07T05:33:00Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/guardicore/monkey",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "develop",
   "head_commit": "bea2f415c8966de235798bbf9d2dbcd06fd37ae4",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/guardicore/monkey",
-  "name": "Infection Monkey",
-  "original_url": "https://github.com/guardicore/monkey",
-  "canonical_url": "https://github.com/guardicore/monkey",
-  "owner": "guardicore",
-  "host": "github.com",
-  "categories": [
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:00Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "develop",
-  "pinned_commit": "bea2f415c8966de235798bbf9d2dbcd06fd37ae4",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 104.7,
-  "submodules": 1,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "bea2f415c8966de235798bbf9d2dbcd06fd37ae4",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/guardicore/monkey.git",
+  "store_size_mb": 104.7,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 1,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [
+     ".gitattributes"
+    ],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": [
+    ".gitattributes"
+   ],
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

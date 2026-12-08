@@ -1,136 +1,64 @@
 {
  "id": "github.com/qilingframework/qiling",
  "name": "Qiling Framework",
- "original_url": "https://github.com/qilingframework/qiling",
- "owner": "qilingframework",
- "repo": "qiling",
+ "canonical_url": "https://github.com/qilingframework/qiling",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:22Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:00:27Z",
-   "note": "mirror 82.9 MB, 29 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:00:37Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:00:37Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/qilingframework/qiling",
- "pinned_commit": "86c927cb329993b14e2586e04d1dd7a90deee5fb",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/qilingframework/qiling.git",
- "store_size_mb": 82.9,
- "tags": 29,
- "integrity": "ok",
- "file_count": 864,
- "legal_files": [
-  "COPYING"
- ],
- "submodules": [
-  {
-   "path": "examples/rootfs",
-   "url": "https://github.com/qilingframework/rootfs.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "python": [
-   "poetry.lock",
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "fb787b4f8e7382afc053e8c83bab9c836cda2760"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "A True Instrumentable Binary Emulation Framework. Contribute to qilingframework/qiling development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/qilingframework/qiling",
-  "checked_at": "2026-12-07T05:33:11Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/qilingframework/qiling",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "86c927cb329993b14e2586e04d1dd7a90deee5fb",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/qilingframework/qiling",
-  "name": "Qiling Framework",
-  "original_url": "https://github.com/qilingframework/qiling",
-  "canonical_url": "https://github.com/qilingframework/qiling",
-  "owner": "qilingframework",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:11Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "86c927cb329993b14e2586e04d1dd7a90deee5fb",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 82.9,
-  "submodules": 1,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "86c927cb329993b14e2586e04d1dd7a90deee5fb",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/qilingframework/qiling.git",
+  "store_size_mb": 82.9,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 1,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

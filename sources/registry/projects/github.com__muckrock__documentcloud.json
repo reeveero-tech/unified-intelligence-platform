@@ -1,129 +1,85 @@
 {
  "id": "github.com/muckrock/documentcloud",
  "name": "DocumentCloud",
- "original_url": "https://github.com/MuckRock/documentcloud",
- "owner": "MuckRock",
- "repo": "documentcloud",
+ "canonical_url": "https://github.com/muckrock/documentcloud",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:50:19Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:50:33Z",
-   "note": "mirror 222.1 MB, 3 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:50:48Z",
-   "note": "license status no_license_file: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:50:48Z",
-   "note": "ecosystems=['c_cpp', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/MuckRock/documentcloud",
- "pinned_commit": "fe9be7f12d525eb90defbe7035a4bcd45aa2b6a1",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/MuckRock/documentcloud.git",
- "store_size_mb": 222.1,
- "tags": 3,
- "integrity": "ok",
- "file_count": 645,
- "legal_files": [
-  "license.md"
- ],
- "submodules": [],
- "uses_lfs": true,
- "dependency_manifests": {
-  "c_cpp": [
-   "docs/Makefile"
-  ],
-  "python": [
-   "requirements.txt",
-   "setup.cfg"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "47b997049ab5a87c546bb7843d9e0ba76654f4fc"
- ],
- "lfs_fetch": "ok",
- "license_spdx": [],
- "review_reasons": [
-  "license: no_license_file"
- ],
- "categories": [
-  "documents_data"
- ],
+ "description": "DocumentCloud&amp;#39;s back end source code. Please report bugs, issues and feature requests to info@documentcloud.org. Security disclosures should be reported to security@muckrock.com.  - MuckRock/do...",
  "validation": {
-  "id": "github.com/muckrock/documentcloud",
-  "checked_at": "2026-12-07T05:33:06Z",
-  "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/MuckRock/documentcloud",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "fe9be7f12d525eb90defbe7035a4bcd45aa2b6a1",
-  "repo_status": "active",
-  "license_files": [],
-  "license_spdx": [],
-  "license_status": "no_license_file"
- },
- "summary": {
-  "id": "github.com/muckrock/documentcloud",
-  "name": "DocumentCloud",
-  "original_url": "https://github.com/MuckRock/documentcloud",
-  "canonical_url": "https://github.com/MuckRock/documentcloud",
-  "owner": "MuckRock",
-  "host": "github.com",
-  "categories": [
-   "documents_data"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:33:06Z",
   "license_status": "no_license_file",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "fe9be7f12d525eb90defbe7035a4bcd45aa2b6a1",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 222.1,
-  "submodules": 0,
-  "uses_lfs": true,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source",
-   "license: no_license_file",
-   "ecosystems=['c_cpp', 'python'] hooks=0 secrets=0"
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "fe9be7f12d525eb90defbe7035a4bcd45aa2b6a1",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/MuckRock/documentcloud.git",
+  "store_size_mb": 222.1,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": true,
+  "lfs": {
+   "used": true,
+   "detection_scope": "full_tree_git_check_attr",
+   "detection": {
+    "method": "git ls-tree -r -z | git check-attr -z --stdin --source=<pinned commit> filter",
+    "at": "2026-12-08",
+    "paths_enumerated": 645,
+    "semantics_verified_by_git": true,
+    "attributes_files": [
+     ".gitattributes",
+     "documentcloud/documents/processing/ocr/tesseract/.gitattributes"
+    ],
+    "error": null,
+    "isolation": "GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, GIT_ATTR_NOSYSTEM=1",
+    "lfs_path_count": 13,
+    "lfs_paths_sample": [
+     "config/aws/lambda/libreoffice/lo.tar.gz",
+     "documentcloud/documents/processing/document_conversion/libreoffice/lo.tar.gz",
+     "documentcloud/documents/processing/ocr/tesseract/libjbig.so.0",
+     "documentcloud/documents/processing/ocr/tesseract/libjpeg.so.8",
+     "documentcloud/documents/processing/ocr/tesseract/libjpeg.so.8.2.2",
+     "documentcloud/documents/processing/ocr/tesseract/liblept.so.5",
+     "documentcloud/documents/processing/ocr/tesseract/libpng16.so.16",
+     "documentcloud/documents/processing/ocr/tesseract/libpng16.so.16.37.0",
+     "documentcloud/documents/processing/ocr/tesseract/libtesseract.so.5",
+     "documentcloud/documents/processing/ocr/tesseract/libtiff.so.5"
+    ]
+   },
+   "attributes_files": [
+    ".gitattributes",
+    "documentcloud/documents/processing/ocr/tesseract/.gitattributes"
+   ],
+   "paths_enumerated": 645,
+   "semantics_verified_by_git": true,
+   "fetch": "ok",
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_verified",
+   "bytes": null,
+   "bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

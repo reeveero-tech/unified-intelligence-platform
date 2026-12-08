@@ -1,138 +1,70 @@
 {
  "id": "github.com/jlowin/fastmcp",
  "name": "FastMCP",
- "original_url": "https://github.com/jlowin/fastmcp",
- "owner": "jlowin",
- "repo": "fastmcp",
+ "canonical_url": "https://github.com/jlowin/fastmcp",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:05Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:20Z",
-   "note": "mirror 99.3 MB, 161 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:21Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:21Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/PrefectHQ/fastmcp",
- "pinned_commit": "8202f045cc455278eafc4cb5b7327ae0f939f0de",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/PrefectHQ/fastmcp.git",
- "store_size_mb": 99.3,
- "tags": 161,
- "integrity": "ok",
- "file_count": 2157,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   ".github/agentic/pyproject.toml",
-   "fastmcp_events/pyproject.toml",
-   "fastmcp_remote/pyproject.toml",
-   "fastmcp_slim/pyproject.toml",
-   "fastmcp_tasks/pyproject.toml",
-   "pyproject.toml"
-  ],
-  "container": [
-   "scripts/floor_receiver/Dockerfile"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "b6ade5e72cd9c56317ad96546d59074bd45aede7"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "mcp_servers"
- ],
+ "description": "🚀 The fast, Pythonic way to build MCP servers and clients. - PrefectHQ/fastmcp",
  "validation": {
-  "id": "github.com/jlowin/fastmcp",
-  "checked_at": "2026-12-07T05:33:01Z",
-  "issues": [
-   "repository moved/renamed to github.com/PrefectHQ/fastmcp"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "renamed_to": "github.com/PrefectHQ/fastmcp",
-  "resolved_url": "https://github.com/PrefectHQ/fastmcp",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "8202f045cc455278eafc4cb5b7327ae0f939f0de",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/jlowin/fastmcp",
-  "name": "FastMCP",
-  "original_url": "https://github.com/jlowin/fastmcp",
-  "canonical_url": "https://github.com/PrefectHQ/fastmcp",
-  "owner": "jlowin",
-  "host": "github.com",
-  "categories": [
-   "mcp_servers"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:01Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "8202f045cc455278eafc4cb5b7327ae0f939f0de",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 99.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": [
    "repository moved/renamed to github.com/PrefectHQ/fastmcp"
   ]
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "8202f045cc455278eafc4cb5b7327ae0f939f0de",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/PrefectHQ/fastmcp.git",
+  "store_size_mb": 99.3,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [
+     ".gitattributes"
+    ],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": [
+    ".gitattributes"
+   ],
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

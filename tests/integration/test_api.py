@@ -63,3 +63,29 @@ async def test_case_must_belong_to_project(client, analyst):
     r = await client.post("/api/v1/tasks", json={"project_id": analyst["project_id"], "tool_id": "uip.demo.echo",
                                                   "inputs": {"message": "x"}, "case_id": case}, headers=analyst["headers"])
     assert r.status_code == 422
+
+
+async def test_ready_declares_control_plane_scope(client):
+    body = (await client.get("/ready")).json()
+    assert body["scope"] == "control_plane"
+    assert body["checks"]["workers"]["required"] is False
+    assert body["checks"]["consumer_group"] in ("ok", "missing")
+
+
+async def test_ready_can_require_live_workers(client, app):
+    app.state.settings.ready_require_workers = True
+    key = "uip:workers:test-1"
+    try:
+        r = await client.get("/ready")
+        assert r.status_code == 503, r.text
+        assert r.json()["checks"]["workers"]["status"] == "missing"
+        await app.state.queue.ensure_group()
+        await app.state.redis.set(key, "alive", ex=15)
+        r = await client.get("/ready")
+        assert r.status_code == 200, r.text
+        body = r.json()
+        assert body["checks"]["workers"]["alive"] == ["test-1"]
+        assert body["checks"]["workers"]["required"] is True
+    finally:
+        app.state.settings.ready_require_workers = False
+        await app.state.redis.delete(key)

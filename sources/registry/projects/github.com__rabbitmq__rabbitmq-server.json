@@ -1,229 +1,72 @@
 {
  "id": "github.com/rabbitmq/rabbitmq-server",
  "name": "RabbitMQ",
- "original_url": "https://github.com/rabbitmq/rabbitmq-server",
- "owner": "rabbitmq",
- "repo": "rabbitmq-server",
+ "canonical_url": "https://github.com/rabbitmq/rabbitmq-server",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:22Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:00:49Z",
-   "note": "mirror 298.2 MB, 574 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:00:50Z",
-   "note": "license status unrecognized: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:00:50Z",
-   "note": "ecosystems=['c_cpp', 'container', 'java', 'node'] hooks=1 secrets=2"
-  }
- ],
- "canonical_url": "https://github.com/rabbitmq/rabbitmq-server",
- "pinned_commit": "3313f9ea38bc2fc86230458c2952bd5a09025aa0",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/rabbitmq/rabbitmq-server.git",
- "store_size_mb": 298.2,
- "tags": 574,
- "integrity": "ok",
- "file_count": 3730,
- "legal_files": [
-  "LICENSE",
-  "LICENSE-APACHE2",
-  "LICENSE-MPL-RabbitMQ"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   ".oss-scanner/Dockerfile",
-   "packaging/docker-image/Dockerfile",
-   "selenium/Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile",
-   "deps/amqp10_client/Makefile",
-   "deps/amqp10_common/Makefile",
-   "deps/amqp_client/Makefile",
-   "deps/oauth2_client/Makefile",
-   "deps/rabbit/Makefile",
-   "deps/rabbit_common/Makefile",
-   "deps/rabbitmq_amqp_client/Makefile",
-   "deps/rabbitmq_auth_backend_cache/Makefile",
-   "deps/rabbitmq_auth_backend_http/Makefile",
-   "deps/rabbitmq_auth_backend_internal_loopback/Makefile",
-   "deps/rabbitmq_auth_backend_ldap/Makefile",
-   "deps/rabbitmq_auth_backend_oauth2/Makefile",
-   "deps/rabbitmq_auth_mechanism_ssl/Makefile",
-   "deps/rabbitmq_aws/Makefile",
-   "deps/rabbitmq_cli/Makefile",
-   "deps/rabbitmq_codegen/Makefile",
-   "deps/rabbitmq_consistent_hash_exchange/Makefile",
-   "deps/rabbitmq_ct_client_helpers/Makefile",
-   "deps/rabbitmq_ct_helpers/Makefile",
-   "deps/rabbitmq_event_exchange/Makefile",
-   "deps/rabbitmq_exchange_federation/Makefile",
-   "deps/rabbitmq_federation/Makefile",
-   "deps/rabbitmq_federation_common/Makefile",
-   "deps/rabbitmq_federation_management/Makefile",
-   "deps/rabbitmq_federation_prometheus/Makefile",
-   "deps/rabbitmq_jms_topic_exchange/Makefile",
-   "deps/rabbitmq_management/Makefile",
-   "deps/rabbitmq_management_agent/Makefile",
-   "deps/rabbitmq_mqtt/Makefile",
-   "deps/rabbitmq_peer_discovery_aws/Makefile",
-   "deps/rabbitmq_peer_discovery_common/Makefile",
-   "deps/rabbitmq_peer_discovery_consul/Makefile",
-   "deps/rabbitmq_peer_discovery_etcd/Makefile",
-   "deps/rabbitmq_peer_discovery_k8s/Makefile",
-   "deps/rabbitmq_prelaunch/Makefile",
-   "deps/rabbitmq_prometheus/Makefile",
-   "deps/rabbitmq_queue_federation/Makefile",
-   "deps/rabbitmq_random_exchange/Makefile",
-   "deps/rabbitmq_recent_history_exchange/Makefile",
-   "deps/rabbitmq_sharding/Makefile",
-   "deps/rabbitmq_shovel/Makefile",
-   "deps/rabbitmq_shovel_management/Makefile",
-   "deps/rabbitmq_shovel_prometheus/Makefile",
-   "deps/rabbitmq_stomp/Makefile",
-   "deps/rabbitmq_stream/Makefile",
-   "deps/rabbitmq_stream_common/Makefile",
-   "deps/rabbitmq_stream_management/Makefile",
-   "deps/rabbitmq_top/Makefile",
-   "deps/rabbitmq_tracing/Makefile",
-   "deps/rabbitmq_trust_store/Makefile",
-   "deps/rabbitmq_web_dispatch/Makefile",
-   "deps/rabbitmq_web_mqtt/Makefile",
-   "deps/rabbitmq_web_mqtt_examples/Makefile",
-   "deps/rabbitmq_web_stomp/Makefile",
-   "deps/rabbitmq_web_stomp_examples/Makefile",
-   "deps/trust_store_http/Makefile",
-   "packaging/Makefile",
-   "packaging/docker-image/Makefile",
-   "packaging/generic-unix/Makefile"
-  ],
-  "node": [
-   "deps/rabbitmq_federation_management/package.json",
-   "deps/rabbitmq_management/package.json",
-   "deps/rabbitmq_shovel_management/package.json",
-   "deps/rabbitmq_stream_management/package.json",
-   "deps/rabbitmq_top/package.json",
-   "deps/rabbitmq_tracing/package.json",
-   "selenium/package.json"
-  ],
-  "java": [
-   "selenium/authorization-server/pom.xml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "java",
-  "node"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "deps/rabbitmq_aws/test/rabbitmq_aws_xml_tests.erl"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "deps/rabbitmq_peer_discovery_aws/test/config_schema_SUITE_data/rabbitmq_peer_discovery_aws.snippets"
-   }
-  ]
- },
- "root_commits": [
-  "b9de5bc80b87b6d0f8749bc5a4a6e3c9826a3be1",
-  "0490a43f174c96a148db419704c7f999e56bd3a0",
-  "15e793abf4a5c4fb9a3e2ea9e77c865fa79c3420",
-  "39fc15368fa63cd03286e069316300abf23f23a3",
-  "f3ed4e59cdcb18ff9109f228ed12ef92cd2656f6"
- ],
- "license_spdx": [],
- "review_reasons": [
-  "license: unrecognized",
-  "secret-like strings in tree"
- ],
- "categories": [
-  "data_platform"
- ],
+ "description": "Open source RabbitMQ: core server and tier 1 (built-in) plugins - rabbitmq/rabbitmq-server",
  "validation": {
-  "id": "github.com/rabbitmq/rabbitmq-server",
-  "checked_at": "2026-12-07T05:33:11Z",
-  "issues": [
-   "license file present but text not matched to a known SPDX license; manual review"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/rabbitmq/rabbitmq-server",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "3313f9ea38bc2fc86230458c2952bd5a09025aa0",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": null
-   }
-  ],
-  "license_spdx": [],
-  "license_status": "unrecognized"
- },
- "summary": {
-  "id": "github.com/rabbitmq/rabbitmq-server",
-  "name": "RabbitMQ",
-  "original_url": "https://github.com/rabbitmq/rabbitmq-server",
-  "canonical_url": "https://github.com/rabbitmq/rabbitmq-server",
-  "owner": "rabbitmq",
-  "host": "github.com",
-  "categories": [
-   "data_platform"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:33:11Z",
   "license_status": "unrecognized",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "java",
-   "node"
+  "license_spdx": [
+   "NOASSERTION"
   ],
-  "default_branch": "main",
-  "pinned_commit": "3313f9ea38bc2fc86230458c2952bd5a09025aa0",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,java,node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 298.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 2,
   "issues": [
-   "license file present but text not matched to a known SPDX license; manual review",
-   "license: unrecognized",
-   "secret-like strings in tree",
-   "ecosystems=['c_cpp', 'container', 'java', 'node'] hooks=1 secrets=2"
+   "license file present but text not matched to a known SPDX license; manual review"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "3313f9ea38bc2fc86230458c2952bd5a09025aa0",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/rabbitmq/rabbitmq-server.git",
+  "store_size_mb": 298.2,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "lfs": {
+   "used": false,
+   "detection_scope": "full_tree_git_check_attr",
+   "detection": {
+    "method": "git ls-tree -r -z | git check-attr -z --stdin --source=<pinned commit> filter",
+    "at": "2026-12-08",
+    "paths_enumerated": 3730,
+    "semantics_verified_by_git": true,
+    "attributes_files": [
+     "selenium/authorization-server/.gitattributes"
+    ],
+    "error": null,
+    "isolation": "GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, GIT_ATTR_NOSYSTEM=1",
+    "lfs_path_count": 0,
+    "lfs_paths_sample": []
+   },
+   "attributes_files": [
+    "selenium/authorization-server/.gitattributes"
+   ],
+   "paths_enumerated": 3730,
+   "semantics_verified_by_git": true,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": 0,
+   "bytes_source": "0: no path in the pinned commit resolves to filter=lfs (git check-attr)"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

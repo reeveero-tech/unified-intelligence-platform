@@ -1,159 +1,64 @@
 {
  "id": "github.com/nmap/nmap",
  "name": "Nmap",
- "original_url": "https://github.com/nmap/nmap",
- "owner": "nmap",
- "repo": "nmap",
+ "canonical_url": "https://github.com/nmap/nmap",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:50:22Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:51:07Z",
-   "note": "mirror 589.0 MB, 2 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:51:07Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:51:07Z",
-   "note": "ecosystems=['c_cpp', 'dotnet', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/nmap/nmap",
- "pinned_commit": "049fc8a3ff9c36a6830f2edcc17f87bee7e9ae35",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/nmap/nmap.git",
- "store_size_mb": 589.0,
- "tags": 2,
- "integrity": "ok",
- "file_count": 2611,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "configure.ac",
-   "libdnet-stripped/CMakeLists.txt",
-   "libdnet-stripped/configure.ac",
-   "liblinear/Makefile",
-   "liblinear/blas/Makefile",
-   "liblua/Makefile",
-   "libpcap/CMakeLists.txt",
-   "libpcap/configure.ac",
-   "libpcre/CMakeLists.txt",
-   "libpcre/configure.ac",
-   "libssh2/CMakeLists.txt",
-   "libssh2/configure.ac",
-   "libssh2/src/CMakeLists.txt",
-   "libz/CMakeLists.txt",
-   "libz/contrib/CMakeLists.txt",
-   "macosx/Makefile",
-   "mswin32/Makefile",
-   "nbase/configure.ac",
-   "ncat/configure.ac",
-   "nping/configure.ac",
-   "nsock/src/configure.ac"
-  ],
-  "dotnet": [
-   "libssh2/win32/libssh2.sln",
-   "mswin32/nmap.sln"
-  ],
-  "python": [
-   "ndiff/pyproject.toml",
-   "zenmap/pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "dotnet",
-  "python"
- ],
- "install_hooks_flagged": [
-  "configure"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "26ce3d66f46ce219b8beaf19f815246ea396df11"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "network_infra"
- ],
+ "description": "Nmap - the Network Mapper. Github mirror of official SVN repository. - nmap/nmap",
  "validation": {
-  "id": "github.com/nmap/nmap",
-  "checked_at": "2026-12-07T05:33:07Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/nmap/nmap",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "049fc8a3ff9c36a6830f2edcc17f87bee7e9ae35",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/nmap/nmap",
-  "name": "Nmap",
-  "original_url": "https://github.com/nmap/nmap",
-  "canonical_url": "https://github.com/nmap/nmap",
-  "owner": "nmap",
-  "host": "github.com",
-  "categories": [
-   "network_infra"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:07Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "dotnet",
-   "python"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "049fc8a3ff9c36a6830f2edcc17f87bee7e9ae35",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,dotnet,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 589.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "configure"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "049fc8a3ff9c36a6830f2edcc17f87bee7e9ae35",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/nmap/nmap.git",
+  "store_size_mb": 589.0,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

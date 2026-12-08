@@ -1,124 +1,64 @@
 {
  "id": "github.com/aorimn/dislocker",
  "name": "Dislocker",
- "original_url": "https://github.com/Aorimn/dislocker",
- "owner": "Aorimn",
- "repo": "dislocker",
+ "canonical_url": "https://github.com/aorimn/dislocker",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:38:52Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:38:53Z",
-   "note": "mirror 1.4 MB, 13 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:38:53Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:38:53Z",
-   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/Aorimn/dislocker",
- "pinned_commit": "21ef6e58deb400502121e80fc0dfc7d9974e364f",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/Aorimn/dislocker.git",
- "store_size_mb": 1.4,
- "tags": 13,
- "integrity": "ok",
- "file_count": 111,
- "legal_files": [
-  "LICENSE.txt"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "CMakeLists.txt",
-   "src/CMakeLists.txt"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "b02ee88b7e021425d2ec89e3b648e9198cd3c9f1"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "FUSE driver to read/write Windows&#39; BitLocker-ed volumes under Linux / Mac OSX - Aorimn/dislocker",
  "validation": {
-  "id": "github.com/aorimn/dislocker",
-  "checked_at": "2026-12-07T05:32:52Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/Aorimn/dislocker",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "21ef6e58deb400502121e80fc0dfc7d9974e364f",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.txt",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/aorimn/dislocker",
-  "name": "Dislocker",
-  "original_url": "https://github.com/Aorimn/dislocker",
-  "canonical_url": "https://github.com/Aorimn/dislocker",
-  "owner": "Aorimn",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:52Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "21ef6e58deb400502121e80fc0dfc7d9974e364f",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 1.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "21ef6e58deb400502121e80fc0dfc7d9974e364f",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/Aorimn/dislocker.git",
+  "store_size_mb": 1.4,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

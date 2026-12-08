@@ -1,132 +1,70 @@
 {
  "id": "github.com/librosa/librosa",
  "name": "librosa",
- "original_url": "https://github.com/librosa/librosa",
- "owner": "librosa",
- "repo": "librosa",
+ "canonical_url": "https://github.com/librosa/librosa",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:51Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:47:12Z",
-   "note": "mirror 421.6 MB, 49 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:47:12Z",
-   "note": "license status unrecognized: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:47:12Z",
-   "note": "ecosystems=['c_cpp', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/librosa/librosa",
- "pinned_commit": "68fab985170d68b6b82df8ad64c7c4c80efcb32b",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/librosa/librosa.git",
- "store_size_mb": 421.6,
- "tags": 49,
- "integrity": "ok",
- "file_count": 297,
- "legal_files": [
-  "AUTHORS.md",
-  "LICENSE.md"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "docs/Makefile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "9033d5bb41ed72a781901138f0fdc413bb12c01b"
- ],
- "license_spdx": [],
- "review_reasons": [
-  "license: unrecognized"
- ],
- "categories": [
-  "media_analysis"
- ],
+ "description": "Python library for audio and music analysis. Contribute to librosa/librosa development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/librosa/librosa",
-  "checked_at": "2026-12-07T05:33:03Z",
-  "issues": [
-   "license file present but text not matched to a known SPDX license; manual review"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/librosa/librosa",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "68fab985170d68b6b82df8ad64c7c4c80efcb32b",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": null
-   }
-  ],
-  "license_spdx": [],
-  "license_status": "unrecognized"
- },
- "summary": {
-  "id": "github.com/librosa/librosa",
-  "name": "librosa",
-  "original_url": "https://github.com/librosa/librosa",
-  "canonical_url": "https://github.com/librosa/librosa",
-  "owner": "librosa",
-  "host": "github.com",
-  "categories": [
-   "media_analysis"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:33:03Z",
   "license_status": "unrecognized",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python"
+  "license_spdx": [
+   "ISC"
   ],
-  "default_branch": "main",
-  "pinned_commit": "68fab985170d68b6b82df8ad64c7c4c80efcb32b",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 421.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": [
-   "license file present but text not matched to a known SPDX license; manual review",
-   "license: unrecognized",
-   "ecosystems=['c_cpp', 'python'] hooks=0 secrets=0"
+   "license file present but text not matched to a known SPDX license; manual review"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "68fab985170d68b6b82df8ad64c7c4c80efcb32b",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/librosa/librosa.git",
+  "store_size_mb": 421.6,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [
+     ".gitattributes"
+    ],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": [
+    ".gitattributes"
+   ],
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

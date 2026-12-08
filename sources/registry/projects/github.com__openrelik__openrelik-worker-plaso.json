@@ -1,128 +1,64 @@
 {
  "id": "github.com/openrelik/openrelik-worker-plaso",
  "name": "OpenRelik Worker Plaso",
- "original_url": "https://github.com/openrelik/openrelik-worker-plaso",
- "owner": "openrelik",
- "repo": "openrelik-worker-plaso",
+ "canonical_url": "https://github.com/openrelik/openrelik-worker-plaso",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:52:15Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:52:15Z",
-   "note": "mirror 0.5 MB, 5 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:52:15Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:52:15Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/openrelik/openrelik-worker-plaso",
- "pinned_commit": "1928bc758189670917f70367c28da6cc3979b487",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/openrelik/openrelik-worker-plaso.git",
- "store_size_mb": 0.5,
- "tags": 5,
- "integrity": "ok",
- "file_count": 27,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "11a04896cd9250c4d15b5773af4ed249544189ce"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "Processes forensic artifacts to generate timelines using Plaso - openrelik/openrelik-worker-plaso",
  "validation": {
-  "id": "github.com/openrelik/openrelik-worker-plaso",
-  "checked_at": "2026-12-07T05:33:08Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/openrelik/openrelik-worker-plaso",
+  "repo_status": "archived",
+  "rate_limited": false,
   "archived": true,
   "default_branch": "main",
   "head_commit": "1928bc758189670917f70367c28da6cc3979b487",
-  "repo_status": "archived",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/openrelik/openrelik-worker-plaso",
-  "name": "OpenRelik Worker Plaso",
-  "original_url": "https://github.com/openrelik/openrelik-worker-plaso",
-  "canonical_url": "https://github.com/openrelik/openrelik-worker-plaso",
-  "owner": "openrelik",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:08Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "1928bc758189670917f70367c28da6cc3979b487",
-  "repo_status": "archived",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "1928bc758189670917f70367c28da6cc3979b487",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/openrelik/openrelik-worker-plaso.git",
+  "store_size_mb": 0.5,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

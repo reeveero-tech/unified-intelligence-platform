@@ -1,130 +1,64 @@
 {
  "id": "github.com/d4vinci/scrapling",
  "name": "Scrapling",
- "original_url": "https://github.com/D4Vinci/Scrapling",
- "owner": "D4Vinci",
- "repo": "Scrapling",
+ "canonical_url": "https://github.com/d4vinci/scrapling",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:43:11Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:43:14Z",
-   "note": "mirror 28.6 MB, 57 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:43:14Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:43:14Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/D4Vinci/Scrapling",
- "pinned_commit": "96d6aa5060e98cb1bebfceb96c95a7d947caebfa",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/D4Vinci/Scrapling.git",
- "store_size_mb": 28.6,
- "tags": 57,
- "integrity": "ok",
- "file_count": 721,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "python": [
-   "docs/requirements.txt",
-   "pyproject.toml",
-   "setup.cfg"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "ab0e2779f9c7ec5e5e0b0e445f533ff945d0deb4"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "web_intel"
- ],
+ "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&amp;#39;t be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and...",
  "validation": {
-  "id": "github.com/d4vinci/scrapling",
-  "checked_at": "2026-12-07T05:32:56Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/D4Vinci/Scrapling",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "96d6aa5060e98cb1bebfceb96c95a7d947caebfa",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/d4vinci/scrapling",
-  "name": "Scrapling",
-  "original_url": "https://github.com/D4Vinci/Scrapling",
-  "canonical_url": "https://github.com/D4Vinci/Scrapling",
-  "owner": "D4Vinci",
-  "host": "github.com",
-  "categories": [
-   "web_intel"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:32:56Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "main",
-  "pinned_commit": "96d6aa5060e98cb1bebfceb96c95a7d947caebfa",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 28.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "96d6aa5060e98cb1bebfceb96c95a7d947caebfa",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/D4Vinci/Scrapling.git",
+  "store_size_mb": 28.6,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

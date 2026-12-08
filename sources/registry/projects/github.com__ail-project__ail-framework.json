@@ -1,224 +1,64 @@
 {
  "id": "github.com/ail-project/ail-framework",
  "name": "AIL Framework",
- "original_url": "https://github.com/ail-project/ail-framework",
- "owner": "ail-project",
- "repo": "ail-framework",
+ "canonical_url": "https://github.com/ail-project/ail-framework",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:36:52Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:36:55Z",
-   "note": "mirror 114.3 MB, 57 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:37:02Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:37:02Z",
-   "note": "ecosystems=['container', 'python'] hooks=0 secrets=2"
-  }
- ],
- "canonical_url": "https://github.com/ail-project/ail-framework",
- "pinned_commit": "35743e2a28bfc1d5882bb2f7eebedf3355fa9667",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/ail-project/ail-framework.git",
- "store_size_mb": 114.3,
- "tags": 57,
- "integrity": "ok",
- "file_count": 876,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [
-  {
-   "path": "bin/trackers/yara/ail-yara-rules",
-   "url": "https://github.com/ail-project/ail-yara-rules.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "files/misp-taxonomies",
-   "url": "https://github.com/MISP/misp-taxonomies.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "files/misp-galaxy",
-   "url": "https://github.com/MISP/misp-galaxy.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "other_installers/docker/Dockerfile",
-   "other_installers/docker/docker-compose.yml"
-  ],
-  "python": [
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "pyail",
-  "pylacus",
-  "pymisp>=2.5.34.4",
-  "d4-pyclient>=0.1.6",
-  "thehive4py<2.0",
-  "git+https://github.com/MISP/PyTaxonomies",
-  "git+https://github.com/MISP/PyMISPGalaxies",
-  "redis>4.4.4,<=7.4.1",
-  "python-magic>0.4.15",
-  "yara-python>4.0.2",
-  "pyfaup-rs>=0.4.18",
-  "orjson",
-  "websockets>9.0",
-  "crcmod",
-  "mmh3>2.5",
-  "xxhash>3.1.0",
-  "zmq",
-  "pyzmq>19.0.0",
-  "nltk>3.4.5",
-  "textblob>=0.15.3",
-  "html2text>=2020.1.16",
-  "beautifulsoup4>4.8.2",
-  "pymupdf",
-  "pymupdf4llm",
-  "scrapy>2.0.0",
-  "scrapy-splash>=0.7.2",
-  "gcld3",
-  "libretranslatepy",
-  "picolang",
-  "git+https://github.com/ail-project/demoji",
-  "numpy>1.18.1",
-  "matplotlib>3.2.1",
-  "networkx>2.4",
-  "asciimatics>=1.11.0",
-  "psutil>=5.7.0",
-  "colorama>=0.4.4",
-  "python-Levenshtein>=0.12.2",
-  "pybgpranking",
-  "DomainClassifier",
-  "meilisearch",
-  "phonenumbers>8.12.1",
-  "flask>=2.3.3",
-  "flask-login",
-  "flask-sock",
-  "bcrypt>3.1.6",
-  "pyotp",
-  "segno",
-  "ail_typo_squatting",
-  "easyocr",
-  "qreader",
-  "pyzbar",
-  "imagehash>=4.3.0",
-  "photo-dna-rs>=0.1.0",
-  "nose2>=0.12.0",
-  "coverage>=5.5",
-  "PySocks>=1.7.1",
-  "pycountry>=20.7.3",
-  "tempolocus>=1.0.0",
-  "requests",
-  "chardet"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "tests/test_modules.py"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/test_modules.py"
-   }
-  ]
- },
- "root_commits": [
-  "1379ef705a50ccc7da5ddb79bfddd5a98548998b"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "darkweb_tor"
- ],
+ "description": "AIL framework - Analysis Information Leak framework - ail-project/ail-framework",
  "validation": {
-  "id": "github.com/ail-project/ail-framework",
-  "checked_at": "2026-12-07T05:32:51Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ail-project/ail-framework",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "35743e2a28bfc1d5882bb2f7eebedf3355fa9667",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/ail-project/ail-framework",
-  "name": "AIL Framework",
-  "original_url": "https://github.com/ail-project/ail-framework",
-  "canonical_url": "https://github.com/ail-project/ail-framework",
-  "owner": "ail-project",
-  "host": "github.com",
-  "categories": [
-   "darkweb_tor"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:32:51Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "35743e2a28bfc1d5882bb2f7eebedf3355fa9667",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ail-project/ail-framework.git",
   "store_size_mb": 114.3,
-  "submodules": 3,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 2,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 3,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

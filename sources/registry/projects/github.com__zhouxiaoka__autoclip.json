@@ -1,0 +1,63 @@
+{
+ "id": "github.com/zhouxiaoka/autoclip",
+ "name": "autoclip",
+ "canonical_url": "https://github.com/zhouxiaoka/autoclip",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp;amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouT...",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "ee626690f69047aae9df6630e3f33b279165f1d9",
+  "checked_at": "2026-12-08T00:52:23Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "state_reason": "",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

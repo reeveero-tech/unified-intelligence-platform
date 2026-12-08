@@ -1,126 +1,64 @@
 {
  "id": "github.com/modelcontextprotocol/rust-sdk",
  "name": "MCP Rust SDK",
- "original_url": "https://github.com/modelcontextprotocol/rust-sdk",
- "owner": "modelcontextprotocol",
- "repo": "rust-sdk",
+ "canonical_url": "https://github.com/modelcontextprotocol/rust-sdk",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:49:00Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:49:03Z",
-   "note": "mirror 9.8 MB, 138 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:49:03Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:49:03Z",
-   "note": "ecosystems=['rust'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/modelcontextprotocol/rust-sdk",
- "pinned_commit": "f58ea552f54368ac945c5d70506ab92cf4e96426",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/modelcontextprotocol/rust-sdk.git",
- "store_size_mb": 9.8,
- "tags": 138,
- "integrity": "ok",
- "file_count": 324,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "rust": [
-   "Cargo.toml",
-   "conformance/Cargo.toml",
-   "crates/rmcp-macros/Cargo.toml",
-   "crates/rmcp/Cargo.toml"
-  ]
- },
- "ecosystems": [
-  "rust"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "91e8ba6363e21eb1189a0dc61fcb85b882a42a52"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "mcp_servers"
- ],
+ "description": "The official Rust SDK for the Model Context Protocol - modelcontextprotocol/rust-sdk",
  "validation": {
-  "id": "github.com/modelcontextprotocol/rust-sdk",
-  "checked_at": "2026-12-07T05:33:06Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/modelcontextprotocol/rust-sdk",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "f58ea552f54368ac945c5d70506ab92cf4e96426",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/modelcontextprotocol/rust-sdk",
-  "name": "MCP Rust SDK",
-  "original_url": "https://github.com/modelcontextprotocol/rust-sdk",
-  "canonical_url": "https://github.com/modelcontextprotocol/rust-sdk",
-  "owner": "modelcontextprotocol",
-  "host": "github.com",
-  "categories": [
-   "mcp_servers"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:06Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "rust"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "f58ea552f54368ac945c5d70506ab92cf4e96426",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:rust",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 9.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "f58ea552f54368ac945c5d70506ab92cf4e96426",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/modelcontextprotocol/rust-sdk.git",
+  "store_size_mb": 9.8,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

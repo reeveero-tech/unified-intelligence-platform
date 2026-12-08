@@ -1,255 +1,64 @@
 {
  "id": "github.com/misp/misp",
  "name": "MISP",
- "original_url": "https://github.com/MISP/MISP",
- "owner": "MISP",
- "repo": "MISP",
+ "canonical_url": "https://github.com/misp/misp",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:45Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:49:37Z",
-   "note": "mirror 307.5 MB, 447 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:50:19Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:50:19Z",
-   "note": "ecosystems=['c_cpp', 'php', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/MISP/MISP",
- "pinned_commit": "d66fb5ce29e7f8209db70380555d80ef93141801",
- "default_branch": "2.5",
- "store_path": "collection/_store/github.com/MISP/MISP.git",
- "store_size_mb": 307.5,
- "tags": 447,
- "integrity": "ok",
- "file_count": 3360,
- "legal_files": [
-  "AUTHORS",
-  "LICENSE"
- ],
- "submodules": [
-  {
-   "path": "app/Lib/cakephp",
-   "url": "https://github.com/MISP/sachertortephp.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "PyMISP",
-   "url": "https://github.com/MISP/PyMISP.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/taxonomies",
-   "url": "https://github.com/MISP/misp-taxonomies.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/warninglists",
-   "url": "https://github.com/MISP/misp-warninglists.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/misp-galaxy",
-   "url": "https://github.com/MISP/misp-galaxy",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/misp-objects",
-   "url": "https://github.com/MISP/misp-objects",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/scripts/cti-python-stix2",
-   "url": "https://github.com/MISP/cti-python-stix2",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/noticelists",
-   "url": "https://github.com/MISP/misp-noticelist",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/misp-decaying-models",
-   "url": "https://github.com/MISP/misp-decaying-models.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/scripts/misp-opendata",
-   "url": "https://github.com/MISP/misp-opendata",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/scripts/misp-stix",
-   "url": "https://github.com/misp/misp-stix.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/scripts/python-stix",
-   "url": "https://github.com/STIXProject/python-stix",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/scripts/python-cybox",
-   "url": "https://github.com/CybOXProject/python-cybox",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/scripts/mixbox",
-   "url": "https://github.com/CybOXProject/mixbox",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/scripts/python-maec",
-   "url": "https://github.com/MAECProject/python-maec",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/misp-workflow-blueprints",
-   "url": "https://github.com/MISP/misp-workflow-blueprints",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/misp-event-templates",
-   "url": "https://github.com/MISP/misp-event-templates",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "app/files/misp-iconify",
-   "url": "https://github.com/MISP/misp-iconify.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "app/Makefile"
-  ],
-  "php": [
-   "app/composer.json"
-  ],
-  "python": [
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "php",
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "jsonschema>=4.19.1",
-  "lief>=0.13.1",
-  "misp-stix>=2026.10.12",
-  "plyara>=2.1.1",
-  "pydeep2>=0.5.1",
-  "pymisp==3.0.0",
-  "python-magic>=0.4.27",
-  "pyzmq>=25.1.1",
-  "redis>=5.0.1",
-  "taxii2-client>=2.3.0"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "90dff61bb391ae12d2a232a0a279e88d5449ac80"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "threat_intel"
- ],
+ "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform - MISP/MISP",
  "validation": {
-  "id": "github.com/misp/misp",
-  "checked_at": "2026-12-07T05:33:05Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/MISP/MISP",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "2.5",
   "head_commit": "d66fb5ce29e7f8209db70380555d80ef93141801",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/misp/misp",
-  "name": "MISP",
-  "original_url": "https://github.com/MISP/MISP",
-  "canonical_url": "https://github.com/MISP/MISP",
-  "owner": "MISP",
-  "host": "github.com",
-  "categories": [
-   "threat_intel"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:05Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "php",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "2.5",
-  "pinned_commit": "d66fb5ce29e7f8209db70380555d80ef93141801",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,php,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 307.5,
-  "submodules": 18,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "d66fb5ce29e7f8209db70380555d80ef93141801",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/MISP/MISP.git",
+  "store_size_mb": 307.5,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 18,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

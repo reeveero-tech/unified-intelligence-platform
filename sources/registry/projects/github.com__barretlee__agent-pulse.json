@@ -1,124 +1,64 @@
 {
  "id": "github.com/barretlee/agent-pulse",
  "name": "agent-pulse",
- "original_url": "https://github.com/barretlee/agent-pulse",
- "owner": "barretlee",
- "repo": "agent-pulse",
+ "canonical_url": "https://github.com/barretlee/agent-pulse",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:41:44Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:41:58Z",
-   "note": "mirror 237.9 MB, 13 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:01Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:01Z",
-   "note": "ecosystems=['node'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/barretlee/agent-pulse",
- "pinned_commit": "4f217dd53caaaf3108077bae5343adbd6204ea7e",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/barretlee/agent-pulse.git",
- "store_size_mb": 237.9,
- "tags": 13,
- "integrity": "ok",
- "file_count": 381,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "node": [
-   "package-lock.json",
-   "package.json"
-  ]
- },
- "ecosystems": [
-  "node"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "cf13b81c539b6db83d89e97ffcea478dd1e69856"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "ai_agents"
- ],
+ "description": "Evidence-backed AI industry intelligence — trends, source updates, daily data refreshes, and weekly decision briefs. - barretlee/agent-pulse",
  "validation": {
-  "id": "github.com/barretlee/agent-pulse",
-  "checked_at": "2026-12-07T05:32:53Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/barretlee/agent-pulse",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "4f217dd53caaaf3108077bae5343adbd6204ea7e",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/barretlee/agent-pulse",
-  "name": "agent-pulse",
-  "original_url": "https://github.com/barretlee/agent-pulse",
-  "canonical_url": "https://github.com/barretlee/agent-pulse",
-  "owner": "barretlee",
-  "host": "github.com",
-  "categories": [
-   "ai_agents"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:53Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "node"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "4f217dd53caaaf3108077bae5343adbd6204ea7e",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:node",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 237.9,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "4f217dd53caaaf3108077bae5343adbd6204ea7e",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/barretlee/agent-pulse.git",
+  "store_size_mb": 237.9,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,0 +1,63 @@
+{
+ "id": "github.com/devlikeapro/waha",
+ "name": "waha",
+ "canonical_url": "https://github.com/devlikeapro/waha",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "WAHA - WhatsApp HTTP API (REST API) you can configure in a click with multiple engines available! - devlikeapro/waha",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "core",
+  "head_commit": "985aa2de9cadd2eb9320418b669da98ed69fba30",
+  "checked_at": "2026-12-08T00:51:17Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "state_reason": "",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

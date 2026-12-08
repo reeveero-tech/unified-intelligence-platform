@@ -8,9 +8,30 @@ Tests: tests/structural/test_file_map.py
 import json
 import pathlib
 import re
+import subprocess
 
 R = pathlib.Path(__file__).resolve().parents[1]
-SKIP = {"node_modules", "dist", ".pytest_cache", "__pycache__", "data", "_store", "licenses", "projects"}
+SKIP = {".git", "node_modules", "dist", ".pytest_cache", "__pycache__", "data", "_store", "licenses", "projects"}
+
+
+def tracked() -> list[str]:
+    """The repository's own files: git's index, not the working tree.
+
+    Walking the working tree made the index depend on whatever a machine had around — a local `.git`
+    directory, `pip install -e`'s `*.egg-info`, caches — so CI could never match a developer's pass.
+    Git's index answers "which files are in this repository" identically everywhere.
+    """
+    try:
+        out = subprocess.run(["git", "-C", str(R), "ls-files", "-z"], capture_output=True, check=True)
+        names = [str(pathlib.PurePosixPath(n)) for n in out.stdout.decode("utf-8", "replace").split("\0") if n]
+        if not names:
+            raise OSError("empty git index")
+    except (OSError, subprocess.CalledProcessError):
+        names = [str(p.relative_to(R)) for p in R.rglob("*") if p.is_file()]
+    return sorted(n for n in names
+                  if not SKIP & set(pathlib.PurePosixPath(n).parts)
+                  and pathlib.PurePosixPath(n).name != ".env"
+                  and not n.endswith(".tsbuildinfo"))
 
 
 def desc(p: pathlib.Path) -> str:
@@ -28,8 +49,7 @@ def desc(p: pathlib.Path) -> str:
 def main() -> None:
     for t in ("docs/architecture/FILE_MAP.md", "ARCHITECTURE_INDEX.json", "ARCHITECTURE_INDEX.json.md"):
         (R / t).touch()
-    files = sorted(str(p.relative_to(R)) for p in R.rglob("*") if p.is_file()
-                   and not SKIP & set(p.relative_to(R).parts) and p.name != ".env" and not p.name.endswith(".tsbuildinfo"))
+    files = tracked()
     entries = [{"path": f, "description": "lockfile (see sidecar)" if f.endswith("package-lock.json") else desc(R / f)} for f in files]
     for e in entries:
         if e["path"] == "ARCHITECTURE_INDEX.json":

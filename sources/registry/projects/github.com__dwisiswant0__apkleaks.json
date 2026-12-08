@@ -1,143 +1,64 @@
 {
  "id": "github.com/dwisiswant0/apkleaks",
  "name": "ApkLeaks",
- "original_url": "https://github.com/dwisiswant0/apkleaks",
- "owner": "dwisiswant0",
- "repo": "apkleaks",
+ "canonical_url": "https://github.com/dwisiswant0/apkleaks",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:10Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:10Z",
-   "note": "mirror 0.2 MB, 29 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:10Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:10Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/dwisiswant0/apkleaks",
- "pinned_commit": "dd5271a3f3302732f7ad9f5c36e9704fff49193f",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/dwisiswant0/apkleaks.git",
- "store_size_mb": 0.2,
- "tags": 29,
- "integrity": "ok",
- "file_count": 22,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "python": [
-   "pyproject.toml",
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "python_requirements": [
-  "pyaxmlparser>=0.3.24"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "76ab53c339f640c2d9055f1cc1d43da255765205"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "osint",
-  "mobile_devices"
- ],
+ "description": "Scanning APK file for URIs, endpoints &amp; secrets. Contribute to dwisiswant0/apkleaks development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/dwisiswant0/apkleaks",
-  "checked_at": "2026-12-07T05:32:57Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/dwisiswant0/apkleaks",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "dd5271a3f3302732f7ad9f5c36e9704fff49193f",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/dwisiswant0/apkleaks",
-  "name": "ApkLeaks",
-  "original_url": "https://github.com/dwisiswant0/apkleaks",
-  "canonical_url": "https://github.com/dwisiswant0/apkleaks",
-  "owner": "dwisiswant0",
-  "host": "github.com",
-  "categories": [
-   "osint",
-   "mobile_devices"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:57Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "dd5271a3f3302732f7ad9f5c36e9704fff49193f",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "dd5271a3f3302732f7ad9f5c36e9704fff49193f",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/dwisiswant0/apkleaks.git",
+  "store_size_mb": 0.2,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

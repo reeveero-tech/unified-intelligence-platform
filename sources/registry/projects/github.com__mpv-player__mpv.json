@@ -1,139 +1,66 @@
 {
  "id": "github.com/mpv-player/mpv",
  "name": "mpv",
- "original_url": "https://github.com/mpv-player/mpv",
- "owner": "mpv-player",
- "repo": "mpv",
+ "canonical_url": "https://github.com/mpv-player/mpv",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:49:10Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:49:49Z",
-   "note": "mirror 165.8 MB, 90 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:49:50Z",
-   "note": "license status no_license_file: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:49:50Z",
-   "note": "ecosystems=['c_cpp', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/mpv-player/mpv",
- "pinned_commit": "afd386480c27e8556e9fdef503a9ca82ab754d4f",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/mpv-player/mpv.git",
- "store_size_mb": 165.8,
- "tags": 90,
- "integrity": "ok",
- "file_count": 914,
- "legal_files": [
-  "Copyright",
-  "LICENSE.GPL",
-  "LICENSE.LGPL"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "TOOLS/osxbundle/meson.build",
-   "common/meson.build",
-   "etc/meson.build",
-   "fuzzers/meson.build",
-   "input/meson.build",
-   "meson.build",
-   "osdep/mac/meson.build",
-   "osdep/win32/meson.build",
-   "player/javascript/meson.build",
-   "player/lua/meson.build",
-   "sub/meson.build",
-   "video/out/meson.build"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "e95a95ece09bac96bdfd37322f96c6f57ef79ebc"
- ],
- "license_spdx": [],
- "review_reasons": [
-  "license: no_license_file"
- ],
- "categories": [
-  "media_analysis"
- ],
+ "description": "🎥 Command line media player. Contribute to mpv-player/mpv development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/mpv-player/mpv",
-  "checked_at": "2026-12-07T05:33:06Z",
-  "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/mpv-player/mpv",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "afd386480c27e8556e9fdef503a9ca82ab754d4f",
-  "repo_status": "active",
-  "license_files": [],
-  "license_spdx": [],
-  "license_status": "no_license_file"
- },
- "summary": {
-  "id": "github.com/mpv-player/mpv",
-  "name": "mpv",
-  "original_url": "https://github.com/mpv-player/mpv",
-  "canonical_url": "https://github.com/mpv-player/mpv",
-  "owner": "mpv-player",
-  "host": "github.com",
-  "categories": [
-   "media_analysis"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:33:06Z",
   "license_status": "no_license_file",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python"
+  "license_spdx": [
+   "NOASSERTION"
   ],
-  "default_branch": "master",
-  "pinned_commit": "afd386480c27e8556e9fdef503a9ca82ab754d4f",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 165.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source",
-   "license: no_license_file",
-   "ecosystems=['c_cpp', 'python'] hooks=0 secrets=0"
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "afd386480c27e8556e9fdef503a9ca82ab754d4f",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/mpv-player/mpv.git",
+  "store_size_mb": 165.8,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

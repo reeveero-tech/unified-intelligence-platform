@@ -1,124 +1,64 @@
 {
  "id": "github.com/royhills/arp-scan",
  "name": "arp-scan",
- "original_url": "https://github.com/royhills/arp-scan",
- "owner": "royhills",
- "repo": "arp-scan",
+ "canonical_url": "https://github.com/royhills/arp-scan",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:57Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:00:57Z",
-   "note": "mirror 5.0 MB, 14 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:00:58Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:00:58Z",
-   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/royhills/arp-scan",
- "pinned_commit": "a0466d5fc7fa8a1e5625b7aae568ffb384e3f5a5",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/royhills/arp-scan.git",
- "store_size_mb": 5.0,
- "tags": 14,
- "integrity": "ok",
- "file_count": 70,
- "legal_files": [
-  "AUTHORS",
-  "COPYING"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "configure.ac"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "a747b34a50d86a2340fa8753ecafd72c2509a9e0"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "network_infra"
- ],
+ "description": "The ARP Scanner. Contribute to royhills/arp-scan development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/royhills/arp-scan",
-  "checked_at": "2026-12-07T05:33:12Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/royhills/arp-scan",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "a0466d5fc7fa8a1e5625b7aae568ffb384e3f5a5",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/royhills/arp-scan",
-  "name": "arp-scan",
-  "original_url": "https://github.com/royhills/arp-scan",
-  "canonical_url": "https://github.com/royhills/arp-scan",
-  "owner": "royhills",
-  "host": "github.com",
-  "categories": [
-   "network_infra"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:12Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "a0466d5fc7fa8a1e5625b7aae568ffb384e3f5a5",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 5.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "a0466d5fc7fa8a1e5625b7aae568ffb384e3f5a5",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/royhills/arp-scan.git",
+  "store_size_mb": 5.0,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

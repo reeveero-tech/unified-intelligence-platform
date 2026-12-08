@@ -1,163 +1,64 @@
 {
  "id": "github.com/kaiyangzhou/deep-person-reid",
  "name": "Torchreid",
- "original_url": "https://github.com/KaiyangZhou/deep-person-reid",
- "owner": "KaiyangZhou",
- "repo": "deep-person-reid",
+ "canonical_url": "https://github.com/kaiyangzhou/deep-person-reid",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:07Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:13Z",
-   "note": "mirror 115.4 MB, 20 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:13Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:13Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=2 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/KaiyangZhou/deep-person-reid",
- "pinned_commit": "f8cd150fdf77e8d9e1ed143b7f308c2c609ded50",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/KaiyangZhou/deep-person-reid.git",
- "store_size_mb": 115.4,
- "tags": 20,
- "integrity": "ok",
- "file_count": 157,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile",
-   "docs/Makefile"
-  ],
-  "python": [
-   "docs/requirements.txt",
-   "requirements.txt",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile",
-  "setup.py"
- ],
- "python_requirements": [
-  "numpy",
-  "Cython",
-  "h5py",
-  "Pillow",
-  "six",
-  "scipy",
-  "opencv-python",
-  "matplotlib",
-  "tb-nightly",
-  "future",
-  "yacs",
-  "gdown",
-  "flake8",
-  "yapf",
-  "isort==4.3.21",
-  "imageio",
-  "chardet"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "e5c501a2b93dbe1157c265c83fda8de63679fa8f"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "darkweb_tor",
-  "media_analysis"
- ],
+ "description": "Torchreid: Deep learning person re-identification in PyTorch. - KaiyangZhou/deep-person-reid",
  "validation": {
-  "id": "github.com/kaiyangzhou/deep-person-reid",
-  "checked_at": "2026-12-07T05:33:02Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/KaiyangZhou/deep-person-reid",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "f8cd150fdf77e8d9e1ed143b7f308c2c609ded50",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/kaiyangzhou/deep-person-reid",
-  "name": "Torchreid",
-  "original_url": "https://github.com/KaiyangZhou/deep-person-reid",
-  "canonical_url": "https://github.com/KaiyangZhou/deep-person-reid",
-  "owner": "KaiyangZhou",
-  "host": "github.com",
-  "categories": [
-   "darkweb_tor",
-   "media_analysis"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:02Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "f8cd150fdf77e8d9e1ed143b7f308c2c609ded50",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 115.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile",
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "f8cd150fdf77e8d9e1ed143b7f308c2c609ded50",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/KaiyangZhou/deep-person-reid.git",
+  "store_size_mb": 115.4,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

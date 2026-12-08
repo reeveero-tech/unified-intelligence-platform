@@ -1,0 +1,63 @@
+{
+ "id": "github.com/goodnight000/api-anything",
+ "name": "api-anything",
+ "canonical_url": "https://github.com/goodnight000/api-anything",
+ "host": "github.com",
+ "vcs": "git",
+ "source_lists": [
+  "list-external-expansion-2026-12.md"
+ ],
+ "description": "Turn any website into an API your agent can call. Learns from the site&#39;s own frontend, heals itself when the site changes. - goodnight000/api-anything",
+ "validation": {
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
+  "archived": false,
+  "default_branch": "main",
+  "head_commit": "4eb4efcd15e15ffadf7f7702ebfed6d7cadb4ec4",
+  "checked_at": "2026-12-08T00:51:28Z",
+  "license_status": "verified",
+  "license_spdx": [
+   "MIT"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "discovered",
+  "state_reason": "",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
+}

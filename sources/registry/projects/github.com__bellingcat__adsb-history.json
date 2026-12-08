@@ -1,132 +1,64 @@
 {
  "id": "github.com/bellingcat/adsb-history",
  "name": "Bellingcat ADS-B History",
- "original_url": "https://github.com/bellingcat/adsb-history",
- "owner": "bellingcat",
- "repo": "adsb-history",
+ "canonical_url": "https://github.com/bellingcat/adsb-history",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:41:44Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:41:45Z",
-   "note": "mirror 14.3 MB, 0 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:41:47Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:41:47Z",
-   "note": "ecosystems=['node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/bellingcat/adsb-history",
- "pinned_commit": "82199b0fce86bf08571536cafe5b072a02d76475",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/bellingcat/adsb-history.git",
- "store_size_mb": 14.3,
- "tags": 0,
- "integrity": "ok",
- "file_count": 59,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "backend-api/requirements.txt",
-   "backend-data-loading/requirements.txt"
-  ],
-  "node": [
-   "frontend/package-lock.json",
-   "frontend/package.json"
-  ]
- },
- "ecosystems": [
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "eeb679d6857505c4fd32b4c88e4b36aad37c475e"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "osint",
-  "satellite_air"
- ],
+ "description": "Collect and query ADS-B data to find aircraft and trends based on geographic region(s), altitude, bearing, aircraft type and more. - bellingcat/adsb-history",
  "validation": {
-  "id": "github.com/bellingcat/adsb-history",
-  "checked_at": "2026-12-07T05:32:53Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/bellingcat/adsb-history",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "82199b0fce86bf08571536cafe5b072a02d76475",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/bellingcat/adsb-history",
-  "name": "Bellingcat ADS-B History",
-  "original_url": "https://github.com/bellingcat/adsb-history",
-  "canonical_url": "https://github.com/bellingcat/adsb-history",
-  "owner": "bellingcat",
-  "host": "github.com",
-  "categories": [
-   "osint",
-   "satellite_air"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:53Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "node",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "82199b0fce86bf08571536cafe5b072a02d76475",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 14.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "82199b0fce86bf08571536cafe5b072a02d76475",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/bellingcat/adsb-history.git",
+  "store_size_mb": 14.3,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

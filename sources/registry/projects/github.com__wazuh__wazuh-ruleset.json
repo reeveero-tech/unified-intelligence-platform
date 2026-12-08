@@ -1,80 +1,63 @@
 {
  "id": "github.com/wazuh/wazuh-ruleset",
  "name": "Wazuh Ruleset",
- "original_url": "https://github.com/wazuh/wazuh-ruleset",
- "owner": "wazuh",
- "repo": "wazuh-ruleset",
+ "canonical_url": "https://github.com/wazuh/wazuh-ruleset",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/wazuh/wazuh-ruleset",
- "pinned_commit": "908c90b74b49ed04ee53b0367b55bb28e3c628ee",
- "default_branch": "master",
- "categories": [
-  "threat_intel",
-  "defensive_monitoring"
- ],
+ "description": "Wazuh - Ruleset. Contribute to wazuh/wazuh-ruleset development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/wazuh/wazuh-ruleset",
-  "checked_at": "2026-12-07T05:33:17Z",
-  "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
-  ],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/wazuh/wazuh-ruleset",
-  "archived": false,
+  "http_status": 200,
+  "repo_status": "archived",
+  "rate_limited": false,
+  "archived": true,
   "default_branch": "master",
   "head_commit": "908c90b74b49ed04ee53b0367b55bb28e3c628ee",
-  "repo_status": "active",
-  "license_files": [],
-  "license_spdx": [],
-  "license_status": "no_license_file"
- },
- "summary": {
-  "id": "github.com/wazuh/wazuh-ruleset",
-  "name": "Wazuh Ruleset",
-  "original_url": "https://github.com/wazuh/wazuh-ruleset",
-  "canonical_url": "https://github.com/wazuh/wazuh-ruleset",
-  "owner": "wazuh",
-  "host": "github.com",
-  "categories": [
-   "threat_intel",
-   "defensive_monitoring"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-08T00:53:44Z",
   "license_status": "no_license_file",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
-  "pinned_commit": "908c90b74b49ed04ee53b0367b55bb28e3c628ee",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [],
   "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source",
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "908c90b74b49ed04ee53b0367b55bb28e3c628ee",
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

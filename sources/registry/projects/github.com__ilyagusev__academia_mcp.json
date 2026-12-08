@@ -1,137 +1,64 @@
 {
  "id": "github.com/ilyagusev/academia_mcp",
  "name": "Academia MCP",
- "original_url": "https://github.com/IlyaGusev/academia_mcp",
- "owner": "IlyaGusev",
- "repo": "academia_mcp",
+ "canonical_url": "https://github.com/ilyagusev/academia_mcp",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:45:33Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:45:33Z",
-   "note": "mirror 0.4 MB, 16 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:45:33Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:45:33Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/IlyaGusev/academia_mcp",
- "pinned_commit": "4a2ed42870059800500b7b28f16a25c417bb113b",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/IlyaGusev/academia_mcp.git",
- "store_size_mb": 0.4,
- "tags": 16,
- "integrity": "ok",
- "file_count": 65,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "5c72a6e373aa3cef7b9db5f039ea1550d456cabd"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "mcp_servers"
- ],
+ "description": "Academia MCP server: Tools for automatic scientific research - IlyaGusev/academia_mcp",
  "validation": {
-  "id": "github.com/ilyagusev/academia_mcp",
-  "checked_at": "2026-12-07T05:33:01Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/IlyaGusev/academia_mcp",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "4a2ed42870059800500b7b28f16a25c417bb113b",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/ilyagusev/academia_mcp",
-  "name": "Academia MCP",
-  "original_url": "https://github.com/IlyaGusev/academia_mcp",
-  "canonical_url": "https://github.com/IlyaGusev/academia_mcp",
-  "owner": "IlyaGusev",
-  "host": "github.com",
-  "categories": [
-   "mcp_servers"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:01Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "4a2ed42870059800500b7b28f16a25c417bb113b",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "4a2ed42870059800500b7b28f16a25c417bb113b",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/IlyaGusev/academia_mcp.git",
+  "store_size_mb": 0.4,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

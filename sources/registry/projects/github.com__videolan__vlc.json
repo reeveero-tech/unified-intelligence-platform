@@ -1,85 +1,63 @@
 {
  "id": "github.com/videolan/vlc",
  "name": "VLC",
- "original_url": "https://github.com/videolan/vlc",
- "owner": "videolan",
- "repo": "vlc",
+ "canonical_url": "https://github.com/videolan/vlc",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 705219,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "repository ~689 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/videolan/vlc",
- "pinned_commit": "277d9be723e2163abf03e629fa46596477a8cbee",
- "default_branch": "master",
- "categories": [
-  "media_analysis"
- ],
+ "description": "VLC media player - plays everything, runs anywhere. Code here: https://code.videolan.org/videolan/vlc - videolan/vlc",
  "validation": {
-  "id": "github.com/videolan/vlc",
-  "checked_at": "2026-12-07T05:33:17Z",
-  "issues": [],
-  "http_status": 429,
-  "reachable": false,
-  "resolved_url": "https://github.com/videolan/vlc",
+  "http_status": 200,
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
-  "head_commit": "277d9be723e2163abf03e629fa46596477a8cbee",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/videolan/vlc",
-  "name": "VLC",
-  "original_url": "https://github.com/videolan/vlc",
-  "canonical_url": "https://github.com/videolan/vlc",
-  "owner": "videolan",
-  "host": "github.com",
-  "categories": [
-   "media_analysis"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "head_commit": "eb7f7c5513569e3a41cd0e6ee8e0d4dc3e98cf9b",
+  "checked_at": "2026-12-08T00:53:37Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "277d9be723e2163abf03e629fa46596477a8cbee",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~689 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

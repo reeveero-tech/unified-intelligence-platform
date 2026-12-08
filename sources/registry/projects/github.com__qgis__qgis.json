@@ -1,85 +1,63 @@
 {
  "id": "github.com/qgis/qgis",
  "name": "QGIS",
- "original_url": "https://github.com/qgis/QGIS",
- "owner": "qgis",
- "repo": "QGIS",
+ "canonical_url": "https://github.com/qgis/qgis",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 5745488,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:00:22Z",
-   "note": "repository ~5611 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/qgis/QGIS",
- "pinned_commit": "c7380487f637436c93f449dda8f66dc50435849f",
- "default_branch": "master",
- "categories": [
-  "geoint"
- ],
+ "description": "QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS) - qgis/QGIS",
  "validation": {
-  "id": "github.com/qgis/qgis",
-  "checked_at": "2026-12-07T05:33:11Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/qgis/QGIS",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "c7380487f637436c93f449dda8f66dc50435849f",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/qgis/qgis",
-  "name": "QGIS",
-  "original_url": "https://github.com/qgis/QGIS",
-  "canonical_url": "https://github.com/qgis/QGIS",
-  "owner": "qgis",
-  "host": "github.com",
-  "categories": [
-   "geoint"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:11Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
+  "license_spdx": [
+   "GPL-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "c7380487f637436c93f449dda8f66dc50435849f",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~5611 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

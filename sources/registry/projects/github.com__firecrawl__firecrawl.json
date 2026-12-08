@@ -1,184 +1,74 @@
 {
  "id": "github.com/firecrawl/firecrawl",
  "name": "Firecrawl",
- "original_url": "https://github.com/firecrawl/firecrawl",
- "owner": "firecrawl",
- "repo": "firecrawl",
+ "canonical_url": "https://github.com/firecrawl/firecrawl",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:11Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:36Z",
-   "note": "mirror 620.2 MB, 994 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:36Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:36Z",
-   "note": "ecosystems=['c_cpp', 'container', 'dotnet', 'go', 'java', 'node', 'php', 'python', 'ruby', 'rust'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/firecrawl/firecrawl",
- "pinned_commit": "60e708c9588cdd027f24cd1b6de29abc0c6c3cb0",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/firecrawl/firecrawl.git",
- "store_size_mb": 620.2,
- "tags": 994,
- "integrity": "ok",
- "file_count": 1549,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   ".github/scripts/requirements.txt",
-   "apps/python-sdk/pyproject.toml",
-   "apps/python-sdk/requirements.txt",
-   "apps/python-sdk/setup.py"
-  ],
-  "container": [
-   "apps/api/Dockerfile",
-   "apps/go-html-to-md-service/Dockerfile",
-   "apps/go-html-to-md-service/docker-compose.yml",
-   "apps/nuq-postgres/Dockerfile",
-   "apps/playwright-service-ts/Dockerfile"
-  ],
-  "node": [
-   "apps/api/package.json",
-   "apps/api/pnpm-lock.yaml",
-   "apps/js-sdk/package.json",
-   "apps/js-sdk/pnpm-lock.yaml",
-   "apps/playwright-service-ts/package.json",
-   "apps/playwright-service-ts/pnpm-lock.yaml",
-   "apps/test-site/package.json",
-   "apps/test-site/pnpm-lock.yaml"
-  ],
-  "dotnet": [
-   "apps/dot-net-sdk/Firecrawl.sln"
-  ],
-  "c_cpp": [
-   "apps/go-html-to-md-service/Makefile"
-  ],
-  "go": [
-   "apps/go-html-to-md-service/go.mod",
-   "apps/go-sdk/go.mod"
-  ],
-  "java": [
-   "apps/java-sdk/build.gradle.kts"
-  ],
-  "rust": [
-   "apps/local/Cargo.toml",
-   "apps/rust-sdk/Cargo.toml"
-  ],
-  "php": [
-   "apps/php-sdk/composer.json"
-  ],
-  "ruby": [
-   "apps/ruby-sdk/Gemfile"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "dotnet",
-  "go",
-  "java",
-  "node",
-  "php",
-  "python",
-  "ruby",
-  "rust"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "a6c2a878119321a196f720cce4195e086f1c6b46"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "web_intel"
- ],
+ "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. - firecrawl/firecrawl",
  "validation": {
-  "id": "github.com/firecrawl/firecrawl",
-  "checked_at": "2026-12-07T05:32:58Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/firecrawl/firecrawl",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "60e708c9588cdd027f24cd1b6de29abc0c6c3cb0",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/firecrawl/firecrawl",
-  "name": "Firecrawl",
-  "original_url": "https://github.com/firecrawl/firecrawl",
-  "canonical_url": "https://github.com/firecrawl/firecrawl",
-  "owner": "firecrawl",
-  "host": "github.com",
-  "categories": [
-   "web_intel"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:32:58Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "dotnet",
-   "go",
-   "java",
-   "node",
-   "php",
-   "python",
-   "ruby",
-   "rust"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "60e708c9588cdd027f24cd1b6de29abc0c6c3cb0",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,dotnet,go,java,node,php,python,ruby,rust",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 620.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "60e708c9588cdd027f24cd1b6de29abc0c6c3cb0",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/firecrawl/firecrawl.git",
+  "store_size_mb": 620.2,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": false,
+  "lfs": {
+   "used": false,
+   "detection_scope": "full_tree_git_check_attr",
+   "detection": {
+    "method": "git ls-tree -r -z | git check-attr -z --stdin --source=<pinned commit> filter",
+    "at": "2026-12-08",
+    "paths_enumerated": 1549,
+    "semantics_verified_by_git": true,
+    "attributes_files": [
+     ".gitattributes",
+     "apps/api/.gitattributes",
+     "apps/api/native/.gitattributes"
+    ],
+    "error": null,
+    "isolation": "GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, GIT_ATTR_NOSYSTEM=1",
+    "lfs_path_count": 0,
+    "lfs_paths_sample": []
+   },
+   "attributes_files": [
+    ".gitattributes",
+    "apps/api/.gitattributes",
+    "apps/api/native/.gitattributes"
+   ],
+   "paths_enumerated": 1549,
+   "semantics_verified_by_git": true,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": 0,
+   "bytes_source": "0: no path in the pinned commit resolves to filter=lfs (git check-attr)"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

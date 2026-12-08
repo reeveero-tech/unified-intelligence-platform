@@ -1,85 +1,63 @@
 {
  "id": "github.com/specterops/bloodhound",
  "name": "BloodHound",
- "original_url": "https://github.com/SpecterOps/BloodHound",
- "owner": "SpecterOps",
- "repo": "BloodHound",
+ "canonical_url": "https://github.com/specterops/bloodhound",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 3552593,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "repository ~3469 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/SpecterOps/BloodHound",
- "pinned_commit": "53390eb902a0a2040c9aa2fceab5197d0217d388",
- "default_branch": "main",
- "categories": [
-  "offensive_security"
- ],
+ "description": "Six Degrees of Domain Admin. Contribute to SpecterOps/BloodHound development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/specterops/bloodhound",
-  "checked_at": "2026-12-07T05:33:14Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/SpecterOps/BloodHound",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "53390eb902a0a2040c9aa2fceab5197d0217d388",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/specterops/bloodhound",
-  "name": "BloodHound",
-  "original_url": "https://github.com/SpecterOps/BloodHound",
-  "canonical_url": "https://github.com/SpecterOps/BloodHound",
-  "owner": "SpecterOps",
-  "host": "github.com",
-  "categories": [
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:14Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "53390eb902a0a2040c9aa2fceab5197d0217d388",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~3469 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

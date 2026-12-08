@@ -1,78 +1,63 @@
 {
  "id": "github.com/sleuthkit/sleuthkit",
  "name": "The Sleuth Kit",
- "original_url": "https://github.com/sleuthkit/sleuthkit",
- "owner": "sleuthkit",
- "repo": "sleuthkit",
+ "canonical_url": "https://github.com/sleuthkit/sleuthkit",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:02:22Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:02:22Z",
-   "note": "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
-  }
- ],
- "canonical_url": "https://github.com/sleuthkit/sleuthkit",
- "pinned_commit": "38df5e7cb1e66d8ae663780f22b4026a051a8a4b",
- "default_branch": "develop-4.1x",
- "categories": [
-  "dfir"
- ],
+ "description": "The Sleuth Kit® (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. The library can be incorporated into larger digi...",
  "validation": {
-  "id": "github.com/sleuthkit/sleuthkit",
-  "checked_at": "2026-12-07T05:33:14Z",
-  "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/sleuthkit/sleuthkit",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "develop-4.1x",
   "head_commit": "38df5e7cb1e66d8ae663780f22b4026a051a8a4b",
-  "repo_status": "active",
-  "license_files": [],
-  "license_spdx": [],
-  "license_status": "no_license_file"
- },
- "summary": {
-  "id": "github.com/sleuthkit/sleuthkit",
-  "name": "The Sleuth Kit",
-  "original_url": "https://github.com/sleuthkit/sleuthkit",
-  "canonical_url": "https://github.com/sleuthkit/sleuthkit",
-  "owner": "sleuthkit",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:33:14Z",
   "license_status": "no_license_file",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "develop-4.1x",
-  "pinned_commit": "38df5e7cb1e66d8ae663780f22b4026a051a8a4b",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [],
   "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source",
-   "deferred: host disk free 4.0 GB < 6.0 GB reserve; resume on larger storage"
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "38df5e7cb1e66d8ae663780f22b4026a051a8a4b",
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

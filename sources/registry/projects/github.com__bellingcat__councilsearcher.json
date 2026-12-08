@@ -1,155 +1,64 @@
 {
  "id": "github.com/bellingcat/councilsearcher",
  "name": "Bellingcat CouncilSearcher",
- "original_url": "https://github.com/bellingcat/CouncilSearcher",
- "owner": "bellingcat",
- "repo": "CouncilSearcher",
+ "canonical_url": "https://github.com/bellingcat/councilsearcher",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:41:44Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:41:44Z",
-   "note": "mirror 0.8 MB, 0 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:41:44Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:41:44Z",
-   "note": "ecosystems=['c_cpp', 'container', 'node', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/bellingcat/CouncilSearcher",
- "pinned_commit": "15f4f094a465c0c2be6834c25e456d761a03e348",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/bellingcat/CouncilSearcher.git",
- "store_size_mb": 0.8,
- "tags": 0,
- "integrity": "ok",
- "file_count": 73,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "node": [
-   "council-searcher/package-lock.json",
-   "council-searcher/package.json"
-  ],
-  "python": [
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "python_requirements": [
-  "fastapi[standard]",
-  "apscheduler",
-  "pydantic",
-  "requests",
-  "xmltodict",
-  "bs4",
-  "tqdm",
-  "passlib",
-  "pyjwt",
-  "argon2_cffi"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "591fc85871ccd58704488be9e4e27e6ac5dcfdbf"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "osint"
- ],
+ "description": "Find verbatim quotes from council meetings in the UK and Ireland using this free open source research tool by Bellingcat. - bellingcat/CouncilSearcher",
  "validation": {
-  "id": "github.com/bellingcat/councilsearcher",
-  "checked_at": "2026-12-07T05:32:53Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/bellingcat/CouncilSearcher",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "15f4f094a465c0c2be6834c25e456d761a03e348",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/bellingcat/councilsearcher",
-  "name": "Bellingcat CouncilSearcher",
-  "original_url": "https://github.com/bellingcat/CouncilSearcher",
-  "canonical_url": "https://github.com/bellingcat/CouncilSearcher",
-  "owner": "bellingcat",
-  "host": "github.com",
-  "categories": [
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:53Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "main",
-  "pinned_commit": "15f4f094a465c0c2be6834c25e456d761a03e348",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "15f4f094a465c0c2be6834c25e456d761a03e348",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/bellingcat/CouncilSearcher.git",
+  "store_size_mb": 0.8,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

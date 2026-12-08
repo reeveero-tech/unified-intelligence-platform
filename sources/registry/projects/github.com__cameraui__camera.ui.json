@@ -1,194 +1,70 @@
 {
  "id": "github.com/cameraui/camera.ui",
  "name": "camera.ui",
- "original_url": "https://github.com/cameraui/camera.ui",
- "owner": "cameraui",
- "repo": "camera.ui",
+ "canonical_url": "https://github.com/cameraui/camera.ui",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:05Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:42:13Z",
-   "note": "mirror 90.6 MB, 117 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:42:20Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:42:20Z",
-   "note": "ecosystems=['node', 'python'] hooks=0 secrets=1"
-  }
- ],
- "canonical_url": "https://github.com/cameraui/camera.ui",
- "pinned_commit": "fea98b62b152d0d364033d133970aec94098e741",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/cameraui/camera.ui.git",
- "store_size_mb": 90.6,
- "tags": 117,
- "integrity": "ok",
- "file_count": 1897,
- "legal_files": [
-  "LICENSE.md"
- ],
- "submodules": [
-  {
-   "path": "externals/cli",
-   "url": "https://github.com/cameraui/cli.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "externals/common",
-   "url": "https://github.com/cameraui/common.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "externals/plugins",
-   "url": "https://github.com/cameraui/plugins.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "externals/rpc",
-   "url": "https://github.com/cameraui/rpc.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "externals/sdk",
-   "url": "https://github.com/cameraui/sdk.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "externals/ciao",
-   "url": "https://github.com/seydx/ciao",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "externals/node-pty",
-   "url": "https://github.com/seydx/node-pty",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "node": [
-   "package-lock.json",
-   "package.json",
-   "server/package-lock.json",
-   "server/package.json",
-   "service/package-lock.json",
-   "service/package.json",
-   "shared/package.json",
-   "ui/package-lock.json",
-   "ui/package.json"
-  ],
-  "python": [
-   "requirements.txt",
-   "server/requirements.txt"
-  ]
- },
- "ecosystems": [
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "mypy==2.4.1",
-  "ruff==0.17.6"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "google_api_key",
-    "file": "server/src/remote/push.ts"
-   }
-  ]
- },
- "root_commits": [
-  "17f9f9105f55d219a82057064a5e1ad596a3a57a"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "cctv_nvr"
- ],
+ "description": "Local-first camera and NVR platform. Every camera you own. One app. - cameraui/camera.ui",
  "validation": {
-  "id": "github.com/cameraui/camera.ui",
-  "checked_at": "2026-12-07T05:32:55Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/cameraui/camera.ui",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "fea98b62b152d0d364033d133970aec94098e741",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/cameraui/camera.ui",
-  "name": "camera.ui",
-  "original_url": "https://github.com/cameraui/camera.ui",
-  "canonical_url": "https://github.com/cameraui/camera.ui",
-  "owner": "cameraui",
-  "host": "github.com",
-  "categories": [
-   "cctv_nvr"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:55Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "node",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "fea98b62b152d0d364033d133970aec94098e741",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/cameraui/camera.ui.git",
   "store_size_mb": 90.6,
-  "submodules": 7,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 7,
+  "submodules_failed": 0,
   "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 1,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "lfs": {
+   "used": false,
+   "detection_scope": "full_tree_git_check_attr",
+   "detection": {
+    "method": "git ls-tree -r -z | git check-attr -z --stdin --source=<pinned commit> filter",
+    "at": "2026-12-08",
+    "paths_enumerated": 1897,
+    "semantics_verified_by_git": true,
+    "attributes_files": [
+     "ui/.gitattributes"
+    ],
+    "error": null,
+    "isolation": "GIT_CONFIG_NOSYSTEM=1, GIT_CONFIG_GLOBAL=/dev/null, GIT_ATTR_NOSYSTEM=1",
+    "lfs_path_count": 0,
+    "lfs_paths_sample": []
+   },
+   "attributes_files": [
+    "ui/.gitattributes"
+   ],
+   "paths_enumerated": 1897,
+   "semantics_verified_by_git": true,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": 0,
+   "bytes_source": "0: no path in the pinned commit resolves to filter=lfs (git check-attr)"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

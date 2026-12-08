@@ -1,140 +1,68 @@
 {
  "id": "github.com/decalage2/oletools",
  "name": "oletools",
- "original_url": "https://github.com/decalage2/oletools",
- "owner": "decalage2",
- "repo": "oletools",
+ "canonical_url": "https://github.com/decalage2/oletools",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:43:11Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:43:12Z",
-   "note": "mirror 6.6 MB, 18 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:43:12Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:43:12Z",
-   "note": "ecosystems=['python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/decalage2/oletools",
- "pinned_commit": "ec10260989dbc48b9109e3d05d22beee19cf2333",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/decalage2/oletools.git",
- "store_size_mb": 6.6,
- "tags": 18,
- "integrity": "ok",
- "file_count": 255,
- "legal_files": [
-  "LICENSE.md"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "requirements.txt",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "python_requirements": [
-  "pyparsing>=2.1.0,<4",
-  "olefile>=0.46",
-  "easygui",
-  "colorclass",
-  "msoffcrypto-tool; platform_python_implementation!=\"PyPy\" or (python_version>=\"3\" and platform_system!=\"Windows\" and platform_system!=\"Darwin\")",
-  "pcodedmp>=1.2.5"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "8ae664a20dfc3fbf45c1022d2f8a2d9c403f0785",
-  "ed936e16b06fb5ad9008efe3663fc444a522ed6b",
-  "989984d97fbc3d98fc26b357a8d0a11dcd135934",
-  "ee1834c60b1b945302c206a590141f8eb6eae524",
-  "86e216671b8e5d5fbc712734e294f62d950832c1"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "oletools - python tools to analyze MS OLE2 files (Structured Storage, Compound File Binary Format) and MS Office documents, for malware analysis, forensics and debugging. - decalage2/oletools",
  "validation": {
-  "id": "github.com/decalage2/oletools",
-  "checked_at": "2026-12-07T05:32:57Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/decalage2/oletools",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "ec10260989dbc48b9109e3d05d22beee19cf2333",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/decalage2/oletools",
-  "name": "oletools",
-  "original_url": "https://github.com/decalage2/oletools",
-  "canonical_url": "https://github.com/decalage2/oletools",
-  "owner": "decalage2",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:32:57Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "master",
-  "pinned_commit": "ec10260989dbc48b9109e3d05d22beee19cf2333",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 6.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "ec10260989dbc48b9109e3d05d22beee19cf2333",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/decalage2/oletools.git",
+  "store_size_mb": 6.6,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [
+     ".gitattributes"
+    ],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": [
+    ".gitattributes"
+   ],
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

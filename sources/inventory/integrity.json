@@ -1,0 +1,104 @@
+{
+ "snapshot_id": "7f24e9ccec646ce0",
+ "generated_at": "2026-12-08T05:24:12Z",
+ "source_index_sha256": "07abc456f64641d67320d2d49ce1a62fa65faf1a1d4dbe390d66f5fedd2192c5",
+ "validation_sha256": "d5e0ea96829941478b109e78f624b3c566cddb77de1bf1d89ab76624bd955001",
+ "registry_sha256": "9ded953ce11a844beaafecf90e8e8170b060a713baf350105c5633825127504f",
+ "repo_descriptions_sha256": "cf2ea5e07d028491918ef608ba6819c0aa04b5aa77f1123bb481b8ab424eb17c",
+ "taxonomy_sha256": "f919cc4eb777216b990ae69e670c66ab07fcc85aa148ea60910674d5263e35fd",
+ "source_identity_sha256": "08c6d0ac0046f01efc1da387394747eff335e9cfc93581c14d8338e548bcdd8f",
+ "checks": {
+  "index_records": 1067,
+  "inventory_records": 1067,
+  "catalog_records": 1067,
+  "csv_rows": 1067,
+  "per_project_files_expected": 1067,
+  "legacy_project_files": 11,
+  "validation_records_current": 1067,
+  "legacy_registry_records": 11
+ },
+ "import_state_counts": {
+  "dependencies_analyzed": 345,
+  "discovered": 472,
+  "lfs_unverified": 2,
+  "needs_review": 234,
+  "partial_submodules": 3,
+  "rejected": 11
+ },
+ "source_partition": {
+  "git_active": 1027,
+  "git_archived": 19,
+  "not_a_git_repository": 15,
+  "unavailable": 6,
+  "unclassified": 0,
+  "git_reachable": 1046
+ },
+ "mirror_integrity": {
+  "by_status": {
+   "not_rechecked": 375
+  }
+ },
+ "lfs": {
+  "use": {
+   "no": 17,
+   "unknown": 1045,
+   "yes": 5
+  },
+  "detection_scope": {
+   "full_tree_api_scan": 353,
+   "full_tree_git_check_attr": 22,
+   "not_checked": 692
+  }
+ },
+ "license_status_counts": {
+  "needs_review": 15,
+  "no_license_file": 77,
+  "restricted": 6,
+  "unknown": 6,
+  "unrecognized": 30,
+  "verified": 933
+ },
+ "identity": {
+  "legacy_ids": 11,
+  "confirmed": 4,
+  "pending_review": 7,
+  "by_relationship_type": {
+   "community_fork": 2,
+   "host_migration": 1,
+   "official_successor": 1,
+   "renamed": 2,
+   "similar_alternative": 2,
+   "transferred": 1,
+   "upstream_relocated": 2
+  }
+ },
+ "mirrors_recorded": 375,
+ "mirrors_present_in_repo": 0,
+ "ready_external": 0,
+ "assertions": {
+  "all_current_ids_validated": true,
+  "inventory_matches_index": true,
+  "csv_matches_index": true,
+  "state_counts_sum_matches": true,
+  "partition_matches_index": true,
+  "git_reachable_plus_non_git_plus_unavailable_matches": true,
+  "license_status_counts_match": true,
+  "no_unverified_no_lfs_claim": true,
+  "legacy_identity_rows_complete": true,
+  "no_partial_project_claims_completion": true,
+  "no_ready_without_adapter": true
+ },
+ "legacy_ids": [
+  "github.com/aff4/afflib",
+  "github.com/bitdefender/drakvuf",
+  "github.com/darthnull/iosbackup",
+  "github.com/freedesktop/poppler",
+  "github.com/greatexpectations/great_expectations",
+  "github.com/keydet89/regripper",
+  "github.com/lgandx/coercer",
+  "github.com/nickelc/android-platform-tools",
+  "github.com/onvif/onvif-device-manager",
+  "github.com/quarkslab/quarklysis",
+  "github.com/shinobi-systems/shinobi"
+ ]
+}

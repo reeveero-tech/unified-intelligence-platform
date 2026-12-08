@@ -1,221 +1,64 @@
 {
  "id": "github.com/gitleaks/gitleaks",
  "name": "Gitleaks",
- "original_url": "https://github.com/gitleaks/gitleaks",
- "owner": "gitleaks",
- "repo": "gitleaks",
+ "canonical_url": "https://github.com/gitleaks/gitleaks",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:42Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:44Z",
-   "note": "mirror 10.6 MB, 191 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:45Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:45Z",
-   "note": "ecosystems=['c_cpp', 'container', 'go'] hooks=1 secrets=19"
-  }
- ],
- "canonical_url": "https://github.com/gitleaks/gitleaks",
- "pinned_commit": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/gitleaks/gitleaks.git",
- "store_size_mb": 10.6,
- "tags": 191,
- "integrity": "ok",
- "file_count": 454,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "go": [
-   "go.mod"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "go"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "cmd/generate/config/rules/aws.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "config/config_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "detect/detect_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "detect/reader_test.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/archives/files/api.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/archives/files/main.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/config/valid/allowlist_rule_regex.toml"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/expected/git/small-branch-foo.txt"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/expected/git/small.txt"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/repos/nogit/api.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/repos/nogit/main.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/repos/small/api/ignoreCommit.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/repos/small/api/ignoreGlobal.go"
-   },
-   {
-    "rule": "aws_access_key",
-    "file": "testdata/repos/staged/api/api.go"
-   },
-   {
-    "rule": "github_token",
-    "file": "cmd/generate/config/rules/github.go"
-   },
-   {
-    "rule": "slack_token",
-    "file": "cmd/generate/config/rules/slack.go"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "cmd/generate/config/rules/gcp.go"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "config/gitleaks.toml"
-   },
-   {
-    "rule": "openai_key",
-    "file": "cmd/generate/config/rules/curl.go"
-   }
-  ]
- },
- "root_commits": [
-  "e1a58935ea88621adee8caac3567f1a3e5ee455d"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "osint",
-  "defensive_monitoring"
- ],
+ "description": "Find secrets with Gitleaks 🔑. Contribute to gitleaks/gitleaks development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/gitleaks/gitleaks",
-  "checked_at": "2026-12-07T05:32:59Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/gitleaks/gitleaks",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/gitleaks/gitleaks",
-  "name": "Gitleaks",
-  "original_url": "https://github.com/gitleaks/gitleaks",
-  "canonical_url": "https://github.com/gitleaks/gitleaks",
-  "owner": "gitleaks",
-  "host": "github.com",
-  "categories": [
-   "osint",
-   "defensive_monitoring"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:59Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "go"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,go",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/gitleaks/gitleaks.git",
   "store_size_mb": 10.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 19,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

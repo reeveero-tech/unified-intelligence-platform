@@ -1,145 +1,64 @@
 {
  "id": "github.com/archivebox/archivebox",
  "name": "ArchiveBox",
- "original_url": "https://github.com/ArchiveBox/ArchiveBox",
- "owner": "ArchiveBox",
- "repo": "ArchiveBox",
+ "canonical_url": "https://github.com/archivebox/archivebox",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:39:59Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:40:05Z",
-   "note": "mirror 205.7 MB, 2757 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:40:06Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:40:06Z",
-   "note": "ecosystems=['c_cpp', 'container', 'node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/ArchiveBox/ArchiveBox",
- "pinned_commit": "ae48ca9a2fdede3fba34a6463c030bbe98882b7e",
- "default_branch": "dev",
- "store_path": "collection/_store/github.com/ArchiveBox/ArchiveBox.git",
- "store_size_mb": 205.7,
- "tags": 2757,
- "integrity": "ok",
- "file_count": 1748,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile",
-   "bin/live/Dockerfile",
-   "bin/live/compose.yaml",
-   "docker-compose.yml"
-  ],
-  "node": [
-   "bin/live/package-lock.json",
-   "bin/live/package.json",
-   "etc/package.json"
-  ],
-  "c_cpp": [
-   "docs/Makefile"
-  ],
-  "python": [
-   "docs/requirements.txt",
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "caa680a26f4a7ccaac13465e8ab7d407e524dfb8",
-  "61f6f02b59098212112ea008a5158f61941a7cf0"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "web_archiving"
- ],
+ "description": "🗃 Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more... - ArchiveBox/ArchiveBox",
  "validation": {
-  "id": "github.com/archivebox/archivebox",
-  "checked_at": "2026-12-07T05:32:52Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/ArchiveBox/ArchiveBox",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "dev",
   "head_commit": "ae48ca9a2fdede3fba34a6463c030bbe98882b7e",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/archivebox/archivebox",
-  "name": "ArchiveBox",
-  "original_url": "https://github.com/ArchiveBox/ArchiveBox",
-  "canonical_url": "https://github.com/ArchiveBox/ArchiveBox",
-  "owner": "ArchiveBox",
-  "host": "github.com",
-  "categories": [
-   "web_archiving"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:32:52Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "dev",
-  "pinned_commit": "ae48ca9a2fdede3fba34a6463c030bbe98882b7e",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 205.7,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "ae48ca9a2fdede3fba34a6463c030bbe98882b7e",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/ArchiveBox/ArchiveBox.git",
+  "store_size_mb": 205.7,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

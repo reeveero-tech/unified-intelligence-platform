@@ -1,90 +1,63 @@
 {
  "id": "github.com/jupyterlab/jupyterlab",
  "name": "JupyterLab",
- "original_url": "https://github.com/jupyterlab/jupyterlab",
- "owner": "jupyterlab",
- "repo": "jupyterlab",
+ "canonical_url": "https://github.com/jupyterlab/jupyterlab",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 321741,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:07Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:46:07Z",
-   "note": "repository ~314 MB exceeds this host's per-repo cap 300 MB; deferred"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:47:35Z",
-   "note": "repository ~314 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/jupyterlab/jupyterlab",
- "pinned_commit": "a02b38e0bf5c1cf18c3f1c634018c50a05436959",
- "default_branch": "main",
- "categories": [
-  "data_platform"
- ],
+ "description": "JupyterLab computational environment. Contribute to jupyterlab/jupyterlab development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/jupyterlab/jupyterlab",
-  "checked_at": "2026-12-07T05:33:02Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/jupyterlab/jupyterlab",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "a02b38e0bf5c1cf18c3f1c634018c50a05436959",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/jupyterlab/jupyterlab",
-  "name": "JupyterLab",
-  "original_url": "https://github.com/jupyterlab/jupyterlab",
-  "canonical_url": "https://github.com/jupyterlab/jupyterlab",
-  "owner": "jupyterlab",
-  "host": "github.com",
-  "categories": [
-   "data_platform"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:33:02Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
+  "license_spdx": [
+   "BSD-2-Clause"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "a02b38e0bf5c1cf18c3f1c634018c50a05436959",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~314 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,141 +1,64 @@
 {
  "id": "github.com/proxzima/darkspider",
  "name": "DarkSpider",
- "original_url": "https://github.com/PROxZIMA/DarkSpider",
- "owner": "PROxZIMA",
- "repo": "DarkSpider",
+ "canonical_url": "https://github.com/proxzima/darkspider",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:59:34Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:59:35Z",
-   "note": "mirror 8.6 MB, 3 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:59:35Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:59:35Z",
-   "note": "ecosystems=['python', 'ruby'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/PROxZIMA/DarkSpider",
- "pinned_commit": "44835a0d4b5dece9f2be556feecbf3d8c04704b5",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/PROxZIMA/DarkSpider.git",
- "store_size_mb": 8.6,
- "tags": 3,
- "integrity": "ok",
- "file_count": 57,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "ruby": [
-   "docs/Gemfile"
-  ],
-  "python": [
-   "requirements.txt"
-  ]
- },
- "ecosystems": [
-  "python",
-  "ruby"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "beautifulsoup4>=4.11.1",
-  "Gooey>=1.0.8.1",
-  "matplotlib>=3.6.1",
-  "networkx>=2.8.8",
-  "psutil>=5.9.2",
-  "requests>=2.25.1",
-  "seaborn>=0.11.1",
-  "yara-python>=4.2.0",
-  "lxml>=4.9.1"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "6bddca9518c0672d2f3468af46e001c03c3a1bcb"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "web_intel",
-  "darkweb_tor"
- ],
+ "description": "Anatomy and Visualization of the Network structure of the Dark web using multi-threaded crawler - PROxZIMA/DarkSpider",
  "validation": {
-  "id": "github.com/proxzima/darkspider",
-  "checked_at": "2026-12-07T05:33:10Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/PROxZIMA/DarkSpider",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "44835a0d4b5dece9f2be556feecbf3d8c04704b5",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/proxzima/darkspider",
-  "name": "DarkSpider",
-  "original_url": "https://github.com/PROxZIMA/DarkSpider",
-  "canonical_url": "https://github.com/PROxZIMA/DarkSpider",
-  "owner": "PROxZIMA",
-  "host": "github.com",
-  "categories": [
-   "web_intel",
-   "darkweb_tor"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:10Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python",
-   "ruby"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "44835a0d4b5dece9f2be556feecbf3d8c04704b5",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python,ruby",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 8.6,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "44835a0d4b5dece9f2be556feecbf3d8c04704b5",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/PROxZIMA/DarkSpider.git",
+  "store_size_mb": 8.6,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

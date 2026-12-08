@@ -1,150 +1,64 @@
 {
  "id": "github.com/angr/angr",
  "name": "angr",
- "original_url": "https://github.com/angr/angr",
- "owner": "angr",
- "repo": "angr",
+ "canonical_url": "https://github.com/angr/angr",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:37:39Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:37:56Z",
-   "note": "mirror 277.2 MB, 307 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:37:57Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:37:57Z",
-   "note": "ecosystems=['c_cpp', 'python', 'rust'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/angr/angr",
- "pinned_commit": "01169ed6d262cf45432464611bd08bcc1361593a",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/angr/angr.git",
- "store_size_mb": 277.2,
- "tags": 307,
- "integrity": "ok",
- "file_count": 2358,
- "legal_files": [
-  "COPYRIGHT",
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "rust": [
-   "Cargo.toml",
-   "native/angr/Cargo.toml",
-   "native/clarirs-core/Cargo.toml",
-   "native/clarirs-num/Cargo.toml",
-   "native/clarirs-vsa/Cargo.toml",
-   "native/clarirs-z3/Cargo.toml"
-  ],
-  "c_cpp": [
-   "docs/Makefile",
-   "native/unicornlib/CMakeLists.txt",
-   "native/unicornlib/Makefile"
-  ],
-  "python": [
-   "pyproject.toml",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python",
-  "rust"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "61b025b895e47041e9c8e5f109be7caf8afb1952",
-  "238dcf27299687419b8b95f39d38c69fd03635ac",
-  "1946ee395c7ff6ba5e4117390c6120abac633626",
-  "73b83c9717f86a8f4a7e91eb6e57ea84ae43933b",
-  "727fb019afef81a18eba1e7d9d2e142347a67710"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "A powerful and user-friendly binary analysis platform! - angr/angr",
  "validation": {
-  "id": "github.com/angr/angr",
-  "checked_at": "2026-12-07T05:32:51Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/angr/angr",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "01169ed6d262cf45432464611bd08bcc1361593a",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/angr/angr",
-  "name": "angr",
-  "original_url": "https://github.com/angr/angr",
-  "canonical_url": "https://github.com/angr/angr",
-  "owner": "angr",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:32:51Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python",
-   "rust"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "master",
-  "pinned_commit": "01169ed6d262cf45432464611bd08bcc1361593a",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python,rust",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 277.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "01169ed6d262cf45432464611bd08bcc1361593a",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/angr/angr.git",
+  "store_size_mb": 277.2,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

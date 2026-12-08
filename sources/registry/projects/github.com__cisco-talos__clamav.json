@@ -1,163 +1,68 @@
 {
  "id": "github.com/cisco-talos/clamav",
  "name": "ClamAV",
- "original_url": "https://github.com/Cisco-Talos/clamav",
- "owner": "Cisco-Talos",
- "repo": "clamav",
+ "canonical_url": "https://github.com/cisco-talos/clamav",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:42:40Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:43:08Z",
-   "note": "mirror 207.3 MB, 252 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:43:08Z",
-   "note": "GPL-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:43:08Z",
-   "note": "ecosystems=['c_cpp', 'container', 'rust'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/Cisco-Talos/clamav",
- "pinned_commit": "cad7b18a3e6505195fe08db1412449a18fc9f012",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/Cisco-Talos/clamav.git",
- "store_size_mb": 207.3,
- "tags": 252,
- "integrity": "ok",
- "file_count": 1480,
- "legal_files": [
-  "COPYING.txt"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   ".devcontainer/clamav-almalinux/Dockerfile",
-   ".devcontainer/clamav-debian/Dockerfile"
-  ],
-  "c_cpp": [
-   "CMakeLists.txt",
-   "certs/CMakeLists.txt",
-   "clamav-milter/CMakeLists.txt",
-   "clambc/CMakeLists.txt",
-   "clamconf/CMakeLists.txt",
-   "clamd/CMakeLists.txt",
-   "clamdscan/CMakeLists.txt",
-   "clamdtop/CMakeLists.txt",
-   "clamonacc/CMakeLists.txt",
-   "clamscan/CMakeLists.txt",
-   "clamsubmit/CMakeLists.txt",
-   "common/CMakeLists.txt",
-   "docs/CMakeLists.txt",
-   "etc/CMakeLists.txt",
-   "freshclam/CMakeLists.txt",
-   "fuzz/CMakeLists.txt",
-   "libclamav/CMakeLists.txt",
-   "libclamav_rust/CMakeLists.txt",
-   "libclammspack/CMakeLists.txt",
-   "libclammspack/configure.ac",
-   "libclammspack/doc/Makefile",
-   "libclamunrar/CMakeLists.txt",
-   "libclamunrar_iface/CMakeLists.txt",
-   "libfreshclam/CMakeLists.txt",
-   "sigtool/CMakeLists.txt",
-   "unit_tests/CMakeLists.txt",
-   "unit_tests/input/CMakeLists.txt",
-   "win32/compat/CMakeLists.txt",
-   "win32/conf_examples/CMakeLists.txt"
-  ],
-  "rust": [
-   "Cargo.toml",
-   "libclamav_rust/Cargo.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "rust"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "a653bedca34350f083610a8e1ba86a0368e61321"
- ],
- "license_spdx": [
-  "GPL-2.0"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "ClamAV - Documentation is here: https://docs.clamav.net - Cisco-Talos/clamav",
  "validation": {
-  "id": "github.com/cisco-talos/clamav",
-  "checked_at": "2026-12-07T05:32:55Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/Cisco-Talos/clamav",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "cad7b18a3e6505195fe08db1412449a18fc9f012",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING.txt",
-    "spdx": "GPL-2.0"
-   }
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/cisco-talos/clamav",
-  "name": "ClamAV",
-  "original_url": "https://github.com/Cisco-Talos/clamav",
-  "canonical_url": "https://github.com/Cisco-Talos/clamav",
-  "owner": "Cisco-Talos",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "GPL-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:55Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "rust"
+  "license_spdx": [
+   "GPL-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "cad7b18a3e6505195fe08db1412449a18fc9f012",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,rust",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 207.3,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "cad7b18a3e6505195fe08db1412449a18fc9f012",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/Cisco-Talos/clamav.git",
+  "store_size_mb": 207.3,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [
+     ".gitattributes"
+    ],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": [
+    ".gitattributes"
+   ],
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

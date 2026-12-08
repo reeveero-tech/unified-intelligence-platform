@@ -1,144 +1,66 @@
 {
  "id": "github.com/rustscan/rustscan",
  "name": "RustScan",
- "original_url": "https://github.com/RustScan/RustScan",
- "owner": "RustScan",
- "repo": "RustScan",
+ "canonical_url": "https://github.com/rustscan/rustscan",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:57Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:00:58Z",
-   "note": "mirror 17.8 MB, 25 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T06:00:58Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T06:00:58Z",
-   "note": "ecosystems=['c_cpp', 'rust'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/bee-san/RustScan",
- "pinned_commit": "b46f982b9ba5cee8feb79cfca2208f1809f31fd8",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/bee-san/RustScan.git",
- "store_size_mb": 17.8,
- "tags": 25,
- "integrity": "ok",
- "file_count": 77,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [
-  {
-   "path": "src/rustscan_scripting_engine",
-   "url": "https://github.com/RustScan/rustscan_scripting_engine",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "rust": [
-   "Cargo.toml"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "rust"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "79ef242154f974de4ef5f1f2ea5f905057d2b426"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "categories": [
-  "network_infra"
- ],
+ "description": "🤖 The Modern Port Scanner 🤖. Contribute to bee-san/RustScan development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/rustscan/rustscan",
-  "checked_at": "2026-12-07T05:33:12Z",
-  "issues": [
-   "repository moved/renamed to github.com/bee-san/RustScan"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "renamed_to": "github.com/bee-san/RustScan",
-  "resolved_url": "https://github.com/bee-san/RustScan",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "b46f982b9ba5cee8feb79cfca2208f1809f31fd8",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/rustscan/rustscan",
-  "name": "RustScan",
-  "original_url": "https://github.com/RustScan/RustScan",
-  "canonical_url": "https://github.com/bee-san/RustScan",
-  "owner": "RustScan",
-  "host": "github.com",
-  "categories": [
-   "network_infra"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:12Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "rust"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
-  "pinned_commit": "b46f982b9ba5cee8feb79cfca2208f1809f31fd8",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,rust",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 17.8,
-  "submodules": 1,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": [
    "repository moved/renamed to github.com/bee-san/RustScan"
   ]
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "b46f982b9ba5cee8feb79cfca2208f1809f31fd8",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/bee-san/RustScan.git",
+  "store_size_mb": 17.8,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 1,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

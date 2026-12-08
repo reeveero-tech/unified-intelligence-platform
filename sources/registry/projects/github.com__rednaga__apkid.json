@@ -1,133 +1,66 @@
 {
  "id": "github.com/rednaga/apkid",
  "name": "APKiD",
- "original_url": "https://github.com/rednaga/APKiD",
- "owner": "rednaga",
- "repo": "APKiD",
+ "canonical_url": "https://github.com/rednaga/apkid",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:22Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:00:23Z",
-   "note": "mirror 11.5 MB, 13 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:00:23Z",
-   "note": "license status no_license_file: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:00:23Z",
-   "note": "ecosystems=['container', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/rednaga/APKiD",
- "pinned_commit": "06fbe4f781814fd98bcee5857bef07362d0dbf14",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/rednaga/APKiD.git",
- "store_size_mb": 11.5,
- "tags": 13,
- "integrity": "ok",
- "file_count": 50,
- "legal_files": [
-  "AUTHORS.txt",
-  "LICENSE.COMMERCIAL",
-  "LICENSE.GPL"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "python": [
-   "setup.cfg",
-   "setup.py"
-  ]
- },
- "ecosystems": [
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "setup.py"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "bb202ddbbaac2779b0080865a997b152540d8f30"
- ],
- "license_spdx": [],
- "review_reasons": [
-  "license: no_license_file"
- ],
- "categories": [
-  "mobile_devices"
- ],
+ "description": "Android Application Identifier for Packers, Protectors, Obfuscators and Oddities - PEiD for Android - rednaga/APKiD",
  "validation": {
-  "id": "github.com/rednaga/apkid",
-  "checked_at": "2026-12-07T05:33:11Z",
-  "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/rednaga/APKiD",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "06fbe4f781814fd98bcee5857bef07362d0dbf14",
-  "repo_status": "active",
-  "license_files": [],
-  "license_spdx": [],
-  "license_status": "no_license_file"
- },
- "summary": {
-  "id": "github.com/rednaga/apkid",
-  "name": "APKiD",
-  "original_url": "https://github.com/rednaga/APKiD",
-  "canonical_url": "https://github.com/rednaga/APKiD",
-  "owner": "rednaga",
-  "host": "github.com",
-  "categories": [
-   "mobile_devices"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:33:11Z",
   "license_status": "no_license_file",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "python"
+  "license_spdx": [
+   "NOASSERTION"
   ],
-  "default_branch": "master",
-  "pinned_commit": "06fbe4f781814fd98bcee5857bef07362d0dbf14",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 11.5,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "setup.py"
-  ],
-  "secret_hits": 0,
   "issues": [
-   "no LICENSE/COPYING file at repository root: NOT confirmed open source",
-   "license: no_license_file",
-   "ecosystems=['container', 'python'] hooks=1 secrets=0"
+   "no LICENSE/COPYING file at repository root: NOT confirmed open source"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "06fbe4f781814fd98bcee5857bef07362d0dbf14",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/rednaga/APKiD.git",
+  "store_size_mb": 11.5,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

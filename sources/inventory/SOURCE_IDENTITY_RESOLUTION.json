@@ -1,0 +1,160 @@
+{
+ "snapshot": {
+  "snapshot_id": "7f24e9ccec646ce0",
+  "generated_at": "2026-12-08T05:24:12Z",
+  "source_index_sha256": "07abc456f64641d67320d2d49ce1a62fa65faf1a1d4dbe390d66f5fedd2192c5",
+  "validation_sha256": "d5e0ea96829941478b109e78f624b3c566cddb77de1bf1d89ab76624bd955001",
+  "registry_sha256": "9ded953ce11a844beaafecf90e8e8170b060a713baf350105c5633825127504f",
+  "repo_descriptions_sha256": "cf2ea5e07d028491918ef608ba6819c0aa04b5aa77f1123bb481b8ab424eb17c",
+  "taxonomy_sha256": "f919cc4eb777216b990ae69e670c66ab07fcc85aa148ea60910674d5263e35fd",
+  "source_identity_sha256": "08c6d0ac0046f01efc1da387394747eff335e9cfc93581c14d8338e548bcdd8f"
+ },
+ "legacy_records": [
+  {
+   "original_id": "github.com/aff4/afflib",
+   "canonical_project_id": "github.com/simsong/afflibv3",
+   "relationship_type": "official_successor",
+   "identity_confidence": "medium",
+   "evidence": "original org path returns 404; AFFLIBv3 is the AFFLIB codebase published by its author (simsong). Not proven by a redirect.",
+   "action_required": "confirm that AFFLIBv3 is the intended upstream before use",
+   "reviewer": "uip-agent",
+   "reviewed_at": "2026-12-08",
+   "status": "pending_review",
+   "counts_as_current_project": false
+  },
+  {
+   "original_id": "github.com/bitdefender/drakvuf",
+   "canonical_project_id": "github.com/tklengyel/drakvuf",
+   "relationship_type": "upstream_relocated",
+   "identity_confidence": "medium",
+   "evidence": "bitdefender path 404; DRAKVUF upstream is tklengyel/drakvuf (original author org). No redirect evidence.",
+   "action_required": "confirm ownership of the current upstream",
+   "reviewer": "uip-agent",
+   "reviewed_at": "2026-12-08",
+   "status": "pending_review",
+   "counts_as_current_project": false
+  },
+  {
+   "original_id": "github.com/darthnull/iosbackup",
+   "canonical_project_id": "github.com/agordon/ios_backup_decode",
+   "relationship_type": "similar_alternative",
+   "identity_confidence": "low",
+   "evidence": "original 404. iOS_backup_decode is a different tool with a similar purpose; identity NOT established.",
+   "action_required": "do not count as the same project; keep as separate alternative",
+   "reviewer": "uip-agent",
+   "reviewed_at": "2026-12-08",
+   "status": "pending_review",
+   "counts_as_current_project": false
+  },
+  {
+   "original_id": "github.com/freedesktop/poppler",
+   "canonical_project_id": "gitlab.freedesktop.org/poppler/poppler",
+   "relationship_type": "host_migration",
+   "identity_confidence": "high",
+   "evidence": "official Poppler repository is hosted on freedesktop GitLab; the github.com mirror path does not exist.",
+   "action_required": "none",
+   "reviewer": "uip-agent",
+   "reviewed_at": "2026-12-08",
+   "status": "confirmed",
+   "counts_as_current_project": false
+  },
+  {
+   "original_id": "github.com/greatexpectations/great_expectations",
+   "canonical_project_id": "github.com/fivetran/great_expectations",
+   "relationship_type": "transferred",
+   "identity_confidence": "high",
+   "evidence": "HTTP redirect from the old owner to fivetran/great_expectations observed during validation.",
+   "action_required": "none",
+   "reviewer": "uip-agent",
+   "reviewed_at": "2026-12-08",
+   "status": "confirmed",
+   "counts_as_current_project": false
+  },
+  {
+   "original_id": "github.com/keydet89/regripper",
+   "canonical_project_id": "github.com/keydet89/regripper3.0",
+   "relationship_type": "renamed",
+   "identity_confidence": "high",
+   "evidence": "same owner (keydet89); RegRipper3.0 is the current repository name; old path 404.",
+   "action_required": "none",
+   "reviewer": "uip-agent",
+   "reviewed_at": "2026-12-08",
+   "status": "confirmed",
+   "counts_as_current_project": false
+  },
+  {
+   "original_id": "github.com/lgandx/coercer",
+   "canonical_project_id": "github.com/p0dalirius/coercer",
+   "relationship_type": "upstream_relocated",
+   "identity_confidence": "medium",
+   "evidence": "lgandx path 404; Coercer is published and maintained at p0dalirius/coercer. No redirect evidence captured.",
+   "action_required": "confirm which fork is authoritative",
+   "reviewer": "uip-agent",
+   "reviewed_at": "2026-12-08",
+   "status": "pending_review",
+   "counts_as_current_project": false
+  },
+  {
+   "original_id": "github.com/nickelc/android-platform-tools",
+   "canonical_project_id": "github.com/jamie-sherriff/android-platform-tools",
+   "relationship_type": "community_fork",
+   "identity_confidence": "low",
+   "evidence": "original 404. Replacement is an unverified third-party repo; identity NOT established.",
+   "action_required": "treat as replacement only",
+   "reviewer": " do not claim it is the original",
+   "reviewed_at": "uip-agent",
+   "status": "pending_review",
+   "counts_as_current_project": false
+  },
+  {
+   "original_id": "github.com/onvif/onvif-device-manager",
+   "canonical_project_id": "github.com/quedale/onvifdevicemanager",
+   "relationship_type": "community_fork",
+   "identity_confidence": "low",
+   "evidence": "upstream is distributed outside GitHub (SourceForge); the replacement is a community fork.",
+   "action_required": "prefer the vendor distribution for archival",
+   "reviewer": "uip-agent",
+   "reviewed_at": "2026-12-08",
+   "status": "pending_review",
+   "counts_as_current_project": false
+  },
+  {
+   "original_id": "github.com/quarkslab/quarklysis",
+   "canonical_project_id": "github.com/cryptax/droidlysis",
+   "relationship_type": "similar_alternative",
+   "identity_confidence": "low",
+   "evidence": "different project and author; DroidLysis is an alternative, NOT a renamed QuarkLysis.",
+   "action_required": "do not merge identities",
+   "reviewer": "uip-agent",
+   "reviewed_at": "2026-12-08",
+   "status": "pending_review",
+   "counts_as_current_project": false
+  },
+  {
+   "original_id": "github.com/shinobi-systems/shinobi",
+   "canonical_project_id": "github.com/shinobicctv/shinobi",
+   "relationship_type": "renamed",
+   "identity_confidence": "high",
+   "evidence": "Shinobi-Systems path 404; current repository lives under the ShinobiCCTV organisation.",
+   "action_required": "none",
+   "reviewer": "uip-agent",
+   "reviewed_at": "2026-12-08",
+   "status": "confirmed",
+   "counts_as_current_project": false
+  }
+ ],
+ "counts": {
+  "legacy_ids": 11,
+  "confirmed": 4,
+  "pending_review": 7,
+  "by_relationship_type": {
+   "community_fork": 2,
+   "host_migration": 1,
+   "official_successor": 1,
+   "renamed": 2,
+   "similar_alternative": 2,
+   "transferred": 1,
+   "upstream_relocated": 2
+  }
+ }
+}

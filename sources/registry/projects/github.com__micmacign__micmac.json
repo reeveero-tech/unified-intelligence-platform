@@ -1,88 +1,65 @@
 {
  "id": "github.com/micmacign/micmac",
  "name": "MicMac",
- "original_url": "https://github.com/micmacIGN/micmac",
- "owner": "micmacIGN",
- "repo": "micmac",
+ "canonical_url": "https://github.com/micmacign/micmac",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 1233784,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:15Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:48:15Z",
-   "note": "repository ~1205 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/micmacIGN/micmac",
- "pinned_commit": "f8fe432101fb1852f8c4d8546504a5278f6ef57f",
- "default_branch": "master",
- "categories": [
-  "satellite_air"
- ],
+ "description": "Free open-source photogrammetry software tools. Contribute to micmacIGN/micmac development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/micmacign/micmac",
-  "checked_at": "2026-12-07T05:33:04Z",
-  "issues": [
-   "license file present but text not matched to a known SPDX license; manual review"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/micmacIGN/micmac",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "f8fe432101fb1852f8c4d8546504a5278f6ef57f",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.md",
-    "spdx": null
-   },
-   {
-    "file": "COPYING",
-    "spdx": null
-   }
-  ],
-  "license_spdx": [],
-  "license_status": "unrecognized"
- },
- "summary": {
-  "id": "github.com/micmacign/micmac",
-  "name": "MicMac",
-  "original_url": "https://github.com/micmacIGN/micmac",
-  "canonical_url": "https://github.com/micmacIGN/micmac",
-  "owner": "micmacIGN",
-  "host": "github.com",
-  "categories": [
-   "satellite_air"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:33:04Z",
   "license_status": "unrecognized",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
-  "pinned_commit": "f8fe432101fb1852f8c4d8546504a5278f6ef57f",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [
+   "NOASSERTION"
+  ],
   "issues": [
-   "license file present but text not matched to a known SPDX license; manual review",
-   "repository ~1205 MB exceeds this host's per-repo cap 300 MB; deferred"
+   "license file present but text not matched to a known SPDX license; manual review"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "f8fe432101fb1852f8c4d8546504a5278f6ef57f",
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

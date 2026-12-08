@@ -1,125 +1,64 @@
 {
  "id": "github.com/log2timeline/dfvfs",
  "name": "dfVFS",
- "original_url": "https://github.com/log2timeline/dfvfs",
- "owner": "log2timeline",
- "repo": "dfvfs",
+ "canonical_url": "https://github.com/log2timeline/dfvfs",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:57Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:47:04Z",
-   "note": "mirror 108.9 MB, 22 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:47:14Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:47:14Z",
-   "note": "ecosystems=['python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/log2timeline/dfvfs",
- "pinned_commit": "4699b0cb7b5804e4176530b88b66af2e12b5f07f",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/log2timeline/dfvfs.git",
- "store_size_mb": 108.9,
- "tags": 22,
- "integrity": "ok",
- "file_count": 776,
- "legal_files": [
-  "AUTHORS",
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "python": [
-   "docs/requirements.txt",
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "b8902b80badf4733e85ac4541871bec6c3700917"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "Digital Forensics Virtual File System (dfVFS). Contribute to log2timeline/dfvfs development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/log2timeline/dfvfs",
-  "checked_at": "2026-12-07T05:33:03Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/log2timeline/dfvfs",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "4699b0cb7b5804e4176530b88b66af2e12b5f07f",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/log2timeline/dfvfs",
-  "name": "dfVFS",
-  "original_url": "https://github.com/log2timeline/dfvfs",
-  "canonical_url": "https://github.com/log2timeline/dfvfs",
-  "owner": "log2timeline",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:03Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "4699b0cb7b5804e4176530b88b66af2e12b5f07f",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 108.9,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "4699b0cb7b5804e4176530b88b66af2e12b5f07f",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/log2timeline/dfvfs.git",
+  "store_size_mb": 108.9,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

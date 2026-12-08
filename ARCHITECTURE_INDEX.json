@@ -9,216 +9,8 @@
    "description": "Copy to .env and fill in. Never commit .env. There are deliberately no working defaults."
   },
   {
-   "path": ".git/COMMIT_EDITMSG",
-   "description": "Phase 3: source registry 600 -> 1067 verified, fix rate-limit false negatives"
-  },
-  {
-   "path": ".git/HEAD",
-   "description": "ref: refs/heads/main"
-  },
-  {
-   "path": ".git/config",
-   "description": "[core]"
-  },
-  {
-   "path": ".git/description",
-   "description": "Unnamed repository; edit this file 'description' to name the repository."
-  },
-  {
-   "path": ".git/hooks/applypatch-msg.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/commit-msg.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/fsmonitor-watchman.sample",
-   "description": "usr/bin/perl"
-  },
-  {
-   "path": ".git/hooks/post-update.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-applypatch.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-commit.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-merge-commit.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-push.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-rebase.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/pre-receive.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/prepare-commit-msg.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/push-to-checkout.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/sendemail-validate.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/hooks/update.sample",
-   "description": "bin/sh"
-  },
-  {
-   "path": ".git/index",
-   "description": "DIRC\u0000\u0000\u0000\u0002\u0000\u0000\u0005rk\u0017TT\u0016k\u0017TT\u0016\u0000\u0000 \u0000\u000e\"\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0003\u0000\u0000\u0000}\u001f\u0006PXh귓uJVxKM\u0000"
-  },
-  {
-   "path": ".git/info/exclude",
-   "description": "git ls-files --others --exclude-from=.git/info/exclude"
-  },
-  {
-   "path": ".git/logs/HEAD",
-   "description": "0000000000000000000000000000000000000000 7377af53ed538b5f7e8e96c477fa44d09c71cba2 genspark_dev <genspark_dev@genspark.ai> 1796691028 +0000\tclone: from https://g"
-  },
-  {
-   "path": ".git/logs/refs/heads/main",
-   "description": "0000000000000000000000000000000000000000 7377af53ed538b5f7e8e96c477fa44d09c71cba2 genspark_dev <genspark_dev@genspark.ai> 1796691028 +0000\tclone: from https://g"
-  },
-  {
-   "path": ".git/logs/refs/remotes/origin/HEAD",
-   "description": "0000000000000000000000000000000000000000 7377af53ed538b5f7e8e96c477fa44d09c71cba2 genspark_dev <genspark_dev@genspark.ai> 1796691028 +0000\tclone: from https://g"
-  },
-  {
-   "path": ".git/logs/refs/remotes/origin/main",
-   "description": "7377af53ed538b5f7e8e96c477fa44d09c71cba2 2a880c840fc7e102242f76cc63e3bb2be446019e genspark_dev <genspark_dev@genspark.ai> 1796691368 +0000\tupdate by push"
-  },
-  {
-   "path": ".git/objects/00/5e9fef7b1d16c701ba4f5eb7d3b3a5f1bc2efe",
-   "description": "x\u0001+)JMU063e040031QHI,.L/(JM.)+d(Ru\u0010e/y\u0014f"
-  },
-  {
-   "path": ".git/objects/01/df8bbe657f742cf35e15465647ab09a8419657",
-   "description": "x\u0001+)JMU065c040031Q\brutuMax]\u0017|\u0012qni\u0001\u0013\u0003 PKI`ْ>\\֏\u001b"
-  },
-  {
-   "path": ".git/objects/0b/b3857213c552b16832cce48f5451d163d9f3c7",
-   "description": "x\u0001՝Ks"
-  },
-  {
-   "path": ".git/objects/1d/cdc7f5e9221217e247b446c953dcd659eb2621",
-   "description": "x\u0001Ys\u0011"
-  },
-  {
-   "path": ".git/objects/21/237a178461b28733506b65063a5171e29208be",
-   "description": "x\u0001+)JMU40a040031QKON-L/Je\u0016vzDƫߗzU{)L+KH-Ie|ʹz\u001a1>3+\u0005SY\u00025uw5vݩ\u0013CU9\u00069{x:\u0006{Fe\u001517)ǎ\u0014\u001fdE/7Flz[qۏ}nv\u0018͡|\u0013S2NB9Pjy[ll~\trutu\u0005\u0019o\u0006W\u001fW.9Yq\t\u0013\u0003 PHJ\u0004\u0006S"
-  },
-  {
-   "path": ".git/objects/2a/880c840fc7e102242f76cc63e3bb2be446019e",
-   "description": "x\u0001TKs\"7\u0010Ι_G<\u0001J%1Ujs\u0012R\u000f("
-  },
-  {
-   "path": ".git/objects/33/27e088dc4667d92bc44ec95ceafd4785405c66",
-   "description": "x\u0001+)JMU00`040031Qp"
-  },
-  {
-   "path": ".git/objects/41/1e71b2f8449c9220e5eb87d19d64ab417e8d16",
-   "description": "x\u0001Un0\u0010E+,5\u0002_\u0013b<\u001fJPM *9s|g8?\u0016\u0007_~sA\u0003ZfQ^"
-  },
-  {
-   "path": ".git/objects/46/03aad429e9c628450113c850dfaad06b5d3c44",
-   "description": "x\u0001ԽYw\u001bG]M4\u0007JrTeY~-ww}o^Z1%&DaD>\u0018\b\t2$"
-  },
-  {
-   "path": ".git/objects/48/ae5ff2ec03039339de8c38b38a153bb45e0288",
-   "description": "x\u0001}˒Fӝ\u00147\u0002S}\u001bw"
-  },
-  {
-   "path": ".git/objects/63/bbc2dac950614d7c19506e0bcf27e07191d3d1",
-   "description": "x\u0001+)JMU020f040031Q(I-.OM/J-./(ʯ+djai;;^CV[_T\u0012_Y"
-  },
-  {
-   "path": ".git/objects/6c/b46bef5718daf8f7b02ae380bfe0e2fc2a8fde",
-   "description": "x\u0001+)JMU056g040031QH)-LN,I-*cvݶgmy&J&ݙI\u001aR\u0014\u0006(o3Ty5F,\"+w3K2JsSK\u0012S\u0012K\u0012!N~7no9\u0017\u0013ģ"
-  },
-  {
-   "path": ".git/objects/7b/60bff4b6da2d366d2dbf53a540dbc15dbb2543",
-   "description": "x\u0001+)JMU047d040031Q,.530-(JM.)MaX\u0017"
-  },
-  {
-   "path": ".git/objects/96/045af5905a8c99678d41f76cb08632629f03b8",
-   "description": "x\u0001\\n"
-  },
-  {
-   "path": ".git/objects/97/a3132c9870b58ac789373f6bcf08c6017f8063",
-   "description": "x\u0001Yn\u0015_A \\-?:;,$w7&\b\u001a%$EV\u0011ER\u000ff\u0000,\u0006f0H6\u0013ornQda[&Ϲ:u_\u001a'f"
-  },
-  {
-   "path": ".git/objects/9f/0e4d2702650d67e666890331fe0eb97ad0adcb",
-   "description": "x\u0001Zr۸\u0015o=\u0005ʝtFd'6ڪ\u0019ǫ$q"
-  },
-  {
-   "path": ".git/objects/bf/5f4d4f3391b26887f8b8644f7baff3e199073c",
-   "description": "x\u0001՝r#G}=OQ!=l\u0000/-)&-&dc\t4\b\u0014ɚ\u0006Q\u0018\u0014"
-  },
-  {
-   "path": ".git/objects/c6/5c6deda35a4be5bf99b2d2e792a7b23726b815",
-   "description": "x\u0001+)JMU07`040031Qp"
-  },
-  {
-   "path": ".git/objects/d1/2de3a6342a0b22a2b448171f38a9bb68cb2cee",
-   "description": "x\u0001}]S"
-  },
-  {
-   "path": ".git/objects/db/e162ece3dad332733e8362f1ca33339fccb735",
-   "description": "x\u0001ĽisH{?էs͆"
-  },
-  {
-   "path": ".git/objects/e2/3eb3e60fe92e4d62b9321dead0598b36e92bb6",
-   "description": "x\u0001+)JMU041b01\u0000\u0002Ĕ\"}R\u0006_6c\u0015+׎_7E\u0019%%E"
-  },
-  {
-   "path": ".git/objects/e3/1e3a555591516b55718e8290f91ba576de7b25",
-   "description": "x\u0001+)JMU041e040031QHK+I-.+dxA*u]{Z\u0003\u0013\u0003 P+IM/J,cT'[]w*_LT"
-  },
-  {
-   "path": ".git/objects/pack/pack-c6db07d2d84964302cff9bd2a567461b7a41a300.idx",
-   "description": "tOc\u0000\u0000\u0000\u0002\u0000\u0000\u0000"
-  },
-  {
-   "path": ".git/objects/pack/pack-c6db07d2d84964302cff9bd2a567461b7a41a300.pack",
-   "description": "PACK\u0000\u0000\u0000\u0002\u0000\u0000\u0007\u0015\u0015x[N0\u0014Yy9Ph\u0018\u0006LBi\u0007\u0002%Ad\u0016|7\u0017I\u0000UlaZ}]\u0003kYf\u0007[Z-s[6a\u00130(_u\u000e6nX\u0019t7v\u0018oV=d/ܖh="
-  },
-  {
-   "path": ".git/objects/pack/pack-c6db07d2d84964302cff9bd2a567461b7a41a300.rev",
-   "description": "RIDX\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\u0000\u0000\u0003\u0013\u0000\u0000\u0000\u0000\u0000\u0003q\u0000\u0000\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001$\u0000\u0000\u0005\u0000\u0000\u0004\u0000\u0000\u0006\u0000\u0000\u0004\u0000\u0000\u0000\u0005G\u0000\u0000\u0005C\u0000\u0000\u0004\u0000\u0000\u0005/\u0000\u0000\u0001\u0000\u0000\u0004\u0018\u0000\u0000\u00022\u0000\u0000\u0001\u0000\u0000\u0006\u0000\u0000\u0004\u0000\u0000\u0005\u0000\u0000\u0006\u0000\u0000\u0000\u0016\u0000\u0000\u0005\u0000\u0000\u0001\u0000\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000}\u0000\u0000\u0002\u0000\u0000\u0002 \u0000\u0000\u0005\u0000\u0000\u0001\u0000\u0000\u0003d\u0000\u0000\u0004\u0000\u0000\u0002&\u0000\u0000\u0000\u0013\u0000\u0000\u0005\u0000\u0000\u0003\u0004\u0000\u0000\u0003\u0000\u0000\u00026\u0000\u0000\u0002_\u0000\u0000\u0002"
-  },
-  {
-   "path": ".git/packed-refs",
-   "description": "pack-refs with: peeled fully-peeled sorted"
-  },
-  {
-   "path": ".git/refs/heads/main",
-   "description": "2a880c840fc7e102242f76cc63e3bb2be446019e"
-  },
-  {
-   "path": ".git/refs/remotes/origin/HEAD",
-   "description": "ref: refs/remotes/origin/main"
-  },
-  {
-   "path": ".git/refs/remotes/origin/main",
-   "description": "2a880c840fc7e102242f76cc63e3bb2be446019e"
+   "path": ".github/workflows/ci.yml",
+   "description": "name: ci"
   },
   {
    "path": ".gitignore",
@@ -235,6 +27,10 @@
   {
    "path": "Makefile",
    "description": "Developer shortcuts (see docs/implementation/PHASE_1_IMPLEMENTATION_REPORT.md)"
+  },
+  {
+   "path": "NEXT_PHASE_DECISION.md",
+   "description": "NEXT_PHASE_DECISION — after P0 baseline reconciliation (2026-12-08)"
   },
   {
    "path": "README.md",
@@ -478,7 +274,7 @@
   },
   {
    "path": "backend/app/monitoring/service_health.py",
-   "description": "Redis reachable, consumer group present, worker heartbeats (uip:workers:* keys with TTL) reported."
+   "description": "health = the API process is alive."
   },
   {
    "path": "backend/app/monitoring/system_notifications.py",
@@ -809,6 +605,10 @@
    "description": "Backend package definition (Python >=3.12, FastAPI). Installed in the image with `pip install .`."
   },
   {
+   "path": "ci/README.md",
+   "description": "CI"
+  },
+  {
    "path": "ci/github-actions-ci.yml",
    "description": "name: ci"
   },
@@ -1033,6 +833,10 @@
    "description": "Orchestration Design"
   },
   {
+   "path": "docs/architecture/READINESS_CONTRACT.md",
+   "description": "health and /ready — what each one proves"
+  },
+  {
    "path": "docs/architecture/SECURITY_DESIGN.md",
    "description": "Security Design"
   },
@@ -1057,8 +861,16 @@
    "description": "مراجعة مستقلة لآخر نسخة من Unified Intelligence Platform"
   },
   {
+   "path": "docs/audit/P0_REVIEW_FOLLOWUP_2026-12-08.md",
+   "description": "P0 review follow-up — data honesty, submodules, LFS, file map, readiness"
+  },
+  {
    "path": "docs/audit/PHASE_3_SOURCE_REGISTRY_AUDIT_2026-12-08.md",
    "description": "تدقيق سجل المصادر — المرحلة 3 (2026-12-08)"
+  },
+  {
+   "path": "docs/audit/STAGE0_REMEDIATION_2026-12-08.md",
+   "description": "Stage 0 remediation — review `audit/p0-baseline-reconciliation`"
   },
   {
    "path": "docs/implementation/PHASE_1_IMPLEMENTATION_REPORT.md",
@@ -1262,7 +1074,7 @@
   },
   {
    "path": "scripts/import_report.py",
-   "description": "results and import registry. Outputs:"
+   "description": "The previous version built its counters from the import REGISTRY (1,078 records, including legacy ids that are no"
   },
   {
    "path": "scripts/import_tool.py",
@@ -1271,6 +1083,10 @@
   {
    "path": "scripts/index_sources.py",
    "description": "normalizes URLs to a canonical key (host/owner/repo, lowercase, no .git / trailing slash / tree paths),"
+  },
+  {
+   "path": "scripts/reconcile_inventory.py",
+   "description": "`sources/index/source_index.json` + `validation.jsonl` + `registry.json` + `repo_descriptions.json`,"
   },
   {
    "path": "scripts/scan_secrets.py",
@@ -1287,6 +1103,10 @@
   {
    "path": "sources/README.md",
    "description": "sources/"
+  },
+  {
+   "path": "sources/identity/source_identity_resolution.csv",
+   "description": "original_id,original_url,canonical_project_id,relationship_type,identity_confidence,evidence,action_required,reviewer,reviewed_at"
   },
   {
    "path": "sources/index/duplicates.json",
@@ -1341,6 +1161,54 @@
    "description": "Input sources"
   },
   {
+   "path": "sources/inventory/COMPONENT_CATALOG.json",
+   "description": "snapshot\": {"
+  },
+  {
+   "path": "sources/inventory/COMPONENT_CATALOG.json.md",
+   "description": "COMPONENT_CATALOG.json"
+  },
+  {
+   "path": "sources/inventory/MIRROR_LOCKFILE.json",
+   "description": "snapshot\": {"
+  },
+  {
+   "path": "sources/inventory/MIRROR_LOCKFILE.json.md",
+   "description": "MIRROR_LOCKFILE.json"
+  },
+  {
+   "path": "sources/inventory/SOURCE_IDENTITY_RESOLUTION.json",
+   "description": "snapshot\": {"
+  },
+  {
+   "path": "sources/inventory/SOURCE_IDENTITY_RESOLUTION.json.md",
+   "description": "SOURCE_IDENTITY_RESOLUTION.json"
+  },
+  {
+   "path": "sources/inventory/SOURCE_INVENTORY_BASELINE.json",
+   "description": "snapshot\": {"
+  },
+  {
+   "path": "sources/inventory/SOURCE_INVENTORY_BASELINE.json.md",
+   "description": "SOURCE_INVENTORY_BASELINE.json"
+  },
+  {
+   "path": "sources/inventory/integrity.json",
+   "description": "snapshot_id\": \"7f24e9ccec646ce0\","
+  },
+  {
+   "path": "sources/inventory/integrity.json.md",
+   "description": "integrity.json"
+  },
+  {
+   "path": "sources/inventory/repo_descriptions.json",
+   "description": "github.com/003random/getjs\": {"
+  },
+  {
+   "path": "sources/inventory/repo_descriptions.json.md",
+   "description": "repo_descriptions.json"
+  },
+  {
    "path": "sources/lists/list-600-projects.md",
    "description": "600 مشروع وأداة"
   },
@@ -1353,8 +1221,20 @@
    "description": "أدوات ومشاريع وردت في رسالة المالك (مدققة 2026-12-08)"
   },
   {
+   "path": "sources/reports/IMPORT_PROJECTS.csv",
+   "description": "id,name,canonical_url,host,categories,project_type,maintenance_status,http_status,repo_status,license_status,license_spdx,import_state,pinned_commit,mirror_in_g"
+  },
+  {
+   "path": "sources/reports/IMPORT_REPORT.md",
+   "description": "IMPORT_REPORT — snapshot 7f24e9ccec646ce0 (2026-12-08)"
+  },
+  {
+   "path": "sources/reports/LICENSE_AUDIT.csv",
+   "description": "id,name,license_status,license_spdx,license_file_sha256,detector,legal_review,approved_for_execution,approved_for_archival"
+  },
+  {
    "path": "sources/reports/import_summary.json",
-   "description": "source_lists\": ["
+   "description": "snapshot_id\": \"7f24e9ccec646ce0\","
   },
   {
    "path": "sources/reports/import_summary.json.md",
@@ -1362,7 +1242,7 @@
   },
   {
    "path": "sources/reports/projects.csv",
-   "description": "id,name,original_url,canonical_url,owner,host,categories,license_spdx,license_status,language,ecosystems,default_branch,pinned_commit,repo_status,import_state,v"
+   "description": "id,name,canonical_url,host,categories,project_type,maintenance_status,http_status,repo_status,license_status,license_spdx,import_state,pinned_commit,mirror_in_g"
   },
   {
    "path": "sources/source-index.schema.json",
@@ -1418,7 +1298,7 @@
   },
   {
    "path": "tests/structural/test_file_map.py",
-   "description": "Structural test: ARCHITECTURE_INDEX.json lists exactly the tracked repository files (generated dirs excluded).\"\"\""
+   "description": "Structural test: ARCHITECTURE_INDEX.json lists exactly the repository files (generated dirs excluded)."
   },
   {
    "path": "tests/structural/test_headers.py",
@@ -1439,6 +1319,14 @@
   {
    "path": "tests/unit/test_import_pipeline.py",
    "description": "Unit tests: source index (canonicalisation, parsing, dedup) and source validation classification."
+  },
+  {
+   "path": "tests/unit/test_lfs_pipeline.py",
+   "description": "LFS through the real process() path: detection scope, state reasons, and size measurement."
+  },
+  {
+   "path": "tests/unit/test_reconcile_inventory.py",
+   "description": "Unit tests: inventory reconciliation helpers and the importer's submodule state gate."
   },
   {
    "path": "tests/unit/test_runtime_hardening.py",

@@ -1,64 +1,63 @@
 {
  "id": "gnu.org/software/ddrescue",
  "name": "GNU ddrescue",
- "original_url": "https://www.gnu.org/software/ddrescue/",
- "owner": null,
- "repo": null,
+ "canonical_url": "https://www.gnu.org/software/ddrescue/",
  "host": "gnu.org",
+ "vcs": "unknown",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "rejected",
- "history": [
-  {
-   "state": "rejected",
-   "at": "2026-12-07T06:02:23Z",
-   "note": "upstream not_a_git_repository_url: URL is a project homepage, not a repository; upstream source location must be resolved manually"
-  }
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "",
  "validation": {
-  "id": "gnu.org/software/ddrescue",
-  "checked_at": "2026-12-07T05:33:18Z",
-  "issues": [
-   "URL is a project homepage, not a repository; upstream source location must be resolved manually"
-  ],
-  "reachable": true,
   "http_status": 200,
   "repo_status": "not_a_git_repository_url",
-  "license_status": "needs_review"
- },
- "summary": {
-  "id": "gnu.org/software/ddrescue",
-  "name": "GNU ddrescue",
-  "original_url": "https://www.gnu.org/software/ddrescue/",
-  "canonical_url": null,
-  "owner": null,
-  "host": "gnu.org",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [],
-  "license_status": "needs_review",
-  "language": null,
-  "ecosystems": [],
+  "rate_limited": false,
+  "archived": false,
   "default_branch": null,
-  "pinned_commit": null,
-  "repo_status": "not_a_git_repository_url",
-  "import_state": "rejected",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "head_commit": null,
+  "checked_at": "2026-12-07T05:33:18Z",
+  "license_status": "needs_review",
+  "license_spdx": [],
   "issues": [
-   "URL is a project homepage, not a repository; upstream source location must be resolved manually",
-   "upstream not_a_git_repository_url: URL is a project homepage, not a repository; upstream source location must be resolved manually"
+   "URL is a project homepage, not a repository; upstream source location must be resolved manually"
   ]
- }
+ },
+ "import": {
+  "state": "rejected",
+  "state_reason": "",
+  "pinned_commit": null,
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,142 +1,64 @@
 {
  "id": "github.com/hasherezade/hollows_hunter",
  "name": "HollowsHunter",
- "original_url": "https://github.com/hasherezade/hollows_hunter",
- "owner": "hasherezade",
- "repo": "hollows_hunter",
+ "canonical_url": "https://github.com/hasherezade/hollows_hunter",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:45:17Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:45:18Z",
-   "note": "mirror 18.6 MB, 47 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:45:30Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:45:30Z",
-   "note": "ecosystems=['c_cpp'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/hasherezade/hollows_hunter",
- "pinned_commit": "cd694375bbc810e9b0faa93530568953118278ce",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/hasherezade/hollows_hunter.git",
- "store_size_mb": 18.6,
- "tags": 47,
- "integrity": "ok",
- "file_count": 49,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [
-  {
-   "path": "pe-sieve",
-   "url": "https://github.com/hasherezade/pe-sieve.git",
-   "mirrored": false,
-   "error": "fatal: could not open '/workspace/uip/collection/_store/github.com/hasherezade/pe-sieve.git.partial/objects/pack/tmp_pack_15eSjA' for reading: No such file or directory\nfatal: fetch-pack: invalid inde"
-  },
-  {
-   "path": "paramkit",
-   "url": "https://github.com/hasherezade/paramkit",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "krabsetw",
-   "url": "https://github.com/microsoft/krabsetw.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "CMakeLists.txt"
-  ]
- },
- "ecosystems": [
-  "c_cpp"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "7c83ba496b1f3764468c5b69b35ba549954bb2d9"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "Scans all running processes. Recognizes and dumps a variety of potentially malicious implants (replaced/implanted PEs, shellcodes, hooks, in-memory patches). - hasherezade/hollows_hunter",
  "validation": {
-  "id": "github.com/hasherezade/hollows_hunter",
-  "checked_at": "2026-12-07T05:33:00Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/hasherezade/hollows_hunter",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "cd694375bbc810e9b0faa93530568953118278ce",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/hasherezade/hollows_hunter",
-  "name": "HollowsHunter",
-  "original_url": "https://github.com/hasherezade/hollows_hunter",
-  "canonical_url": "https://github.com/hasherezade/hollows_hunter",
-  "owner": "hasherezade",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:33:00Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "master",
-  "pinned_commit": "cd694375bbc810e9b0faa93530568953118278ce",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 18.6,
-  "submodules": 3,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "partial_submodules",
+  "state_reason": "1/3 submodules not mirrored",
+  "pinned_commit": "cd694375bbc810e9b0faa93530568953118278ce",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/hasherezade/hollows_hunter.git",
+  "store_size_mb": 18.6,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 3,
+  "submodules_failed": 1,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

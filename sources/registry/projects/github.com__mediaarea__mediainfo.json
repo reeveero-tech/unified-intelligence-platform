@@ -1,124 +1,64 @@
 {
  "id": "github.com/mediaarea/mediainfo",
  "name": "MediaInfo",
- "original_url": "https://github.com/MediaArea/MediaInfo",
- "owner": "MediaArea",
- "repo": "MediaInfo",
+ "canonical_url": "https://github.com/mediaarea/mediainfo",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:11Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:19Z",
-   "note": "mirror 46.2 MB, 148 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:48:19Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:48:19Z",
-   "note": "ecosystems=['dotnet'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/MediaArea/MediaInfo",
- "pinned_commit": "59a6840d4cdcaae9468435341d2de4d1c6882772",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/MediaArea/MediaInfo.git",
- "store_size_mb": 46.2,
- "tags": 148,
- "integrity": "ok",
- "file_count": 916,
- "legal_files": [
-  "LICENSE",
-  "License.html"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "dotnet": [
-   "Project/MSVC2022/MediaInfo.sln"
-  ]
- },
- "ecosystems": [
-  "dotnet"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "f19462345d833de1234d838ee40fe9d76bfc8725"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "media_analysis"
- ],
+ "description": "Convenient unified display of the most relevant technical and tag data for video and audio files. - MediaArea/MediaInfo",
  "validation": {
-  "id": "github.com/mediaarea/mediainfo",
-  "checked_at": "2026-12-07T05:33:04Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/MediaArea/MediaInfo",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "59a6840d4cdcaae9468435341d2de4d1c6882772",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/mediaarea/mediainfo",
-  "name": "MediaInfo",
-  "original_url": "https://github.com/MediaArea/MediaInfo",
-  "canonical_url": "https://github.com/MediaArea/MediaInfo",
-  "owner": "MediaArea",
-  "host": "github.com",
-  "categories": [
-   "media_analysis"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:33:04Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "dotnet"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "master",
-  "pinned_commit": "59a6840d4cdcaae9468435341d2de4d1c6882772",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:dotnet",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 46.2,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "59a6840d4cdcaae9468435341d2de4d1c6882772",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/MediaArea/MediaInfo.git",
+  "store_size_mb": 46.2,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,166 +1,64 @@
 {
  "id": "github.com/keplergl/kepler.gl",
  "name": "kepler.gl",
- "original_url": "https://github.com/keplergl/kepler.gl",
- "owner": "keplergl",
- "repo": "kepler.gl",
+ "canonical_url": "https://github.com/keplergl/kepler.gl",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:46:13Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:46:34Z",
-   "note": "mirror 294.8 MB, 170 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:46:35Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:46:35Z",
-   "note": "ecosystems=['container', 'node', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/keplergl/kepler.gl",
- "pinned_commit": "93866afde387aac6528dda262bf48b9ff998bae5",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/keplergl/kepler.gl.git",
- "store_size_mb": 294.8,
- "tags": 170,
- "integrity": "ok",
- "file_count": 2156,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "node": [
-   "bindings/python/package-lock.json",
-   "bindings/python/package.json",
-   "package.json",
-   "src/actions/package.json",
-   "src/charts/package.json",
-   "src/cloud-providers/package.json",
-   "src/common-utils/package.json",
-   "src/components/package.json",
-   "src/constants/package.json",
-   "src/deckgl-arrow-layers/package.json",
-   "src/deckgl-layers/package.json",
-   "src/duckdb/package.json",
-   "src/effects/package.json",
-   "src/layers/package.json",
-   "src/localization/package.json",
-   "src/mcp/package.json",
-   "src/processors/package.json",
-   "src/reducers/package.json",
-   "src/schemas/package.json",
-   "src/sqlrooms/package.json",
-   "src/styles/package.json",
-   "src/table/package.json",
-   "src/tasks-core/package.json",
-   "src/tasks/package.json",
-   "src/types/package.json",
-   "src/utils/package.json",
-   "website/package.json",
-   "website/yarn.lock",
-   "yarn.lock"
-  ],
-  "python": [
-   "bindings/python/pyproject.toml"
-  ],
-  "container": [
-   "docker/Dockerfile",
-   "docker/docker-compose.yml"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [
-  "package.json#prepare"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "42ca46f1bda1847fba5ca44b899a93d284b541f0"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "geoint"
- ],
+ "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets. - keplergl/kepler.gl",
  "validation": {
-  "id": "github.com/keplergl/kepler.gl",
-  "checked_at": "2026-12-07T05:33:02Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/keplergl/kepler.gl",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "93866afde387aac6528dda262bf48b9ff998bae5",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/keplergl/kepler.gl",
-  "name": "kepler.gl",
-  "original_url": "https://github.com/keplergl/kepler.gl",
-  "canonical_url": "https://github.com/keplergl/kepler.gl",
-  "owner": "keplergl",
-  "host": "github.com",
-  "categories": [
-   "geoint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:02Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "MIT"
   ],
-  "default_branch": "master",
-  "pinned_commit": "93866afde387aac6528dda262bf48b9ff998bae5",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 294.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "package.json#prepare"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "93866afde387aac6528dda262bf48b9ff998bae5",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/keplergl/kepler.gl.git",
+  "store_size_mb": 294.8,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

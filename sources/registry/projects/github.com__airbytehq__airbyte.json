@@ -1,98 +1,65 @@
 {
  "id": "github.com/airbytehq/airbyte",
  "name": "Airbyte",
- "original_url": "https://github.com/airbytehq/airbyte",
- "owner": "airbytehq",
- "repo": "airbyte",
+ "canonical_url": "https://github.com/airbytehq/airbyte",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 713502,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:37:02Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:37:02Z",
-   "note": "repository ~697 MB exceeds this host's per-repo cap 300 MB; deferred"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:41:44Z",
-   "note": "repository ~697 MB exceeds this host's per-repo cap 300 MB; deferred"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:47:25Z",
-   "note": "repository ~697 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/airbytehq/airbyte",
- "pinned_commit": "c632bc13a7e8d9df15b8cbc8d70a2bb3d085a98b",
- "default_branch": "master",
- "categories": [
-  "data_platform"
- ],
+ "description": "Open-source data movement for ELT pipelines and AI agents — from APIs, databases &amp; files to warehouses, lakes, and AI applications. Both self-hosted and Cloud. - airbytehq/airbyte",
  "validation": {
-  "id": "github.com/airbytehq/airbyte",
-  "checked_at": "2026-12-07T05:32:51Z",
-  "issues": [
-   "source-available / restricted license: ['Elastic-2.0']"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/airbytehq/airbyte",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "c632bc13a7e8d9df15b8cbc8d70a2bb3d085a98b",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Elastic-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Elastic-2.0"
-  ],
-  "license_status": "restricted"
- },
- "summary": {
-  "id": "github.com/airbytehq/airbyte",
-  "name": "Airbyte",
-  "original_url": "https://github.com/airbytehq/airbyte",
-  "canonical_url": "https://github.com/airbytehq/airbyte",
-  "owner": "airbytehq",
-  "host": "github.com",
-  "categories": [
-   "data_platform"
-  ],
-  "license_spdx": [
-   "Elastic-2.0"
-  ],
+  "checked_at": "2026-12-07T05:32:51Z",
   "license_status": "restricted",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "master",
-  "pinned_commit": "c632bc13a7e8d9df15b8cbc8d70a2bb3d085a98b",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": null,
-  "submodules": 0,
-  "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [
+   "Elastic-2.0"
+  ],
   "issues": [
-   "source-available / restricted license: ['Elastic-2.0']",
-   "repository ~697 MB exceeds this host's per-repo cap 300 MB; deferred"
+   "source-available / restricted license: ['Elastic-2.0']"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "c632bc13a7e8d9df15b8cbc8d70a2bb3d085a98b",
+  "pinned_commit_present": null,
+  "store_path": null,
+  "store_size_mb": null,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,186 +1,64 @@
 {
  "id": "github.com/photonixapp/photonix",
  "name": "Photonix",
- "original_url": "https://github.com/photonixapp/photonix",
- "owner": "photonixapp",
- "repo": "photonix",
+ "canonical_url": "https://github.com/photonixapp/photonix",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:59:32Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:59:34Z",
-   "note": "mirror 8.0 MB, 24 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:59:34Z",
-   "note": "AGPL-3.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:59:34Z",
-   "note": "ecosystems=['c_cpp', 'container', 'node', 'python'] hooks=1 secrets=1"
-  }
- ],
- "canonical_url": "https://github.com/photonixapp/photonix",
- "pinned_commit": "7947ff62c6afd3e0c9174b185411b0da9920dae5",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/photonixapp/photonix.git",
- "store_size_mb": 8.0,
- "tags": 24,
- "integrity": "ok",
- "file_count": 390,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   ".devcontainer/docker-compose.yml"
-  ],
-  "c_cpp": [
-   "Makefile"
-  ],
-  "python": [
-   "requirements.txt"
-  ],
-  "node": [
-   "ui/package-lock.json",
-   "ui/package.json"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "python_requirements": [
-  "tensorflow==2.21.0",
-  "numpy==2.5.1",
-  "scipy==1.17.1",
-  "matplotlib==3.11.1",
-  "opencv-python-headless==4.13.0.92",
-  "annoy==1.17.3",
-  "Django==6.0.7",
-  "django-cors-headers==4.9.0",
-  "django-filter==25.2",
-  "PyJWT==2.13.0",
-  "django-graphql-jwt==0.4.0",
-  "graphene==3.4.3",
-  "graphene-django==3.2.3",
-  "Markdown==3.10.2",
-  "Pillow==12.3.0",
-  "asyncinotify==4.4.4",
-  "python-dateutil==2.9.0.post0",
-  "pytz==2026.2",
-  "pyshp==3.1.4",
-  "requests==2.34.2",
-  "python-redis-lock==4.0.1",
-  "redis==7.4.0",
-  "psutil==7.2.2",
-  "psycopg2-binary==2.9.12",
-  "gunicorn==25.3.0",
-  "pytest==9.1.1",
-  "pytest-django==4.12.0",
-  "mock==5.2.0",
-  "factory-boy==3.3.3",
-  "coverage==7.15.2",
-  "colorlog==6.11.0"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "ui/src/routes/onboarding/step3.tsx"
-   }
-  ]
- },
- "root_commits": [
-  "c850b44b11d691f0258ed875c56eb79d6e083f25"
- ],
- "license_spdx": [
-  "AGPL-3.0"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "media_analysis"
- ],
+ "description": "A modern, web-based photo management server. Run it on your home server and it will let you find the right photo from your collection on any device. Smart filtering is made possible by object recog...",
  "validation": {
-  "id": "github.com/photonixapp/photonix",
-  "checked_at": "2026-12-07T05:33:09Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/photonixapp/photonix",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "7947ff62c6afd3e0c9174b185411b0da9920dae5",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "AGPL-3.0"
-   }
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/photonixapp/photonix",
-  "name": "Photonix",
-  "original_url": "https://github.com/photonixapp/photonix",
-  "canonical_url": "https://github.com/photonixapp/photonix",
-  "owner": "photonixapp",
-  "host": "github.com",
-  "categories": [
-   "media_analysis"
-  ],
-  "license_spdx": [
-   "AGPL-3.0"
-  ],
+  "checked_at": "2026-12-07T05:33:09Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "AGPL-3.0"
   ],
-  "default_branch": "master",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "7947ff62c6afd3e0c9174b185411b0da9920dae5",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/photonixapp/photonix.git",
   "store_size_mb": 8.0,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 1,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

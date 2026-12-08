@@ -1,138 +1,64 @@
 {
  "id": "github.com/enablesecurity/wafw00f",
  "name": "wafw00f",
- "original_url": "https://github.com/EnableSecurity/wafw00f",
- "owner": "EnableSecurity",
- "repo": "wafw00f",
+ "canonical_url": "https://github.com/enablesecurity/wafw00f",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:44:10Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:44:10Z",
-   "note": "mirror 3.7 MB, 14 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:44:10Z",
-   "note": "BSD-2-Clause"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:44:10Z",
-   "note": "ecosystems=['c_cpp', 'container', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/EnableSecurity/wafw00f",
- "pinned_commit": "d32a732b11231e0744cb3feb671989497a31b7bb",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/EnableSecurity/wafw00f.git",
- "store_size_mb": 3.7,
- "tags": 14,
- "integrity": "ok",
- "file_count": 206,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "Dockerfile"
-  ],
-  "c_cpp": [
-   "Makefile",
-   "docs/Makefile"
-  ],
-  "python": [
-   "pyproject.toml"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "d752c106ca4f9d704d1a5abc3a6c9f1179a23f70"
- ],
- "license_spdx": [
-  "BSD-2-Clause"
- ],
- "categories": [
-  "offensive_security"
- ],
+ "description": "WAFW00F allows one to identify and fingerprint Web Application Firewall (WAF) products protecting a website. - EnableSecurity/wafw00f",
  "validation": {
-  "id": "github.com/enablesecurity/wafw00f",
-  "checked_at": "2026-12-07T05:32:57Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/EnableSecurity/wafw00f",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "d32a732b11231e0744cb3feb671989497a31b7bb",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "BSD-2-Clause"
-   }
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/enablesecurity/wafw00f",
-  "name": "wafw00f",
-  "original_url": "https://github.com/EnableSecurity/wafw00f",
-  "canonical_url": "https://github.com/EnableSecurity/wafw00f",
-  "owner": "EnableSecurity",
-  "host": "github.com",
-  "categories": [
-   "offensive_security"
-  ],
-  "license_spdx": [
-   "BSD-2-Clause"
-  ],
+  "checked_at": "2026-12-07T05:32:57Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "python"
+  "license_spdx": [
+   "BSD-2-Clause"
   ],
-  "default_branch": "master",
-  "pinned_commit": "d32a732b11231e0744cb3feb671989497a31b7bb",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 3.7,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "d32a732b11231e0744cb3feb671989497a31b7bb",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/EnableSecurity/wafw00f.git",
+  "store_size_mb": 3.7,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

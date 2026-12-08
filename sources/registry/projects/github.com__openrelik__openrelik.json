@@ -1,196 +1,64 @@
 {
  "id": "github.com/openrelik/openrelik",
  "name": "OpenRelik",
- "original_url": "https://github.com/openrelik/openrelik",
- "owner": "openrelik",
- "repo": "openrelik",
+ "canonical_url": "https://github.com/openrelik/openrelik",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:52:15Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:52:20Z",
-   "note": "mirror 42.8 MB, 84 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:52:23Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:52:23Z",
-   "note": "ecosystems=['container', 'node', 'python'] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/openrelik/openrelik",
- "pinned_commit": "0fa58b12b095f0a306424e46576894cd612833e9",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/openrelik/openrelik.git",
- "store_size_mb": 42.8,
- "tags": 84,
- "integrity": "ok",
- "file_count": 1289,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "container": [
-   "deploy/docker/docker-compose.yml",
-   "mcp/docker/Dockerfile",
-   "mcp/docker/docker-compose.yml",
-   "server/Dockerfile",
-   "web/runestone/Dockerfile",
-   "web/sunstone/Dockerfile",
-   "workers/analyzer-config/Dockerfile",
-   "workers/analyzer-logs/Dockerfile",
-   "workers/bulkextractor/Dockerfile",
-   "workers/capa/Dockerfile",
-   "workers/chromecreds/Dockerfile",
-   "workers/cloud-logs/Dockerfile",
-   "workers/containers/Dockerfile",
-   "workers/dfindexeddb/Dockerfile",
-   "workers/duckdb/Dockerfile",
-   "workers/entropy/Dockerfile",
-   "workers/exif/Dockerfile",
-   "workers/extraction/Dockerfile",
-   "workers/floss/Dockerfile",
-   "workers/grep/Dockerfile",
-   "workers/hasher/Dockerfile",
-   "workers/indx/Dockerfile",
-   "workers/llm/Dockerfile",
-   "workers/os-creds/Dockerfile",
-   "workers/photorec/Dockerfile",
-   "workers/plaso/Dockerfile",
-   "workers/strings/Dockerfile",
-   "workers/timesketch/Dockerfile",
-   "workers/yara/Dockerfile"
-  ],
-  "python": [
-   "libs/ai-common/pyproject.toml",
-   "libs/common/pyproject.toml",
-   "libs/python-client/pyproject.toml",
-   "libs/worker-common/pyproject.toml",
-   "mcp/pyproject.toml",
-   "server/pyproject.toml",
-   "workers/analyzer-config/pyproject.toml",
-   "workers/analyzer-logs/pyproject.toml",
-   "workers/bulkextractor/pyproject.toml",
-   "workers/capa/pyproject.toml",
-   "workers/chromecreds/pyproject.toml",
-   "workers/cloud-logs/pyproject.toml",
-   "workers/containers/pyproject.toml",
-   "workers/dfindexeddb/pyproject.toml",
-   "workers/duckdb/pyproject.toml",
-   "workers/entropy/pyproject.toml",
-   "workers/exif/pyproject.toml",
-   "workers/extraction/pyproject.toml",
-   "workers/floss/pyproject.toml",
-   "workers/grep/pyproject.toml",
-   "workers/hasher/pyproject.toml",
-   "workers/indx/pyproject.toml",
-   "workers/llm/pyproject.toml",
-   "workers/os-creds/pyproject.toml",
-   "workers/photorec/pyproject.toml",
-   "workers/plaso/pyproject.toml",
-   "workers/strings/pyproject.toml",
-   "workers/timesketch/pyproject.toml",
-   "workers/yara/pyproject.toml"
-  ],
-  "node": [
-   "web/runestone/package-lock.json",
-   "web/runestone/package.json",
-   "web/sunstone/package.json",
-   "web/sunstone/yarn.lock"
-  ]
- },
- "ecosystems": [
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "39009eb85f57ad5bc69072beae5ffb039268bd35",
-  "908237382596183cef32bb02eabd0805b8b82432",
-  "7a61dd68d25263b561d40643322ea2fd26011b7d",
-  "ebc5e58fbb8b9cd143f4128f33fed8a824157405",
-  "8953b60167288de25616a6dfdc44eb715a5337fa"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "The OpenRelik Forensic Platform. Contribute to openrelik/openrelik development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/openrelik/openrelik",
-  "checked_at": "2026-12-07T05:33:08Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/openrelik/openrelik",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "0fa58b12b095f0a306424e46576894cd612833e9",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/openrelik/openrelik",
-  "name": "OpenRelik",
-  "original_url": "https://github.com/openrelik/openrelik",
-  "canonical_url": "https://github.com/openrelik/openrelik",
-  "owner": "openrelik",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:08Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
-  "pinned_commit": "0fa58b12b095f0a306424e46576894cd612833e9",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 42.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "0fa58b12b095f0a306424e46576894cd612833e9",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/openrelik/openrelik.git",
+  "store_size_mb": 42.8,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

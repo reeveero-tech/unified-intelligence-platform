@@ -29,6 +29,14 @@ services:
     healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 3s, retries: 20 }
   api:
     <<: *backend
+    # /ready must prove the platform can work, not only that the API answers: compose runs the workers,
+    # so readiness requires a live worker heartbeat and the consumer group.
+    environment:
+      UIP_DATABASE_URL: postgresql+asyncpg://uip:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@postgres:5432/uip
+      UIP_REDIS_URL: redis://redis:6379/0
+      UIP_MASTER_KEY: ${UIP_MASTER_KEY:?set UIP_MASTER_KEY in .env (python -m app.cli gen-master-key)}
+      UIP_NETWORK_MODE: ${UIP_NETWORK_MODE:-local_first}
+      UIP_READY_REQUIRE_WORKERS: "true"
     ports: ["127.0.0.1:8000:8000"]
     healthcheck: { test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/health')"], interval: 5s, retries: 20 }
   tool-worker:

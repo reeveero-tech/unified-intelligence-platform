@@ -1,85 +1,63 @@
 {
  "id": "github.com/nautobot/nautobot",
  "name": "Nautobot",
- "original_url": "https://github.com/nautobot/nautobot",
- "owner": "nautobot",
- "repo": "nautobot",
+ "canonical_url": "https://github.com/nautobot/nautobot",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "disk_kb": 332739,
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:50:19Z",
-   "note": null
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:50:19Z",
-   "note": "repository ~325 MB exceeds this host's per-repo cap 300 MB; deferred"
-  }
- ],
- "canonical_url": "https://github.com/nautobot/nautobot",
- "pinned_commit": "d3dd3ee06f5f1b023ad14b93101cf6c7363dbb45",
- "default_branch": "develop",
- "categories": [
-  "network_infra"
- ],
+ "description": "Network Source of Truth &amp; Network Automation Platform - nautobot/nautobot",
  "validation": {
-  "id": "github.com/nautobot/nautobot",
-  "checked_at": "2026-12-07T05:33:06Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/nautobot/nautobot",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "develop",
   "head_commit": "d3dd3ee06f5f1b023ad14b93101cf6c7363dbb45",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE.txt",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/nautobot/nautobot",
-  "name": "Nautobot",
-  "original_url": "https://github.com/nautobot/nautobot",
-  "canonical_url": "https://github.com/nautobot/nautobot",
-  "owner": "nautobot",
-  "host": "github.com",
-  "categories": [
-   "network_infra"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:06Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "develop",
+  "license_spdx": [
+   "Apache-2.0"
+  ],
+  "issues": []
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
   "pinned_commit": "d3dd3ee06f5f1b023ad14b93101cf6c7363dbb45",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "not_imported",
-  "uip_compatibility": "unknown",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": null,
   "store_size_mb": null,
-  "submodules": 0,
+  "integrity": null,
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
   "uses_lfs": null,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
-  "issues": [
-   "repository ~325 MB exceeds this host's per-repo cap 300 MB; deferred"
-  ]
- }
+  "lfs": {
+   "used": null,
+   "detection_scope": "not_checked",
+   "detection": {
+    "method": "not imported: no mirror",
+    "at": null,
+    "paths_enumerated": false,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null
+   },
+   "attributes_files": null,
+   "paths_enumerated": false,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: the source was never imported"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

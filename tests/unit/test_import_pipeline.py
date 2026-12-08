@@ -179,3 +179,127 @@ def test_http_gives_up_after_attempts(monkeypatch):
     st, _, _ = validate_sources.http("https://github.com/o/repo", attempts=3)
     assert st == 429
     assert calls["n"] == 3
+
+
+# ------------------------------------------------------- submodule URLs: nothing is dropped silently
+@pytest.mark.parametrize(
+    "parent,raw,expected",
+    [
+        ("https://github.com/a/b", "git@github.com:c/SAST-Core.git", "https://github.com/c/SAST-Core"),
+        ("https://github.com/a/b", "https://github.com/x/y.git", "https://github.com/x/y"),
+        ("https://github.com/a/b", "ssh://git@example.com:2222/o/r.git", "https://example.com/o/r"),
+        ("https://github.com/a/b", "../sib.git", "https://github.com/a/sib"),
+        ("https://github.com/a/b", "./sub/dir.git", "https://github.com/a/b/sub/dir"),
+        ("https://github.com/a/b", "/abs/path.git", "https://github.com/abs/path"),
+    ],
+)
+def test_submodule_urls_normalise(parent, raw, expected):
+    from scripts import import_tool
+
+    assert import_tool.normalize_submodule_url(parent, raw) == (expected, None)
+
+
+@pytest.mark.parametrize("raw", ["git://example.com/o/r.git", "file:///tmp/x", "not a url", ""])
+def test_unsupported_submodule_urls_are_rejected_with_a_reason(raw):
+    from scripts import import_tool
+
+    url, why = import_tool.normalize_submodule_url("https://github.com/a/b", raw)
+    assert url is None and why
+
+
+def test_an_unresolved_submodule_blocks_the_gate():
+    from scripts import import_tool
+
+    subs = [{"path": "ok", "mirrored": True},
+            {"path": "weird", "mirrored": False, "error": "unsupported url scheme hg://"}]
+    ok, note = import_tool.submodule_gate(subs, declared=2)
+    assert ok is False and "weird" in note
+
+
+def test_gate_fails_when_fewer_submodules_were_evaluated_than_declared():
+    from scripts import import_tool
+
+    ok, note = import_tool.submodule_gate([], declared=2)
+    assert ok is False and "2/2" in note
+
+
+# ------------------------------------------------------------- LFS: a failed fetch blocks completion
+def test_lfs_failure_returns_the_partial_state(monkeypatch):
+    from scripts import import_tool
+
+    rec = {"id": "x", "uses_lfs": True}
+    monkeypatch.setattr(import_tool, "lfs_fetch", lambda r, repo: "failed: boom")
+    monkeypatch.setattr(import_tool, "lfs_verify", lambda r, repo: pytest.fail("must not verify a failed fetch"))
+    assert import_tool.lfs_gate(rec, None) == "partial_lfs"
+
+
+def test_no_lfs_is_not_a_blocker(monkeypatch):
+    from scripts import import_tool
+
+    monkeypatch.setattr(import_tool, "lfs_fetch", lambda r, repo: pytest.fail("must not fetch"))
+    monkeypatch.setattr(import_tool, "lfs_verify", lambda r, repo: pytest.fail("must not verify"))
+    assert import_tool.lfs_gate({"uses_lfs": False}, None) is None
+
+
+def _lfs_gate(monkeypatch, tmp_path, fetch_rc=0, fetch_err="", fsck_rc=0, fsck_err="", fsck_out=""):
+    import subprocess as sp
+
+    from scripts import import_tool
+
+    def fake_run(argv, **kw):
+        if argv[:3] == ["git", "lfs", "fetch"]:
+            return sp.CompletedProcess(argv, fetch_rc, "", fetch_err)
+        assert argv[:3] == ["git", "lfs", "fsck"]
+        return sp.CompletedProcess(argv, fsck_rc, fsck_out, fsck_err)
+
+    monkeypatch.setattr(import_tool.subprocess, "run", fake_run)
+    rec = {"id": "x", "uses_lfs": True}
+    return import_tool.lfs_gate(rec, tmp_path), rec
+
+
+# 1. fetch ok + fsck ok -> complete, and it is the check that says so
+def test_lfs_complete_requires_a_passing_integrity_check(monkeypatch, tmp_path):
+    state, rec = _lfs_gate(monkeypatch, tmp_path)
+    assert state is None
+    assert rec["lfs_fetch"] == "ok" and rec["lfs_fsck"] == "ok" and rec["lfs_integrity"] == "verified"
+
+
+# 2. fetch failed -> partial, fetch result recorded as its own thing
+def test_lfs_fetch_failure_is_partial(monkeypatch, tmp_path):
+    state, rec = _lfs_gate(monkeypatch, tmp_path, fetch_rc=1, fetch_err="smudge error")
+    assert state == "partial_lfs" and rec["lfs_integrity"] == "fetch_failed"
+    assert rec["lfs_fetch"].startswith("failed:")
+    assert rec.get("lfs_fsck") is None  # no integrity claim was made at all
+
+
+# 3. fetch ok but the integrity check fails -> partial, never "ok"
+def test_lfs_check_failure_is_partial(monkeypatch, tmp_path):
+    state, rec = _lfs_gate(monkeypatch, tmp_path, fsck_rc=1, fsck_err="error: corrupt object deadbeef")
+    assert state == "partial_lfs" and rec["lfs_integrity"] == "check_failed"
+    assert rec["lfs_fetch"] == "ok" and rec["lfs_fsck"].startswith("failed:")
+
+
+# 4. the check cannot run -> explicit "not verified", not a pass
+def test_lfs_check_unavailable_is_not_verified(monkeypatch, tmp_path):
+    state, rec = _lfs_gate(monkeypatch, tmp_path, fsck_rc=2, fsck_err="Error: unknown command fsck")
+    assert state == "lfs_unverified" and rec["lfs_integrity"] == "not_verified"
+    assert rec["lfs_fsck"].startswith("not_verified:")
+
+
+# 5. a non-zero exit whose message does NOT say "unknown command" is a failure, not a missing command
+def test_nonzero_exit_is_not_assumed_to_mean_a_missing_command(monkeypatch, tmp_path):
+    state, rec = _lfs_gate(monkeypatch, tmp_path, fsck_rc=2, fsck_err="error: missing object abc123")
+    assert state == "partial_lfs" and rec["lfs_integrity"] == "check_failed"
+    assert rec["lfs_fsck"].startswith("failed:")
+
+
+def test_measure_lfs_bytes_never_falls_back_to_the_mirror_size(tmp_path):
+    from scripts import import_tool
+
+    assert import_tool.measure_lfs_bytes(tmp_path) == (None, "no lfs/objects directory in the mirror: LFS object bytes were not measured")
+    obj = tmp_path / "lfs" / "objects" / "aa"
+    obj.mkdir(parents=True)
+    (obj / "blob").write_bytes(b"x" * 7)
+    (tmp_path / "other.bin").write_bytes(b"y" * 1000)
+    size, source = import_tool.measure_lfs_bytes(tmp_path)
+    assert size == 7 and "lfs/objects" in source

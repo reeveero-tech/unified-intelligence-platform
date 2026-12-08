@@ -1,115 +1,64 @@
 {
  "id": "github.com/mahuttha/offensive-recon",
  "name": "Offensive Recon",
- "original_url": "https://github.com/mahuttha/offensive-recon",
- "owner": "mahuttha",
- "repo": "offensive-recon",
+ "canonical_url": "https://github.com/mahuttha/offensive-recon",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:48:07Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:48:08Z",
-   "note": "mirror 0.1 MB, 0 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:48:08Z",
-   "note": "MIT"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:48:08Z",
-   "note": "ecosystems=[] hooks=0 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/mahuttha/offensive-recon",
- "pinned_commit": "d5fe5e31ae0d376b7bf6c3bc34d88310f86d2ce8",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/mahuttha/offensive-recon.git",
- "store_size_mb": 0.1,
- "tags": 0,
- "integrity": "ok",
- "file_count": 17,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {},
- "ecosystems": [],
- "install_hooks_flagged": [],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "d5fe5e31ae0d376b7bf6c3bc34d88310f86d2ce8"
- ],
- "license_spdx": [
-  "MIT"
- ],
- "categories": [
-  "osint"
- ],
+ "description": "Claude Code plugin — 8 skills + 2 agents for multi-phase offensive reconnaissance (nmap, nikto, sqlmap, shodan, nuclei, subfinder, whatweb) - mahuttha/offensive-recon",
  "validation": {
-  "id": "github.com/mahuttha/offensive-recon",
-  "checked_at": "2026-12-07T05:33:04Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/mahuttha/offensive-recon",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "d5fe5e31ae0d376b7bf6c3bc34d88310f86d2ce8",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "MIT"
-   }
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/mahuttha/offensive-recon",
-  "name": "Offensive Recon",
-  "original_url": "https://github.com/mahuttha/offensive-recon",
-  "canonical_url": "https://github.com/mahuttha/offensive-recon",
-  "owner": "mahuttha",
-  "host": "github.com",
-  "categories": [
-   "osint"
-  ],
-  "license_spdx": [
-   "MIT"
-  ],
+  "checked_at": "2026-12-07T05:33:04Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [],
-  "default_branch": "main",
-  "pinned_commit": "d5fe5e31ae0d376b7bf6c3bc34d88310f86d2ce8",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 0.1,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 0,
+  "license_spdx": [
+   "MIT"
+  ],
   "issues": []
- }
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
+  "pinned_commit": "d5fe5e31ae0d376b7bf6c3bc34d88310f86d2ce8",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/mahuttha/offensive-recon.git",
+  "store_size_mb": 0.1,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

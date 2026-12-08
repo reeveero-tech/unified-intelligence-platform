@@ -1,273 +1,66 @@
 {
  "id": "github.com/radareorg/radare2",
  "name": "radare2",
- "original_url": "https://github.com/radareorg/radare2",
- "owner": "radareorg",
- "repo": "radare2",
+ "canonical_url": "https://github.com/radareorg/radare2",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T06:00:22Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T06:00:56Z",
-   "note": "mirror 332.8 MB, 133 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:00:57Z",
-   "note": "license status unrecognized: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T06:00:57Z",
-   "note": "ecosystems=['c_cpp', 'container', 'node', 'python'] hooks=2 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/radareorg/radare2",
- "pinned_commit": "88f0893c85f498468904bd9e40f33ee1e090d647",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/radareorg/radare2.git",
- "store_size_mb": 332.8,
- "tags": 133,
- "integrity": "ok",
- "file_count": 5402,
- "legal_files": [
-  "COPYING.md"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "Makefile",
-   "binr/Makefile",
-   "binr/blob/Makefile",
-   "binr/blob/meson.build",
-   "binr/meson.build",
-   "binr/preload/Makefile",
-   "binr/r2agent/Makefile",
-   "binr/r2agent/meson.build",
-   "binr/r2bb/Makefile",
-   "binr/r2pm/Makefile",
-   "binr/r2pm/meson.build",
-   "binr/r2r/Makefile",
-   "binr/r2r/meson.build",
-   "binr/rabin2/Makefile",
-   "binr/rabin2/meson.build",
-   "binr/radare2/Makefile",
-   "binr/radare2/meson.build",
-   "binr/radiff2/Makefile",
-   "binr/radiff2/meson.build",
-   "binr/rafind2/Makefile",
-   "binr/rafind2/meson.build",
-   "binr/rafs2/Makefile",
-   "binr/rafs2/meson.build",
-   "binr/ragg2/Makefile",
-   "binr/ragg2/meson.build",
-   "binr/rahash2/Makefile",
-   "binr/rahash2/meson.build",
-   "binr/rapatch2/Makefile",
-   "binr/rapatch2/meson.build",
-   "binr/rarun2/Makefile",
-   "binr/rarun2/meson.build",
-   "binr/rasign2/Makefile",
-   "binr/rasign2/meson.build",
-   "binr/rasm2/Makefile",
-   "binr/rasm2/meson.build",
-   "binr/ravc2/Makefile",
-   "binr/ravc2/meson.build",
-   "binr/rax2/Makefile",
-   "binr/rax2/meson.build",
-   "dist/cydia/Makefile",
-   "dist/debian/Makefile",
-   "dist/docker/Makefile",
-   "dist/iso/Makefile",
-   "dist/jslinux/Makefile",
-   "dist/macos/Makefile",
-   "dist/maemo/Makefile",
-   "dist/netbsd/Makefile",
-   "dist/pip/Makefile",
-   "dist/reactos/Makefile",
-   "dist/rpm/Makefile",
-   "dist/sdk/Makefile",
-   "dist/tarball/Makefile",
-   "dist/uefi/Makefile",
-   "doc/3D/Makefile",
-   "doc/sandbox/Makefile",
-   "libr/Makefile",
-   "libr/anal/Makefile",
-   "libr/anal/meson.build",
-   "libr/arch/Makefile",
-   "libr/arch/meson.build",
-   "libr/asm/Makefile",
-   "libr/asm/meson.build",
-   "libr/bin/Makefile",
-   "libr/bin/meson.build",
-   "libr/bp/Makefile",
-   "libr/bp/meson.build",
-   "libr/config/Makefile",
-   "libr/config/meson.build",
-   "libr/cons/Makefile",
-   "libr/cons/meson.build",
-   "libr/core/Makefile",
-   "libr/core/meson.build",
-   "libr/debug/Makefile",
-   "libr/debug/meson.build",
-   "libr/egg/Makefile",
-   "libr/egg/meson.build",
-   "libr/esil/Makefile",
-   "libr/esil/meson.build",
-   "libr/flag/Makefile",
-   "libr/flag/meson.build",
-   "libr/fs/Makefile",
-   "libr/fs/meson.build",
-   "libr/io/Makefile",
-   "libr/io/meson.build",
-   "libr/lang/Makefile",
-   "libr/lang/meson.build",
-   "libr/magic/Makefile",
-   "libr/magic/meson.build",
-   "libr/main/Makefile",
-   "libr/main/meson.build",
-   "libr/meson.build",
-   "libr/muta/Makefile",
-   "libr/muta/meson.build",
-   "libr/reg/Makefile",
-   "libr/reg/meson.build",
-   "libr/search/Makefile",
-   "libr/search/meson.build",
-   "libr/socket/Makefile",
-   "libr/socket/meson.build",
-   "libr/syscall/Makefile",
-   "libr/syscall/meson.build",
-   "libr/util/Makefile",
-   "libr/util/meson.build",
-   "libr/xps/Makefile",
-   "libr/xps/meson.build",
-   "meson.build",
-   "shlr/Makefile",
-   "shlr/bochs/Makefile",
-   "shlr/gdb/Makefile",
-   "shlr/gdb/meson.build",
-   "shlr/java/Makefile",
-   "shlr/meson.build",
-   "shlr/panels/meson.build",
-   "shlr/qjs/Makefile",
-   "shlr/qnx/Makefile",
-   "shlr/spp/Makefile",
-   "shlr/spp/meson.build",
-   "shlr/winkd/Makefile",
-   "shlr/zip/Makefile",
-   "shlr/zip/meson.build",
-   "subprojects/Makefile",
-   "sys/apia/Makefile",
-   "sys/ui/Makefile"
-  ],
-  "container": [
-   "dist/docker/Dockerfile",
-   "dist/jslinux/Dockerfile",
-   "sys/filc/Dockerfile"
-  ],
-  "node": [
-   "dist/npm/package.json",
-   "doc/pdb/package.json",
-   "shlr/qjs/package.json"
-  ],
-  "python": [
-   "dist/pip/setup.py"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "container",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile",
-  "configure"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "c5e588e6e5f3367d46d94ce5f4279d5e28ecac1b"
- ],
- "license_spdx": [],
- "review_reasons": [
-  "license: unrecognized"
- ],
- "categories": [
-  "malware_re"
- ],
+ "description": "UNIX-like reverse engineering framework and command-line toolset - radareorg/radare2",
  "validation": {
-  "id": "github.com/radareorg/radare2",
-  "checked_at": "2026-12-07T05:33:11Z",
-  "issues": [
-   "license file present but text not matched to a known SPDX license; manual review"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/radareorg/radare2",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "88f0893c85f498468904bd9e40f33ee1e090d647",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "COPYING.md",
-    "spdx": null
-   }
-  ],
-  "license_spdx": [],
-  "license_status": "unrecognized"
- },
- "summary": {
-  "id": "github.com/radareorg/radare2",
-  "name": "radare2",
-  "original_url": "https://github.com/radareorg/radare2",
-  "canonical_url": "https://github.com/radareorg/radare2",
-  "owner": "radareorg",
-  "host": "github.com",
-  "categories": [
-   "malware_re"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:33:11Z",
   "license_status": "unrecognized",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "container",
-   "node",
-   "python"
+  "license_spdx": [
+   "NOASSERTION"
   ],
-  "default_branch": "master",
-  "pinned_commit": "88f0893c85f498468904bd9e40f33ee1e090d647",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,container,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 332.8,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile",
-   "configure"
-  ],
-  "secret_hits": 0,
   "issues": [
-   "license file present but text not matched to a known SPDX license; manual review",
-   "license: unrecognized",
-   "ecosystems=['c_cpp', 'container', 'node', 'python'] hooks=2 secrets=0"
+   "license file present but text not matched to a known SPDX license; manual review"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "88f0893c85f498468904bd9e40f33ee1e090d647",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/radareorg/radare2.git",
+  "store_size_mb": 332.8,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

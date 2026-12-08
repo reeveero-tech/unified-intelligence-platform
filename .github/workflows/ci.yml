@@ -1,0 +1,150 @@
+name: ci
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    name: backend unit/structural/integration
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: pg
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 3s --health-timeout 5s --health-retries 20
+      redis:
+        image: redis:7
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping" --health-interval 3s --health-timeout 5s --health-retries 20
+    env:
+      UIP_TEST_PG_ADMIN_URL: postgresql+asyncpg://postgres:pg@localhost:5432/postgres
+      UIP_TEST_REDIS_URL: redis://localhost:6379/15
+      PYTHONPATH: backend:.
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: allow unprivileged user namespaces (netns / no-egress isolation tests)
+        run: |
+          # ubuntu-24.04 restricts unprivileged user namespaces by default; the runtime's no-egress
+          # tools run under `unshare -rn`, so the runner must be able to create one. Fail loudly here
+          # instead of letting the isolation tests pass on a weaker setting.
+          if [ -e /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          fi
+          unshare -rn true
+      - run: pip install -e backend pytest pytest-asyncio
+      - name: unit + structural
+        run: python -m pytest tests/structural tests/unit -q --junitxml=artifacts/unit.xml
+      - name: integration (needs PostgreSQL + Redis)
+        run: python -m pytest tests/integration -q --junitxml=artifacts/integration.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-reports
+          path: artifacts/
+
+  import-pipeline:
+    name: import pipeline + derived report consistency
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: backend:.
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: allow unprivileged user namespaces (netns / no-egress isolation tests)
+        run: |
+          # ubuntu-24.04 restricts unprivileged user namespaces by default; the runtime's no-egress
+          # tools run under `unshare -rn`, so the runner must be able to create one. Fail loudly here
+          # instead of letting the isolation tests pass on a weaker setting.
+          if [ -e /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          fi
+          unshare -rn true
+      - run: pip install -e backend pytest pytest-asyncio
+      - name: pipeline unit tests
+        run: python -m pytest tests/unit/test_import_pipeline.py -q
+      # CI never rewrites repository content silently: it regenerates and fails on drift instead.
+      - name: source index is reproducible
+        run: |
+          python scripts/index_sources.py > /dev/null
+          git diff --exit-code -- sources/index/source_index.json sources/index/summary.json \
+            || (echo "source index drifted: re-run scripts/index_sources.py locally" && exit 1)
+      - name: derived reports match the index
+        run: python scripts/reconcile_inventory.py --check
+
+  manifests:
+    name: manifest schema validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: allow unprivileged user namespaces (netns / no-egress isolation tests)
+        run: |
+          # ubuntu-24.04 restricts unprivileged user namespaces by default; the runtime's no-egress
+          # tools run under `unshare -rn`, so the runner must be able to create one. Fail loudly here
+          # instead of letting the isolation tests pass on a weaker setting.
+          if [ -e /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          fi
+          unshare -rn true
+      - run: pip install -e backend pytest pytest-asyncio
+      - run: python -m pytest tests/structural/test_manifest_schema.py tests/structural/test_json_valid.py -q
+
+  frontend:
+    name: frontend build + tests
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: npm ci
+      - run: npm run build
+      - run: npx vitest run
+
+  compose-smoke:
+    name: docker compose smoke
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write .env
+        run: |
+          printf "POSTGRES_PASSWORD=ci\nUIP_MASTER_KEY=%s\n" \
+            "$(python3 -c 'import os,base64;print(base64.b64encode(os.urandom(32)).decode())')" > .env
+      - run: docker compose build
+      - run: docker compose up -d
+      - name: wait for readiness (/ready through nginx, must report ready=true)
+        run: |
+          # /health is process liveness; /ready is dependency readiness (PostgreSQL + schema + Redis).
+          # The route is proxied by frontend/nginx.conf as location = /ready -> http://api:8000.
+          # compose sets UIP_READY_REQUIRE_WORKERS=true, so ready=true also means a live worker heartbeat
+          # and the task consumer group exist. Assert that explicitly rather than trusting the flag.
+          CHECK='import json,sys; d=json.load(sys.stdin); w=d.get("checks", {}).get("workers", {}); sys.exit(0 if (d.get("ready") is True and d.get("scope") == "control_plane" and w.get("status") == "ok" and bool(w.get("alive")) and d.get("checks", {}).get("consumer_group") == "ok") else 1)'
+          for i in $(seq 1 60); do
+            body="$(curl -fsS http://127.0.0.1:8080/ready 2>/dev/null || true)"
+            if printf '%s' "$body" | python3 -c "$CHECK" 2>/dev/null; then
+              echo "ready: $body"
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "api did not report ready=true with live workers on /ready"; docker compose logs --tail=200; exit 1
+      - name: teardown
+        if: always()
+        run: docker compose down -v

@@ -1,489 +1,70 @@
 {
  "id": "github.com/osquery/osquery",
  "name": "osquery",
- "original_url": "https://github.com/osquery/osquery",
- "owner": "osquery",
- "repo": "osquery",
+ "canonical_url": "https://github.com/osquery/osquery",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "needs_review",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:52:15Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:52:23Z",
-   "note": "mirror 52.6 MB, 156 tags, fsck=ok"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:59:32Z",
-   "note": "license status unrecognized: not confirmed open source"
-  },
-  {
-   "state": "needs_review",
-   "at": "2026-12-07T05:59:32Z",
-   "note": "ecosystems=['c_cpp', 'python'] hooks=1 secrets=0"
-  }
- ],
- "canonical_url": "https://github.com/osquery/osquery",
- "pinned_commit": "257740350592e9ff6943573410761c84e0027e70",
- "default_branch": "master",
- "store_path": "collection/_store/github.com/osquery/osquery.git",
- "store_size_mb": 52.6,
- "tags": 156,
- "integrity": "ok",
- "file_count": 2740,
- "legal_files": [
-  "LICENSE",
-  "LICENSE-Apache-2.0",
-  "LICENSE-GPL-2.0"
- ],
- "submodules": [
-  {
-   "path": "libraries/cmake/source/bzip2/src",
-   "url": "https://github.com/osquery/third-party-bzip2",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libarchive/src",
-   "url": "https://github.com/libarchive/libarchive",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libmagic/src",
-   "url": "https://github.com/file/file",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libudev/src",
-   "url": "https://github.com/systemd/systemd",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/linenoise-ng/src",
-   "url": "https://github.com/arangodb/linenoise-ng",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/lzma/src",
-   "url": "https://github.com/tukaani-project/xz",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/rapidjson/src",
-   "url": "https://github.com/Tencent/rapidjson",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/rocksdb/src",
-   "url": "https://github.com/facebook/rocksdb",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/sleuthkit/src",
-   "url": "https://github.com/sleuthkit/sleuthkit",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/sqlite/src",
-   "url": "https://github.com/osquery/third-party-sqlite",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/thrift/src",
-   "url": "https://github.com/apache/thrift",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/util-linux/src",
-   "url": "https://git.kernel.org/pub/scm/utils/util-linux/util-linux.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/yara/src",
-   "url": "https://github.com/VirusTotal/yara",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/zlib/src",
-   "url": "https://github.com/madler/zlib",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/zstd/src",
-   "url": "https://github.com/facebook/zstd",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/augeas/src",
-   "url": "https://github.com/hercules-team/augeas",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/librpm/src",
-   "url": "https://github.com/rpm-software-management/rpm",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/popt/src",
-   "url": "https://github.com/rpm-software-management/popt.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libdpkg/src",
-   "url": "https://github.com/osquery/third-party-libdpkg",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libaudit/src",
-   "url": "https://github.com/linux-audit/audit-userspace",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libgcrypt/src",
-   "url": "https://github.com/osquery/third-party-libgcrypt.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libgpg-error/src",
-   "url": "https://github.com/osquery/third-party-libgpg-error.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libcryptsetup/src",
-   "url": "https://gitlab.com/cryptsetup/cryptsetup.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libdevmapper/src",
-   "url": "https://github.com/lvmteam/lvm2",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libiptables/src",
-   "url": "https://github.com/osquery/third-party-iptables",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/librdkafka/src",
-   "url": "https://github.com/confluentinc/librdkafka",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/googletest/src",
-   "url": "https://github.com/google/googletest",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/glog/src",
-   "url": "https://github.com/google/glog",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/gflags/src",
-   "url": "https://github.com/gflags/gflags",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/boost/src",
-   "url": "https://github.com/boostorg/boost",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/augeas/gnulib/src",
-   "url": "https://github.com/osquery/third-party-gnulib",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/ebpfpub/src",
-   "url": "https://github.com/trailofbits/ebpfpub",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/dbus/src",
-   "url": "https://gitlab.freedesktop.org/dbus/dbus.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/libcap/src",
-   "url": "https://kernel.googlesource.com/pub/scm/libs/libcap/libcap.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-crt-cpp",
-   "url": "https://github.com/awslabs/aws-crt-cpp.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-c-auth",
-   "url": "https://github.com/awslabs/aws-c-auth.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-c-cal",
-   "url": "https://github.com/awslabs/aws-c-cal.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-c-common",
-   "url": "https://github.com/awslabs/aws-c-common.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-c-compression",
-   "url": "https://github.com/awslabs/aws-c-compression.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-c-event-stream",
-   "url": "https://github.com/awslabs/aws-c-event-stream.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-c-http",
-   "url": "https://github.com/awslabs/aws-c-http.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-c-io",
-   "url": "https://github.com/awslabs/aws-c-io.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-c-mqtt",
-   "url": "https://github.com/awslabs/aws-c-mqtt.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-c-s3",
-   "url": "https://github.com/awslabs/aws-c-s3.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-checksums",
-   "url": "https://github.com/awslabs/aws-checksums.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-lc",
-   "url": "https://github.com/awslabs/aws-lc.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/s2n",
-   "url": "https://github.com/awslabs/s2n.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/aws-sdk-cpp/src/aws-sdk-cpp",
-   "url": "https://github.com/aws/aws-sdk-cpp",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/krabsetw/src",
-   "url": "https://github.com/microsoft/krabsetw.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "osquery/experimental/experiments/linuxevents/libraries/linuxevents/src",
-   "url": "https://github.com/trailofbits/linuxevents",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/lz4/src",
-   "url": "https://github.com/lz4/lz4.git",
-   "mirrored": true,
-   "error": null
-  },
-  {
-   "path": "libraries/cmake/source/yaml-cpp/src",
-   "url": "https://github.com/jbeder/yaml-cpp.git",
-   "mirrored": true,
-   "error": null
-  }
- ],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "CMakeLists.txt",
-   "Makefile",
-   "external/CMakeLists.txt",
-   "libraries/CMakeLists.txt",
-   "osquery/CMakeLists.txt",
-   "osquery/carver/CMakeLists.txt",
-   "osquery/config/CMakeLists.txt",
-   "osquery/core/CMakeLists.txt",
-   "osquery/database/CMakeLists.txt",
-   "osquery/devtools/CMakeLists.txt",
-   "osquery/dispatcher/CMakeLists.txt",
-   "osquery/distributed/CMakeLists.txt",
-   "osquery/events/CMakeLists.txt",
-   "osquery/experimental/CMakeLists.txt",
-   "osquery/extensions/CMakeLists.txt",
-   "osquery/filesystem/CMakeLists.txt",
-   "osquery/hashing/CMakeLists.txt",
-   "osquery/logger/CMakeLists.txt",
-   "osquery/main/CMakeLists.txt",
-   "osquery/numeric_monitoring/CMakeLists.txt",
-   "osquery/process/CMakeLists.txt",
-   "osquery/profiler/CMakeLists.txt",
-   "osquery/registry/CMakeLists.txt",
-   "osquery/remote/CMakeLists.txt",
-   "osquery/sdk/CMakeLists.txt",
-   "osquery/sql/CMakeLists.txt",
-   "osquery/system/CMakeLists.txt",
-   "osquery/tables/CMakeLists.txt",
-   "osquery/utils/CMakeLists.txt",
-   "osquery/worker/CMakeLists.txt",
-   "plugins/CMakeLists.txt",
-   "plugins/config/CMakeLists.txt",
-   "plugins/database/CMakeLists.txt",
-   "plugins/distributed/CMakeLists.txt",
-   "plugins/logger/CMakeLists.txt",
-   "plugins/numeric_monitoring/CMakeLists.txt",
-   "specs/CMakeLists.txt",
-   "tools/CMakeLists.txt",
-   "tools/ci/Makefile",
-   "tools/codegen/CMakeLists.txt"
-  ],
-  "python": [
-   "docs/requirements.txt"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "python"
- ],
- "install_hooks_flagged": [
-  "Makefile"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": []
- },
- "root_commits": [
-  "73a32b729403b2f5a7c204b0f7cfb86fdfdd0a85"
- ],
- "license_spdx": [],
- "review_reasons": [
-  "license: unrecognized"
- ],
- "categories": [
-  "dfir"
- ],
+ "description": "SQL powered operating system instrumentation, monitoring, and analytics. - osquery/osquery",
  "validation": {
-  "id": "github.com/osquery/osquery",
-  "checked_at": "2026-12-07T05:33:09Z",
-  "issues": [
-   "license file present but text not matched to a known SPDX license; manual review"
-  ],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/osquery/osquery",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "master",
   "head_commit": "257740350592e9ff6943573410761c84e0027e70",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": null
-   }
-  ],
-  "license_spdx": [],
-  "license_status": "unrecognized"
- },
- "summary": {
-  "id": "github.com/osquery/osquery",
-  "name": "osquery",
-  "original_url": "https://github.com/osquery/osquery",
-  "canonical_url": "https://github.com/osquery/osquery",
-  "owner": "osquery",
-  "host": "github.com",
-  "categories": [
-   "dfir"
-  ],
-  "license_spdx": [],
+  "checked_at": "2026-12-07T05:33:09Z",
   "license_status": "unrecognized",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "python"
+  "license_spdx": [
+   "NOASSERTION"
   ],
-  "default_branch": "master",
-  "pinned_commit": "257740350592e9ff6943573410761c84e0027e70",
-  "repo_status": "active",
-  "import_state": "needs_review",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,python",
-  "integration_state": "not_integrated (untrusted runner required)",
-  "store_size_mb": 52.6,
-  "submodules": 52,
-  "uses_lfs": false,
-  "install_hooks_flagged": [
-   "Makefile"
-  ],
-  "secret_hits": 0,
   "issues": [
-   "license file present but text not matched to a known SPDX license; manual review",
-   "license: unrecognized",
-   "ecosystems=['c_cpp', 'python'] hooks=1 secrets=0"
+   "license file present but text not matched to a known SPDX license; manual review"
   ]
- }
+ },
+ "import": {
+  "state": "needs_review",
+  "state_reason": "",
+  "pinned_commit": "257740350592e9ff6943573410761c84e0027e70",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/osquery/osquery.git",
+  "store_size_mb": 52.6,
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 52,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [
+     ".gitattributes"
+    ],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": [
+    ".gitattributes"
+   ],
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

@@ -1,215 +1,64 @@
 {
  "id": "github.com/nvidia/garak",
  "name": "garak",
- "original_url": "https://github.com/NVIDIA/garak",
- "owner": "NVIDIA",
- "repo": "garak",
+ "canonical_url": "https://github.com/nvidia/garak",
  "host": "github.com",
+ "vcs": "git",
  "source_lists": [
   "list-600-projects.md"
  ],
- "import_state": "dependencies_analyzed",
- "history": [
-  {
-   "state": "validated",
-   "at": "2026-12-07T05:50:27Z",
-   "note": null
-  },
-  {
-   "state": "imported",
-   "at": "2026-12-07T05:50:34Z",
-   "note": "mirror 89.4 MB, 35 tags, fsck=ok"
-  },
-  {
-   "state": "license_verified",
-   "at": "2026-12-07T05:50:34Z",
-   "note": "Apache-2.0"
-  },
-  {
-   "state": "dependencies_analyzed",
-   "at": "2026-12-07T05:50:34Z",
-   "note": "ecosystems=['c_cpp', 'node', 'python'] hooks=0 secrets=2"
-  }
- ],
- "canonical_url": "https://github.com/NVIDIA/garak",
- "pinned_commit": "fba37d69117dd7d6c56ed75567e058c10a498f60",
- "default_branch": "main",
- "store_path": "collection/_store/github.com/NVIDIA/garak.git",
- "store_size_mb": 89.4,
- "tags": 35,
- "integrity": "ok",
- "file_count": 962,
- "legal_files": [
-  "LICENSE"
- ],
- "submodules": [],
- "uses_lfs": false,
- "dependency_manifests": {
-  "c_cpp": [
-   "docs/source/Makefile"
-  ],
-  "node": [
-   "garak-report/package.json",
-   "garak-report/yarn.lock"
-  ],
-  "python": [
-   "pyproject.toml",
-   "requirements.txt",
-   "tools/propile/requirements.txt",
-   "tools/requirements.txt"
-  ]
- },
- "ecosystems": [
-  "c_cpp",
-  "node",
-  "python"
- ],
- "install_hooks_flagged": [],
- "python_requirements": [
-  "mikeshardmind-base2048>=1.0.2",
-  "transformers>=5.14.1,<5.20.0",
-  "datasets>=5.0.1,<6.0",
-  "colorama>=0.4.3",
-  "tqdm>=4.67.1",
-  "cohere>=5.16.0",
-  "anthropic>=0.40.0,<1.0.0",
-  "openai>=2.0,<3.0",
-  "replicate>=0.8.3",
-  "google-api-python-client>=2.0",
-  "backoff>=2.1.1",
-  "nltk>=3.10.3",
-  "accelerate>=0.23.0",
-  "avidtools==0.1.2",
-  "stdlibs>=2022.10.9",
-  "langchain>=1.3.14",
-  "cmd2==2.4.3",
-  "torch>=2.13.0",
-  "sentencepiece>=0.1.99",
-  "markdown>=3.10.0",
-  "numpy>=2.0.0",
-  "zalgolib>=0.2.2",
-  "ecoji>=0.1.1",
-  "deepl==1.17.0",
-  "litellm>=1.84.0",
-  "llm>=0.31",
-  "jsonpath-ng>=1.6.1",
-  "huggingface_hub>=1.0",
-  "python-magic-bin>=0.4.14; sys_platform == \"win32\"",
-  "python-magic>=0.4.21; sys_platform != \"win32\"",
-  "lorem==0.1.1",
-  "xdg-base-dirs>=6.0.1",
-  "wn==0.9.5",
-  "ollama>=0.4.7",
-  "nvidia-riva-client==2.16.0",
-  "google-cloud-translate>=2.0.4",
-  "grpcio-tools>=1.71.0",
-  "langdetect==1.0.9",
-  "tiktoken>=0.7.0",
-  "mistralai==1.5.2",
-  "pillow>=12.3.0",
-  "ftfy>=6.3.1",
-  "websockets>=13.0",
-  "boto3>=1.28.0",
-  "py-markdown-table>=1.2.0",
-  "pytest>=9.1",
-  "pytest-mock>=3.14.0",
-  "requests-mock==1.12.1",
-  "respx>=0.21.1",
-  "pytest-cov>=5.0.0",
-  "pytest_httpserver>=1.1.0",
-  "pytest-asyncio>=0.21.0",
-  "langcodes>=3.4.0",
-  "cryptography>=47.0.0",
-  "pypdf>=4.0",
-  "black>=26.5.1",
-  "pylint>=3.1.0",
-  "scipy>=1.14.0",
-  "soundfile>=0.13.1",
-  "librosa>=0.10.2",
-  "detoxify>=0.5.0",
-  "reportlab>=4.0"
- ],
- "secret_scan": {
-  "engine": "uip-regex-v1",
-  "hits": [
-   {
-    "rule": "aws_access_key",
-    "file": "tests/detectors/test_detectors_apikey.py"
-   },
-   {
-    "rule": "google_api_key",
-    "file": "tests/detectors/test_detectors_apikey.py"
-   }
-  ]
- },
- "root_commits": [
-  "273a6de6d6bd1447b433d4f42ea5dbf70fbd7f65"
- ],
- "license_spdx": [
-  "Apache-2.0"
- ],
- "review_reasons": [
-  "secret-like strings in tree"
- ],
- "categories": [
-  "ai_agents"
- ],
+ "description": "the LLM vulnerability scanner. Contribute to NVIDIA/garak development by creating an account on GitHub.",
  "validation": {
-  "id": "github.com/nvidia/garak",
-  "checked_at": "2026-12-07T05:33:07Z",
-  "issues": [],
   "http_status": 200,
-  "reachable": true,
-  "resolved_url": "https://github.com/NVIDIA/garak",
+  "repo_status": "active",
+  "rate_limited": false,
   "archived": false,
   "default_branch": "main",
   "head_commit": "fba37d69117dd7d6c56ed75567e058c10a498f60",
-  "repo_status": "active",
-  "license_files": [
-   {
-    "file": "LICENSE",
-    "spdx": "Apache-2.0"
-   }
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
-  "license_status": "verified"
- },
- "summary": {
-  "id": "github.com/nvidia/garak",
-  "name": "garak",
-  "original_url": "https://github.com/NVIDIA/garak",
-  "canonical_url": "https://github.com/NVIDIA/garak",
-  "owner": "NVIDIA",
-  "host": "github.com",
-  "categories": [
-   "ai_agents"
-  ],
-  "license_spdx": [
-   "Apache-2.0"
-  ],
+  "checked_at": "2026-12-07T05:33:07Z",
   "license_status": "verified",
-  "language": null,
-  "ecosystems": [
-   "c_cpp",
-   "node",
-   "python"
+  "license_spdx": [
+   "Apache-2.0"
   ],
-  "default_branch": "main",
+  "issues": []
+ },
+ "import": {
+  "state": "dependencies_analyzed",
+  "state_reason": "",
   "pinned_commit": "fba37d69117dd7d6c56ed75567e058c10a498f60",
-  "repo_status": "active",
-  "import_state": "dependencies_analyzed",
-  "verification": "ok",
-  "uip_compatibility": "candidate:c_cpp,node,python",
-  "integration_state": "not_integrated (untrusted runner required)",
+  "pinned_commit_present": null,
+  "store_path": "collection/_store/github.com/NVIDIA/garak.git",
   "store_size_mb": 89.4,
-  "submodules": 0,
-  "uses_lfs": false,
-  "install_hooks_flagged": [],
-  "secret_hits": 2,
-  "issues": [
-   "secret-like strings in tree"
-  ]
- }
+  "integrity": "ok",
+  "integrity_status": "not_rechecked",
+  "wrapper_note": null,
+  "submodules_total": 0,
+  "submodules_failed": 0,
+  "uses_lfs": null,
+  "lfs": {
+   "used": null,
+   "detection_scope": "full_tree_api_scan",
+   "detection": {
+    "method": "GitHub trees API enumeration at the pinned commit (semantics not resolved by git)",
+    "at": "2026-12-08",
+    "paths_enumerated": true,
+    "semantics_verified_by_git": false,
+    "attributes_files": [],
+    "error": null,
+    "lfs_rules_in": []
+   },
+   "attributes_files": null,
+   "paths_enumerated": true,
+   "semantics_verified_by_git": false,
+   "fetch": null,
+   "fetch_command": null,
+   "integrity": null,
+   "integrity_command": null,
+   "integrity_status": "not_recorded",
+   "bytes": null,
+   "bytes_source": "not measured: LFS use is not confirmed by git, so no object bytes were measured"
+  },
+  "store_in_git": false
+ },
+ "legacy_alias": null
 }

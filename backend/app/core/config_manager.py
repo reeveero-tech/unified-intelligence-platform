@@ -54,6 +54,7 @@ class Settings(BaseSettings):
     consumer_group: str = "tool-workers"
     lease_seconds: int = 30
     scheduler_interval_seconds: float = 1.0
+    ready_require_workers: bool = False
     pending_requeue_seconds: int = 10
     cors_origins: list[str] = ["http://127.0.0.1:5173", "http://localhost:5173"]
 

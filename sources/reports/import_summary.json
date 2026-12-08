@@ -1,55 +1,47 @@
 {
+ "snapshot_id": "7f24e9ccec646ce0",
+ "generated_at": "2026-12-08T05:24:12Z",
+ "source_index_sha256": "07abc456f64641d67320d2d49ce1a62fa65faf1a1d4dbe390d66f5fedd2192c5",
+ "validation_sha256": "d5e0ea96829941478b109e78f624b3c566cddb77de1bf1d89ab76624bd955001",
+ "registry_sha256": "9ded953ce11a844beaafecf90e8e8170b060a713baf350105c5633825127504f",
+ "repo_descriptions_sha256": "cf2ea5e07d028491918ef608ba6819c0aa04b5aa77f1123bb481b8ab424eb17c",
+ "taxonomy_sha256": "f919cc4eb777216b990ae69e670c66ab07fcc85aa148ea60910674d5263e35fd",
+ "source_identity_sha256": "08c6d0ac0046f01efc1da387394747eff335e9cfc93581c14d8338e548bcdd8f",
  "source_lists": [
-  "list-600-projects.md"
+  "list-600-projects.md",
+  "list-external-expansion-2026-12.md",
+  "list-owner-message-osint-tools.md"
  ],
- "total_entries_in_sources": 600,
- "unique_projects_after_dedup": 600,
- "duplicates_removed": 0,
- "renamed_or_transferred": 15,
- "reachable": 582,
- "unavailable": 17,
- "not_a_repository_url": 1,
- "archived": 11,
- "license_verified": 544,
- "license_unclear": 52,
- "license_restricted": 4,
- "actually_imported_full_mirror": 373,
- "integrity_ok": 373,
- "deferred_size_cap": 99,
- "rejected": 18,
- "import_states": {
-  "dependencies_analyzed": 348,
+ "total_current_sources": 1067,
+ "import_state_counts": {
+  "dependencies_analyzed": 345,
+  "discovered": 472,
+  "lfs_unverified": 2,
   "needs_review": 234,
-  "rejected": 18
+  "partial_submodules": 3,
+  "rejected": 11
  },
- "with_install_hooks_flagged": 155,
- "with_secret_like_hits": 42,
- "manifests_validated_external": 0,
- "adapters_created_external": 0,
- "integration_tested_external": 0,
+ "mirrors_recorded": 375,
+ "mirrors_present_in_repo": 0,
+ "mirrors_note": "collection/_store is gitignored: mirrors live on the importing host only and are not delivered",
+ "validation": {
+  "repo_status": {
+   "not_a_git_repository_url": 15,
+   "active": 1027,
+   "archived": 19,
+   "unavailable": 6
+  },
+  "license_status": {
+   "needs_review": 15,
+   "verified": 933,
+   "no_license_file": 77,
+   "unrecognized": 30,
+   "restricted": 6,
+   "unknown": 6
+  }
+ },
  "ready_external": 0,
- "categories": {
-  "uncategorized": 10,
-  "media_analysis": 36,
-  "dfir": 43,
-  "offensive_security": 47,
-  "web_intel": 34,
-  "mobile_devices": 21,
-  "malware_re": 44,
-  "ai_agents": 53,
-  "data_platform": 39,
-  "darkweb_tor": 19,
-  "defensive_monitoring": 39,
-  "documents_data": 32,
-  "cctv_nvr": 18,
-  "osint": 65,
-  "mcp_servers": 39,
-  "automation_orchestration": 33,
-  "network_infra": 40,
-  "satellite_air": 20,
-  "web_archiving": 14,
-  "geoint": 26,
-  "socmint": 15,
-  "threat_intel": 26
- }
+ "adapters_external": 0,
+ "manifests_external": 0,
+ "integration_tested_external": 0
 }
