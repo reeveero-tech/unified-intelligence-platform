@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08T05:52:46Z",
+ "generated_at": "2026-12-08T06:22:06Z",
  "total_sources": 1067,
  "counts": {
   "eligible_queued": 594,
-  "imported_unbuildable": 374,
+  "imported_unbuildable": 373,
   "needs_upstream_resolution": 13,
   "rejected_policy": 76,
-  "runnable": 2,
+  "runnable": 3,
   "unsupported_source_type": 8
  },
  "definitions": {
@@ -4291,9 +4291,10 @@
     "MIT"
    ],
    "upstream_note": "",
-   "decision": "imported_unbuildable",
-   "reason": "mirrored; no build adapter for this tool yet",
-   "evidence": "sources/registry/projects/github.com__andybrandt__mcp-simple-pubmed.json"
+   "decision": "runnable",
+   "tool_id": "andybrandt.mcp-simple-pubmed",
+   "reason": "built and verified as tool andybrandt.mcp-simple-pubmed; run build-verify-andybrandt.mcp-simple-pubmed-1796710266",
+   "evidence": "runtime/builds/andybrandt.mcp-simple-pubmed.json"
   },
   {
    "id": "github.com/ang13t/satintel",

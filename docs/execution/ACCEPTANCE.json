@@ -1,21 +1,23 @@
 {
- "started_at": "2026-12-08T05:44:24Z",
+ "started_at": "2026-12-08T06:22:16Z",
  "steps": [
   {
    "step": "auth_and_project",
-   "at": "2026-12-08T05:44:28Z",
+   "at": "2026-12-08T06:22:19Z",
    "ok": true,
    "detail": {
-    "project_id": "1ff36a7d-3fad-41fb-8fe7-0424f7f3e387"
+    "project_id": "1de6702c-f70d-4325-999c-239dcaeeb1d0"
    }
   },
   {
    "step": "catalog",
-   "at": "2026-12-08T05:44:28Z",
+   "at": "2026-12-08T06:22:19Z",
    "ok": true,
    "detail": {
     "tools": [
+     "andybrandt.mcp-simple-pubmed",
      "decalage2.oletools",
+     "openalex.works",
      "uip.demo.echo",
      "virustotal.yara"
     ]
@@ -23,7 +25,7 @@
   },
   {
    "step": "tool_detail",
-   "at": "2026-12-08T05:44:28Z",
+   "at": "2026-12-08T06:22:19Z",
    "ok": true,
    "detail": {
     "resources": {
@@ -51,31 +53,60 @@
   },
   {
    "step": "run_yara",
-   "at": "2026-12-08T05:44:29Z",
+   "at": "2026-12-08T06:22:20Z",
    "ok": true,
-   "task_id": "a2979355-3391-4c72-81c7-7a2e31782cd8",
+   "task_id": "000ca69c-ab8d-43d4-a32e-81e1b3211afd",
    "state": "succeeded",
    "detail": {
     "isolation": "netns",
-    "stdout": "ACCEPTANCE_MATCHER /home/user/repos/uip/data/work/a2979355-3391-4c72-81c7-7a2e31782cd8/1/inputs/sample.bin",
+    "stdout": "ACCEPTANCE_MATCHER /home/user/repos/uip/data/work/000ca69c-ab8d-43d4-a32e-81e1b3211afd/1/inputs/sample.bin",
     "exit_code": 0
    }
   },
   {
    "step": "run_oletools",
-   "at": "2026-12-08T05:44:29Z",
+   "at": "2026-12-08T06:22:20Z",
    "ok": true,
-   "task_id": "a57c1287-7e83-4508-9d34-58e228d9adb5",
+   "task_id": "a5f2e159-885c-446a-9058-8b29b2647ecc",
    "state": "succeeded",
    "detail": {
     "stdout_head": "rtfobj 0.60.1 on Python 3.12.3 - http://decalage.info/python/oletools\nTHIS IS WORK IN PROGRESS - Check updates regularly!\nPlease report any issue at https://github.com/decalage2/oletools/issues\n\n===============================================================================\nFile: '/home/user/repos/u"
    }
   },
   {
-   "step": "failure_path",
-   "at": "2026-12-08T05:44:30Z",
+   "step": "run_mcp",
+   "at": "2026-12-08T06:22:23Z",
    "ok": true,
-   "task_id": "5147d560-c5a0-49b1-9dba-2c57cad87345",
+   "task_id": "c3c56d98-ad77-4811-bb22-019551341cd3",
+   "state": "succeeded",
+   "detail": {
+    "isolation": "egress:declared",
+    "phases": [
+     "validate",
+     "prepare",
+     "execute",
+     "collect",
+     "cleanup"
+    ],
+    "stdout_head": "[\n  {\n    \"pmid\": \"43147314\",\n    \"title\": \"Tissue-culture-free gene editing: myth, vision, or emerging reality?\",\n    \""
+   }
+  },
+  {
+   "step": "run_http_api",
+   "at": "2026-12-08T06:22:23Z",
+   "ok": true,
+   "task_id": "83bd695f-e59a-46a3-aff8-d45e78e96273",
+   "state": "succeeded",
+   "detail": {
+    "isolation": "egress:allowlisted",
+    "duration_ms": 507
+   }
+  },
+  {
+   "step": "failure_path",
+   "at": "2026-12-08T06:22:24Z",
+   "ok": true,
+   "task_id": "6738a98b-1a85-4530-9694-b1ad17d3a670",
    "state": "failed",
    "detail": {
     "error_code": "tool_exit_nonzero"
@@ -83,9 +114,9 @@
   },
   {
    "step": "cancel_path",
-   "at": "2026-12-08T05:44:31Z",
+   "at": "2026-12-08T06:22:25Z",
    "ok": true,
-   "task_id": "e143648c-45db-4d21-b338-7d6e2c511996",
+   "task_id": "9ea0d294-202c-452d-8311-fd1cbaaa4ad6",
    "state": "cancelled",
    "detail": {
     "cancel_response": {
@@ -95,9 +126,9 @@
   },
   {
    "step": "timeout_path",
-   "at": "2026-12-08T05:44:34Z",
+   "at": "2026-12-08T06:22:28Z",
    "ok": true,
-   "task_id": "6797fcb6-835c-4029-b672-cbb738e91c80",
+   "task_id": "a827a5c7-1143-4c0b-8d00-73a88003de41",
    "state": "timed_out",
    "detail": {
     "error_code": "timeout"
@@ -105,9 +136,9 @@
   },
   {
    "step": "workflow_run",
-   "at": "2026-12-08T05:44:35Z",
+   "at": "2026-12-08T06:22:29Z",
    "ok": true,
-   "run_id": "d82f2b12-aa83-4729-9089-5b7b2011bdb3",
+   "run_id": "c3881102-36c1-46e6-87dc-c29d4efcdb92",
    "state": "succeeded",
    "detail": {
     "steps": {
@@ -116,12 +147,12 @@
      "record": "succeeded"
     },
     "tasks": 3,
-    "output_passed_to_next_step": "ACCEPTANCE_MATCHER /home/user/repos/uip/data/work/4229a7c4-37f7-43cd-80b4-576b58d03944/1/inputs/wf.bin\n"
+    "output_passed_to_next_step": "ACCEPTANCE_MATCHER /home/user/repos/uip/data/work/52d3fae3-6a01-4b90-8fc2-0db38a16bd8d/1/inputs/wf.bin\n"
    }
   },
   {
    "step": "artifacts",
-   "at": "2026-12-08T05:44:35Z",
+   "at": "2026-12-08T06:22:29Z",
    "ok": true,
    "detail": {
     "count": 1,
@@ -134,30 +165,30 @@
   },
   {
    "step": "capacity_and_metrics",
-   "at": "2026-12-08T05:44:35Z",
+   "at": "2026-12-08T06:22:29Z",
    "ok": true,
    "detail": {
     "workers": [
-     "acc-worker-0-sbx-b84a9e1f-31848",
-     "acc-worker-1-sbx-b84a9e1f-31848"
+     "acc-worker-0-sbx-b84a9e1f-54951",
+     "acc-worker-1-sbx-b84a9e1f-54951"
     ],
     "tasks": {
      "cancelled": 1,
-     "succeeded": 5,
+     "succeeded": 7,
      "failed": 1,
      "timed_out": 1
     },
     "queue": {
-     "length": 31,
+     "length": 43,
      "pending": 0
     },
     "host": {
      "cpu_count": 4,
-     "load_1m": 0.47,
+     "load_1m": 0.29,
      "mem_total_mb": 8027,
-     "mem_available_mb": 7148,
+     "mem_available_mb": 6765,
      "disk_total_gb": 31.5,
-     "disk_free_gb": 17.5
+     "disk_free_gb": 17.0
     },
     "alerts": [],
     "today": {
@@ -178,6 +209,11 @@
        "count": 1
       },
       {
+       "tool_id": "openalex.works",
+       "state": "succeeded",
+       "count": 1
+      },
+      {
        "tool_id": "uip.demo.echo",
        "state": "failed",
        "count": 1
@@ -191,16 +227,21 @@
        "tool_id": "uip.demo.echo",
        "state": "timed_out",
        "count": 1
+      },
+      {
+       "tool_id": "andybrandt.mcp-simple-pubmed",
+       "state": "succeeded",
+       "count": 1
       }
      ],
-     "duration_ms_p50": 37.0,
-     "duration_ms_p95": 1012.55
+     "duration_ms_p50": 52.5,
+     "duration_ms_p95": 1695.199999999999
     }
    }
   },
   {
    "step": "queue_drained",
-   "at": "2026-12-08T05:44:35Z",
+   "at": "2026-12-08T06:22:29Z",
    "ok": true,
    "detail": {
     "active_tasks_left": 0
@@ -212,23 +253,23 @@
   "head": "ok"
  },
  "ids": {
-  "project_id": "1ff36a7d-3fad-41fb-8fe7-0424f7f3e387",
-  "yara_task_id": "a2979355-3391-4c72-81c7-7a2e31782cd8",
-  "oletools_task_id": "a57c1287-7e83-4508-9d34-58e228d9adb5",
-  "workflow_run_id": "d82f2b12-aa83-4729-9089-5b7b2011bdb3",
-  "workflow_id": "3bb5f1cf-9ec0-4513-a973-9c32ccf5f41a"
+  "project_id": "1de6702c-f70d-4325-999c-239dcaeeb1d0",
+  "yara_task_id": "000ca69c-ab8d-43d4-a32e-81e1b3211afd",
+  "oletools_task_id": "a5f2e159-885c-446a-9058-8b29b2647ecc",
+  "workflow_run_id": "c3881102-36c1-46e6-87dc-c29d4efcdb92",
+  "workflow_id": "38aa5fab-5f86-40f6-bc49-b69f77c5dea2"
  },
  "artifacts_after": {
-  "files": 16,
-  "bytes": 3720,
+  "files": 25,
+  "bytes": 97499,
   "root": "/home/user/repos/uip/data/artifacts"
  },
  "state_after_restart": {
-  "tasks": 8,
+  "tasks": 10,
   "runs": 1,
-  "artifacts": 12,
-  "raw_results": 10
+  "artifacts": 15,
+  "raw_results": 12
  },
  "ok": true,
- "finished_at": "2026-12-08T05:44:35Z"
+ "finished_at": "2026-12-08T06:22:29Z"
 }

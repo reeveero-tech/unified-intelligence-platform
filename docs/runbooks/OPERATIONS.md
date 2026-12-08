@@ -39,6 +39,20 @@ python scripts/tool_lifecycle.py verify <vendor.tool>   # health_check inside `u
 3. Restart the API (or call the registry sync) so the manifest is registered; the tool appears in `/api/v1/tools`.
    `python scripts/registry_closure.py` recomputes the per-source decision file.
 
+## 2b. Add an API / MCP / service tool
+
+- `http_api`: declare `adapter.request` (method, https url, query/headers/body templated from inputs or `{secret: NAME}`)
+  and `adapter.response` (parser + artifact paths). The host must be in `network.declared_destinations`; anything else
+  is refused as `network_blocked` before a socket opens. A `{secret: X}` header needs `X` in the manifest `secrets`
+  and stored via the secrets manager.
+- `mcp`: declare `adapter.command` (may use `RUNTIME:/envs/<tool>/bin/<server>`), `tool`, `arguments` and optional
+  `env`. The adapter performs initialize → initialized → tools/list → tools/call and validates the arguments against
+  the server's own schema.
+- `service`: declare `adapter.start`, `port`, `health` and `request`. The service runs inside the task's namespace
+  (loopback brought up by the driver), is probed until healthy, called once, then stopped; a service that never
+  becomes healthy fails with `service_unhealthy`.
+- All three record their phases in the task trace; check `GET /api/v1/tasks/<id>` → `result.lifecycle`.
+
 ## 3. Run a tool (API)
 
 ```bash

@@ -26,9 +26,12 @@ branch. Base commit of the programme: `bb76825`.
 | Restore into a clean database | tested | `docs/execution/RESTORE_EVIDENCE.json`: counts match, 16 artifacts re-hashed, task readable |
 | Web UI | **running** for the operator journey | 7 pages wired: Dashboard, Tool Center (with per-tool requirements/limits), Task Monitor, Results (with artifact download), Workflows (definition editor + launch), Run detail (steps, tasks, trace, cancel), Operations (workers, queue, resources, alerts, percentiles) |
 
-Adapter types with a real implementation: **`cli`** (declarative args, text/json output) exercised by both imported
-tools, and the **`python` runtime path** (per-tool virtualenv). `http_api`, `service`, `docker`, `mcp` remain
-specifications and are refused with `unsupported_tool` — they are not claimed as supported.
+Adapter types with a real implementation and a recorded run: **`cli`** (YARA), the **`python` runtime path** with a
+per-tool virtualenv (oletools), **`http_api`** (OpenAlex live API, `egress:allowlisted`, task `83bd695f`), **`mcp`**
+(stdio JSON-RPC against a real MCP server, task `c3c56d98`) and **`service`** (start → health → request → stop inside
+the task namespace, proven with a real `http.server` process in `tests/unit/test_service_adapter.py`). Only `docker`
+is still refused (`isolation=container`). Every adapter runs the same lifecycle — validate, prepare, execute,
+collect, cleanup — and the phases are recorded in the task trace (`docs/execution/ADAPTERS.md`).
 
 No run in this report is a mock: each one is a row in PostgreSQL with a `raw_results` entry (exit code, stdout,
 sha256, duration, isolation) and a `provenance` row (tool, version, manifest hash).
@@ -40,8 +43,8 @@ canonical sources, one decision each**, counts summing exactly to the total.
 
 | Decision | Count | Definition |
 |---|---|---|
-| `runnable` | 2 | mirrored at a pinned commit, built/installed, manifest with an adapter, and a verified isolated run recorded |
-| `imported_unbuildable` | 374 | mirror recorded and analysed in an earlier round; no build adapter/build result for the tool, or a known partial state (3 partial submodules, 2 LFS unverified) |
+| `runnable` | 3 | mirrored at a pinned commit, built/installed, manifest with an adapter, and a verified isolated run recorded (YARA, oletools, mcp-simple-pubmed) |
+| `imported_unbuildable` | 373 | mirror recorded and analysed in an earlier round; no build adapter/build result for the tool, or a known partial state (3 partial submodules, 2 LFS unverified) |
 | `eligible_queued` | 594 | active repository with an acceptable licence that fits the storage budget; waiting in the import queue (priority = licence verified first) |
 | `needs_upstream_resolution` | 13 | URL is not a repository, 404/unavailable, or upstream identity unverified |
 | `rejected_policy` | 76 | rights not established (no licence file / restricted / unknown) or archived upstream; copyleft is allowed locally but flagged |
@@ -117,7 +120,8 @@ canonical sources, one decision each**, counts summing exactly to the total.
 1. **UI**: the workflow/run screens, queue/worker/resource dashboard and tool-requirement panel are now in place
    (7 pages, `frontend/src/pages`); still missing are the admin/secrets pages, project/case management screens and
    the entity/graph/timeline views that already exist as placeholders.
-2. **Adapters** for `http_api`, `service`, `mcp`, `docker` (each needs its own runner and tests).
+2. **Adapters**: `docker` still needs a container runtime; `http_api`, `mcp` and `service` are implemented and proven
+   (see §1), but only three sources are bound to them so far.
 3. **Container isolation** for untrusted tools (needs Docker/podman, absent here, and a separate runner design).
 4. **Durable mirror store** (needs ≥40 GB external storage) and re-fsck of the 375 recorded mirrors.
 5. **A build path for the other 595 eligible sources** — one at a time with `scripts/tool_lifecycle.py`, prioritised

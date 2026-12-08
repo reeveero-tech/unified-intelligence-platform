@@ -18,7 +18,8 @@ audit, isolation and network control. **Status is stated per component; nothing 
 | Source import pipeline (index → validate → mirror → license → deps → secret scan) | working, resumable | `sources/reports/import_summary.json` |
 | Registry closure: one documented decision per source | working | `sources/reports/REGISTRY_CLOSURE.json`, `tests/structural/test_registry_closure.py` |
 | Imported tool build + isolated verification (`scripts/tool_lifecycle.py`) | working | `docs/evidence/builds/*.json` |
-| Real tools run end to end: YARA, oletools/rtfobj | working | `docs/execution/ACCEPTANCE.json` |
+| Real tools run end to end: YARA, oletools/rtfobj, an MCP server, a live HTTP API | working | `docs/execution/ACCEPTANCE.json` |
+| Adapter contract (validate/prepare/execute/collect/cleanup) for cli, python, http_api, mcp, service | working | `docs/execution/ADAPTERS.md` |
 | Durable workflows: PG checkpoints, DAG steps as tasks, resume, cancel | working | `tests/integration/test_workflow_api.py` |
 | Resource manager: quota, global limit, queue backpressure, capacity, alerts | working | `tests/integration/test_resource_manager.py` |
 | Artifact store + API, backup and verified restore | working | `docs/execution/RESTORE_EVIDENCE.json` |

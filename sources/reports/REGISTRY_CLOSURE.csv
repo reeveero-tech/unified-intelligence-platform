@@ -65,7 +65,7 @@ github.com/andrewrathbun/dfirartifactmuseum,eligible_queued,"active repo, licens
 github.com/andrewrathbun/dfirmindmaps,eligible_queued,"active repo, license MIT; import queue priority high",discovered,active,verified,https://github.com/andrewrathbun/dfirmindmaps
 github.com/andreyglauzer/vigilantonion,rejected_policy,"license no_license_file: rights not established, tool may not be imported",discovered,active,no_license_file,https://github.com/andreyglauzer/vigilantonion
 github.com/androguard/androguard,imported_unbuildable,mirrored; no build adapter for this tool yet,dependencies_analyzed,active,verified,https://github.com/androguard/androguard
-github.com/andybrandt/mcp-simple-pubmed,imported_unbuildable,mirrored; no build adapter for this tool yet,dependencies_analyzed,active,verified,https://github.com/andybrandt/mcp-simple-pubmed
+github.com/andybrandt/mcp-simple-pubmed,runnable,built and verified as tool andybrandt.mcp-simple-pubmed; run build-verify-andybrandt.mcp-simple-pubmed-1796710266,dependencies_analyzed,active,verified,https://github.com/andybrandt/mcp-simple-pubmed
 github.com/ang13t/satintel,rejected_policy,"license NOASSERTION: rights not established, tool may not be imported",discovered,active,no_license_file,https://github.com/ang13t/satintel
 github.com/angr/angr,imported_unbuildable,mirrored; no build adapter for this tool yet,dependencies_analyzed,active,verified,https://github.com/angr/angr
 github.com/angr/angr-management,imported_unbuildable,mirrored; no build adapter for this tool yet,dependencies_analyzed,active,verified,https://github.com/angr/angr-management

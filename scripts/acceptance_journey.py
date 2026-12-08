@@ -103,6 +103,27 @@ async def journey(app, client) -> None:
     record("run_oletools", ok=t2["task"]["state"] == "succeeded", task_id=t2["task"]["id"], state=t2["task"]["state"],
            detail={"stdout_head": (t2["raw_results"][0]["stdout"] if t2["raw_results"] else "")[:300]})
 
+    # adapter breadth: the same platform path with an MCP server (stdio) and a live HTTP API (allowlisted egress)
+    runtime = Path(os.environ.get("UIP_RUNTIME_DIR", ROOT / "runtime"))
+    if (runtime / "envs" / "andybrandt.mcp-simple-pubmed" / "bin" / "mcp-simple-pubmed").exists():
+        r = await client.post("/api/v1/tasks", json={
+            "project_id": pid, "tool_id": "andybrandt.mcp-simple-pubmed",
+            "inputs": {"query": "CRISPR delivery", "max_results": 2}}, headers=h)
+        assert r.status_code == 201, r.text
+        m = await wait_task(client, h, r.json()["id"], timeout=180)
+        record("run_mcp", ok=m["task"]["state"] == "succeeded", task_id=m["task"]["id"], state=m["task"]["state"],
+               detail={"isolation": m["raw_results"][0]["network_isolation"] if m["raw_results"] else None,
+                       "phases": [x["phase"] for x in (m["task"].get("result") or {}).get("lifecycle", [])],
+                       "stdout_head": (m["raw_results"][0]["stdout"] if m["raw_results"] else "")[:120]})
+    r = await client.post("/api/v1/tasks", json={
+        "project_id": pid, "tool_id": "openalex.works", "inputs": {"search": "tool orchestration", "per_page": 2}},
+        headers=h)
+    assert r.status_code == 201, r.text
+    a = await wait_task(client, h, r.json()["id"], timeout=120)
+    record("run_http_api", ok=a["task"]["state"] == "succeeded", task_id=a["task"]["id"], state=a["task"]["state"],
+           detail={"isolation": a["raw_results"][0]["network_isolation"] if a["raw_results"] else None,
+                   "duration_ms": a["raw_results"][0]["duration_ms"] if a["raw_results"] else None})
+
     async def echo(**inputs):
         rr = await client.post("/api/v1/tasks", json={"project_id": pid, "tool_id": "uip.demo.echo", "inputs": inputs},
                                headers=h)

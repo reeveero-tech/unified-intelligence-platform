@@ -1,0 +1,148 @@
+{
+  "id": "andybrandt.mcp-simple-pubmed",
+  "name": "mcp-simple-pubmed",
+  "trust": "verified",
+  "capabilities": [
+    "literature.pubmed_search",
+    "literature.article_lookup"
+  ],
+  "source": {
+    "origin": "github.com/andybrandt/mcp-simple-pubmed",
+    "repository_url": "https://github.com/andybrandt/mcp-simple-pubmed",
+    "type": "git_repository",
+    "commit": "18cb28b802ea7ab7a2adff649296668314b34755",
+    "category": "mcp"
+  },
+  "license": {
+    "spdx": "MIT",
+    "verified": true,
+    "file": "LICENSE"
+  },
+  "version": {
+    "installed": "0.1.16",
+    "upstream_latest": null
+  },
+  "language": [
+    "python"
+  ],
+  "install": {
+    "method": "pip",
+    "steps": [
+      "python -m venv $UIP_RUNTIME_DIR/envs/andybrandt.mcp-simple-pubmed",
+      "pip install <mirror>",
+      "pin mcp<2 (fastmcp 2.x is incompatible with mcp 2.x: McpError renamed)"
+    ]
+  },
+  "run": {
+    "runtime": "cli",
+    "entrypoint": "RUNTIME:/envs/andybrandt.mcp-simple-pubmed/bin/python",
+    "isolation": "venv",
+    "long_running": false
+  },
+  "dependencies": {
+    "source": "git@18cb28b8",
+    "python": [
+      "mcp<2",
+      "fastmcp==2.14.1",
+      "biopython",
+      "metapub",
+      "pydantic-settings"
+    ]
+  },
+  "system_requirements": {
+    "os": [
+      "linux"
+    ],
+    "min_memory_mb": 512,
+    "gpu": false
+  },
+  "interface": "mcp",
+  "inputs": [
+    {
+      "name": "query",
+      "type": "string",
+      "required": true,
+      "max_length": 500,
+      "description": "PubMed search query"
+    },
+    {
+      "name": "max_results",
+      "type": "integer",
+      "required": false,
+      "description": "1-50 results"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "articles",
+      "type": "text",
+      "format": "json"
+    }
+  ],
+  "adapter": {
+    "type": "mcp",
+    "transport": "stdio",
+    "command": [
+      "RUNTIME:/envs/andybrandt.mcp-simple-pubmed/bin/mcp-simple-pubmed"
+    ],
+    "env": {
+      "PUBMED_EMAIL": "uip-platform@example.com"
+    },
+    "tool": "search_pubmed",
+    "arguments": {
+      "query": {
+        "input": "query"
+      },
+      "max_results": {
+        "input": "max_results"
+      }
+    },
+    "init_timeout_seconds": 60,
+    "call_timeout_seconds": 90
+  },
+  "resources": {
+    "cpu_seconds": 120,
+    "memory_mb": 1024,
+    "timeout_seconds": 120,
+    "max_parallel": 2,
+    "disk_mb": 128
+  },
+  "retry": {
+    "max_attempts": 1,
+    "retry_on": [
+      "worker_lost"
+    ],
+    "backoff_seconds": 1
+  },
+  "health_check": {
+    "args": [
+      "-c",
+      "import mcp, fastmcp, Bio; print('deps ok')"
+    ],
+    "expect_exit_code": 0
+  },
+  "network": {
+    "declared_destinations": [
+      "eutils.ncbi.nlm.nih.gov",
+      "pubmed.ncbi.nlm.nih.gov",
+      "www.ncbi.nlm.nih.gov"
+    ],
+    "evidence": "documentation",
+    "requires_internet": true,
+    "telemetry": "unknown"
+  },
+  "api_requirements": [
+    {
+      "service": "NCBI E-utilities",
+      "auth": "none",
+      "contact_email_env": "PUBMED_EMAIL"
+    }
+  ],
+  "secrets": [],
+  "status": {
+    "integration": "integrated",
+    "runtime": "installed",
+    "verification": "verified"
+  },
+  "last_updated": "2026-12-08"
+}

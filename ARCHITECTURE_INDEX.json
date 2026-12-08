@@ -153,6 +153,10 @@
    "description": "Package: integrations. See docs/architecture/COMPONENTS_OVERVIEW.md#integrations. Modules: cli_adapter, http_api_adapter, python_package_adapter, docker_adapter"
   },
   {
+   "path": "backend/app/integrations/base_adapter.py",
+   "description": "The master order requires validate / prepare / execute / collect / health / cancel / cleanup. Not every adapter needs"
+  },
+  {
    "path": "backend/app/integrations/browser_extension_integration.py",
    "description": "Receives data pushed from companion browser extensions via authenticated endpoint."
   },
@@ -170,7 +174,7 @@
   },
   {
    "path": "backend/app/integrations/http_api_adapter.py",
-   "description": "Adapter for tools exposing HTTP APIs (local services or remote)."
+   "description": "Manifest shape (adapter):"
   },
   {
    "path": "backend/app/integrations/input_mapping.py",
@@ -178,7 +182,11 @@
   },
   {
    "path": "backend/app/integrations/integration_registry.py",
-   "description": "http_api/docker/service/mcp adapters remain specifications and are rejected with a clear error."
+   "description": "runtime), `http_api` (allowlisted HTTPS calls), `mcp` (stdio JSON-RPC), `service` (supervised local HTTP service)."
+  },
+  {
+   "path": "backend/app/integrations/mcp_adapter.py",
+   "description": "Manifest shape (adapter):"
   },
   {
    "path": "backend/app/integrations/mcp_integration.py",
@@ -194,7 +202,7 @@
   },
   {
    "path": "backend/app/integrations/service_adapter.py",
-   "description": "Adapter for continuously running services (submit job, poll status)."
+   "description": "Manifest shape (adapter):"
   },
   {
    "path": "backend/app/intelligence/__init__.py",
@@ -893,6 +901,14 @@
    "description": "Stage 0 remediation — review `audit/p0-baseline-reconciliation`"
   },
   {
+   "path": "docs/evidence/builds/andybrandt.mcp-simple-pubmed.json",
+   "description": "tool\": \"andybrandt.mcp-simple-pubmed\","
+  },
+  {
+   "path": "docs/evidence/builds/andybrandt.mcp-simple-pubmed.json.md",
+   "description": "Build and verification evidence — andybrandt.mcp-simple-pubmed"
+  },
+  {
    "path": "docs/evidence/builds/decalage2.oletools.json",
    "description": "tool\": \"decalage2.oletools\","
   },
@@ -910,11 +926,15 @@
   },
   {
    "path": "docs/execution/ACCEPTANCE.json",
-   "description": "started_at\": \"2026-12-08T05:44:24Z\","
+   "description": "started_at\": \"2026-12-08T06:22:16Z\","
   },
   {
    "path": "docs/execution/ACCEPTANCE.json.md",
    "description": "Acceptance evidence (pointer)"
+  },
+  {
+   "path": "docs/execution/ADAPTERS.md",
+   "description": "Adapter contract and the four execution shapes"
   },
   {
    "path": "docs/execution/FINAL_REPORT.md",
@@ -1141,12 +1161,28 @@
    "description": "manifests/tools/"
   },
   {
+   "path": "manifests/tools/andybrandt.mcp-simple-pubmed.json",
+   "description": "id\": \"andybrandt.mcp-simple-pubmed\","
+  },
+  {
+   "path": "manifests/tools/andybrandt.mcp-simple-pubmed.json.md",
+   "description": "andybrandt.mcp-simple-pubmed — MCP server (stdio)"
+  },
+  {
    "path": "manifests/tools/decalage2.oletools.json",
    "description": "id\": \"decalage2.oletools\","
   },
   {
    "path": "manifests/tools/decalage2.oletools.json.md",
    "description": "decalage2.oletools — rtfobj (RTF object extractor)"
+  },
+  {
+   "path": "manifests/tools/openalex.works.json",
+   "description": "id\": \"openalex.works\","
+  },
+  {
+   "path": "manifests/tools/openalex.works.json.md",
+   "description": "openalex.works — OpenAlex HTTP API"
   },
   {
    "path": "manifests/tools/uip.demo.echo.json",
@@ -1366,7 +1402,7 @@
   },
   {
    "path": "sources/reports/REGISTRY_CLOSURE.json",
-   "description": "generated_at\": \"2026-12-08T05:52:46Z\","
+   "description": "generated_at\": \"2026-12-08T06:22:06Z\","
   },
   {
    "path": "sources/reports/REGISTRY_CLOSURE.json.md",
@@ -1407,6 +1443,10 @@
   {
    "path": "tests/integration/conftest.py",
    "description": "Integration fixtures - REAL services, isolated test database."
+  },
+  {
+   "path": "tests/integration/test_adapter_e2e.py",
+   "description": "End-to-end readiness for the new adapter types: a real MCP server and a real HTTP API through the platform."
   },
   {
    "path": "tests/integration/test_api.py",
@@ -1477,12 +1517,20 @@
    "description": "Every source has exactly one documented decision; the published closure is reproducible from its inputs.\"\"\""
   },
   {
+   "path": "tests/unit/test_adapter_lifecycle.py",
+   "description": "The adapter contract: four adapters registered, lifecycle defaults defined, unknown types refused.\"\"\""
+  },
+  {
    "path": "tests/unit/test_artifacts.py",
    "description": "Artifact store: content addressing, integrity, media type, usage and retention (no database).\"\"\""
   },
   {
    "path": "tests/unit/test_egress_proxy.py",
    "description": "Unit tests: egress proxy allowlist enforcement (deny-by-default, 403/407) and decision logging.\"\"\""
+  },
+  {
+   "path": "tests/unit/test_http_api_adapter.py",
+   "description": "HTTP API adapter: egress allowlist, input templating, response mapping - no network in these tests.\"\"\""
   },
   {
    "path": "tests/unit/test_import_pipeline.py",
@@ -1497,12 +1545,20 @@
    "description": "LFS through the real process() path: detection scope, state reasons, and size measurement."
   },
   {
+   "path": "tests/unit/test_mcp_adapter.py",
+   "description": "MCP adapter: real stdio JSON-RPC conversation against a scripted server process (no mocks of the transport).\"\"\""
+  },
+  {
    "path": "tests/unit/test_reconcile_inventory.py",
    "description": "Unit tests: inventory reconciliation helpers and the importer's submodule state gate."
   },
   {
    "path": "tests/unit/test_runtime_hardening.py",
    "description": "Security gate: bounded output, venv refusal, unified retry policy (no DB/Redis needed).\"\"\""
+  },
+  {
+   "path": "tests/unit/test_service_adapter.py",
+   "description": "Service adapter: starts a REAL local HTTP server process, probes it, calls it and stops it.\"\"\""
   },
   {
    "path": "tests/unit/test_workflow_engine.py",

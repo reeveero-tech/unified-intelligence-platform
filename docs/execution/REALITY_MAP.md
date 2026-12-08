@@ -32,8 +32,8 @@ report material only.
 | Redis Streams queue, leases, retry, worker-loss recovery | works | `tests/integration/test_recovery.py` |
 | Task execution path API → queue → worker → adapter → runtime → result | works | `tests/integration/test_e2e.py`, acceptance run |
 | Process runtime: no shell, scrubbed env, rlimits, `unshare -rn`, bounded output, timeout, cancel | works | `tests/integration/test_runtime.py`, acceptance `isolation: netns` |
-| Adapters | **partial**: `cli` only (declarative args/output); `http_api`, `docker`, `service`, `mcp` are specifications that are refused with a clear error | `backend/app/integrations/integration_registry.py` |
-| Imported tools runnable | **2 real tools** after this phase (`virustotal.yara`, `decalage2.oletools`), plus builtin `uip.demo.echo` | `runtime/builds/*.json`, acceptance run ids |
+| Adapters | **implemented for four shapes**: `cli`, `python` (per-tool venv), `http_api` (allowlisted HTTPS, live run), `mcp` (stdio JSON-RPC, live run), `service` (supervised local HTTP, real-process test); `docker` refused | `backend/app/integrations/`, `docs/execution/ADAPTERS.md` |
+| Imported tools runnable | **3 real tools** (`virustotal.yara`, `decalage2.oletools`, `andybrandt.mcp-simple-pubmed`) plus the `openalex.works` external API, plus builtin `uip.demo.echo` | `docs/evidence/builds/*.json`, acceptance run ids |
 | Workflow engine (DAG, parallel, fan-out/in, conditions, approvals, checkpoints) | works (pure engine) | `tests/unit/test_workflow_engine.py` |
 | Workflow persistence + API + production executor | **new in this phase**: definitions and checkpoints in PostgreSQL, steps as real tasks, output passing, resume, cancel | `tests/integration/test_workflow_api.py` |
 | Resource manager | **new in this phase**: per-project quota, global running limit, queue backpressure, capacity snapshot, alerts | `tests/integration/test_resource_manager.py` |

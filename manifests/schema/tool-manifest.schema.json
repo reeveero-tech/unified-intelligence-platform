@@ -188,8 +188,11 @@
           "type": "boolean"
         },
         "entrypoint": {
-          "type": "string",
-          "description": "Path relative to repository root"
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Path relative to the repository root, or RUNTIME:/... inside the runtime dir"
         }
       }
     },
@@ -466,14 +469,15 @@
     "adapter": {
       "type": "object",
       "required": [
-        "type",
-        "args",
-        "output"
+        "type"
       ],
       "properties": {
         "type": {
           "enum": [
-            "cli"
+            "cli",
+            "http_api",
+            "mcp",
+            "service"
           ]
         },
         "args": {
@@ -537,6 +541,59 @@
               }
             }
           }
+        },
+        "request": {
+          "type": "object"
+        },
+        "response": {
+          "type": "object"
+        },
+        "health": {
+          "type": "object"
+        },
+        "transport": {
+          "enum": [
+            "stdio",
+            "http"
+          ]
+        },
+        "command": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "start": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "env": {
+          "type": "object"
+        },
+        "tool": {
+          "type": "string"
+        },
+        "arguments": {
+          "type": "object"
+        },
+        "port": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535
+        },
+        "init_timeout_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "call_timeout_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "stop_timeout_seconds": {
+          "type": "integer",
+          "minimum": 1
         }
       }
     }

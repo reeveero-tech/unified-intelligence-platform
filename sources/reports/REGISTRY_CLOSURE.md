@@ -1,15 +1,15 @@
 # Registry closure — every source has one decision
 
-Generated 2026-12-08T05:52:46Z from `sources/index/registry.json` + per-project evidence.
+Generated 2026-12-08T06:22:06Z from `sources/index/registry.json` + per-project evidence.
 Total canonical sources: **1067**. Decisions sum to **1067**.
 
 | Decision | Count | Meaning |
 |---|---|---|
 | `eligible_queued` | 594 | active repository with an acceptable license that fits the storage budget; waiting in the import queue with a stated priority |
-| `imported_unbuildable` | 374 | mirror recorded and integrity-checked, but build/install failed or has no supported method (reason in `reason`) |
+| `imported_unbuildable` | 373 | mirror recorded and integrity-checked, but build/install failed or has no supported method (reason in `reason`) |
 | `needs_upstream_resolution` | 13 | the recorded URL is not a repository, returns 404/unavailable, or the upstream state is unverified |
 | `rejected_policy` | 76 | restricted license, archived upstream, or a source the platform must not execute |
-| `runnable` | 2 | mirrored at a pinned commit, built/installed, manifest with an adapter, and a recorded verified run |
+| `runnable` | 3 | mirrored at a pinned commit, built/installed, manifest with an adapter, and a recorded verified run |
 | `unsupported_source_type` | 8 | a real source (API, container image, package index, service) with no adapter for its type yet |
 
 ## Import queue (eligible, highest priority first)
