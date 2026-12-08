@@ -3,7 +3,7 @@
  * artifacts, raw stdout/stderr per attempt, provenance, linked entities and the event log; cancel while active.
  */
 import { useParams } from 'react-router-dom';
-import { api } from '../api/client';
+import { api, ArtifactRef, downloadArtifact } from '../api/client';
 import { StateBadge } from '../components/StateBadge';
 import { usePoll } from '../hooks';
 
@@ -12,6 +12,7 @@ const ACTIVE = ['pending', 'queued', 'running', 'retrying'];
 export default function ResultsViewer() {
   const { id = '' } = useParams();
   const { data, error, reload } = usePoll(() => api.task(id), 1500, [id]);
+  const { data: artifacts } = usePoll(() => (id ? api.taskArtifacts(id) : Promise.resolve([] as ArtifactRef[])), 5000, [id]);
   if (error) return <div className="error">{error}</div>;
   if (!data) return <div className="muted">Loading…</div>;
   const t = data.task;
@@ -28,6 +29,16 @@ export default function ResultsViewer() {
       {t.error_code && <div className="error"><b>{t.error_code}</b>: {t.error_message}</div>}
       <h2>Inputs</h2><pre>{JSON.stringify(t.inputs, null, 2)}</pre>
       <h2>Artifacts</h2><pre>{JSON.stringify(t.result?.artifacts ?? [], null, 2)}</pre>
+      {artifacts?.length ? (
+        <table>
+          <thead><tr><th>Kind</th><th>Name</th><th>Size</th><th>sha256</th><th>Integrity</th><th></th></tr></thead>
+          <tbody>{artifacts.map(a => (
+            <tr key={a.id}><td>{a.kind}</td><td className="mono">{a.name}</td><td>{a.size} B</td>
+              <td className="mono">{a.sha256.slice(0, 12)}</td><td>{a.integrity}</td>
+              <td><button className="link" onClick={() => downloadArtifact(a.sha256, a.name).catch(e => alert(String(e)))}>Download</button></td></tr>
+          ))}</tbody>
+        </table>
+      ) : <div className="muted">No stored artifacts for this task.</div>}
       <h2>Entities</h2>
       {data.entities.length ? <ul>{data.entities.map(e => <li key={e.id}><b>{e.type}</b> {e.value}</li>)}</ul> : <div className="muted">None</div>}
       <h2>Raw output</h2>

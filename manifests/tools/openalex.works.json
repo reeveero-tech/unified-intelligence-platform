@@ -1,0 +1,40 @@
+{
+  "id": "openalex.works",
+  "name": "OpenAlex works search (HTTP API)",
+  "trust": "verified",
+  "capabilities": ["literature.works_search", "bibliometrics"],
+  "source": {"origin": "api.openalex.org", "repository_url": null, "type": "external_api", "commit": null, "category": "literature"},
+  "license": {"spdx": "CC0-1.0", "verified": true, "file": null},
+  "version": {"installed": "v1", "upstream_latest": "v1"},
+  "language": ["http"],
+  "install": {"method": "none", "steps": []},
+  "run": {"runtime": "external_api", "entrypoint": null, "isolation": "none", "long_running": false},
+  "dependencies": {"source": "https://api.openalex.org", "python": []},
+  "system_requirements": {"os": ["linux"], "min_memory_mb": 16, "gpu": false},
+  "interface": "http_api",
+  "inputs": [
+    {"name": "search", "type": "string", "required": true, "max_length": 300, "description": "free-text search over works"},
+    {"name": "per_page", "type": "integer", "required": false, "description": "1-25 results"}
+  ],
+  "outputs": [{"name": "body", "type": "json", "format": "json"}, {"name": "count", "type": "text"}],
+  "adapter": {
+    "type": "http_api",
+    "request": {
+      "method": "GET",
+      "url": "https://api.openalex.org/works",
+      "query": {"search": {"input": "search"}, "per-page": {"input": "per_page"}, "mailto": {"literal": "uip-platform@example.com"}},
+      "headers": {"accept": {"literal": "application/json"}},
+      "timeout_seconds": 30
+    },
+    "response": {"parser": "json", "artifacts": [{"path": "meta.count", "type": "text"}]},
+    "health": {"method": "GET", "url": "https://api.openalex.org/works?per-page=1", "expect_status": 200, "timeout_seconds": 15}
+  },
+  "resources": {"cpu_seconds": 60, "memory_mb": 128, "timeout_seconds": 60, "max_parallel": 4, "disk_mb": 16},
+  "retry": {"max_attempts": 2, "retry_on": ["timeout"], "backoff_seconds": 2},
+  "health_check": {"args": [], "expect_exit_code": 0},
+  "network": {"declared_destinations": ["api.openalex.org"], "evidence": "documentation", "requires_internet": true, "telemetry": "unknown"},
+  "api_requirements": [{"service": "OpenAlex API v1", "auth": "none (polite pool via mailto)"}],
+  "secrets": [],
+  "status": {"integration": "integrated", "runtime": "installed", "verification": "verified"},
+  "last_updated": "2026-12-08"
+}

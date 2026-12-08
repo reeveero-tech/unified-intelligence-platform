@@ -32,6 +32,7 @@ class ResultEnvelope:
     provenance_id: str | None = None
     network_isolation: str = "unknown"   # netns | none | unknown
     network_destinations_observed: list[str] = field(default_factory=list)
+    lifecycle: list[dict] = field(default_factory=list)   # validate/prepare/execute/collect/cleanup with timings
 
     def to_dict(self) -> dict:
         return asdict(self)

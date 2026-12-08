@@ -17,6 +17,7 @@ from app.contracts.tasks import TERMINAL_STATES, TaskState
 from app.core import audit_logging, event_management
 from app.integrations.input_mapping import validate_inputs
 from app.orchestration.execution_state_manager import transition
+from app.orchestration import resource_manager
 from app.orchestration.task_queue_manager import TaskQueue
 from app.storage.models import Case, Investigation, TaskRun
 from app.tools.tool_registry import get_tool
@@ -30,7 +31,13 @@ class SubmitError(ValueError):
 
 async def submit_task(db: AsyncSession, queue: TaskQueue, *, user_id: uuid.UUID, project_id: uuid.UUID, tool_id: str,
                       inputs: dict, case_id: uuid.UUID | None, investigation_id: uuid.UUID | None,
-                      timeout_seconds: int | None, default_timeout: int) -> TaskRun:
+                      timeout_seconds: int | None, default_timeout: int, settings=None, run_id=None,
+                      step_id=None) -> TaskRun:
+    if settings is not None:
+        try:
+            await resource_manager.admit(db, settings, project_id)
+        except resource_manager.AdmissionRefused as e:
+            raise SubmitError(f"{e.code}: {e}") from None
     manifest = await get_tool(db, tool_id)
     if manifest.data["status"]["integration"] != "integrated":
         raise SubmitError(f"tool {tool_id} is not integrated")
@@ -45,7 +52,8 @@ async def submit_task(db: AsyncSession, queue: TaskQueue, *, user_id: uuid.UUID,
         if not case or case.project_id != project_id:
             raise SubmitError("investigation does not belong to project")
     limit = manifest.resources.get("timeout_seconds", default_timeout)
-    task = TaskRun(project_id=project_id, case_id=case_id, investigation_id=investigation_id, tool_id=tool_id,
+    task = TaskRun(project_id=project_id, run_id=run_id, step_id=step_id, case_id=case_id,
+                   investigation_id=investigation_id, tool_id=tool_id,
                    tool_version=manifest.version, manifest_sha256=manifest.sha256, inputs=clean, state="pending",
                    attempt=1, max_attempts=manifest.retry.get("max_attempts", 1),
                    timeout_seconds=min(timeout_seconds or limit, limit), created_by=user_id, row_version=0,

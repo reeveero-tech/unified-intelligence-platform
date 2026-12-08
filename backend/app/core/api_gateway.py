@@ -176,7 +176,8 @@ async def submit(body: TaskIn, request: Request, user: User = Depends(current_us
     try:
         task = await orchestrator.submit_task(db, st.queue, user_id=user.id, project_id=body.project_id, tool_id=body.tool_id,
                                               inputs=body.inputs, case_id=body.case_id, investigation_id=body.investigation_id,
-                                              timeout_seconds=body.timeout_seconds, default_timeout=st.settings.default_timeout_seconds)
+                                              timeout_seconds=body.timeout_seconds, default_timeout=st.settings.default_timeout_seconds,
+                                              settings=st.settings)
     except ToolNotFound:
         raise HTTPException(404, "tool not found") from None
     except (InputError, orchestrator.SubmitError) as e:
@@ -235,3 +236,169 @@ async def verify_audit(user: User = Depends(current_user), db: AsyncSession = De
     require_admin(user)
     ok, bad = await audit_logging.verify_chain(db)
     return {"ok": ok, "first_bad_id": bad}
+
+
+# ---------------------------------------------------------------- Phase 2/4/5 surface: catalog, workflows, runs,
+# capacity, artifacts. Every route is authenticated and project-scoped like the task routes above.
+
+class WorkflowIn(BaseModel):
+    name: str = Field(min_length=1, max_length=200)
+    definition: dict
+
+
+class RunIn(BaseModel):
+    project_id: uuid.UUID
+    inputs: dict = {}
+
+
+def _run_view(r, tasks: list) -> dict:
+    cp = r.checkpoint or {}
+    return {"id": str(r.id), "workflow_id": str(r.workflow_id) if r.workflow_id else None, "project_id": str(r.project_id),
+            "state": r.state, "created_at": r.created_at, "updated_at": r.updated_at,
+            "steps": {k: {"state": v.get("state"), "attempt": v.get("attempt"), "error": v.get("error"),
+                          "output": v.get("output")} for k, v in (cp.get("steps") or {}).items()},
+            "events": cp.get("events") or [],
+            "inputs": cp.get("inputs") or {},
+            "tasks": [{"id": str(t.id), "step_id": t.step_id, "tool_id": t.tool_id, "state": t.state,
+                       "error_code": t.error_code, "started_at": t.started_at, "finished_at": t.finished_at}
+                      for t in tasks]}
+
+
+@router.get("/tools/{tool_id}")
+async def tool_detail(tool_id: str, user: User = Depends(current_user), db: AsyncSession = Depends(get_db)):
+    from app.tools.tool_registry import get_tool
+    try:
+        m = await get_tool(db, tool_id)
+    except ToolNotFound:
+        raise HTTPException(404, "tool not found") from None
+    d = dict(m.data)
+    return {"id": m.id, "version": m.version, "manifest_sha256": m.sha256, "manifest": d,
+            "requirements": {"resources": d.get("resources"), "system": d.get("system_requirements"),
+                             "network": d.get("network"), "secrets": [s["name"] for s in d.get("secrets", [])]},
+            "status": d.get("status"), "adapter": d.get("adapter", {}).get("type")}
+
+
+@router.post("/workflows", status_code=201)
+async def create_workflow(body: WorkflowIn, user: User = Depends(current_user), db: AsyncSession = Depends(get_db)):
+    from app.orchestration.workflow_engine import WorkflowError
+    from app.orchestration.workflow_service import create_workflow as _create
+    try:
+        wf = await _create(db, body.name, body.definition)
+    except WorkflowError as e:
+        raise HTTPException(422, str(e)) from None
+    await audit_logging.append(db, "workflow.created", actor=str(user.id), target=f"workflow:{wf.id}",
+                               payload={"name": wf.name, "version": wf.version})
+    await db.commit()
+    return {"id": str(wf.id), "name": wf.name, "version": wf.version}
+
+
+@router.get("/workflows")
+async def list_workflows(user: User = Depends(current_user), db: AsyncSession = Depends(get_db)):
+    from app.storage.models import Workflow
+    rows = (await db.execute(select(Workflow).order_by(Workflow.created_at.desc()).limit(100))).scalars()
+    return [{"id": str(w.id), "name": w.name, "version": w.version, "steps": len(w.definition.get("steps", [])),
+             "created_at": w.created_at} for w in rows]
+
+
+@router.post("/workflows/{wid}/runs", status_code=201)
+async def start_run(wid: uuid.UUID, body: RunIn, request: Request, user: User = Depends(current_user),
+                    db: AsyncSession = Depends(get_db)):
+    import asyncio
+
+    from app.orchestration.workflow_engine import WorkflowError
+    from app.orchestration.workflow_service import create_run, drive
+    from app.storage.models import Workflow
+    wf = await db.get(Workflow, wid)
+    if wf is None:
+        raise HTTPException(404, "workflow not found")
+    await require_project_permission(db, user, body.project_id, "task.run")
+    run = await create_run(db, wf, body.project_id, user.id, body.inputs)
+    await audit_logging.append(db, "run.created", actor=str(user.id), target=f"run:{run.id}",
+                               payload={"workflow_id": str(wid)})
+    await db.commit()
+    request.app.state.background.add(asyncio.create_task(drive(request.app.state, run.id)))
+    return {"id": str(run.id), "state": "pending", "workflow_id": str(wid)}
+
+
+@router.get("/runs")
+async def list_runs(project_id: uuid.UUID, limit: int = 50, user: User = Depends(current_user),
+                    db: AsyncSession = Depends(get_db)):
+    from app.storage.models import Run
+    await require_project_permission(db, user, project_id, "task.read")
+    rows = (await db.execute(select(Run).where(Run.project_id == project_id)
+                             .order_by(Run.created_at.desc()).limit(min(limit, 200)))).scalars()
+    return [{"id": str(r.id), "state": r.state, "workflow_id": str(r.workflow_id) if r.workflow_id else None,
+             "created_at": r.created_at, "updated_at": r.updated_at} for r in rows]
+
+
+@router.get("/runs/{rid}")
+async def run_detail(rid: uuid.UUID, user: User = Depends(current_user), db: AsyncSession = Depends(get_db)):
+    from app.storage.models import Run
+    from app.storage.models import TaskRun as TR
+    r = await db.get(Run, rid)
+    if r is None:
+        raise HTTPException(404, "run not found")
+    await require_project_permission(db, user, r.project_id, "task.read")
+    tasks = (await db.execute(select(TR).where(TR.run_id == rid).order_by(TR.created_at))).scalars().all()
+    return _run_view(r, tasks)
+
+
+@router.post("/runs/{rid}/cancel")
+async def cancel_run(rid: uuid.UUID, request: Request, user: User = Depends(current_user),
+                     db: AsyncSession = Depends(get_db)):
+    from app.orchestration.workflow_engine import WorkflowError
+    from app.orchestration.workflow_service import cancel_run as _cancel
+    from app.storage.models import Run
+    r = await db.get(Run, rid)
+    if r is None:
+        raise HTTPException(404, "run not found")
+    await require_project_permission(db, user, r.project_id, "task.cancel")
+    try:
+        return await _cancel(request.app.state, rid)
+    except WorkflowError as e:
+        raise HTTPException(409, str(e)) from None
+
+
+@router.get("/system/capacity")
+async def capacity(request: Request, user: User = Depends(current_user)):
+    from app.orchestration import resource_manager
+    return await resource_manager.snapshot(request.app.state)
+
+
+@router.get("/system/metrics")
+async def metrics(request: Request, user: User = Depends(current_user), db: AsyncSession = Depends(get_db)):
+    from datetime import datetime, timezone
+
+    from sqlalchemy import text
+
+    snap = await __import__("app.orchestration.resource_manager", fromlist=["snapshot"]).snapshot(request.app.state)
+    since = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
+    rows = (await db.execute(text("""select tool_id, state, count(*) from task_runs where created_at >= :s
+                                     group by tool_id, state"""), {"s": since})).all()
+    durations = (await db.execute(text("""select percentile_cont(0.5) within group (order by duration_ms),
+                                                 percentile_cont(0.95) within group (order by duration_ms)
+                                          from raw_results where created_at >= :s"""), {"s": since})).one()
+    return {**snap, "today": {"by_tool_state": [{"tool_id": t, "state": s, "count": int(n)} for t, s, n in rows],
+                              "duration_ms_p50": durations[0], "duration_ms_p95": durations[1]}}
+
+
+@router.get("/tasks/{tid}/artifacts")
+async def task_artifacts(tid: uuid.UUID, request: Request, user: User = Depends(current_user),
+                         db: AsyncSession = Depends(get_db)):
+    from app.storage.artifacts import verify
+    from app.storage.models import Artifact
+    await _load_task(db, user, tid, "task.read")
+    rows = (await db.execute(select(Artifact).where(Artifact.task_id == tid).order_by(Artifact.created_at))).scalars()
+    root = request.app.state.settings.effective_artifact_dir
+    return [{"id": str(a.id), "sha256": a.sha256, "size": a.size, "kind": a.kind, "name": a.name,
+             "media_type": a.media_type, "integrity": verify(a.sha256, root)[1], "expires_at": a.expires_at} for a in rows]
+
+
+@router.get("/artifacts/{sha}")
+async def artifact_download(sha: str, request: Request, user: User = Depends(current_user)):
+    from fastapi.responses import FileResponse
+    from app.storage.artifacts import path_for
+    p = path_for(sha, request.app.state.settings.effective_artifact_dir)
+    if p is None:
+        raise HTTPException(404, "artifact not found")
+    return FileResponse(p, media_type="application/octet-stream", filename=p.name)

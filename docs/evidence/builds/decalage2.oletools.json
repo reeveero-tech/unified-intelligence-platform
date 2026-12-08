@@ -1,0 +1,67 @@
+{
+ "tool": "decalage2.oletools",
+ "mirror": "/home/user/runtime/mirrors/decalage2__oletools",
+ "repository_url": "https://github.com/decalage2/oletools",
+ "pinned_commit": "ec10260989dbc48b9109e3d05d22beee19cf2333",
+ "pinned_commit_matches_manifest": true,
+ "integrity": {
+  "command": "git fsck --full --strict",
+  "exit_code": 0,
+  "result": "ok",
+  "at": "2026-12-08T05:41:15Z"
+ },
+ "store_size_mb": 12.17,
+ "tree_digest": "ccc4c9e93b4f94c32c3141522088be5bf6b4e79561ee5df6fd2658d22545a79b",
+ "files_hashed": 354,
+ "submodules_declared": false,
+ "lfs_pointer_files": false,
+ "mirror_seconds": 0.09,
+ "updated_at": "2026-12-08T05:41:35Z",
+ "dependencies_locked": [
+  "cffi==2.1.1",
+  "colorclass==2.2.2",
+  "cryptography==51.0.1",
+  "easygui==0.98.3",
+  "msoffcrypto-tool==6.1.0",
+  "olefile==0.47",
+  "oletools==0.60.3",
+  "pcodedmp==1.2.6",
+  "pip==24.0",
+  "pycparser==3.12",
+  "pyparsing==3.3.3"
+ ],
+ "build": {
+  "method": "pip",
+  "ok": true,
+  "steps": [
+   {
+    "step": "pip install <mirror>",
+    "exit": 0,
+    "stderr": ""
+   }
+  ],
+  "seconds": 6.89,
+  "at": "2026-12-08T05:41:34Z"
+ },
+ "entrypoint": {
+  "path": "/home/user/runtime//envs/decalage2.oletools/bin/rtfobj",
+  "sha256": "aa1b0c79cc742bcb280672f41242c25a4e8864df60679d1eebbcf8bf44964871",
+  "size": 252
+ },
+ "verified_run": {
+  "ok": true,
+  "run_id": "build-verify-decalage2.oletools-1796708495",
+  "command": [
+   "-rn",
+   "/home/user/runtime//envs/decalage2.oletools/bin/rtfobj",
+   "--help"
+  ],
+  "isolation": "netns",
+  "exit_code": 0,
+  "duration_ms": 66,
+  "stdout_sha256": "5cc35511dba511bc05f2a977f9d3f789c3b8aefd4ba34fcfac70a9189d26e214",
+  "stdout_head": "rtfobj 0.60.1 on Python 3.12.3 - http://decalage.info/python/oletools\nTHIS IS WORK IN PROGRESS - Check updates regularly!\nPlease report any issue at https://github.com/decalage2/oletools/issues\n\nUsage: rtfobj [options] <filename> [filename2 ...]\n\nOptions:\n  -h, --help            show this help message and exit\n  -r                    find files recursively in subdirectories.\n  -z ZIP_PASSWORD, --z",
+  "stderr_head": "",
+  "at": "2026-12-08T05:41:35Z"
+ }
+}

@@ -46,6 +46,11 @@ class Settings(BaseSettings):
     master_key: SecretStr
     manifests_dir: Path = REPO_ROOT / "manifests" / "tools"
     data_dir: Path = REPO_ROOT / "data"
+    runtime_dir: Path = REPO_ROOT / "runtime"          # mirrors, per-tool venvs, build evidence (outside the repo)
+    artifact_dir: Path | None = None                   # content-addressed artifact store (default: data_dir/artifacts)
+    max_queued_per_project: int = 25                   # backpressure: queue admission per project
+    max_running_global: int = 8
+    artifact_retention_days: int = 90                        # backpressure: tasks running at once across workers
     network_mode: Literal["offline", "online", "local_first"] = "local_first"
     default_timeout_seconds: int = 600
     max_parallel_tasks: int = 4
@@ -76,6 +81,10 @@ class Settings(BaseSettings):
         if len(raw) != 32:
             raise ValueError("UIP_MASTER_KEY must decode to exactly 32 bytes (AES-256)")
         return v
+
+    @property
+    def effective_artifact_dir(self) -> Path:
+        return self.artifact_dir or (self.data_dir / "artifacts")
 
     @property
     def master_key_bytes(self) -> bytes:

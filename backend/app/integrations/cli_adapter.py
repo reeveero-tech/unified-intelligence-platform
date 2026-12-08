@@ -11,11 +11,12 @@ from __future__ import annotations
 from app.contracts.adapter import ProcessOutcome
 from app.contracts.results import ResultEnvelope
 from app.contracts.tasks import ErrorInfo, TaskEnvelope
+from app.integrations.base_adapter import BaseAdapter
 from app.integrations.input_mapping import build_argv
 from app.integrations.output_mapping import OutputError, map_output
 
 
-class CliAdapter:
+class CliAdapter(BaseAdapter):
     adapter_type = "cli"
 
     def build_args(self, task: TaskEnvelope, manifest: dict) -> list[str]:

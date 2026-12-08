@@ -23,3 +23,5 @@ label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color:
 .login { display: grid; place-items: center; min-height: 100vh; } .login form { width: 320px; display: flex; flex-direction: column; gap: 12px; }
 .badge { padding: 2px 8px; border-radius: 99px; font-size: 12px; background: var(--line); }
 .badge-succeeded { background: #1d4d3f; } .badge-failed, .badge-timed_out { background: #5a2626; } .badge-running { background: #1f4060; } .badge-retrying { background: #5a4a1d; } .badge-cancelled { background: #3a3a3a; }
+textarea { background: #0b1015; color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font: inherit; width: 100%; }
+tr.clickable { cursor: pointer; } tr.clickable:hover td { background: #1b2430; }
