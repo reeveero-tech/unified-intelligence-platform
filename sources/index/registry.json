@@ -41122,5 +41122,5881 @@
   "categories": [
    "dfir"
   ]
+ },
+ "apify.com/api402/face-finder": {
+  "id": "apify.com/api402/face-finder",
+  "name": "Face Finder API",
+  "original_url": "https://apify.com/api402/face-finder",
+  "owner": null,
+  "repo": null,
+  "host": "apify.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "rejected",
+  "history": [
+   {
+    "state": "rejected",
+    "at": "2026-12-08T00:56:13Z",
+    "note": "upstream not_a_git_repository_url: URL is a project homepage, not a repository; upstream source location must be resolved manually"
+   }
+  ]
+ },
+ "apify.com/nkactors/face-search": {
+  "id": "apify.com/nkactors/face-search",
+  "name": "Face Search OSINT API",
+  "original_url": "https://apify.com/nkactors/face-search",
+  "owner": null,
+  "repo": null,
+  "host": "apify.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "rejected",
+  "history": [
+   {
+    "state": "rejected",
+    "at": "2026-12-08T00:56:13Z",
+    "note": "upstream not_a_git_repository_url: URL is a project homepage, not a repository; upstream source location must be resolved manually"
+   }
+  ]
+ },
+ "apify.com/rexreus/identity-risk-analyzer": {
+  "id": "apify.com/rexreus/identity-risk-analyzer",
+  "name": "Identity Risk Analyzer",
+  "original_url": "https://apify.com/rexreus/identity-risk-analyzer",
+  "owner": null,
+  "repo": null,
+  "host": "apify.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "rejected",
+  "history": [
+   {
+    "state": "rejected",
+    "at": "2026-12-08T00:56:13Z",
+    "note": "upstream not_a_git_repository_url: URL is a project homepage, not a repository; upstream source location must be resolved manually"
+   }
+  ]
+ },
+ "facecheck.id": {
+  "id": "facecheck.id",
+  "name": "FaceCheck.ID",
+  "original_url": "https://facecheck.id/",
+  "owner": null,
+  "repo": null,
+  "host": "facecheck.id",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "rejected",
+  "history": [
+   {
+    "state": "rejected",
+    "at": "2026-12-08T00:56:13Z",
+    "note": "upstream not_a_git_repository_url: URL is a project homepage, not a repository; upstream source location must be resolved manually"
+   }
+  ]
+ },
+ "github.com/003random/getjs": {
+  "id": "github.com/003random/getjs",
+  "name": "getJS",
+  "original_url": "https://github.com/003random/getJS",
+  "owner": "003random",
+  "repo": "getJS",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T00:56:29Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T00:56:29Z",
+    "note": "mirror 0.1 MB, 2 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T00:56:29Z",
+    "note": "MIT"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T00:56:29Z",
+    "note": "ecosystems=['container', 'go'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/003random/getJS",
+  "pinned_commit": "ca46d75bf2bd7a24ac08eece192c6b114b189fdb",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/003random/getJS.git",
+  "store_size_mb": 0.1,
+  "tags": 2,
+  "integrity": "ok",
+  "file_count": 11,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "container": [
+    "Dockerfile"
+   ],
+   "go": [
+    "go.mod"
+   ]
+  },
+  "ecosystems": [
+   "container",
+   "go"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "0dcc9d110aa788443fc354ec8ee1f194918ab045"
+  ],
+  "license_spdx": [
+   "MIT"
+  ]
+ },
+ "github.com/0x4m4/hexstrike-ai": {
+  "id": "github.com/0x4m4/hexstrike-ai",
+  "name": "hexstrike-ai",
+  "original_url": "https://github.com/0x4m4/hexstrike-ai",
+  "owner": "0x4m4",
+  "repo": "hexstrike-ai",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/0x5477/ingram-pro": {
+  "id": "github.com/0x5477/ingram-pro",
+  "name": "Ingram-Pro",
+  "original_url": "https://github.com/0x5477/Ingram-Pro",
+  "owner": "0x5477",
+  "repo": "Ingram-Pro",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/0xayb3rk/torscraper": {
+  "id": "github.com/0xayb3rk/torscraper",
+  "name": "TorScraper",
+  "original_url": "https://github.com/0xAyb3rK/TorScraper",
+  "owner": "0xAyb3rK",
+  "repo": "TorScraper",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/0xinfection/tidos-framework": {
+  "id": "github.com/0xinfection/tidos-framework",
+  "name": "TIDoS-Framework",
+  "original_url": "https://github.com/0xInfection/TIDoS-Framework",
+  "owner": "0xInfection",
+  "repo": "TIDoS-Framework",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/0xjacky/nginx-ui": {
+  "id": "github.com/0xjacky/nginx-ui",
+  "name": "nginx-ui",
+  "original_url": "https://github.com/0xJacky/nginx-ui",
+  "owner": "0xJacky",
+  "repo": "nginx-ui",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/0xmassi/webclaw": {
+  "id": "github.com/0xmassi/webclaw",
+  "name": "webclaw",
+  "original_url": "https://github.com/0xMassi/webclaw",
+  "owner": "0xMassi",
+  "repo": "webclaw",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/0xrawsec/whids": {
+  "id": "github.com/0xrawsec/whids",
+  "name": "whids",
+  "original_url": "https://github.com/0xrawsec/whids",
+  "owner": "0xrawsec",
+  "repo": "whids",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "dependencies_analyzed",
+  "history": [
+   {
+    "state": "validated",
+    "at": "2026-12-08T00:56:30Z",
+    "note": null
+   },
+   {
+    "state": "imported",
+    "at": "2026-12-08T00:56:30Z",
+    "note": "mirror 11.1 MB, 23 tags, fsck=ok"
+   },
+   {
+    "state": "license_verified",
+    "at": "2026-12-08T00:56:30Z",
+    "note": "AGPL-3.0"
+   },
+   {
+    "state": "dependencies_analyzed",
+    "at": "2026-12-08T00:56:30Z",
+    "note": "ecosystems=['go'] hooks=0 secrets=0"
+   }
+  ],
+  "canonical_url": "https://github.com/0xrawsec/whids",
+  "pinned_commit": "44a57e6023c222572a9daa4112c55f396259576f",
+  "default_branch": "master",
+  "store_path": "collection/_store/github.com/0xrawsec/whids.git",
+  "store_size_mb": 11.1,
+  "tags": 23,
+  "integrity": "ok",
+  "file_count": 158,
+  "legal_files": [
+   "LICENSE"
+  ],
+  "submodules": [],
+  "uses_lfs": false,
+  "dependency_manifests": {
+   "go": [
+    "go.mod"
+   ]
+  },
+  "ecosystems": [
+   "go"
+  ],
+  "install_hooks_flagged": [],
+  "secret_scan": {
+   "engine": "uip-regex-v1",
+   "hits": []
+  },
+  "root_commits": [
+   "2e6c9f80ceafdde24b615185b5e42cf2aa5bf57d"
+  ],
+  "license_spdx": [
+   "AGPL-3.0"
+  ]
+ },
+ "github.com/0xsobky/hackvault": {
+  "id": "github.com/0xsobky/hackvault",
+  "name": "HackVault",
+  "original_url": "https://github.com/0xSobky/HackVault",
+  "owner": "0xSobky",
+  "repo": "HackVault",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/1panel-dev/maxkb": {
+  "id": "github.com/1panel-dev/maxkb",
+  "name": "MaxKB",
+  "original_url": "https://github.com/1Panel-dev/MaxKB",
+  "owner": "1Panel-dev",
+  "repo": "MaxKB",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/3441293738/creatorhub": {
+  "id": "github.com/3441293738/creatorhub",
+  "name": "creatorhub",
+  "original_url": "https://github.com/3441293738/creatorhub",
+  "owner": "3441293738",
+  "repo": "creatorhub",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/6abd/horus": {
+  "id": "github.com/6abd/horus",
+  "name": "horus",
+  "original_url": "https://github.com/6abd/horus",
+  "owner": "6abd",
+  "repo": "horus",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/activepieces/activepieces": {
+  "id": "github.com/activepieces/activepieces",
+  "name": "activepieces",
+  "original_url": "https://github.com/activepieces/activepieces",
+  "owner": "activepieces",
+  "repo": "activepieces",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/adithya-s-k/omniparse": {
+  "id": "github.com/adithya-s-k/omniparse",
+  "name": "omniparse",
+  "original_url": "https://github.com/adithya-s-k/omniparse",
+  "owner": "adithya-s-k",
+  "repo": "omniparse",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/aegisceo/phone-osint-framework": {
+  "id": "github.com/aegisceo/phone-osint-framework",
+  "name": "Phone Deep (SO DEEP)",
+  "original_url": "https://github.com/aegisceo/phone-osint-framework",
+  "owner": "aegisceo",
+  "repo": "phone-osint-framework",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/agentdeskai/browser-tools-mcp": {
+  "id": "github.com/agentdeskai/browser-tools-mcp",
+  "name": "browser-tools-mcp",
+  "original_url": "https://github.com/AgentDeskAI/browser-tools-mcp",
+  "owner": "AgentDeskAI",
+  "repo": "browser-tools-mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/agents365-ai/drawio-skill": {
+  "id": "github.com/agents365-ai/drawio-skill",
+  "name": "drawio-skill",
+  "original_url": "https://github.com/Agents365-ai/drawio-skill",
+  "owner": "Agents365-ai",
+  "repo": "drawio-skill",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/agordon/ios_backup_decode": {
+  "id": "github.com/agordon/ios_backup_decode",
+  "name": "iOSbackup",
+  "original_url": "https://github.com/agordon/iOS_backup_decode",
+  "owner": "agordon",
+  "repo": "iOS_backup_decode",
+  "host": "github.com",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ahmadhassan-bted/noria": {
+  "id": "github.com/ahmadhassan-bted/noria",
+  "name": "Noria",
+  "original_url": "https://github.com/AhmadHassan-BTed/Noria",
+  "owner": "AhmadHassan-BTed",
+  "repo": "Noria",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ahmadhassan-bted/silentsniffer": {
+  "id": "github.com/ahmadhassan-bted/silentsniffer",
+  "name": "SilentSniffer",
+  "original_url": "https://github.com/AhmadHassan-BTed/SilentSniffer",
+  "owner": "AhmadHassan-BTed",
+  "repo": "SilentSniffer",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ahmia/ahmia-crawler": {
+  "id": "github.com/ahmia/ahmia-crawler",
+  "name": "Ahmia (crawler)",
+  "original_url": "https://github.com/ahmia/ahmia-crawler",
+  "owner": "ahmia",
+  "repo": "ahmia-crawler",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ahmyth/ahmyth-android-rat": {
+  "id": "github.com/ahmyth/ahmyth-android-rat",
+  "name": "AhMyth",
+  "original_url": "https://github.com/AhMyth/AhMyth-Android-RAT",
+  "owner": "AhMyth",
+  "repo": "AhMyth-Android-RAT",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/aim-uofa/adelaidet": {
+  "id": "github.com/aim-uofa/adelaidet",
+  "name": "AdelaiDet",
+  "original_url": "https://github.com/aim-uofa/AdelaiDet",
+  "owner": "aim-uofa",
+  "repo": "AdelaiDet",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/al-255/awesome-camera-hacking": {
+  "id": "github.com/al-255/awesome-camera-hacking",
+  "name": "Awesome-Camera-Hacking",
+  "original_url": "https://github.com/AL-255/Awesome-Camera-Hacking",
+  "owner": "AL-255",
+  "repo": "Awesome-Camera-Hacking",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/alectrocute/ipcrawl": {
+  "id": "github.com/alectrocute/ipcrawl",
+  "name": "ipcrawl",
+  "original_url": "https://github.com/alectrocute/ipcrawl",
+  "owner": "alectrocute",
+  "repo": "ipcrawl",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/alexx-cyber3/numberinfo": {
+  "id": "github.com/alexx-cyber3/numberinfo",
+  "name": "numberinfo",
+  "original_url": "https://github.com/Alexx-cyber3/numberinfo",
+  "owner": "Alexx-cyber3",
+  "repo": "numberinfo",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/alirezamika/autoscraper": {
+  "id": "github.com/alirezamika/autoscraper",
+  "name": "autoscraper",
+  "original_url": "https://github.com/alirezamika/autoscraper",
+  "owner": "alirezamika",
+  "repo": "autoscraper",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/alpkeskin/mosint": {
+  "id": "github.com/alpkeskin/mosint",
+  "name": "mosint",
+  "original_url": "https://github.com/alpkeskin/mosint",
+  "owner": "alpkeskin",
+  "repo": "mosint",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/alw1ez/pano": {
+  "id": "github.com/alw1ez/pano",
+  "name": "PANO",
+  "original_url": "https://github.com/ALW1EZ/PANO",
+  "owner": "ALW1EZ",
+  "repo": "PANO",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/anakin-inc/anakin": {
+  "id": "github.com/anakin-inc/anakin",
+  "name": "anakin",
+  "original_url": "https://github.com/Anakin-Inc/anakin",
+  "owner": "Anakin-Inc",
+  "repo": "anakin",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/andrewrathbun/dfirartifactmuseum": {
+  "id": "github.com/andrewrathbun/dfirartifactmuseum",
+  "name": "DFIRArtifactMuseum",
+  "original_url": "https://github.com/AndrewRathbun/DFIRArtifactMuseum",
+  "owner": "AndrewRathbun",
+  "repo": "DFIRArtifactMuseum",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/andrewrathbun/dfirmindmaps": {
+  "id": "github.com/andrewrathbun/dfirmindmaps",
+  "name": "DFIRMindMaps",
+  "original_url": "https://github.com/AndrewRathbun/DFIRMindMaps",
+  "owner": "AndrewRathbun",
+  "repo": "DFIRMindMaps",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/andreyglauzer/vigilantonion": {
+  "id": "github.com/andreyglauzer/vigilantonion",
+  "name": "VigilantOnion",
+  "original_url": "https://github.com/andreyglauzer/VigilantOnion",
+  "owner": "andreyglauzer",
+  "repo": "VigilantOnion",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ang13t/satintel": {
+  "id": "github.com/ang13t/satintel",
+  "name": "SatIntel",
+  "original_url": "https://github.com/ANG13T/SatIntel",
+  "owner": "ANG13T",
+  "repo": "SatIntel",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/anoncatalyst/ominis-osint": {
+  "id": "github.com/anoncatalyst/ominis-osint",
+  "name": "Ominis-OSINT",
+  "original_url": "https://github.com/AnonCatalyst/Ominis-OSINT",
+  "owner": "AnonCatalyst",
+  "repo": "Ominis-OSINT",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/anssi-fr/adtimeline": {
+  "id": "github.com/anssi-fr/adtimeline",
+  "name": "ADTimeline",
+  "original_url": "https://github.com/ANSSI-FR/ADTimeline",
+  "owner": "ANSSI-FR",
+  "repo": "ADTimeline",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/antoniaci/blackbird": {
+  "id": "github.com/antoniaci/blackbird",
+  "name": "Blackbird",
+  "original_url": "https://github.com/antoniaci/blackbird",
+  "owner": "antoniaci",
+  "repo": "blackbird",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/apache/nutch": {
+  "id": "github.com/apache/nutch",
+  "name": "nutch",
+  "original_url": "https://github.com/apache/nutch",
+  "owner": "apache",
+  "repo": "nutch",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/apify/crawlee-python": {
+  "id": "github.com/apify/crawlee-python",
+  "name": "crawlee-python",
+  "original_url": "https://github.com/apify/crawlee-python",
+  "owner": "apify",
+  "repo": "crawlee-python",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/apurvsinghgautam/dark-web-osint-tools": {
+  "id": "github.com/apurvsinghgautam/dark-web-osint-tools",
+  "name": "OSINT Tools for the Dark Web",
+  "original_url": "https://github.com/apurvsinghgautam/dark-web-osint-tools",
+  "owner": "apurvsinghgautam",
+  "repo": "dark-web-osint-tools",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/apurvsinghgautam/robin": {
+  "id": "github.com/apurvsinghgautam/robin",
+  "name": "robin",
+  "original_url": "https://github.com/apurvsinghgautam/robin",
+  "owner": "apurvsinghgautam",
+  "repo": "robin",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/arxhr007/aliens_eye": {
+  "id": "github.com/arxhr007/aliens_eye",
+  "name": "Aliens_eye",
+  "original_url": "https://github.com/arxhr007/Aliens_eye",
+  "owner": "arxhr007",
+  "repo": "Aliens_eye",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/aryanguenthner/darkfox": {
+  "id": "github.com/aryanguenthner/darkfox",
+  "name": "DarkFox",
+  "original_url": "https://github.com/aryanguenthner/darkfox",
+  "owner": "aryanguenthner",
+  "repo": "darkfox",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ashemery/linuxforensics": {
+  "id": "github.com/ashemery/linuxforensics",
+  "name": "LinuxForensics",
+  "original_url": "https://github.com/ashemery/LinuxForensics",
+  "owner": "ashemery",
+  "repo": "LinuxForensics",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/astrosp/awesome-osint-list": {
+  "id": "github.com/astrosp/awesome-osint-list",
+  "name": "Awesome-OSINT-List",
+  "original_url": "https://github.com/Astrosp/Awesome-OSINT-List",
+  "owner": "Astrosp",
+  "repo": "Awesome-OSINT-List",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/atc-project/atc-react": {
+  "id": "github.com/atc-project/atc-react",
+  "name": "atc-react",
+  "original_url": "https://github.com/atc-project/atc-react",
+  "owner": "atc-project",
+  "repo": "atc-react",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/autoscrape-labs/pydoll": {
+  "id": "github.com/autoscrape-labs/pydoll",
+  "name": "pydoll",
+  "original_url": "https://github.com/autoscrape-labs/pydoll",
+  "owner": "autoscrape-labs",
+  "repo": "pydoll",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/avilladaniel/avillaforensics": {
+  "id": "github.com/avilladaniel/avillaforensics",
+  "name": "AvillaForensics",
+  "original_url": "https://github.com/AvillaDaniel/AvillaForensics",
+  "owner": "AvillaDaniel",
+  "repo": "AvillaForensics",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/awarexone/agentic-bug-hunter": {
+  "id": "github.com/awarexone/agentic-bug-hunter",
+  "name": "Agentic-Bug-Hunter",
+  "original_url": "https://github.com/awarexone/Agentic-Bug-Hunter",
+  "owner": "awarexone",
+  "repo": "Agentic-Bug-Hunter",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/awslabs/mcp": {
+  "id": "github.com/awslabs/mcp",
+  "name": "mcp",
+  "original_url": "https://github.com/awslabs/mcp",
+  "owner": "awslabs",
+  "repo": "mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/axa-group/parsr": {
+  "id": "github.com/axa-group/parsr",
+  "name": "Parsr",
+  "original_url": "https://github.com/axa-group/Parsr",
+  "owner": "axa-group",
+  "repo": "Parsr",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/azeemidrisi/phonesploit-pro": {
+  "id": "github.com/azeemidrisi/phonesploit-pro",
+  "name": "PhoneSploit-Pro",
+  "original_url": "https://github.com/AzeemIdrisi/PhoneSploit-Pro",
+  "owner": "AzeemIdrisi",
+  "repo": "PhoneSploit-Pro",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/azizkpln/gokboru_intel": {
+  "id": "github.com/azizkpln/gokboru_intel",
+  "name": "Moriarty Project",
+  "original_url": "https://github.com/AzizKpln/Gokboru_Intel",
+  "owner": "AzizKpln",
+  "repo": "Gokboru_Intel",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/babaralijamali/rtspscan": {
+  "id": "github.com/babaralijamali/rtspscan",
+  "name": "RtspScan",
+  "original_url": "https://github.com/babaralijamali/RtspScan",
+  "owner": "babaralijamali",
+  "repo": "RtspScan",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/beenuar/aisoc": {
+  "id": "github.com/beenuar/aisoc",
+  "name": "AiSOC",
+  "original_url": "https://github.com/beenuar/AiSOC",
+  "owner": "beenuar",
+  "repo": "AiSOC",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/belval/textrecognitiondatagenerator": {
+  "id": "github.com/belval/textrecognitiondatagenerator",
+  "name": "TextRecognitionDataGenerator",
+  "original_url": "https://github.com/Belval/TextRecognitionDataGenerator",
+  "owner": "Belval",
+  "repo": "TextRecognitionDataGenerator",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/bert-janp/hunting-queries-detection-rules": {
+  "id": "github.com/bert-janp/hunting-queries-detection-rules",
+  "name": "Hunting-Queries-Detection-Rules",
+  "original_url": "https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules",
+  "owner": "Bert-JanP",
+  "repo": "Hunting-Queries-Detection-Rules",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/bigbodycobain/shadowbroker": {
+  "id": "github.com/bigbodycobain/shadowbroker",
+  "name": "Shadowbroker",
+  "original_url": "https://github.com/BigBodyCobain/Shadowbroker",
+  "owner": "BigBodyCobain",
+  "repo": "Shadowbroker",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/bilawalsidhu/gods-eye-view": {
+  "id": "github.com/bilawalsidhu/gods-eye-view",
+  "name": "gods-eye-view",
+  "original_url": "https://github.com/bilawalsidhu/gods-eye-view",
+  "owner": "bilawalsidhu",
+  "repo": "gods-eye-view",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/bishopfox/gitgot": {
+  "id": "github.com/bishopfox/gitgot",
+  "name": "GitGot",
+  "original_url": "https://github.com/BishopFox/GitGot",
+  "owner": "BishopFox",
+  "repo": "GitGot",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/blacklanternsecurity/bbot": {
+  "id": "github.com/blacklanternsecurity/bbot",
+  "name": "bbot",
+  "original_url": "https://github.com/blacklanternsecurity/bbot",
+  "owner": "blacklanternsecurity",
+  "repo": "bbot",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/breezedeus/pix2text": {
+  "id": "github.com/breezedeus/pix2text",
+  "name": "Pix2Text",
+  "original_url": "https://github.com/breezedeus/Pix2Text",
+  "owner": "breezedeus",
+  "repo": "Pix2Text",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/browser-act/skills": {
+  "id": "github.com/browser-act/skills",
+  "name": "skills",
+  "original_url": "https://github.com/browser-act/skills",
+  "owner": "browser-act",
+  "repo": "skills",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/brucedone/awesome-crawler": {
+  "id": "github.com/brucedone/awesome-crawler",
+  "name": "awesome-crawler",
+  "original_url": "https://github.com/BruceDone/awesome-crawler",
+  "owner": "BruceDone",
+  "repo": "awesome-crawler",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/budtmo/docker-android": {
+  "id": "github.com/budtmo/docker-android",
+  "name": "docker-android",
+  "original_url": "https://github.com/budtmo/docker-android",
+  "owner": "budtmo",
+  "repo": "docker-android",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/bytedance/dolphin": {
+  "id": "github.com/bytedance/dolphin",
+  "name": "Dolphin",
+  "original_url": "https://github.com/bytedance/Dolphin",
+  "owner": "bytedance",
+  "repo": "Dolphin",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/c4tcom/katana": {
+  "id": "github.com/c4tcom/katana",
+  "name": "Katana",
+  "original_url": "https://github.com/c4tcom/Katana",
+  "owner": "c4tcom",
+  "repo": "Katana",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/calesthio/crucix": {
+  "id": "github.com/calesthio/crucix",
+  "name": "Crucix",
+  "original_url": "https://github.com/calesthio/Crucix",
+  "owner": "calesthio",
+  "repo": "Crucix",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ccfos/nightingale": {
+  "id": "github.com/ccfos/nightingale",
+  "name": "nightingale",
+  "original_url": "https://github.com/ccfos/nightingale",
+  "owner": "ccfos",
+  "repo": "nightingale",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ch0udharyji/necrospider": {
+  "id": "github.com/ch0udharyji/necrospider",
+  "name": "NecroSpider",
+  "original_url": "https://github.com/ch0udharyji/NecroSpider",
+  "owner": "ch0udharyji",
+  "repo": "NecroSpider",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/chadi0x/ghostbullet": {
+  "id": "github.com/chadi0x/ghostbullet",
+  "name": "GhostBullet",
+  "original_url": "https://github.com/chadi0x/GhostBullet",
+  "owner": "chadi0x",
+  "repo": "GhostBullet",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/chiasmod0n/chiasmodon": {
+  "id": "github.com/chiasmod0n/chiasmodon",
+  "name": "chiasmodon",
+  "original_url": "https://github.com/chiasmod0n/chiasmodon",
+  "owner": "chiasmod0n",
+  "repo": "chiasmodon",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/chineseocr/chineseocr": {
+  "id": "github.com/chineseocr/chineseocr",
+  "name": "chineseocr",
+  "original_url": "https://github.com/chineseocr/chineseocr",
+  "owner": "chineseocr",
+  "repo": "chineseocr",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/chrismaddalena/odin": {
+  "id": "github.com/chrismaddalena/odin",
+  "name": "ODIN",
+  "original_url": "https://github.com/chrismaddalena/ODIN",
+  "owner": "chrismaddalena",
+  "repo": "ODIN",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/chromedevtools/chrome-devtools-mcp": {
+  "id": "github.com/chromedevtools/chrome-devtools-mcp",
+  "name": "chrome-devtools-mcp",
+  "original_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "owner": "ChromeDevTools",
+  "repo": "chrome-devtools-mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/chromedp/chromedp": {
+  "id": "github.com/chromedp/chromedp",
+  "name": "chromedp",
+  "original_url": "https://github.com/chromedp/chromedp",
+  "owner": "chromedp",
+  "repo": "chromedp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/chvancooten/bugbountyscanner": {
+  "id": "github.com/chvancooten/bugbountyscanner",
+  "name": "BugBountyScanner",
+  "original_url": "https://github.com/chvancooten/BugBountyScanner",
+  "owner": "chvancooten",
+  "repo": "BugBountyScanner",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cipher387/osint_stuff_tool_collection": {
+  "id": "github.com/cipher387/osint_stuff_tool_collection",
+  "name": "osint_stuff_tool_collection",
+  "original_url": "https://github.com/cipher387/osint_stuff_tool_collection",
+  "owner": "cipher387",
+  "repo": "osint_stuff_tool_collection",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cloakhq/cloakbrowser": {
+  "id": "github.com/cloakhq/cloakbrowser",
+  "name": "CloakBrowser",
+  "original_url": "https://github.com/CloakHQ/CloakBrowser",
+  "owner": "CloakHQ",
+  "repo": "CloakBrowser",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/clong/detectionlab": {
+  "id": "github.com/clong/detectionlab",
+  "name": "DetectionLab",
+  "original_url": "https://github.com/clong/DetectionLab",
+  "owner": "clong",
+  "repo": "DetectionLab",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/clovaai/craft-pytorch": {
+  "id": "github.com/clovaai/craft-pytorch",
+  "name": "CRAFT-pytorch",
+  "original_url": "https://github.com/clovaai/CRAFT-pytorch",
+  "owner": "clovaai",
+  "repo": "CRAFT-pytorch",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/clovaai/deep-text-recognition-benchmark": {
+  "id": "github.com/clovaai/deep-text-recognition-benchmark",
+  "name": "deep-text-recognition-benchmark",
+  "original_url": "https://github.com/clovaai/deep-text-recognition-benchmark",
+  "owner": "clovaai",
+  "repo": "deep-text-recognition-benchmark",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/clovaai/donut": {
+  "id": "github.com/clovaai/donut",
+  "name": "donut",
+  "original_url": "https://github.com/clovaai/donut",
+  "owner": "clovaai",
+  "repo": "donut",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/clusterzx/paperless-ai": {
+  "id": "github.com/clusterzx/paperless-ai",
+  "name": "paperless-ai",
+  "original_url": "https://github.com/clusterzx/paperless-ai",
+  "owner": "clusterzx",
+  "repo": "paperless-ai",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/codingforentrepreneurs/30-days-of-python": {
+  "id": "github.com/codingforentrepreneurs/30-days-of-python",
+  "name": "30-Days-of-Python",
+  "original_url": "https://github.com/codingforentrepreneurs/30-Days-of-Python",
+  "owner": "codingforentrepreneurs",
+  "repo": "30-Days-of-Python",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cognis-digital/personagraph": {
+  "id": "github.com/cognis-digital/personagraph",
+  "name": "PersonaGraph",
+  "original_url": "https://github.com/cognis-digital/personagraph",
+  "owner": "cognis-digital",
+  "repo": "personagraph",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cporter202/api-mega-list": {
+  "id": "github.com/cporter202/api-mega-list",
+  "name": "API-mega-list",
+  "original_url": "https://github.com/cporter202/API-mega-list",
+  "owner": "cporter202",
+  "repo": "API-mega-list",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/crawlab-team/crawlab": {
+  "id": "github.com/crawlab-team/crawlab",
+  "name": "crawlab",
+  "original_url": "https://github.com/crawlab-team/crawlab",
+  "owner": "crawlab-team",
+  "repo": "crawlab",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cristianzsh/forensictools": {
+  "id": "github.com/cristianzsh/forensictools",
+  "name": "forensictools",
+  "original_url": "https://github.com/cristianzsh/forensictools",
+  "owner": "cristianzsh",
+  "repo": "forensictools",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/crowdsecurity/crowdsec": {
+  "id": "github.com/crowdsecurity/crowdsec",
+  "name": "crowdsec",
+  "original_url": "https://github.com/crowdsecurity/crowdsec",
+  "owner": "crowdsecurity",
+  "repo": "crowdsec",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cryptax/droidlysis": {
+  "id": "github.com/cryptax/droidlysis",
+  "name": "DroidLysis",
+  "original_url": "https://github.com/cryptax/droidlysis",
+  "owner": "cryptax",
+  "repo": "droidlysis",
+  "host": "github.com",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cugu/awesome-forensics": {
+  "id": "github.com/cugu/awesome-forensics",
+  "name": "awesome-forensics",
+  "original_url": "https://github.com/cugu/awesome-forensics",
+  "owner": "cugu",
+  "repo": "awesome-forensics",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cvhub520/x-anylabeling": {
+  "id": "github.com/cvhub520/x-anylabeling",
+  "name": "X-AnyLabeling",
+  "original_url": "https://github.com/CVHub520/X-AnyLabeling",
+  "owner": "CVHub520",
+  "repo": "X-AnyLabeling",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cyanfish/naps2": {
+  "id": "github.com/cyanfish/naps2",
+  "name": "naps2",
+  "original_url": "https://github.com/cyanfish/naps2",
+  "owner": "cyanfish",
+  "repo": "naps2",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cyb3r-monk/threat-hunting-and-detection": {
+  "id": "github.com/cyb3r-monk/threat-hunting-and-detection",
+  "name": "Threat-Hunting-and-Detection",
+  "original_url": "https://github.com/Cyb3r-Monk/Threat-Hunting-and-Detection",
+  "owner": "Cyb3r-Monk",
+  "repo": "Threat-Hunting-and-Detection",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cyb3rxp/awesome-soc": {
+  "id": "github.com/cyb3rxp/awesome-soc",
+  "name": "awesome-soc",
+  "original_url": "https://github.com/cyb3rxp/awesome-soc",
+  "owner": "cyb3rxp",
+  "repo": "awesome-soc",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cyberblu3s/cyberblue": {
+  "id": "github.com/cyberblu3s/cyberblue",
+  "name": "CyberBlue",
+  "original_url": "https://github.com/cyberblu3s/CyberBlue",
+  "owner": "cyberblu3s",
+  "repo": "CyberBlue",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/cyberdefenders/detectionlabelk": {
+  "id": "github.com/cyberdefenders/detectionlabelk",
+  "name": "DetectionLabELK",
+  "original_url": "https://github.com/cyberdefenders/DetectionLabELK",
+  "owner": "cyberdefenders",
+  "repo": "DetectionLabELK",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/czlonkowski/n8n-mcp": {
+  "id": "github.com/czlonkowski/n8n-mcp",
+  "name": "n8n-mcp",
+  "original_url": "https://github.com/czlonkowski/n8n-mcp",
+  "owner": "czlonkowski",
+  "repo": "n8n-mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/daffainfo/allaboutbugbounty": {
+  "id": "github.com/daffainfo/allaboutbugbounty",
+  "name": "AllAboutBugBounty",
+  "original_url": "https://github.com/daffainfo/AllAboutBugBounty",
+  "owner": "daffainfo",
+  "repo": "AllAboutBugBounty",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/danieleperera/onioningestor": {
+  "id": "github.com/danieleperera/onioningestor",
+  "name": "OnionIngestor",
+  "original_url": "https://github.com/danieleperera/OnionIngestor",
+  "owner": "danieleperera",
+  "repo": "OnionIngestor",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/darkquasar/azurehunter": {
+  "id": "github.com/darkquasar/azurehunter",
+  "name": "AzureHunter",
+  "original_url": "https://github.com/darkquasar/AzureHunter",
+  "owner": "darkquasar",
+  "repo": "AzureHunter",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dataelement/bisheng": {
+  "id": "github.com/dataelement/bisheng",
+  "name": "bisheng",
+  "original_url": "https://github.com/dataelement/bisheng",
+  "owner": "dataelement",
+  "repo": "bisheng",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/datalab-to/chandra": {
+  "id": "github.com/datalab-to/chandra",
+  "name": "chandra",
+  "original_url": "https://github.com/datalab-to/chandra",
+  "owner": "datalab-to",
+  "repo": "chandra",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/datalab-to/surya": {
+  "id": "github.com/datalab-to/surya",
+  "name": "surya",
+  "original_url": "https://github.com/datalab-to/surya",
+  "owner": "datalab-to",
+  "repo": "surya",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/datalux/osintgram": {
+  "id": "github.com/datalux/osintgram",
+  "name": "Osintgram",
+  "original_url": "https://github.com/Datalux/Osintgram",
+  "owner": "Datalux",
+  "repo": "Osintgram",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/daybreak-u/chineseocr_lite": {
+  "id": "github.com/daybreak-u/chineseocr_lite",
+  "name": "chineseocr_lite",
+  "original_url": "https://github.com/DayBreak-u/chineseocr_lite",
+  "owner": "DayBreak-u",
+  "repo": "chineseocr_lite",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dayuanjiang/next-ai-draw-io": {
+  "id": "github.com/dayuanjiang/next-ai-draw-io",
+  "name": "next-ai-draw-io",
+  "original_url": "https://github.com/DayuanJiang/next-ai-draw-io",
+  "owner": "DayuanJiang",
+  "repo": "next-ai-draw-io",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dborasik/argus": {
+  "id": "github.com/dborasik/argus",
+  "name": "ARGUS",
+  "original_url": "https://github.com/Dborasik/ARGUS",
+  "owner": "Dborasik",
+  "repo": "ARGUS",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dedsecinside/torbot": {
+  "id": "github.com/dedsecinside/torbot",
+  "name": "TorBot",
+  "original_url": "https://github.com/DedSecInside/TorBot",
+  "owner": "DedSecInside",
+  "repo": "TorBot",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/deusdata/codebase-memory-mcp": {
+  "id": "github.com/deusdata/codebase-memory-mcp",
+  "name": "codebase-memory-mcp",
+  "original_url": "https://github.com/DeusData/codebase-memory-mcp",
+  "owner": "DeusData",
+  "repo": "codebase-memory-mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/devanshbatham/favfreak": {
+  "id": "github.com/devanshbatham/favfreak",
+  "name": "FavFreak",
+  "original_url": "https://github.com/devanshbatham/FavFreak",
+  "owner": "devanshbatham",
+  "repo": "FavFreak",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/devlikeapro/waha": {
+  "id": "github.com/devlikeapro/waha",
+  "name": "waha",
+  "original_url": "https://github.com/devlikeapro/waha",
+  "owner": "devlikeapro",
+  "repo": "waha",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/devploit/nomore403": {
+  "id": "github.com/devploit/nomore403",
+  "name": "nomore403",
+  "original_url": "https://github.com/devploit/nomore403",
+  "owner": "devploit",
+  "repo": "nomore403",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/devsecops/awesome-devsecops": {
+  "id": "github.com/devsecops/awesome-devsecops",
+  "name": "awesome-devsecops",
+  "original_url": "https://github.com/devsecops/awesome-devsecops",
+  "owner": "devsecops",
+  "repo": "awesome-devsecops",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/devxprite/infoooze": {
+  "id": "github.com/devxprite/infoooze",
+  "name": "infoooze",
+  "original_url": "https://github.com/devxprite/infoooze",
+  "owner": "devxprite",
+  "repo": "infoooze",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dfir-iris/iris-web": {
+  "id": "github.com/dfir-iris/iris-web",
+  "name": "iris-web",
+  "original_url": "https://github.com/dfir-iris/iris-web",
+  "owner": "dfir-iris",
+  "repo": "iris-web",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dfirkuiper/kuiper": {
+  "id": "github.com/dfirkuiper/kuiper",
+  "name": "Kuiper",
+  "original_url": "https://github.com/DFIRKuiper/Kuiper",
+  "owner": "DFIRKuiper",
+  "repo": "Kuiper",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dfirtrack/dfirtrack": {
+  "id": "github.com/dfirtrack/dfirtrack",
+  "name": "dfirtrack",
+  "original_url": "https://github.com/dfirtrack/dfirtrack",
+  "owner": "dfirtrack",
+  "repo": "dfirtrack",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dgtlmoon/changedetection.io": {
+  "id": "github.com/dgtlmoon/changedetection.io",
+  "name": "changedetection.io",
+  "original_url": "https://github.com/dgtlmoon/changedetection.io",
+  "owner": "dgtlmoon",
+  "repo": "changedetection.io",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dheerajmadhukar/karma_v2": {
+  "id": "github.com/dheerajmadhukar/karma_v2",
+  "name": "karma_v2",
+  "original_url": "https://github.com/Dheerajmadhukar/karma_v2",
+  "owner": "Dheerajmadhukar",
+  "repo": "karma_v2",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dhruvathaide/android_webrtc_spyware": {
+  "id": "github.com/dhruvathaide/android_webrtc_spyware",
+  "name": "Android_WebRTC_Spyware",
+  "original_url": "https://github.com/DhruvAthaide/Android_WebRTC_Spyware",
+  "owner": "DhruvAthaide",
+  "repo": "Android_WebRTC_Spyware",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/digitaldisarray/osint-tools": {
+  "id": "github.com/digitaldisarray/osint-tools",
+  "name": "OSINT-Tools",
+  "original_url": "https://github.com/digitaldisarray/OSINT-Tools",
+  "owner": "digitaldisarray",
+  "repo": "OSINT-Tools",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/digitalisx/awesome-memory-forensics": {
+  "id": "github.com/digitalisx/awesome-memory-forensics",
+  "name": "awesome-memory-forensics",
+  "original_url": "https://github.com/digitalisx/awesome-memory-forensics",
+  "owner": "digitalisx",
+  "repo": "awesome-memory-forensics",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dirtyfilthy/freshonions-torscraper": {
+  "id": "github.com/dirtyfilthy/freshonions-torscraper",
+  "name": "Fresh Onions",
+  "original_url": "https://github.com/dirtyfilthy/freshonions-torscraper",
+  "owner": "dirtyfilthy",
+  "repo": "freshonions-torscraper",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/dmmaze/ballonstranslator": {
+  "id": "github.com/dmmaze/ballonstranslator",
+  "name": "BallonsTranslator",
+  "original_url": "https://github.com/dmMaze/BallonsTranslator",
+  "owner": "dmMaze",
+  "repo": "BallonsTranslator",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/drew-alleman/datasurgeon": {
+  "id": "github.com/drew-alleman/datasurgeon",
+  "name": "DataSurgeon",
+  "original_url": "https://github.com/Drew-Alleman/DataSurgeon",
+  "owner": "Drew-Alleman",
+  "repo": "DataSurgeon",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/edoardottt/awesome-hacker-search-engines": {
+  "id": "github.com/edoardottt/awesome-hacker-search-engines",
+  "name": "awesome-hacker-search-engines",
+  "original_url": "https://github.com/edoardottt/awesome-hacker-search-engines",
+  "owner": "edoardottt",
+  "repo": "awesome-hacker-search-engines",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/edoardottt/scilla": {
+  "id": "github.com/edoardottt/scilla",
+  "name": "scilla",
+  "original_url": "https://github.com/edoardottt/scilla",
+  "owner": "edoardottt",
+  "repo": "scilla",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/el4cteo/fast-anything": {
+  "id": "github.com/el4cteo/fast-anything",
+  "name": "fast-anything",
+  "original_url": "https://github.com/EL4CTEO/fast-anything",
+  "owner": "EL4CTEO",
+  "repo": "fast-anything",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/elceef/dnstwist": {
+  "id": "github.com/elceef/dnstwist",
+  "name": "dnstwist",
+  "original_url": "https://github.com/elceef/dnstwist",
+  "owner": "elceef",
+  "repo": "dnstwist",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/emrekybs/socmintelligence": {
+  "id": "github.com/emrekybs/socmintelligence",
+  "name": "SOCMIntelligence",
+  "original_url": "https://github.com/emrekybs/SOCMIntelligence",
+  "owner": "emrekybs",
+  "repo": "SOCMIntelligence",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/emrekybs/veiled-eye": {
+  "id": "github.com/emrekybs/veiled-eye",
+  "name": "Veiled Eye",
+  "original_url": "https://github.com/emrekybs/veiled-eye",
+  "owner": "emrekybs",
+  "repo": "veiled-eye",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/emtee40/android-ratlist": {
+  "id": "github.com/emtee40/android-ratlist",
+  "name": "DroidJack",
+  "original_url": "https://github.com/emtee40/Android-RATList",
+  "owner": "emtee40",
+  "repo": "Android-RATList",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/eragonruan/text-detection-ctpn": {
+  "id": "github.com/eragonruan/text-detection-ctpn",
+  "name": "text-detection-ctpn",
+  "original_url": "https://github.com/eragonruan/text-detection-ctpn",
+  "owner": "eragonruan",
+  "repo": "text-detection-ctpn",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/euronymou5/dark-hydro": {
+  "id": "github.com/euronymou5/dark-hydro",
+  "name": "Dark-Hydro",
+  "original_url": "https://github.com/Euronymou5/Dark-Hydro",
+  "owner": "Euronymou5",
+  "repo": "Dark-Hydro",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/euronymou5/linex": {
+  "id": "github.com/euronymou5/linex",
+  "name": "LineX",
+  "original_url": "https://github.com/Euronymou5/LineX",
+  "owner": "Euronymou5",
+  "repo": "LineX",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/evil0ctal/douyin_tiktok_download_api": {
+  "id": "github.com/evil0ctal/douyin_tiktok_download_api",
+  "name": "Douyin_TikTok_Download_API",
+  "original_url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+  "owner": "Evil0ctal",
+  "repo": "Douyin_TikTok_Download_API",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/evyatarmeged/raccoon": {
+  "id": "github.com/evyatarmeged/raccoon",
+  "name": "Raccoon",
+  "original_url": "https://github.com/evyatarmeged/Raccoon",
+  "owner": "evyatarmeged",
+  "repo": "Raccoon",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/fahimahamed1/fasonrat": {
+  "id": "github.com/fahimahamed1/fasonrat",
+  "name": "FasonRat",
+  "original_url": "https://github.com/fahimahamed1/fasonrat",
+  "owner": "fahimahamed1",
+  "repo": "fasonrat",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/fastfire/deepdarkcti": {
+  "id": "github.com/fastfire/deepdarkcti",
+  "name": "DeepDarkCTI",
+  "original_url": "https://github.com/fastfire/deepdarkCTI",
+  "owner": "fastfire",
+  "repo": "deepdarkCTI",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/firerpa/lamda": {
+  "id": "github.com/firerpa/lamda",
+  "name": "lamda",
+  "original_url": "https://github.com/firerpa/lamda",
+  "owner": "firerpa",
+  "repo": "lamda",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/fivetran/great_expectations": {
+  "id": "github.com/fivetran/great_expectations",
+  "name": "Great Expectations",
+  "original_url": "https://github.com/fivetran/great_expectations",
+  "owner": "fivetran",
+  "repo": "great_expectations",
+  "host": "github.com",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/flowsint/flowsint": {
+  "id": "github.com/flowsint/flowsint",
+  "name": "Flowsint",
+  "original_url": "https://github.com/flowsint/flowsint",
+  "owner": "flowsint",
+  "repo": "flowsint",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/freelabz/secator": {
+  "id": "github.com/freelabz/secator",
+  "name": "secator",
+  "original_url": "https://github.com/freelabz/secator",
+  "owner": "freelabz",
+  "repo": "secator",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/getomni-ai/zerox": {
+  "id": "github.com/getomni-ai/zerox",
+  "name": "zerox",
+  "original_url": "https://github.com/getomni-ai/zerox",
+  "owner": "getomni-ai",
+  "repo": "zerox",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/getsentry/mobilebuildmcp": {
+  "id": "github.com/getsentry/mobilebuildmcp",
+  "name": "MobileBuildMCP",
+  "original_url": "https://github.com/getsentry/MobileBuildMCP",
+  "owner": "getsentry",
+  "repo": "MobileBuildMCP",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/gildas-lormeau/singlefile": {
+  "id": "github.com/gildas-lormeau/singlefile",
+  "name": "SingleFile",
+  "original_url": "https://github.com/gildas-lormeau/SingleFile",
+  "owner": "gildas-lormeau",
+  "repo": "SingleFile",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/gill-singh-a/rtsp-brute-force": {
+  "id": "github.com/gill-singh-a/rtsp-brute-force",
+  "name": "RTSP-Brute-Force",
+  "original_url": "https://github.com/Gill-Singh-A/RTSP-Brute-Force",
+  "owner": "Gill-Singh-A",
+  "repo": "RTSP-Brute-Force",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/github/github-mcp-server": {
+  "id": "github.com/github/github-mcp-server",
+  "name": "github-mcp-server",
+  "original_url": "https://github.com/github/github-mcp-server",
+  "owner": "github",
+  "repo": "github-mcp-server",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/giuliacassara/awesome-social-engineering": {
+  "id": "github.com/giuliacassara/awesome-social-engineering",
+  "name": "awesome-social-engineering",
+  "original_url": "https://github.com/giuliacassara/awesome-social-engineering",
+  "owner": "giuliacassara",
+  "repo": "awesome-social-engineering",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/gnix45/-phonetrackx-": {
+  "id": "github.com/gnix45/-phonetrackx-",
+  "name": "PhoneTrackX",
+  "original_url": "https://github.com/gnix45/-PhoneTrackX-",
+  "owner": "gnix45",
+  "repo": "-PhoneTrackX-",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/go-rod/rod": {
+  "id": "github.com/go-rod/rod",
+  "name": "rod",
+  "original_url": "https://github.com/go-rod/rod",
+  "owner": "go-rod",
+  "repo": "rod",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/goodnight000/api-anything": {
+  "id": "github.com/goodnight000/api-anything",
+  "name": "api-anything",
+  "original_url": "https://github.com/goodnight000/api-anything",
+  "owner": "goodnight000",
+  "repo": "api-anything",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/google-gemini/gemini-cli": {
+  "id": "github.com/google-gemini/gemini-cli",
+  "name": "gemini-cli",
+  "original_url": "https://github.com/google-gemini/gemini-cli",
+  "owner": "google-gemini",
+  "repo": "gemini-cli",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/google/turbinia": {
+  "id": "github.com/google/turbinia",
+  "name": "turbinia",
+  "original_url": "https://github.com/google/turbinia",
+  "owner": "google",
+  "repo": "turbinia",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/grisuno/estorides": {
+  "id": "github.com/grisuno/estorides",
+  "name": "Estorides",
+  "original_url": "https://github.com/grisuno/estorides",
+  "owner": "grisuno",
+  "repo": "estorides",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/h4r5h1t/webcopilot": {
+  "id": "github.com/h4r5h1t/webcopilot",
+  "name": "webcopilot",
+  "original_url": "https://github.com/h4r5h1t/webcopilot",
+  "owner": "h4r5h1t",
+  "repo": "webcopilot",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/h9zdev/wiretapper": {
+  "id": "github.com/h9zdev/wiretapper",
+  "name": "WireTapper",
+  "original_url": "https://github.com/h9zdev/WireTapper",
+  "owner": "h9zdev",
+  "repo": "WireTapper",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/hackerest/pwneye": {
+  "id": "github.com/hackerest/pwneye",
+  "name": "pwneye",
+  "original_url": "https://github.com/Hackerest/pwneye",
+  "owner": "Hackerest",
+  "repo": "pwneye",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/hackunderway/searchphone": {
+  "id": "github.com/hackunderway/searchphone",
+  "name": "SearchPhone",
+  "original_url": "https://github.com/HackUnderway/SearchPhone",
+  "owner": "HackUnderway",
+  "repo": "SearchPhone",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/hakluke/hakrawler": {
+  "id": "github.com/hakluke/hakrawler",
+  "name": "hakrawler",
+  "original_url": "https://github.com/hakluke/hakrawler",
+  "owner": "hakluke",
+  "repo": "hakrawler",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/hdks-bug/hiddenbot": {
+  "id": "github.com/hdks-bug/hiddenbot",
+  "name": "hiddenbot",
+  "original_url": "https://github.com/hdks-bug/hiddenbot",
+  "owner": "hdks-bug",
+  "repo": "hiddenbot",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/hgmzhn/manga-translator-ui": {
+  "id": "github.com/hgmzhn/manga-translator-ui",
+  "name": "manga-translator-ui",
+  "original_url": "https://github.com/hgmzhn/manga-translator-ui",
+  "owner": "hgmzhn",
+  "repo": "manga-translator-ui",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/hillya51/lunatranslator": {
+  "id": "github.com/hillya51/lunatranslator",
+  "name": "LunaTranslator",
+  "original_url": "https://github.com/HIllya51/LunaTranslator",
+  "owner": "HIllya51",
+  "repo": "LunaTranslator",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/hiroi-sora/umi-ocr": {
+  "id": "github.com/hiroi-sora/umi-ocr",
+  "name": "Umi-OCR",
+  "original_url": "https://github.com/hiroi-sora/Umi-OCR",
+  "owner": "hiroi-sora",
+  "repo": "Umi-OCR",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/homarr-labs/dashboard-icons": {
+  "id": "github.com/homarr-labs/dashboard-icons",
+  "name": "dashboard-icons",
+  "original_url": "https://github.com/homarr-labs/dashboard-icons",
+  "owner": "homarr-labs",
+  "repo": "dashboard-icons",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/hueristiq/xurlfind3r": {
+  "id": "github.com/hueristiq/xurlfind3r",
+  "name": "xurlfind3r",
+  "original_url": "https://github.com/hueristiq/xurlfind3r",
+  "owner": "hueristiq",
+  "repo": "xurlfind3r",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/hunxbyts/ghosttrack": {
+  "id": "github.com/hunxbyts/ghosttrack",
+  "name": "GhostTrack",
+  "original_url": "https://github.com/HunxByts/GhostTrack",
+  "owner": "HunxByts",
+  "repo": "GhostTrack",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/iccteam/owl-sint": {
+  "id": "github.com/iccteam/owl-sint",
+  "name": "OwlSint",
+  "original_url": "https://github.com/IccTeam/Owl-sint",
+  "owner": "IccTeam",
+  "repo": "Owl-sint",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/idefasoft/emora-project": {
+  "id": "github.com/idefasoft/emora-project",
+  "name": "Emora-Project",
+  "original_url": "https://github.com/idefasoft/Emora-Project",
+  "owner": "idefasoft",
+  "repo": "Emora-Project",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/iknowjason/purplecloud": {
+  "id": "github.com/iknowjason/purplecloud",
+  "name": "PurpleCloud",
+  "original_url": "https://github.com/iknowjason/PurpleCloud",
+  "owner": "iknowjason",
+  "repo": "PurpleCloud",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/infosecb/loobins": {
+  "id": "github.com/infosecb/loobins",
+  "name": "LOOBins",
+  "original_url": "https://github.com/infosecB/LOOBins",
+  "owner": "infosecB",
+  "repo": "LOOBins",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/inktimerecord/ttime": {
+  "id": "github.com/inktimerecord/ttime",
+  "name": "TTime",
+  "original_url": "https://github.com/InkTimeRecord/TTime",
+  "owner": "InkTimeRecord",
+  "repo": "TTime",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/instaloader/instaloader": {
+  "id": "github.com/instaloader/instaloader",
+  "name": "instaloader",
+  "original_url": "https://github.com/instaloader/instaloader",
+  "owner": "instaloader",
+  "repo": "instaloader",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/inteleyes/deepwebharvester": {
+  "id": "github.com/inteleyes/deepwebharvester",
+  "name": "DeepWebHarvester",
+  "original_url": "https://github.com/IntelEyes/deepwebharvester",
+  "owner": "IntelEyes",
+  "repo": "deepwebharvester",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/intelowlproject/intelowl": {
+  "id": "github.com/intelowlproject/intelowl",
+  "name": "IntelOwl",
+  "original_url": "https://github.com/intelowlproject/IntelOwl",
+  "owner": "intelowlproject",
+  "repo": "IntelOwl",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ionicabizau/scrape-it": {
+  "id": "github.com/ionicabizau/scrape-it",
+  "name": "scrape-it",
+  "original_url": "https://github.com/IonicaBizau/scrape-it",
+  "owner": "IonicaBizau",
+  "repo": "scrape-it",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/irinabuht12-oss/google-ads-meta-ads-mcp": {
+  "id": "github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+  "name": "google-ads-meta-ads-mcp",
+  "original_url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+  "owner": "irinabuht12-oss",
+  "repo": "google-ads-meta-ads-mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/iudicium/pryingdeep": {
+  "id": "github.com/iudicium/pryingdeep",
+  "name": "Prying Deep",
+  "original_url": "https://github.com/iudicium/pryingdeep",
+  "owner": "iudicium",
+  "repo": "pryingdeep",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ivan-sincek/penetration-testing-cheat-sheet": {
+  "id": "github.com/ivan-sincek/penetration-testing-cheat-sheet",
+  "name": "penetration-testing-cheat-sheet",
+  "original_url": "https://github.com/ivan-sincek/penetration-testing-cheat-sheet",
+  "owner": "ivan-sincek",
+  "repo": "penetration-testing-cheat-sheet",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ivbeg/awesome-forensicstools": {
+  "id": "github.com/ivbeg/awesome-forensicstools",
+  "name": "awesome-forensicstools",
+  "original_url": "https://github.com/ivbeg/awesome-forensicstools",
+  "owner": "ivbeg",
+  "repo": "awesome-forensicstools",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ivre/ivre": {
+  "id": "github.com/ivre/ivre",
+  "name": "ivre",
+  "original_url": "https://github.com/ivre/ivre",
+  "owner": "ivre",
+  "repo": "ivre",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/j3ssie/metabigor": {
+  "id": "github.com/j3ssie/metabigor",
+  "name": "metabigor",
+  "original_url": "https://github.com/j3ssie/metabigor",
+  "owner": "j3ssie",
+  "repo": "metabigor",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/j3ssie/osmedeus": {
+  "id": "github.com/j3ssie/osmedeus",
+  "name": "osmedeus",
+  "original_url": "https://github.com/j3ssie/osmedeus",
+  "owner": "j3ssie",
+  "repo": "osmedeus",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jabref/jabref": {
+  "id": "github.com/jabref/jabref",
+  "name": "jabref",
+  "original_url": "https://github.com/JabRef/jabref",
+  "owner": "JabRef",
+  "repo": "jabref",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jackjuly/linkook": {
+  "id": "github.com/jackjuly/linkook",
+  "name": "Linkook",
+  "original_url": "https://github.com/JackJuly/linkook",
+  "owner": "JackJuly",
+  "repo": "linkook",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jacobjandon/onionclaw": {
+  "id": "github.com/jacobjandon/onionclaw",
+  "name": "OnionClaw",
+  "original_url": "https://github.com/JacobJandon/OnionClaw",
+  "owner": "JacobJandon",
+  "repo": "OnionClaw",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jaidedai/easyocr": {
+  "id": "github.com/jaidedai/easyocr",
+  "name": "EasyOCR",
+  "original_url": "https://github.com/JaidedAI/EasyOCR",
+  "owner": "JaidedAI",
+  "repo": "EasyOCR",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jamie-sherriff/android-platform-tools": {
+  "id": "github.com/jamie-sherriff/android-platform-tools",
+  "name": "Android Platform Tools",
+  "original_url": "https://github.com/jamie-sherriff/android-platform-tools",
+  "owner": "jamie-sherriff",
+  "repo": "android-platform-tools",
+  "host": "github.com",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jcodesmore/ai-website-cloner-template": {
+  "id": "github.com/jcodesmore/ai-website-cloner-template",
+  "name": "ai-website-cloner-template",
+  "original_url": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "owner": "JCodesMore",
+  "repo": "ai-website-cloner-template",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jev-chat/jev-chat-jarvis": {
+  "id": "github.com/jev-chat/jev-chat-jarvis",
+  "name": "jev-chat-jarvis",
+  "original_url": "https://github.com/jev-chat/jev-chat-jarvis",
+  "owner": "jev-chat",
+  "repo": "jev-chat-jarvis",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jhy/jsoup": {
+  "id": "github.com/jhy/jsoup",
+  "name": "jsoup",
+  "original_url": "https://github.com/jhy/jsoup",
+  "owner": "jhy",
+  "repo": "jsoup",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jivoi/awesome-osint": {
+  "id": "github.com/jivoi/awesome-osint",
+  "name": "awesome-osint",
+  "original_url": "https://github.com/jivoi/awesome-osint",
+  "owner": "jivoi",
+  "repo": "awesome-osint",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jlospinoso/gargoyle": {
+  "id": "github.com/jlospinoso/gargoyle",
+  "name": "gargoyle",
+  "original_url": "https://github.com/JLospinoso/gargoyle",
+  "owner": "JLospinoso",
+  "repo": "gargoyle",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jo-inc/camofox-browser": {
+  "id": "github.com/jo-inc/camofox-browser",
+  "name": "camofox-browser",
+  "original_url": "https://github.com/jo-inc/camofox-browser",
+  "owner": "jo-inc",
+  "repo": "camofox-browser",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/joeanamier/xhs-downloader": {
+  "id": "github.com/joeanamier/xhs-downloader",
+  "name": "XHS-Downloader",
+  "original_url": "https://github.com/JoeanAmier/XHS-Downloader",
+  "owner": "JoeanAmier",
+  "repo": "XHS-Downloader",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jofpin/trape": {
+  "id": "github.com/jofpin/trape",
+  "name": "trape",
+  "original_url": "https://github.com/jofpin/trape",
+  "owner": "jofpin",
+  "repo": "trape",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/john0n1/camsniff": {
+  "id": "github.com/john0n1/camsniff",
+  "name": "CamSniff",
+  "original_url": "https://github.com/John0n1/CamSniff",
+  "owner": "John0n1",
+  "repo": "CamSniff",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jonaylor89/ignorant": {
+  "id": "github.com/jonaylor89/ignorant",
+  "name": "ignorant",
+  "original_url": "https://github.com/jonaylor89/ignorant",
+  "owner": "jonaylor89",
+  "repo": "ignorant",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/josh0xa/darkdump": {
+  "id": "github.com/josh0xa/darkdump",
+  "name": "Darkdump",
+  "original_url": "https://github.com/josh0xA/darkdump",
+  "owner": "josh0xA",
+  "repo": "darkdump",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jpcertcc/logontracer": {
+  "id": "github.com/jpcertcc/logontracer",
+  "name": "LogonTracer",
+  "original_url": "https://github.com/JPCERTCC/LogonTracer",
+  "owner": "JPCERTCC",
+  "repo": "LogonTracer",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/jrdw0/rtspbruter": {
+  "id": "github.com/jrdw0/rtspbruter",
+  "name": "rtspBruter",
+  "original_url": "https://github.com/JrDw0/rtspBruter",
+  "owner": "JrDw0",
+  "repo": "rtspBruter",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/justakazh/sicat": {
+  "id": "github.com/justakazh/sicat",
+  "name": "sicat",
+  "original_url": "https://github.com/justakazh/sicat",
+  "owner": "justakazh",
+  "repo": "sicat",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/k4m4/onioff": {
+  "id": "github.com/k4m4/onioff",
+  "name": "Onioff",
+  "original_url": "https://github.com/k4m4/onioff",
+  "owner": "k4m4",
+  "repo": "onioff",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/kaifcodec/phonsint": {
+  "id": "github.com/kaifcodec/phonsint",
+  "name": "phonsint",
+  "original_url": "https://github.com/kaifcodec/phonsint",
+  "owner": "kaifcodec",
+  "repo": "phonsint",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/kaifcodec/user-scanner": {
+  "id": "github.com/kaifcodec/user-scanner",
+  "name": "user-scanner",
+  "original_url": "https://github.com/kaifcodec/user-scanner",
+  "owner": "kaifcodec",
+  "repo": "user-scanner",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/kajisho5/ffmpeg-skill": {
+  "id": "github.com/kajisho5/ffmpeg-skill",
+  "name": "ffmpeg-skill",
+  "original_url": "https://github.com/kajisho5/ffmpeg-skill",
+  "owner": "kajisho5",
+  "repo": "ffmpeg-skill",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/kaliiiiiiiiii-vinyzu/patchright": {
+  "id": "github.com/kaliiiiiiiiii-vinyzu/patchright",
+  "name": "patchright",
+  "original_url": "https://github.com/Kaliiiiiiiiii-Vinyzu/patchright",
+  "owner": "Kaliiiiiiiiii-Vinyzu",
+  "repo": "patchright",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/kalmux1/phoneosint": {
+  "id": "github.com/kalmux1/phoneosint",
+  "name": "PhoneOsint",
+  "original_url": "https://github.com/kalmux1/PhoneOsint",
+  "owner": "kalmux1",
+  "repo": "PhoneOsint",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/karim852/kamstrike": {
+  "id": "github.com/karim852/kamstrike",
+  "name": "KAMSTRIKE",
+  "original_url": "https://github.com/karim852/KAMSTRIKE",
+  "owner": "karim852",
+  "repo": "KAMSTRIKE",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/karma9874/androrat": {
+  "id": "github.com/karma9874/androrat",
+  "name": "AndroRAT",
+  "original_url": "https://github.com/karma9874/AndroRAT",
+  "owner": "karma9874",
+  "repo": "AndroRAT",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/katrielmoses/voidaccess": {
+  "id": "github.com/katrielmoses/voidaccess",
+  "name": "VoidAccess",
+  "original_url": "https://github.com/KatrielMoses/voidaccess",
+  "owner": "KatrielMoses",
+  "repo": "voidaccess",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/keydet89/regripper3.0": {
+  "id": "github.com/keydet89/regripper3.0",
+  "name": "RegRipper",
+  "original_url": "https://github.com/keydet89/RegRipper3.0",
+  "owner": "keydet89",
+  "repo": "RegRipper3.0",
+  "host": "github.com",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/khast3x/h8mail": {
+  "id": "github.com/khast3x/h8mail",
+  "name": "h8mail",
+  "original_url": "https://github.com/khast3x/h8mail",
+  "owner": "khast3x",
+  "repo": "h8mail",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/knockoutez/wigolo": {
+  "id": "github.com/knockoutez/wigolo",
+  "name": "wigolo",
+  "original_url": "https://github.com/KnockOutEZ/wigolo",
+  "owner": "KnockOutEZ",
+  "repo": "wigolo",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/koala73/worldmonitor": {
+  "id": "github.com/koala73/worldmonitor",
+  "name": "worldmonitor",
+  "original_url": "https://github.com/koala73/worldmonitor",
+  "owner": "koala73",
+  "repo": "worldmonitor",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ktzgraph/sarenka": {
+  "id": "github.com/ktzgraph/sarenka",
+  "name": "sarenka",
+  "original_url": "https://github.com/KTZgraph/sarenka",
+  "owner": "KTZgraph",
+  "repo": "sarenka",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lanmaster53/recon-ng": {
+  "id": "github.com/lanmaster53/recon-ng",
+  "name": "Recon-ng",
+  "original_url": "https://github.com/lanmaster53/recon-ng",
+  "owner": "lanmaster53",
+  "repo": "recon-ng",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/laofeng-mouse/flyingmouse-format": {
+  "id": "github.com/laofeng-mouse/flyingmouse-format",
+  "name": "flyingmouse-format",
+  "original_url": "https://github.com/LaoFeng-mouse/flyingmouse-format",
+  "owner": "LaoFeng-mouse",
+  "repo": "flyingmouse-format",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/laramies/theharvester": {
+  "id": "github.com/laramies/theharvester",
+  "name": "theHarvester",
+  "original_url": "https://github.com/laramies/theHarvester",
+  "owner": "laramies",
+  "repo": "theHarvester",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/layout-parser/layout-parser": {
+  "id": "github.com/layout-parser/layout-parser",
+  "name": "layout-parser",
+  "original_url": "https://github.com/Layout-Parser/layout-parser",
+  "owner": "Layout-Parser",
+  "repo": "layout-parser",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lazza/recuperabit": {
+  "id": "github.com/lazza/recuperabit",
+  "name": "RecuperaBit",
+  "original_url": "https://github.com/Lazza/RecuperaBit",
+  "owner": "Lazza",
+  "repo": "RecuperaBit",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lethal-forensics/memprocfs-analyzer": {
+  "id": "github.com/lethal-forensics/memprocfs-analyzer",
+  "name": "MemProcFS-Analyzer",
+  "original_url": "https://github.com/LETHAL-FORENSICS/MemProcFS-Analyzer",
+  "owner": "LETHAL-FORENSICS",
+  "repo": "MemProcFS-Analyzer",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/letox4/osinthunter": {
+  "id": "github.com/letox4/osinthunter",
+  "name": "OsintHunter",
+  "original_url": "https://github.com/letox4/OsintHunter",
+  "owner": "letox4",
+  "repo": "OsintHunter",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lexiforest/curl_cffi": {
+  "id": "github.com/lexiforest/curl_cffi",
+  "name": "curl_cffi",
+  "original_url": "https://github.com/lexiforest/curl_cffi",
+  "owner": "lexiforest",
+  "repo": "curl_cffi",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lexmount/moli": {
+  "id": "github.com/lexmount/moli",
+  "name": "moli",
+  "original_url": "https://github.com/lexmount/moli",
+  "owner": "lexmount",
+  "repo": "moli",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/liketrek/trek": {
+  "id": "github.com/liketrek/trek",
+  "name": "TREK",
+  "original_url": "https://github.com/liketrek/TREK",
+  "owner": "liketrek",
+  "repo": "TREK",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/linvxcode/cyberninja": {
+  "id": "github.com/linvxcode/cyberninja",
+  "name": "CyberNinja",
+  "original_url": "https://github.com/linvxcode/cyberninja",
+  "owner": "linvxcode",
+  "repo": "cyberninja",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lissy93/web-check": {
+  "id": "github.com/lissy93/web-check",
+  "name": "web-check",
+  "original_url": "https://github.com/lissy93/web-check",
+  "owner": "lissy93",
+  "repo": "web-check",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lit26/finvizfinance": {
+  "id": "github.com/lit26/finvizfinance",
+  "name": "finvizfinance",
+  "original_url": "https://github.com/lit26/finvizfinance",
+  "owner": "lit26",
+  "repo": "finvizfinance",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/liustack/modlens": {
+  "id": "github.com/liustack/modlens",
+  "name": "modlens",
+  "original_url": "https://github.com/liustack/modlens",
+  "owner": "liustack",
+  "repo": "modlens",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lkarlslund/adalanche": {
+  "id": "github.com/lkarlslund/adalanche",
+  "name": "Adalanche",
+  "original_url": "https://github.com/lkarlslund/Adalanche",
+  "owner": "lkarlslund",
+  "repo": "Adalanche",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lockfale/osint-framework": {
+  "id": "github.com/lockfale/osint-framework",
+  "name": "OSINT-Framework",
+  "original_url": "https://github.com/lockfale/OSINT-Framework",
+  "owner": "lockfale",
+  "repo": "OSINT-Framework",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lolbas-project/lolbas": {
+  "id": "github.com/lolbas-project/lolbas",
+  "name": "LOLBAS",
+  "original_url": "https://github.com/LOLBAS-Project/LOLBAS",
+  "owner": "LOLBAS-Project",
+  "repo": "LOLBAS",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lorien/awesome-web-scraping": {
+  "id": "github.com/lorien/awesome-web-scraping",
+  "name": "awesome-web-scraping",
+  "original_url": "https://github.com/lorien/awesome-web-scraping",
+  "owner": "lorien",
+  "repo": "awesome-web-scraping",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lorien/grab": {
+  "id": "github.com/lorien/grab",
+  "name": "grab",
+  "original_url": "https://github.com/lorien/grab",
+  "owner": "lorien",
+  "repo": "grab",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lucksi/mr.holmes": {
+  "id": "github.com/lucksi/mr.holmes",
+  "name": "Mr.Holmes",
+  "original_url": "https://github.com/Lucksi/Mr.Holmes",
+  "owner": "Lucksi",
+  "repo": "Mr.Holmes",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/lukas-blecher/latex-ocr": {
+  "id": "github.com/lukas-blecher/latex-ocr",
+  "name": "LaTeX-OCR",
+  "original_url": "https://github.com/lukas-blecher/LaTeX-OCR",
+  "owner": "lukas-blecher",
+  "repo": "LaTeX-OCR",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/m3n0sd0n4ld/goofuzz": {
+  "id": "github.com/m3n0sd0n4ld/goofuzz",
+  "name": "GooFuzz",
+  "original_url": "https://github.com/m3n0sd0n4ld/GooFuzz",
+  "owner": "m3n0sd0n4ld",
+  "repo": "GooFuzz",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ma1co/sony-pmca-re": {
+  "id": "github.com/ma1co/sony-pmca-re",
+  "name": "Sony-PMCA-RE",
+  "original_url": "https://github.com/ma1co/Sony-PMCA-RE",
+  "owner": "ma1co",
+  "repo": "Sony-PMCA-RE",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mahanaicoach/google-maps-scraper-kit": {
+  "id": "github.com/mahanaicoach/google-maps-scraper-kit",
+  "name": "google-maps-scraper-kit",
+  "original_url": "https://github.com/Mahanaicoach/google-maps-scraper-kit",
+  "owner": "Mahanaicoach",
+  "repo": "google-maps-scraper-kit",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/malwareman007/underworldquest": {
+  "id": "github.com/malwareman007/underworldquest",
+  "name": "UnderworldQuest",
+  "original_url": "https://github.com/Malwareman007/UnderworldQuest",
+  "owner": "Malwareman007",
+  "repo": "UnderworldQuest",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/manavarya09/design-extract": {
+  "id": "github.com/manavarya09/design-extract",
+  "name": "design-extract",
+  "original_url": "https://github.com/Manavarya09/design-extract",
+  "owner": "Manavarya09",
+  "repo": "design-extract",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/marginaliasearch/marginaliasearch": {
+  "id": "github.com/marginaliasearch/marginaliasearch",
+  "name": "MarginaliaSearch",
+  "original_url": "https://github.com/MarginaliaSearch/MarginaliaSearch",
+  "owner": "MarginaliaSearch",
+  "repo": "MarginaliaSearch",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/marker-inc-korea/autorag": {
+  "id": "github.com/marker-inc-korea/autorag",
+  "name": "AutoRAG",
+  "original_url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+  "owner": "Marker-Inc-Korea",
+  "repo": "AutoRAG",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/martinvigo/email2phonenumber": {
+  "id": "github.com/martinvigo/email2phonenumber",
+  "name": "email2phonenumber",
+  "original_url": "https://github.com/martinvigo/email2phonenumber",
+  "owner": "martinvigo",
+  "repo": "email2phonenumber",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/matanolabs/matano": {
+  "id": "github.com/matanolabs/matano",
+  "name": "matano",
+  "original_url": "https://github.com/matanolabs/matano",
+  "owner": "matanolabs",
+  "repo": "matano",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/matronator/awesome-darknet": {
+  "id": "github.com/matronator/awesome-darknet",
+  "name": "matronator/awesome-darknet",
+  "original_url": "https://github.com/matronator/awesome-darknet",
+  "owner": "matronator",
+  "repo": "awesome-darknet",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mattnotmax/cyberchef-recipes": {
+  "id": "github.com/mattnotmax/cyberchef-recipes",
+  "name": "cyberchef-recipes",
+  "original_url": "https://github.com/mattnotmax/cyberchef-recipes",
+  "owner": "mattnotmax",
+  "repo": "cyberchef-recipes",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/may215/awesome-termux-hacking": {
+  "id": "github.com/may215/awesome-termux-hacking",
+  "name": "awesome-termux-hacking",
+  "original_url": "https://github.com/may215/awesome-termux-hacking",
+  "owner": "may215",
+  "repo": "awesome-termux-hacking",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mcp-use/mcp-use": {
+  "id": "github.com/mcp-use/mcp-use",
+  "name": "mcp-use",
+  "original_url": "https://github.com/mcp-use/mcp-use",
+  "owner": "mcp-use",
+  "repo": "mcp-use",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/megadose/holehe": {
+  "id": "github.com/megadose/holehe",
+  "name": "Holehe",
+  "original_url": "https://github.com/megadose/holehe",
+  "owner": "megadose",
+  "repo": "holehe",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/meirwah/awesome-incident-response": {
+  "id": "github.com/meirwah/awesome-incident-response",
+  "name": "awesome-incident-response",
+  "original_url": "https://github.com/meirwah/awesome-incident-response",
+  "owner": "meirwah",
+  "repo": "awesome-incident-response",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mesquidar/forensicstools": {
+  "id": "github.com/mesquidar/forensicstools",
+  "name": "ForensicsTools",
+  "original_url": "https://github.com/mesquidar/ForensicsTools",
+  "owner": "mesquidar",
+  "repo": "ForensicsTools",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mg-chao/snow-shot": {
+  "id": "github.com/mg-chao/snow-shot",
+  "name": "snow-shot",
+  "original_url": "https://github.com/mg-chao/snow-shot",
+  "owner": "mg-chao",
+  "repo": "snow-shot",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mherrmann/helium": {
+  "id": "github.com/mherrmann/helium",
+  "name": "helium",
+  "original_url": "https://github.com/mherrmann/helium",
+  "owner": "mherrmann",
+  "repo": "helium",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/microlinkhq/browserless": {
+  "id": "github.com/microlinkhq/browserless",
+  "name": "browserless",
+  "original_url": "https://github.com/microlinkhq/browserless",
+  "owner": "microlinkhq",
+  "repo": "browserless",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/microsoft/mcp-for-beginners": {
+  "id": "github.com/microsoft/mcp-for-beginners",
+  "name": "mcp-for-beginners",
+  "original_url": "https://github.com/microsoft/mcp-for-beginners",
+  "owner": "microsoft",
+  "repo": "mcp-for-beginners",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mikemeliz/torcrawl.py": {
+  "id": "github.com/mikemeliz/torcrawl.py",
+  "name": "TorCrawl.py",
+  "original_url": "https://github.com/MikeMeliz/TorCrawl.py",
+  "owner": "MikeMeliz",
+  "repo": "TorCrawl.py",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mir1ce/hawkeye": {
+  "id": "github.com/mir1ce/hawkeye",
+  "name": "Hawkeye",
+  "original_url": "https://github.com/mir1ce/Hawkeye",
+  "owner": "mir1ce",
+  "repo": "Hawkeye",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mksglu/context-mode": {
+  "id": "github.com/mksglu/context-mode",
+  "name": "context-mode",
+  "original_url": "https://github.com/mksglu/context-mode",
+  "owner": "mksglu",
+  "repo": "context-mode",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mobile-next/mobile-mcp": {
+  "id": "github.com/mobile-next/mobile-mcp",
+  "name": "mobile-mcp",
+  "original_url": "https://github.com/mobile-next/mobile-mcp",
+  "owner": "mobile-next",
+  "repo": "mobile-mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/modelscope/funasr": {
+  "id": "github.com/modelscope/funasr",
+  "name": "FunASR",
+  "original_url": "https://github.com/modelscope/FunASR",
+  "owner": "modelscope",
+  "repo": "FunASR",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/modsetter/surfsense": {
+  "id": "github.com/modsetter/surfsense",
+  "name": "SurfSense",
+  "original_url": "https://github.com/MODSetter/SurfSense",
+  "owner": "MODSetter",
+  "repo": "SurfSense",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mohammedfarhannp/firefly": {
+  "id": "github.com/mohammedfarhannp/firefly",
+  "name": "FireFly",
+  "original_url": "https://github.com/mohammedfarhannp/Firefly",
+  "owner": "mohammedfarhannp",
+  "repo": "Firefly",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mohilisop/argis": {
+  "id": "github.com/mohilisop/argis",
+  "name": "Argis",
+  "original_url": "https://github.com/Mohilisop/argis",
+  "owner": "Mohilisop",
+  "repo": "argis",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/momenbasel/keyfinder": {
+  "id": "github.com/momenbasel/keyfinder",
+  "name": "keyFinder",
+  "original_url": "https://github.com/momenbasel/keyFinder",
+  "owner": "momenbasel",
+  "repo": "keyFinder",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/montferret/ferret": {
+  "id": "github.com/montferret/ferret",
+  "name": "ferret",
+  "original_url": "https://github.com/MontFerret/ferret",
+  "owner": "MontFerret",
+  "repo": "ferret",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/moond4rk/hackbrowserdata": {
+  "id": "github.com/moond4rk/hackbrowserdata",
+  "name": "HackBrowserData",
+  "original_url": "https://github.com/moonD4rk/HackBrowserData",
+  "owner": "moonD4rk",
+  "repo": "HackBrowserData",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mrexodia/ida-pro-mcp": {
+  "id": "github.com/mrexodia/ida-pro-mcp",
+  "name": "ida-pro-mcp",
+  "original_url": "https://github.com/mrexodia/ida-pro-mcp",
+  "owner": "mrexodia",
+  "repo": "ida-pro-mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mschwager/fierce": {
+  "id": "github.com/mschwager/fierce",
+  "name": "fierce",
+  "original_url": "https://github.com/mschwager/fierce",
+  "owner": "mschwager",
+  "repo": "fierce",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mukul975/anthropic-cybersecurity-skills": {
+  "id": "github.com/mukul975/anthropic-cybersecurity-skills",
+  "name": "Anthropic-Cybersecurity-Skills",
+  "original_url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+  "owner": "mukul975",
+  "repo": "Anthropic-Cybersecurity-Skills",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mutonby/openshorts": {
+  "id": "github.com/mutonby/openshorts",
+  "name": "openshorts",
+  "original_url": "https://github.com/mutonby/openshorts",
+  "owner": "mutonby",
+  "repo": "openshorts",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mvanhorn/last30days-skill": {
+  "id": "github.com/mvanhorn/last30days-skill",
+  "name": "last30days-skill",
+  "original_url": "https://github.com/mvanhorn/last30days-skill",
+  "owner": "mvanhorn",
+  "repo": "last30days-skill",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mxrch/ghunt": {
+  "id": "github.com/mxrch/ghunt",
+  "name": "GHunt",
+  "original_url": "https://github.com/mxrch/GHunt",
+  "owner": "mxrch",
+  "repo": "GHunt",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/mylo-2001/cam-pwn-framework": {
+  "id": "github.com/mylo-2001/cam-pwn-framework",
+  "name": "Cam-PWN Framework",
+  "original_url": "https://github.com/mylo-2001/Cam-PWN-framework",
+  "owner": "mylo-2001",
+  "repo": "Cam-PWN-framework",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/n0kovo/n0kovo_subdomains": {
+  "id": "github.com/n0kovo/n0kovo_subdomains",
+  "name": "n0kovo_subdomains",
+  "original_url": "https://github.com/n0kovo/n0kovo_subdomains",
+  "owner": "n0kovo",
+  "repo": "n0kovo_subdomains",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/n0rz3/phunter": {
+  "id": "github.com/n0rz3/phunter",
+  "name": "Phunter",
+  "original_url": "https://github.com/N0rz3/Phunter",
+  "owner": "N0rz3",
+  "repo": "Phunter",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/n8n-io/n8n": {
+  "id": "github.com/n8n-io/n8n",
+  "name": "n8n",
+  "original_url": "https://github.com/n8n-io/n8n",
+  "owner": "n8n-io",
+  "repo": "n8n",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/nanobrowser/nanobrowser": {
+  "id": "github.com/nanobrowser/nanobrowser",
+  "name": "nanobrowser",
+  "original_url": "https://github.com/nanobrowser/nanobrowser",
+  "owner": "nanobrowser",
+  "repo": "nanobrowser",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/naptha/tesseract.js": {
+  "id": "github.com/naptha/tesseract.js",
+  "name": "tesseract.js",
+  "original_url": "https://github.com/naptha/tesseract.js",
+  "owner": "naptha",
+  "repo": "tesseract.js",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/natlas/natlas": {
+  "id": "github.com/natlas/natlas",
+  "name": "natlas",
+  "original_url": "https://github.com/natlas/natlas",
+  "owner": "natlas",
+  "repo": "natlas",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/netflix-skunkworks/diffy": {
+  "id": "github.com/netflix-skunkworks/diffy",
+  "name": "diffy",
+  "original_url": "https://github.com/Netflix-Skunkworks/diffy",
+  "owner": "Netflix-Skunkworks",
+  "repo": "diffy",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/niudaii/rtspscan": {
+  "id": "github.com/niudaii/rtspscan",
+  "name": "rtspscan",
+  "original_url": "https://github.com/niudaii/rtspscan",
+  "owner": "niudaii",
+  "repo": "rtspscan",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/nmac427/swiftocr": {
+  "id": "github.com/nmac427/swiftocr",
+  "name": "SwiftOCR",
+  "original_url": "https://github.com/NMAC427/SwiftOCR",
+  "owner": "NMAC427",
+  "repo": "SwiftOCR",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/noob-hackers/seeu": {
+  "id": "github.com/noob-hackers/seeu",
+  "name": "SeeU",
+  "original_url": "https://github.com/noob-hackers/seeu",
+  "owner": "noob-hackers",
+  "repo": "seeu",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/nopechallc/nopecha-extension": {
+  "id": "github.com/nopechallc/nopecha-extension",
+  "name": "nopecha-extension",
+  "original_url": "https://github.com/NopeCHALLC/nopecha-extension",
+  "owner": "NopeCHALLC",
+  "repo": "nopecha-extension",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/novacode37/prism-platform": {
+  "id": "github.com/novacode37/prism-platform",
+  "name": "PRISM",
+  "original_url": "https://github.com/NovaCode37/Prism-platform",
+  "owner": "NovaCode37",
+  "repo": "Prism-platform",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/nukeop/nuclear": {
+  "id": "github.com/nukeop/nuclear",
+  "name": "nuclear",
+  "original_url": "https://github.com/nukeop/nuclear",
+  "owner": "nukeop",
+  "repo": "nuclear",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/nyxgeek/o365recon": {
+  "id": "github.com/nyxgeek/o365recon",
+  "name": "o365recon",
+  "original_url": "https://github.com/nyxgeek/o365recon",
+  "owner": "nyxgeek",
+  "repo": "o365recon",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/olafhartong/sysmon-modular": {
+  "id": "github.com/olafhartong/sysmon-modular",
+  "name": "sysmon-modular",
+  "original_url": "https://github.com/olafhartong/sysmon-modular",
+  "owner": "olafhartong",
+  "repo": "sysmon-modular",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/olafhartong/threathunting": {
+  "id": "github.com/olafhartong/threathunting",
+  "name": "ThreatHunting",
+  "original_url": "https://github.com/olafhartong/ThreatHunting",
+  "owner": "olafhartong",
+  "repo": "ThreatHunting",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/oldcircle/geo-sleuth": {
+  "id": "github.com/oldcircle/geo-sleuth",
+  "name": "geo-sleuth",
+  "original_url": "https://github.com/Oldcircle/geo-sleuth",
+  "owner": "Oldcircle",
+  "repo": "geo-sleuth",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/omkarcloud/botasaurus": {
+  "id": "github.com/omkarcloud/botasaurus",
+  "name": "botasaurus",
+  "original_url": "https://github.com/omkarcloud/botasaurus",
+  "owner": "omkarcloud",
+  "repo": "botasaurus",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/oomol-lab/pdf-craft": {
+  "id": "github.com/oomol-lab/pdf-craft",
+  "name": "pdf-craft",
+  "original_url": "https://github.com/oomol-lab/pdf-craft",
+  "owner": "oomol-lab",
+  "repo": "pdf-craft",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/open-mmlab/mmocr": {
+  "id": "github.com/open-mmlab/mmocr",
+  "name": "mmocr",
+  "original_url": "https://github.com/open-mmlab/mmocr",
+  "owner": "open-mmlab",
+  "repo": "mmocr",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/openbyteinc/quantdinger": {
+  "id": "github.com/openbyteinc/quantdinger",
+  "name": "QuantDinger",
+  "original_url": "https://github.com/OpenByteInc/QuantDinger",
+  "owner": "OpenByteInc",
+  "repo": "QuantDinger",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/opendatalab/mineru": {
+  "id": "github.com/opendatalab/mineru",
+  "name": "MinerU",
+  "original_url": "https://github.com/opendatalab/MinerU",
+  "owner": "opendatalab",
+  "repo": "MinerU",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/openosint/openosint": {
+  "id": "github.com/openosint/openosint",
+  "name": "OpenOSINT",
+  "original_url": "https://github.com/OpenOSINT/OpenOSINT",
+  "owner": "OpenOSINT",
+  "repo": "OpenOSINT",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/openstatushq/openstatus": {
+  "id": "github.com/openstatushq/openstatus",
+  "name": "openstatus",
+  "original_url": "https://github.com/openstatusHQ/openstatus",
+  "owner": "openstatusHQ",
+  "repo": "openstatus",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/oraios/serena": {
+  "id": "github.com/oraios/serena",
+  "name": "serena",
+  "original_url": "https://github.com/oraios/serena",
+  "owner": "oraios",
+  "repo": "serena",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/osaurus-ai/osaurus": {
+  "id": "github.com/osaurus-ai/osaurus",
+  "name": "osaurus",
+  "original_url": "https://github.com/osaurus-ai/osaurus",
+  "owner": "osaurus-ai",
+  "repo": "osaurus",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/oss-invisible/playwright": {
+  "id": "github.com/oss-invisible/playwright",
+  "name": "playwright",
+  "original_url": "https://github.com/oss-invisible/playwright",
+  "owner": "oss-invisible",
+  "repo": "playwright",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ostafen/digler": {
+  "id": "github.com/ostafen/digler",
+  "name": "digler",
+  "original_url": "https://github.com/ostafen/digler",
+  "owner": "ostafen",
+  "repo": "digler",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/otrf/threathunter-playbook": {
+  "id": "github.com/otrf/threathunter-playbook",
+  "name": "ThreatHunter-Playbook",
+  "original_url": "https://github.com/OTRF/ThreatHunter-Playbook",
+  "owner": "OTRF",
+  "repo": "ThreatHunter-Playbook",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/owasp-amass/amass": {
+  "id": "github.com/owasp-amass/amass",
+  "name": "amass",
+  "original_url": "https://github.com/owasp-amass/amass",
+  "owner": "owasp-amass",
+  "repo": "amass",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/oxylabs/amazon-scraper": {
+  "id": "github.com/oxylabs/amazon-scraper",
+  "name": "amazon-scraper",
+  "original_url": "https://github.com/oxylabs/amazon-scraper",
+  "owner": "oxylabs",
+  "repo": "amazon-scraper",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/oxylabs/how-to-scrape-amazon-prices": {
+  "id": "github.com/oxylabs/how-to-scrape-amazon-prices",
+  "name": "how-to-scrape-amazon-prices",
+  "original_url": "https://github.com/oxylabs/how-to-scrape-amazon-prices",
+  "owner": "oxylabs",
+  "repo": "how-to-scrape-amazon-prices",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/oxylabs/how-to-scrape-amazon-product-data": {
+  "id": "github.com/oxylabs/how-to-scrape-amazon-product-data",
+  "name": "how-to-scrape-amazon-product-data",
+  "original_url": "https://github.com/oxylabs/how-to-scrape-amazon-product-data",
+  "owner": "oxylabs",
+  "repo": "how-to-scrape-amazon-product-data",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/oxylabs/how-to-scrape-google-jobs": {
+  "id": "github.com/oxylabs/how-to-scrape-google-jobs",
+  "name": "how-to-scrape-google-jobs",
+  "original_url": "https://github.com/oxylabs/how-to-scrape-google-jobs",
+  "owner": "oxylabs",
+  "repo": "how-to-scrape-google-jobs",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/oxylabs/how-to-scrape-google-scholar": {
+  "id": "github.com/oxylabs/how-to-scrape-google-scholar",
+  "name": "how-to-scrape-google-scholar",
+  "original_url": "https://github.com/oxylabs/how-to-scrape-google-scholar",
+  "owner": "oxylabs",
+  "repo": "how-to-scrape-google-scholar",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/oxylabs/how-to-scrape-google-trends": {
+  "id": "github.com/oxylabs/how-to-scrape-google-trends",
+  "name": "how-to-scrape-google-trends",
+  "original_url": "https://github.com/oxylabs/how-to-scrape-google-trends",
+  "owner": "oxylabs",
+  "repo": "how-to-scrape-google-trends",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/p0dalirius/coercer": {
+  "id": "github.com/p0dalirius/coercer",
+  "name": "Coercer",
+  "original_url": "https://github.com/p0dalirius/coercer",
+  "owner": "p0dalirius",
+  "repo": "coercer",
+  "host": "github.com",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/paddlepaddle/paddlex": {
+  "id": "github.com/paddlepaddle/paddlex",
+  "name": "PaddleX",
+  "original_url": "https://github.com/PaddlePaddle/PaddleX",
+  "owner": "PaddlePaddle",
+  "repo": "PaddleX",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/paperless-ngx/paperless-ngx": {
+  "id": "github.com/paperless-ngx/paperless-ngx",
+  "name": "paperless-ngx",
+  "original_url": "https://github.com/paperless-ngx/paperless-ngx",
+  "owner": "paperless-ngx",
+  "repo": "paperless-ngx",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/pascalorg/editor": {
+  "id": "github.com/pascalorg/editor",
+  "name": "editor",
+  "original_url": "https://github.com/pascalorg/editor",
+  "owner": "pascalorg",
+  "repo": "editor",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/php-curl-class/php-curl-class": {
+  "id": "github.com/php-curl-class/php-curl-class",
+  "name": "php-curl-class",
+  "original_url": "https://github.com/php-curl-class/php-curl-class",
+  "owner": "php-curl-class",
+  "repo": "php-curl-class",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/pielco11/doge": {
+  "id": "github.com/pielco11/doge",
+  "name": "DOGE",
+  "original_url": "https://github.com/pielco11/DOGE",
+  "owner": "pielco11",
+  "repo": "DOGE",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/pikpikcu/airecon": {
+  "id": "github.com/pikpikcu/airecon",
+  "name": "airecon",
+  "original_url": "https://github.com/pikpikcu/airecon",
+  "owner": "pikpikcu",
+  "repo": "airecon",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/pinchtab/pinchtab": {
+  "id": "github.com/pinchtab/pinchtab",
+  "name": "pinchtab",
+  "original_url": "https://github.com/pinchtab/pinchtab",
+  "owner": "pinchtab",
+  "repo": "pinchtab",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ponylama/remoteapp": {
+  "id": "github.com/ponylama/remoteapp",
+  "name": "RemoteApp",
+  "original_url": "https://github.com/ponylama/RemoteApp",
+  "owner": "ponylama",
+  "repo": "RemoteApp",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/prakhar0x01/tornet_granted": {
+  "id": "github.com/prakhar0x01/tornet_granted",
+  "name": "Tornet_Granted",
+  "original_url": "https://github.com/prakhar0x01/Tornet_Granted",
+  "owner": "prakhar0x01",
+  "repo": "Tornet_Granted",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/projectdiscovery/public-bugbounty-programs": {
+  "id": "github.com/projectdiscovery/public-bugbounty-programs",
+  "name": "public-bugbounty-programs",
+  "original_url": "https://github.com/projectdiscovery/public-bugbounty-programs",
+  "owner": "projectdiscovery",
+  "repo": "public-bugbounty-programs",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/projectdiscovery/shuffledns": {
+  "id": "github.com/projectdiscovery/shuffledns",
+  "name": "shuffledns",
+  "original_url": "https://github.com/projectdiscovery/shuffledns",
+  "owner": "projectdiscovery",
+  "repo": "shuffledns",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/projectdiscovery/subfinder": {
+  "id": "github.com/projectdiscovery/subfinder",
+  "name": "subfinder",
+  "original_url": "https://github.com/projectdiscovery/subfinder",
+  "owner": "projectdiscovery",
+  "repo": "subfinder",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/projectdiscovery/urlfinder": {
+  "id": "github.com/projectdiscovery/urlfinder",
+  "name": "urlfinder",
+  "original_url": "https://github.com/projectdiscovery/urlfinder",
+  "owner": "projectdiscovery",
+  "repo": "urlfinder",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/proxyshard/shardbrowser": {
+  "id": "github.com/proxyshard/shardbrowser",
+  "name": "ShardBrowser",
+  "original_url": "https://github.com/ProxyShard/ShardBrowser",
+  "owner": "ProxyShard",
+  "repo": "ShardBrowser",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/purp1ew0lf/blue-team-notes": {
+  "id": "github.com/purp1ew0lf/blue-team-notes",
+  "name": "Blue-Team-Notes",
+  "original_url": "https://github.com/Purp1eW0lf/Blue-Team-Notes",
+  "owner": "Purp1eW0lf",
+  "repo": "Blue-Team-Notes",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/pwnxotus/digi-netra": {
+  "id": "github.com/pwnxotus/digi-netra",
+  "name": "DIGI-NETRA",
+  "original_url": "https://github.com/pwnxotus/DIGI-NETRA",
+  "owner": "pwnxotus",
+  "repo": "DIGI-NETRA",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/qeeqbox/social-analyzer": {
+  "id": "github.com/qeeqbox/social-analyzer",
+  "name": "social-analyzer",
+  "original_url": "https://github.com/qeeqbox/social-analyzer",
+  "owner": "qeeqbox",
+  "repo": "social-analyzer",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/quedale/onvifdevicemanager": {
+  "id": "github.com/quedale/onvifdevicemanager",
+  "name": "ONVIF Device Manager",
+  "original_url": "https://github.com/Quedale/OnvifDeviceManager",
+  "owner": "Quedale",
+  "repo": "OnvifDeviceManager",
+  "host": "github.com",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/qybaihe/bla": {
+  "id": "github.com/qybaihe/bla",
+  "name": "bla",
+  "original_url": "https://github.com/qybaihe/bla",
+  "owner": "qybaihe",
+  "repo": "bla",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/r0x4r/garud": {
+  "id": "github.com/r0x4r/garud",
+  "name": "Garud",
+  "original_url": "https://github.com/R0X4R/Garud",
+  "owner": "R0X4R",
+  "repo": "Garud",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ramjke/translumo": {
+  "id": "github.com/ramjke/translumo",
+  "name": "Translumo",
+  "original_url": "https://github.com/ramjke/Translumo",
+  "owner": "ramjke",
+  "repo": "Translumo",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/rapidai/rapidocr": {
+  "id": "github.com/rapidai/rapidocr",
+  "name": "RapidOCR",
+  "original_url": "https://github.com/RapidAI/RapidOCR",
+  "owner": "RapidAI",
+  "repo": "RapidOCR",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/rawfilejson/awesome-osint-arsenal": {
+  "id": "github.com/rawfilejson/awesome-osint-arsenal",
+  "name": "Awesome OSINT Arsenal",
+  "original_url": "https://github.com/rawfilejson/awesome-osint-arsenal",
+  "owner": "rawfilejson",
+  "repo": "awesome-osint-arsenal",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/reactive-resume/reactive-resume": {
+  "id": "github.com/reactive-resume/reactive-resume",
+  "name": "reactive-resume",
+  "original_url": "https://github.com/reactive-resume/reactive-resume",
+  "owner": "reactive-resume",
+  "repo": "reactive-resume",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/renkagod/osint-toolbox-mcp": {
+  "id": "github.com/renkagod/osint-toolbox-mcp",
+  "name": "OSINT Toolbox MCP",
+  "original_url": "https://github.com/renkagod/osint-toolbox-mcp",
+  "owner": "renkagod",
+  "repo": "osint-toolbox-mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/revoltsecurities/subdominator": {
+  "id": "github.com/revoltsecurities/subdominator",
+  "name": "Subdominator",
+  "original_url": "https://github.com/RevoltSecurities/Subdominator",
+  "owner": "RevoltSecurities",
+  "repo": "Subdominator",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/rezaduty/cybersecurity-career-path": {
+  "id": "github.com/rezaduty/cybersecurity-career-path",
+  "name": "cybersecurity-career-path",
+  "original_url": "https://github.com/rezaduty/cybersecurity-career-path",
+  "owner": "rezaduty",
+  "repo": "cybersecurity-career-path",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/rgsecteam/evil-eye": {
+  "id": "github.com/rgsecteam/evil-eye",
+  "name": "Evil-Eye",
+  "original_url": "https://github.com/rgsecteam/evil-eye",
+  "owner": "rgsecteam",
+  "repo": "evil-eye",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ripperhe/bob": {
+  "id": "github.com/ripperhe/bob",
+  "name": "Bob",
+  "original_url": "https://github.com/ripperhe/Bob",
+  "owner": "ripperhe",
+  "repo": "Bob",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ritchiemwewa/tor2tor": {
+  "id": "github.com/ritchiemwewa/tor2tor",
+  "name": "tor2tor",
+  "original_url": "https://github.com/ritchiemwewa/tor2tor",
+  "owner": "ritchiemwewa",
+  "repo": "tor2tor",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/rocketride-org/rocketride-server": {
+  "id": "github.com/rocketride-org/rocketride-server",
+  "name": "rocketride-server",
+  "original_url": "https://github.com/rocketride-org/rocketride-server",
+  "owner": "rocketride-org",
+  "repo": "rocketride-server",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/rshipp/awesome-malware-analysis": {
+  "id": "github.com/rshipp/awesome-malware-analysis",
+  "name": "awesome-malware-analysis",
+  "original_url": "https://github.com/rshipp/awesome-malware-analysis",
+  "owner": "rshipp",
+  "repo": "awesome-malware-analysis",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/run-llama/liteparse": {
+  "id": "github.com/run-llama/liteparse",
+  "name": "liteparse",
+  "original_url": "https://github.com/run-llama/liteparse",
+  "owner": "run-llama",
+  "repo": "liteparse",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ruvnet/ruflo": {
+  "id": "github.com/ruvnet/ruflo",
+  "name": "ruflo",
+  "original_url": "https://github.com/ruvnet/ruflo",
+  "owner": "ruvnet",
+  "repo": "ruflo",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ruvnet/ruvector": {
+  "id": "github.com/ruvnet/ruvector",
+  "name": "RuVector",
+  "original_url": "https://github.com/ruvnet/RuVector",
+  "owner": "ruvnet",
+  "repo": "RuVector",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ryan-kite/lookr-uppr": {
+  "id": "github.com/ryan-kite/lookr-uppr",
+  "name": "lookr-uppr",
+  "original_url": "https://github.com/ryan-kite/lookr-uppr",
+  "owner": "ryan-kite",
+  "repo": "lookr-uppr",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ryandfir/hindsight": {
+  "id": "github.com/ryandfir/hindsight",
+  "name": "hindsight",
+  "original_url": "https://github.com/RyanDFIR/hindsight",
+  "owner": "RyanDFIR",
+  "repo": "hindsight",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ryze-ai-adgent/marketing-engineering-skills": {
+  "id": "github.com/ryze-ai-adgent/marketing-engineering-skills",
+  "name": "marketing-engineering-skills",
+  "original_url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+  "owner": "Ryze-AI-Adgent",
+  "repo": "marketing-engineering-skills",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ryze-ai-adgent/open-seo-mcp-claude-skills": {
+  "id": "github.com/ryze-ai-adgent/open-seo-mcp-claude-skills",
+  "name": "open-seo-mcp-claude-skills",
+  "original_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "owner": "Ryze-AI-Adgent",
+  "repo": "open-seo-mcp-claude-skills",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/s-rah/onionscan": {
+  "id": "github.com/s-rah/onionscan",
+  "name": "Onionscan",
+  "original_url": "https://github.com/s-rah/onionscan",
+  "owner": "s-rah",
+  "repo": "onionscan",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/s0md3v/photon": {
+  "id": "github.com/s0md3v/photon",
+  "name": "Photon",
+  "original_url": "https://github.com/s0md3v/Photon",
+  "owner": "s0md3v",
+  "repo": "Photon",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/saifyxpro/headlessx": {
+  "id": "github.com/saifyxpro/headlessx",
+  "name": "HeadlessX",
+  "original_url": "https://github.com/saifyxpro/HeadlessX",
+  "owner": "saifyxpro",
+  "repo": "HeadlessX",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/sammothxc/spiderfoot-ng": {
+  "id": "github.com/sammothxc/spiderfoot-ng",
+  "name": "spiderfoot-ng",
+  "original_url": "https://github.com/sammothxc/spiderfoot-ng",
+  "owner": "sammothxc",
+  "repo": "spiderfoot-ng",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/sbousseaden/evtx-attack-samples": {
+  "id": "github.com/sbousseaden/evtx-attack-samples",
+  "name": "EVTX-ATTACK-SAMPLES",
+  "original_url": "https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES",
+  "owner": "sbousseaden",
+  "repo": "EVTX-ATTACK-SAMPLES",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/screetsec/sudomy": {
+  "id": "github.com/screetsec/sudomy",
+  "name": "Sudomy",
+  "original_url": "https://github.com/screetsec/Sudomy",
+  "owner": "screetsec",
+  "repo": "Sudomy",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/securityjoes/masterparser": {
+  "id": "github.com/securityjoes/masterparser",
+  "name": "MasterParser",
+  "original_url": "https://github.com/securityjoes/MasterParser",
+  "owner": "securityjoes",
+  "repo": "MasterParser",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/seleniumbase/seleniumbase": {
+  "id": "github.com/seleniumbase/seleniumbase",
+  "name": "SeleniumBase",
+  "original_url": "https://github.com/seleniumbase/SeleniumBase",
+  "owner": "seleniumbase",
+  "repo": "SeleniumBase",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/sepinf-inc/iped": {
+  "id": "github.com/sepinf-inc/iped",
+  "name": "IPED",
+  "original_url": "https://github.com/sepinf-inc/IPED",
+  "owner": "sepinf-inc",
+  "repo": "IPED",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/sharex/sharex": {
+  "id": "github.com/sharex/sharex",
+  "name": "ShareX",
+  "original_url": "https://github.com/ShareX/ShareX",
+  "owner": "ShareX",
+  "repo": "ShareX",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/sharsil/mailcat": {
+  "id": "github.com/sharsil/mailcat",
+  "name": "mailcat",
+  "original_url": "https://github.com/sharsil/mailcat",
+  "owner": "sharsil",
+  "repo": "mailcat",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/shellrow/nscan": {
+  "id": "github.com/shellrow/nscan",
+  "name": "NScan",
+  "original_url": "https://github.com/shellrow/nscan",
+  "owner": "shellrow",
+  "repo": "nscan",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/sherlock-project/sherlock": {
+  "id": "github.com/sherlock-project/sherlock",
+  "name": "Sherlock",
+  "original_url": "https://github.com/sherlock-project/sherlock",
+  "owner": "sherlock-project",
+  "repo": "sherlock",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/shinobicctv/shinobi": {
+  "id": "github.com/shinobicctv/shinobi",
+  "name": "Shinobi",
+  "original_url": "https://github.com/ShinobiCCTV/Shinobi",
+  "owner": "ShinobiCCTV",
+  "repo": "Shinobi",
+  "host": "github.com",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/shmilylty/oneforall": {
+  "id": "github.com/shmilylty/oneforall",
+  "name": "OneForAll",
+  "original_url": "https://github.com/shmilylty/OneForAll",
+  "owner": "shmilylty",
+  "repo": "OneForAll",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/simsong/afflibv3": {
+  "id": "github.com/simsong/afflibv3",
+  "name": "AFFLIB",
+  "original_url": "https://github.com/simsong/AFFLIBv3",
+  "owner": "simsong",
+  "repo": "AFFLIBv3",
+  "host": "github.com",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/simsong/tcpflow": {
+  "id": "github.com/simsong/tcpflow",
+  "name": "tcpflow",
+  "original_url": "https://github.com/simsong/tcpflow",
+  "owner": "simsong",
+  "repo": "tcpflow",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/six2dez/reconftw": {
+  "id": "github.com/six2dez/reconftw",
+  "name": "reconftw",
+  "original_url": "https://github.com/six2dez/reconftw",
+  "owner": "six2dez",
+  "repo": "reconftw",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/sjdirect/abot": {
+  "id": "github.com/sjdirect/abot",
+  "name": "abot",
+  "original_url": "https://github.com/sjdirect/abot",
+  "owner": "sjdirect",
+  "repo": "abot",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/skavngr/rapidscan": {
+  "id": "github.com/skavngr/rapidscan",
+  "name": "rapidscan",
+  "original_url": "https://github.com/skavngr/rapidscan",
+  "owner": "skavngr",
+  "repo": "rapidscan",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/smicallef/spiderfoot": {
+  "id": "github.com/smicallef/spiderfoot",
+  "name": "SpiderFoot",
+  "original_url": "https://github.com/smicallef/spiderfoot",
+  "owner": "smicallef",
+  "repo": "spiderfoot",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/sml2h3/ddddocr": {
+  "id": "github.com/sml2h3/ddddocr",
+  "name": "ddddocr",
+  "original_url": "https://github.com/sml2h3/ddddocr",
+  "owner": "sml2h3",
+  "repo": "ddddocr",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/snooppr/snoop": {
+  "id": "github.com/snooppr/snoop",
+  "name": "snoop",
+  "original_url": "https://github.com/snooppr/snoop",
+  "owner": "snooppr",
+  "repo": "snoop",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/somarkai/oxr": {
+  "id": "github.com/somarkai/oxr",
+  "name": "OXR",
+  "original_url": "https://github.com/SoMarkAI/OXR",
+  "owner": "SoMarkAI",
+  "repo": "OXR",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/soxoj/maigret": {
+  "id": "github.com/soxoj/maigret",
+  "name": "Maigret",
+  "original_url": "https://github.com/soxoj/maigret",
+  "owner": "soxoj",
+  "repo": "maigret",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/spider-rs/spider": {
+  "id": "github.com/spider-rs/spider",
+  "name": "spider",
+  "original_url": "https://github.com/spider-rs/spider",
+  "owner": "spider-rs",
+  "repo": "spider",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/spiderlabs/hosthunter": {
+  "id": "github.com/spiderlabs/hosthunter",
+  "name": "HostHunter",
+  "original_url": "https://github.com/SpiderLabs/HostHunter",
+  "owner": "SpiderLabs",
+  "repo": "HostHunter",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/spieglt/whatfiles": {
+  "id": "github.com/spieglt/whatfiles",
+  "name": "whatfiles",
+  "original_url": "https://github.com/spieglt/whatfiles",
+  "owner": "spieglt",
+  "repo": "whatfiles",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/spree/spree": {
+  "id": "github.com/spree/spree",
+  "name": "spree",
+  "original_url": "https://github.com/spree/spree",
+  "owner": "spree",
+  "repo": "spree",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/spyboy-productions/camxploit": {
+  "id": "github.com/spyboy-productions/camxploit",
+  "name": "CamXploit",
+  "original_url": "https://github.com/spyboy-productions/CamXploit",
+  "owner": "spyboy-productions",
+  "repo": "CamXploit",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/spyboy-productions/r4ven": {
+  "id": "github.com/spyboy-productions/r4ven",
+  "name": "r4ven",
+  "original_url": "https://github.com/spyboy-productions/r4ven",
+  "owner": "spyboy-productions",
+  "repo": "r4ven",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ssssssss-team/spider-flow": {
+  "id": "github.com/ssssssss-team/spider-flow",
+  "name": "spider-flow",
+  "original_url": "https://github.com/ssssssss-team/spider-flow",
+  "owner": "ssssssss-team",
+  "repo": "spider-flow",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/stanislav-web/opendoor": {
+  "id": "github.com/stanislav-web/opendoor",
+  "name": "OpenDoor",
+  "original_url": "https://github.com/stanislav-web/OpenDoor",
+  "owner": "stanislav-web",
+  "repo": "OpenDoor",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/stevemurr/reverse-phone-lookup": {
+  "id": "github.com/stevemurr/reverse-phone-lookup",
+  "name": "reverse-phone-lookup",
+  "original_url": "https://github.com/stevemurr/reverse-phone-lookup",
+  "owner": "stevemurr",
+  "repo": "reverse-phone-lookup",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/stevethekiller/killerpdf": {
+  "id": "github.com/stevethekiller/killerpdf",
+  "name": "KillerPDF",
+  "original_url": "https://github.com/SteveTheKiller/KillerPDF",
+  "owner": "SteveTheKiller",
+  "repo": "KillerPDF",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/stranslate/stranslate": {
+  "id": "github.com/stranslate/stranslate",
+  "name": "STranslate",
+  "original_url": "https://github.com/STranslate/STranslate",
+  "owner": "STranslate",
+  "repo": "STranslate",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/stuhli/awesome-event-ids": {
+  "id": "github.com/stuhli/awesome-event-ids",
+  "name": "awesome-event-ids",
+  "original_url": "https://github.com/stuhli/awesome-event-ids",
+  "owner": "stuhli",
+  "repo": "awesome-event-ids",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/stuxnet999/memlabs": {
+  "id": "github.com/stuxnet999/memlabs",
+  "name": "MemLabs",
+  "original_url": "https://github.com/stuxnet999/MemLabs",
+  "owner": "stuxnet999",
+  "repo": "MemLabs",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/subzeroid/instagrapi": {
+  "id": "github.com/subzeroid/instagrapi",
+  "name": "instagrapi",
+  "original_url": "https://github.com/subzeroid/instagrapi",
+  "owner": "subzeroid",
+  "repo": "instagrapi",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/sumanth077/hands-on-ai-engineering": {
+  "id": "github.com/sumanth077/hands-on-ai-engineering",
+  "name": "Hands-On-AI-Engineering",
+  "original_url": "https://github.com/Sumanth077/Hands-On-AI-Engineering",
+  "owner": "Sumanth077",
+  "repo": "Hands-On-AI-Engineering",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/sundowndev/phoneinfoga": {
+  "id": "github.com/sundowndev/phoneinfoga",
+  "name": "PhoneInfoga",
+  "original_url": "https://github.com/sundowndev/phoneinfoga",
+  "owner": "sundowndev",
+  "repo": "phoneinfoga",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/superhedgy/attacksurfacemapper": {
+  "id": "github.com/superhedgy/attacksurfacemapper",
+  "name": "AttackSurfaceMapper",
+  "original_url": "https://github.com/superhedgy/AttackSurfaceMapper",
+  "owner": "superhedgy",
+  "repo": "AttackSurfaceMapper",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/swift-ai/swift-ai": {
+  "id": "github.com/swift-ai/swift-ai",
+  "name": "Swift-AI",
+  "original_url": "https://github.com/Swift-AI/Swift-AI",
+  "owner": "Swift-AI",
+  "repo": "Swift-AI",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/tadata-org/fastapi_mcp": {
+  "id": "github.com/tadata-org/fastapi_mcp",
+  "name": "fastapi_mcp",
+  "original_url": "https://github.com/tadata-org/fastapi_mcp",
+  "owner": "tadata-org",
+  "repo": "fastapi_mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/tclahr/uac": {
+  "id": "github.com/tclahr/uac",
+  "name": "uac",
+  "original_url": "https://github.com/tclahr/uac",
+  "owner": "tclahr",
+  "repo": "uac",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/teal33t/poopak": {
+  "id": "github.com/teal33t/poopak",
+  "name": "POOPAK",
+  "original_url": "https://github.com/teal33t/poopak",
+  "owner": "teal33t",
+  "repo": "poopak",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/techchipnet/camphish": {
+  "id": "github.com/techchipnet/camphish",
+  "name": "CamPhish",
+  "original_url": "https://github.com/techchipnet/CamPhish",
+  "owner": "techchipnet",
+  "repo": "CamPhish",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/tencent/tnn": {
+  "id": "github.com/tencent/tnn",
+  "name": "TNN",
+  "original_url": "https://github.com/Tencent/TNN",
+  "owner": "Tencent",
+  "repo": "TNN",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/termix-bit/sword": {
+  "id": "github.com/termix-bit/sword",
+  "name": "Sword",
+  "original_url": "https://github.com/termix-bit/sword",
+  "owner": "termix-bit",
+  "repo": "sword",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/termuxhackers-id/sigit": {
+  "id": "github.com/termuxhackers-id/sigit",
+  "name": "sigit",
+  "original_url": "https://github.com/termuxhackers-id/sigit",
+  "owner": "termuxhackers-id",
+  "repo": "sigit",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/termuxhackz/x-osint": {
+  "id": "github.com/termuxhackz/x-osint",
+  "name": "X-osint",
+  "original_url": "https://github.com/TermuxHackz/X-osint",
+  "owner": "TermuxHackz",
+  "repo": "X-osint",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/tesseract-ocr/tessdata": {
+  "id": "github.com/tesseract-ocr/tessdata",
+  "name": "tessdata",
+  "original_url": "https://github.com/tesseract-ocr/tessdata",
+  "owner": "tesseract-ocr",
+  "repo": "tessdata",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/the-useless-one/pywerview": {
+  "id": "github.com/the-useless-one/pywerview",
+  "name": "pywerview",
+  "original_url": "https://github.com/the-useless-one/pywerview",
+  "owner": "the-useless-one",
+  "repo": "pywerview",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/thefault666/mmfic-framework": {
+  "id": "github.com/thefault666/mmfic-framework",
+  "name": "MMFIC-Framework",
+  "original_url": "https://github.com/TheFault666/MMFIC-Framework",
+  "owner": "TheFault666",
+  "repo": "MMFIC-Framework",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/thejoefin/text-grab": {
+  "id": "github.com/thejoefin/text-grab",
+  "name": "Text-Grab",
+  "original_url": "https://github.com/TheJoeFin/Text-Grab",
+  "owner": "TheJoeFin",
+  "repo": "Text-Grab",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/themendas/modspiderfoot": {
+  "id": "github.com/themendas/modspiderfoot",
+  "name": "SpiderFoot Mod",
+  "original_url": "https://github.com/themendas/modSpiderfoot",
+  "owner": "themendas",
+  "repo": "modSpiderfoot",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/thewhiteh4t/finalrecon": {
+  "id": "github.com/thewhiteh4t/finalrecon",
+  "name": "FinalRecon",
+  "original_url": "https://github.com/thewhiteh4t/FinalRecon",
+  "owner": "thewhiteh4t",
+  "repo": "FinalRecon",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/thewhiteh4t/seeker": {
+  "id": "github.com/thewhiteh4t/seeker",
+  "name": "seeker",
+  "original_url": "https://github.com/thewhiteh4t/seeker",
+  "owner": "thewhiteh4t",
+  "repo": "seeker",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/threekiii/awesome-redteam": {
+  "id": "github.com/threekiii/awesome-redteam",
+  "name": "Awesome-Redteam",
+  "original_url": "https://github.com/Threekiii/Awesome-Redteam",
+  "owner": "Threekiii",
+  "repo": "Awesome-Redteam",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/thumpersecure/xtelenumsint": {
+  "id": "github.com/thumpersecure/xtelenumsint",
+  "name": "xTELENUMSINT",
+  "original_url": "https://github.com/thumpersecure/xTELENUMSINT",
+  "owner": "thumpersecure",
+  "repo": "xTELENUMSINT",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/tisfeng/easydict": {
+  "id": "github.com/tisfeng/easydict",
+  "name": "Easydict",
+  "original_url": "https://github.com/tisfeng/Easydict",
+  "owner": "tisfeng",
+  "repo": "Easydict",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/tklengyel/drakvuf": {
+  "id": "github.com/tklengyel/drakvuf",
+  "name": "DRAKVUF",
+  "original_url": "https://github.com/tklengyel/drakvuf",
+  "owner": "tklengyel",
+  "repo": "drakvuf",
+  "host": "github.com",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/tonhowtf/omniget": {
+  "id": "github.com/tonhowtf/omniget",
+  "name": "omniget",
+  "original_url": "https://github.com/tonhowtf/omniget",
+  "owner": "tonhowtf",
+  "repo": "omniget",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/toniblyx/my-arsenal-of-aws-security-tools": {
+  "id": "github.com/toniblyx/my-arsenal-of-aws-security-tools",
+  "name": "my-arsenal-of-aws-security-tools",
+  "original_url": "https://github.com/toniblyx/my-arsenal-of-aws-security-tools",
+  "owner": "toniblyx",
+  "repo": "my-arsenal-of-aws-security-tools",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/trailhq/trail-code": {
+  "id": "github.com/trailhq/trail-code",
+  "name": "Trail-Code",
+  "original_url": "https://github.com/trailhq/Trail-Code",
+  "owner": "trailhq",
+  "repo": "Trail-Code",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/trickest/wordlists": {
+  "id": "github.com/trickest/wordlists",
+  "name": "wordlists",
+  "original_url": "https://github.com/trickest/wordlists",
+  "owner": "trickest",
+  "repo": "wordlists",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/triggerdotdev/trigger.dev": {
+  "id": "github.com/triggerdotdev/trigger.dev",
+  "name": "trigger.dev",
+  "original_url": "https://github.com/triggerdotdev/trigger.dev",
+  "owner": "triggerdotdev",
+  "repo": "trigger.dev",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/twelvesec/gasmask": {
+  "id": "github.com/twelvesec/gasmask",
+  "name": "gasmask",
+  "original_url": "https://github.com/twelvesec/gasmask",
+  "owner": "twelvesec",
+  "repo": "gasmask",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/uberguidoz/bloodcat": {
+  "id": "github.com/uberguidoz/bloodcat",
+  "name": "BloodCat",
+  "original_url": "https://github.com/UberGuidoZ/bloodcat",
+  "owner": "UberGuidoZ",
+  "repo": "bloodcat",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ullaakut/cameradar": {
+  "id": "github.com/ullaakut/cameradar",
+  "name": "Cameradar",
+  "original_url": "https://github.com/Ullaakut/cameradar",
+  "owner": "Ullaakut",
+  "repo": "cameradar",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ultrasecurity/webkiller": {
+  "id": "github.com/ultrasecurity/webkiller",
+  "name": "webkiller",
+  "original_url": "https://github.com/ultrasecurity/webkiller",
+  "owner": "ultrasecurity",
+  "repo": "webkiller",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/umlx5h/llplayer": {
+  "id": "github.com/umlx5h/llplayer",
+  "name": "LLPlayer",
+  "original_url": "https://github.com/umlx5h/LLPlayer",
+  "owner": "umlx5h",
+  "repo": "LLPlayer",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/unrealisedd/nightfall": {
+  "id": "github.com/unrealisedd/nightfall",
+  "name": "NightFall",
+  "original_url": "https://github.com/Unrealisedd/nightfall",
+  "owner": "Unrealisedd",
+  "repo": "nightfall",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/upstash/context7": {
+  "id": "github.com/upstash/context7",
+  "name": "context7",
+  "original_url": "https://github.com/upstash/context7",
+  "owner": "upstash",
+  "repo": "context7",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/utkusen/shotlooter": {
+  "id": "github.com/utkusen/shotlooter",
+  "name": "shotlooter",
+  "original_url": "https://github.com/utkusen/shotlooter",
+  "owner": "utkusen",
+  "repo": "shotlooter",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/utsav-404/advanced-camphish-toolkit": {
+  "id": "github.com/utsav-404/advanced-camphish-toolkit",
+  "name": "Advanced CamPhish Toolkit",
+  "original_url": "https://github.com/Utsav-404/advanced-camphish-toolkit",
+  "owner": "Utsav-404",
+  "repo": "advanced-camphish-toolkit",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/venky7514/stalker-search": {
+  "id": "github.com/venky7514/stalker-search",
+  "name": "Stalker-Search",
+  "original_url": "https://github.com/Venky7514/Stalker-Search",
+  "owner": "Venky7514",
+  "repo": "Stalker-Search",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/vibheksoni/stealth-browser-mcp": {
+  "id": "github.com/vibheksoni/stealth-browser-mcp",
+  "name": "stealth-browser-mcp",
+  "original_url": "https://github.com/vibheksoni/stealth-browser-mcp",
+  "owner": "vibheksoni",
+  "repo": "stealth-browser-mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/viralmaniar/bigbountyrecon": {
+  "id": "github.com/viralmaniar/bigbountyrecon",
+  "name": "BigBountyRecon",
+  "original_url": "https://github.com/Viralmaniar/BigBountyRecon",
+  "owner": "Viralmaniar",
+  "repo": "BigBountyRecon",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/viralmaniar/i-see-you": {
+  "id": "github.com/viralmaniar/i-see-you",
+  "name": "I-See-You",
+  "original_url": "https://github.com/Viralmaniar/I-See-You",
+  "owner": "Viralmaniar",
+  "repo": "I-See-You",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/virtual-browser/virtualbrowser": {
+  "id": "github.com/virtual-browser/virtualbrowser",
+  "name": "VirtualBrowser",
+  "original_url": "https://github.com/Virtual-Browser/VirtualBrowser",
+  "owner": "Virtual-Browser",
+  "repo": "VirtualBrowser",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/vladtepes84/rekos": {
+  "id": "github.com/vladtepes84/rekos",
+  "name": "REKOS",
+  "original_url": "https://github.com/VladTepes84/Rekos",
+  "owner": "VladTepes84",
+  "repo": "Rekos",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/vshulcz/darkweb_search_engine": {
+  "id": "github.com/vshulcz/darkweb_search_engine",
+  "name": "darkweb_search_engine",
+  "original_url": "https://github.com/vshulcz/darkweb_search_engine",
+  "owner": "vshulcz",
+  "repo": "darkweb_search_engine",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/wagga40/zircolite": {
+  "id": "github.com/wagga40/zircolite",
+  "name": "Zircolite",
+  "original_url": "https://github.com/wagga40/Zircolite",
+  "owner": "wagga40",
+  "repo": "Zircolite",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/wangcai0124/camera-hack": {
+  "id": "github.com/wangcai0124/camera-hack",
+  "name": "camera-hack",
+  "original_url": "https://github.com/wangcai0124/camera-hack",
+  "owner": "wangcai0124",
+  "repo": "camera-hack",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/wanshuiyin/auto-claude-code-research-in-sleep": {
+  "id": "github.com/wanshuiyin/auto-claude-code-research-in-sleep",
+  "name": "Auto-claude-code-research-in-sleep",
+  "original_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+  "owner": "wanshuiyin",
+  "repo": "Auto-claude-code-research-in-sleep",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/wddadk/offensive-osint-tools": {
+  "id": "github.com/wddadk/offensive-osint-tools",
+  "name": "Offensive-OSINT-Tools",
+  "original_url": "https://github.com/wddadk/Offensive-OSINT-Tools",
+  "owner": "wddadk",
+  "repo": "Offensive-OSINT-Tools",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/x1n-q/osint-hub": {
+  "id": "github.com/x1n-q/osint-hub",
+  "name": "OSINT Hub (x1n-Q)",
+  "original_url": "https://github.com/x1n-Q/OSINT-Hub",
+  "owner": "x1n-Q",
+  "repo": "OSINT-Hub",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/x4nth055/pythoncode-tutorials": {
+  "id": "github.com/x4nth055/pythoncode-tutorials",
+  "name": "pythoncode-tutorials",
+  "original_url": "https://github.com/x4nth055/pythoncode-tutorials",
+  "owner": "x4nth055",
+  "repo": "pythoncode-tutorials",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/xd-mhloo/osintgraph": {
+  "id": "github.com/xd-mhloo/osintgraph",
+  "name": "OSINTGraph",
+  "original_url": "https://github.com/XD-MHLOO/Osintgraph",
+  "owner": "XD-MHLOO",
+  "repo": "Osintgraph",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/xerj-org/xerj": {
+  "id": "github.com/xerj-org/xerj",
+  "name": "xerj",
+  "original_url": "https://github.com/xerj-org/xerj",
+  "owner": "xerj-org",
+  "repo": "xerj",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/xianhu/pspider": {
+  "id": "github.com/xianhu/pspider",
+  "name": "PSpider",
+  "original_url": "https://github.com/xianhu/PSpider",
+  "owner": "xianhu",
+  "repo": "PSpider",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/xinnan-tech/xiaozhi-esp32-server": {
+  "id": "github.com/xinnan-tech/xiaozhi-esp32-server",
+  "name": "xiaozhi-esp32-server",
+  "original_url": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+  "owner": "xinnan-tech",
+  "repo": "xiaozhi-esp32-server",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/xpzouying/xiaohongshu-mcp": {
+  "id": "github.com/xpzouying/xiaohongshu-mcp",
+  "name": "xiaohongshu-mcp",
+  "original_url": "https://github.com/xpzouying/xiaohongshu-mcp",
+  "owner": "xpzouying",
+  "repo": "xiaohongshu-mcp",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/xushengfeng/esearch": {
+  "id": "github.com/xushengfeng/esearch",
+  "name": "eSearch",
+  "original_url": "https://github.com/xushengfeng/eSearch",
+  "owner": "xushengfeng",
+  "repo": "eSearch",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/yamato-security/enablewindowslogsettings": {
+  "id": "github.com/yamato-security/enablewindowslogsettings",
+  "name": "EnableWindowsLogSettings",
+  "original_url": "https://github.com/Yamato-Security/EnableWindowsLogSettings",
+  "owner": "Yamato-Security",
+  "repo": "EnableWindowsLogSettings",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/yamato-security/wela-deprecated": {
+  "id": "github.com/yamato-security/wela-deprecated",
+  "name": "WELA-deprecated",
+  "original_url": "https://github.com/Yamato-Security/WELA-deprecated",
+  "owner": "Yamato-Security",
+  "repo": "WELA-deprecated",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/yampelo/beagle": {
+  "id": "github.com/yampelo/beagle",
+  "name": "beagle",
+  "original_url": "https://github.com/yampelo/beagle",
+  "owner": "yampelo",
+  "repo": "beagle",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/yaofanguk/video-subtitle-extractor": {
+  "id": "github.com/yaofanguk/video-subtitle-extractor",
+  "name": "video-subtitle-extractor",
+  "original_url": "https://github.com/YaoFANGUK/video-subtitle-extractor",
+  "owner": "YaoFANGUK",
+  "repo": "video-subtitle-extractor",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/yassineaboukir/sublert": {
+  "id": "github.com/yassineaboukir/sublert",
+  "name": "sublert",
+  "original_url": "https://github.com/yassineaboukir/sublert",
+  "owner": "yassineaboukir",
+  "repo": "sublert",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/ydkhatri/mac_apt": {
+  "id": "github.com/ydkhatri/mac_apt",
+  "name": "mac_apt",
+  "original_url": "https://github.com/ydkhatri/mac_apt",
+  "owner": "ydkhatri",
+  "repo": "mac_apt",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/yikart/aitoearn": {
+  "id": "github.com/yikart/aitoearn",
+  "name": "AiToEarn",
+  "original_url": "https://github.com/yikart/AiToEarn",
+  "owner": "yikart",
+  "repo": "AiToEarn",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/yusufkaraaslan/skill_seekers": {
+  "id": "github.com/yusufkaraaslan/skill_seekers",
+  "name": "Skill_Seekers",
+  "original_url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+  "owner": "yusufkaraaslan",
+  "repo": "Skill_Seekers",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/yzfly/awesome-mcp-zh": {
+  "id": "github.com/yzfly/awesome-mcp-zh",
+  "name": "Awesome-MCP-ZH",
+  "original_url": "https://github.com/yzfly/Awesome-MCP-ZH",
+  "owner": "yzfly",
+  "repo": "Awesome-MCP-ZH",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/z0m31en7/uscrapper": {
+  "id": "github.com/z0m31en7/uscrapper",
+  "name": "Uscrapper Vanta",
+  "original_url": "https://github.com/z0m31en7/Uscrapper",
+  "owner": "z0m31en7",
+  "repo": "Uscrapper",
+  "host": "github.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/zai-org/glm-ocr": {
+  "id": "github.com/zai-org/glm-ocr",
+  "name": "GLM-OCR",
+  "original_url": "https://github.com/zai-org/GLM-OCR",
+  "owner": "zai-org",
+  "repo": "GLM-OCR",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/zarcolio/sitedorks": {
+  "id": "github.com/zarcolio/sitedorks",
+  "name": "sitedorks",
+  "original_url": "https://github.com/Zarcolio/sitedorks",
+  "owner": "Zarcolio",
+  "repo": "sitedorks",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/zhouxiaoka/autoclip": {
+  "id": "github.com/zhouxiaoka/autoclip",
+  "name": "autoclip",
+  "original_url": "https://github.com/zhouxiaoka/autoclip",
+  "owner": "zhouxiaoka",
+  "repo": "autoclip",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/zipstack/unstract": {
+  "id": "github.com/zipstack/unstract",
+  "name": "unstract",
+  "original_url": "https://github.com/Zipstack/unstract",
+  "owner": "Zipstack",
+  "repo": "unstract",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/zyddnys/manga-image-translator": {
+  "id": "github.com/zyddnys/manga-image-translator",
+  "name": "manga-image-translator",
+  "original_url": "https://github.com/zyddnys/manga-image-translator",
+  "owner": "zyddnys",
+  "repo": "manga-image-translator",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "github.com/zyrexnn/cybermes": {
+  "id": "github.com/zyrexnn/cybermes",
+  "name": "Cybermes",
+  "original_url": "https://github.com/Zyrexnn/Cybermes",
+  "owner": "Zyrexnn",
+  "repo": "Cybermes",
+  "host": "github.com",
+  "source_lists": [
+   "list-external-expansion-2026-12.md"
+  ],
+  "import_state": "discovered"
+ },
+ "gitlab.freedesktop.org/poppler/poppler": {
+  "id": "gitlab.freedesktop.org/poppler/poppler",
+  "name": "Poppler",
+  "original_url": "https://gitlab.freedesktop.org/poppler/poppler",
+  "owner": null,
+  "repo": null,
+  "host": "gitlab.freedesktop.org",
+  "source_lists": [
+   "list-600-projects.md"
+  ],
+  "import_state": "discovered"
+ },
+ "hub.docker.com/r/asdatarius/osint-hub": {
+  "id": "hub.docker.com/r/asdatarius/osint-hub",
+  "name": "OSINT Hub (asdatarius)",
+  "original_url": "https://hub.docker.com/r/asdatarius/osint-hub",
+  "owner": null,
+  "repo": null,
+  "host": "hub.docker.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "maltego.com": {
+  "id": "maltego.com",
+  "name": "Maltego",
+  "original_url": "https://www.maltego.com/",
+  "owner": null,
+  "repo": null,
+  "host": "maltego.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "pipl.com": {
+  "id": "pipl.com",
+  "name": "Pipl",
+  "original_url": "https://pipl.com/",
+  "owner": null,
+  "repo": null,
+  "host": "pipl.com",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "pypi.org/project/embedxpl": {
+  "id": "pypi.org/project/embedxpl",
+  "name": "embedxpl",
+  "original_url": "https://pypi.org/project/embedxpl/",
+  "owner": null,
+  "repo": null,
+  "host": "pypi.org",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "pypi.org/project/omniscan": {
+  "id": "pypi.org/project/omniscan",
+  "name": "OmniScan",
+  "original_url": "https://pypi.org/project/omniscan/",
+  "owner": null,
+  "repo": null,
+  "host": "pypi.org",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "pypi.org/project/tessera-2600": {
+  "id": "pypi.org/project/tessera-2600",
+  "name": "Tessera-2600",
+  "original_url": "https://pypi.org/project/tessera-2600/",
+  "owner": null,
+  "repo": null,
+  "host": "pypi.org",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "pypi.org/project/vamp-darkweb-intel": {
+  "id": "pypi.org/project/vamp-darkweb-intel",
+  "name": "vamp-darkweb-intel",
+  "original_url": "https://pypi.org/project/vamp-darkweb-intel/",
+  "owner": null,
+  "repo": null,
+  "host": "pypi.org",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "shadowdragon.io": {
+  "id": "shadowdragon.io",
+  "name": "SocialNet",
+  "original_url": "https://shadowdragon.io/",
+  "owner": null,
+  "repo": null,
+  "host": "shadowdragon.io",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
+ },
+ "shodan.io": {
+  "id": "shodan.io",
+  "name": "Shodan",
+  "original_url": "https://www.shodan.io/",
+  "owner": null,
+  "repo": null,
+  "host": "shodan.io",
+  "source_lists": [
+   "list-owner-message-osint-tools.md"
+  ],
+  "import_state": "discovered"
  }
 }
