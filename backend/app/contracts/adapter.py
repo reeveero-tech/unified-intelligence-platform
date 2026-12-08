@@ -43,6 +43,10 @@ class RuntimeSpec:
     limits: ResourceLimits
     network: NetworkPolicy
     trust: str = "external"
+    # Read-only bind mounts exposed to the sandbox as (host_path, guest_path). The tool's code directory and its
+    # per-tool virtualenv are exposed this way; nothing else of the host is reachable (phase 3 sandbox runtime).
+    ro_binds: list[tuple[str, str]] = field(default_factory=list)
+    sandbox_root: str | None = None   # caller-provided private mount namespace root (else derived from workdir)
 
 
 @dataclass
@@ -54,7 +58,9 @@ class ProcessOutcome:
     timed_out: bool = False
     cancelled: bool = False
     truncated: bool = False
-    network_isolation: str = "unknown"
+    network_isolation: str = "unknown"   # netns | netns-empty | none | unknown
+    sandboxed: bool = False              # True only when a real isolation boundary was applied
+    sandbox_backend: str = "none"        # namespaces | docker | gvisor | none
 
 
 CancelCheck = Callable[[], Awaitable[bool]]
