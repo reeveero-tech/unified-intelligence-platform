@@ -3,8 +3,7 @@
 **Date:** 2026-12-08
 **Review addressed:** `UIP_P0_REVIEW_FINDINGS_AND_REMEDIATION_2026-12-08.md` (disposition: REQUEST CHANGES)
 **Branch base:** `514f573` (reviewed head) → this branch
-**Not claimed here:** any CI result. The review's merge gate needs a green GitHub Actions run on the pushed
-commit; nothing in this file is a substitute for it.
+**CI evidence:** run `47968367695` on `dc20294` — **all five jobs green, integration job executed** (see below).
 
 ## What was wrong, in one line each
 
@@ -37,12 +36,31 @@ the committed index carried 1,149 `.git/` paths. Drift detection was exercised b
 adding a stale one, editing a record, truncating `projects.csv` and planting an interruption marker — each one
 makes `--check` exit 1.
 
-**Not run here:** Docker Compose smoke and the backend/integration suites (no Docker daemon, no backend
-dependencies in this environment). They are the next observable step on CI.
+**Not run on the developer machine:** Docker Compose smoke and the backend/integration suites (no Docker daemon,
+no backend dependencies here). They ran on CI instead, below.
+
+## CI evidence — run 47968367695 at `dc20294`
+
+| Job | Result | Evidence |
+|---|---|---|
+| frontend build + tests | success | 3 tests passed |
+| import pipeline + derived report consistency | success | 19 passed; `reconcile_inventory.py --check` in the run |
+| manifest schema validation | success | 2 passed |
+| backend unit/structural/integration | success | **67 passed**, then **45 integration passed in 37s** (the integration step really ran; it was skipped in `47964524459`) |
+| docker compose smoke | success | `/ready` returned `ready: true` through nginx |
+
+Two CI-only failures were found and fixed on the way, which is why the run is the evidence and not the local pass:
+
+1. `pip install -e backend` leaves `backend/*.egg-info` in the working tree, so the file-map test failed on CI
+   while passing locally. The map and its test now read **git's index** (`git ls-files`), with a working-tree
+   fallback, and a regression test proves an untracked build artifact changes nothing.
+2. The no-egress tests assert `network_isolation == "netns"`; ubuntu-24.04 runners restrict unprivileged user
+   namespaces, so `unshare -rn` failed and isolation degraded to `none`. The backend job now clears
+   `apparmor_restrict_unprivileged_userns` and proves `unshare -rn true` succeeds before running, so the
+   assertion stays strict instead of being skipped.
 
 ## Still open (deliberately not claimed as done)
 
-- **Green CI on a pushed commit** — needs the push and a run; this branch has not been pushed.
 - **Stage 2 / P0-R04**: the 375 existing mirrors are still unverified (`pinned_commit_present: null`), the
   lockfile still carries the new `fsck` command as the "check" for mirrors it never ran on, the three failed
   submodules remain `dependencies_analyzed`, and LFS/submodule/byte accounting is unfixed. All of it needs the
