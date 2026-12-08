@@ -274,9 +274,11 @@ def test_lfs_bytes_are_null_when_unmeasured():
     root = pathlib.Path(__file__).resolve().parents[2]
     reg = json.loads((root / "sources/index/registry.json").read_text())
     lfs = {k: r for k, r in reg.items() if r.get("uses_lfs")}
-    assert len(lfs) == 5
+    assert len(lfs) == 6, "the full-tree scan found a sixth LFS project (openedr)"
     for rid, r in lfs.items():
         assert r.get("lfs_bytes") in (None, 0), rid
+        if r.get("lfs_bytes") is None:
+            assert r.get("lfs_bytes_source"), rid
         assert r.get("lfs_bytes") != r.get("store_size_mb"), rid
 
 
@@ -296,7 +298,8 @@ def test_published_lfs_records_carry_a_scope_and_a_byte_reason():
     base = json.loads((root / "sources/inventory/SOURCE_INVENTORY_BASELINE.json").read_text())
     for p in base["projects"]:
         lfs = p["import"]["lfs"]
-        assert lfs["detection_scope"] in ("full_tree", "root_only_not_full_tree", "not_checked"), p["id"]
+        assert lfs["detection_scope"] in ("full_tree", "full_tree_api_scan", "root_only_not_full_tree",
+                                          "not_checked"), p["id"]
         if p["import"]["uses_lfs"]:
             assert lfs["bytes"] is None or isinstance(lfs["bytes"], int)
             if lfs["bytes"] is None:
@@ -304,4 +307,4 @@ def test_published_lfs_records_carry_a_scope_and_a_byte_reason():
         else:
             # 0 means "does not use LFS" only when LFS use was actually checked
             if lfs["bytes"] == 0:
-                assert lfs["detection_scope"] in ("full_tree", "root_only_not_full_tree")
+                assert lfs["detection_scope"] in ("full_tree", "full_tree_api_scan", "root_only_not_full_tree")

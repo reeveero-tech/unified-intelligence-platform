@@ -238,7 +238,12 @@
    "dfir",
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/abdulhalimaltuntas/jsharvest": {
   "id": "github.com/abdulhalimaltuntas/jsharvest",
@@ -317,7 +322,12 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/abelcheung/rifiuti2": {
   "id": "github.com/abelcheung/rifiuti2",
@@ -387,7 +397,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/abrignoni/aleapp": {
   "id": "github.com/abrignoni/aleapp",
@@ -501,7 +516,12 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/abrignoni/ileapp": {
   "id": "github.com/abrignoni/ileapp",
@@ -606,7 +626,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/adbar/trafilatura": {
   "id": "github.com/adbar/trafilatura",
@@ -769,7 +794,14 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/aff4/afflib": {
   "id": "github.com/aff4/afflib",
@@ -872,7 +904,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ageitgey/face_recognition": {
   "id": "github.com/ageitgey/face_recognition",
@@ -971,7 +1008,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/agentset-ai/agentset": {
   "id": "github.com/agentset-ai/agentset",
@@ -1060,7 +1102,12 @@
    "ai_agents",
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ahmia/ahmia-site": {
   "id": "github.com/ahmia/ahmia-site",
@@ -1135,7 +1182,14 @@
   "categories": [
    "darkweb_tor"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/aide/aide": {
   "id": "github.com/aide/aide",
@@ -1206,7 +1260,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/aider-ai/aider": {
   "id": "github.com/aider-ai/aider",
@@ -1590,7 +1649,12 @@
    "ai_agents",
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ail-project/ail-framework": {
   "id": "github.com/ail-project/ail-framework",
@@ -1758,7 +1822,12 @@
   "categories": [
    "darkweb_tor"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ail-project/onion-lookup": {
   "id": "github.com/ail-project/onion-lookup",
@@ -1837,7 +1906,12 @@
   "categories": [
    "darkweb_tor"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/airbytehq/airbyte": {
   "id": "github.com/airbytehq/airbyte",
@@ -1970,7 +2044,12 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/alexandreborges/malwoverview": {
   "id": "github.com/alexandreborges/malwoverview",
@@ -2056,7 +2135,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/alexxit/go2rtc": {
   "id": "github.com/alexxit/go2rtc",
@@ -2140,7 +2224,12 @@
   "categories": [
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/all-hands-ai/openhands": {
   "id": "github.com/all-hands-ai/openhands",
@@ -2285,7 +2374,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/amal-david/keyleak-detector": {
   "id": "github.com/amal-david/keyleak-detector",
@@ -2415,7 +2509,12 @@
    "darkweb_tor",
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/amundsen-io/amundsen": {
   "id": "github.com/amundsen-io/amundsen",
@@ -2530,7 +2629,15 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    "frontend/.gitattributes",
+    "search/.gitattributes"
+   ]
+  }
  },
  "github.com/anchore/grype": {
   "id": "github.com/anchore/grype",
@@ -2613,7 +2720,14 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/anchore/syft": {
   "id": "github.com/anchore/syft",
@@ -2697,7 +2811,14 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/andresriancho/w3af": {
   "id": "github.com/andresriancho/w3af",
@@ -2772,7 +2893,14 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    "w3af/plugins/attack/db/sqlmap/.gitattributes"
+   ]
+  }
  },
  "github.com/androguard/androguard": {
   "id": "github.com/androguard/androguard",
@@ -2845,7 +2973,12 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/andybrandt/mcp-simple-pubmed": {
   "id": "github.com/andybrandt/mcp-simple-pubmed",
@@ -2921,7 +3054,12 @@
   "categories": [
    "mcp_servers"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/angr/angr": {
   "id": "github.com/angr/angr",
@@ -3014,7 +3152,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/angr/angr-management": {
   "id": "github.com/angr/angr-management",
@@ -3102,7 +3245,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ansible/ansible": {
   "id": "github.com/ansible/ansible",
@@ -3183,7 +3331,14 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/antirez/dump1090": {
   "id": "github.com/antirez/dump1090",
@@ -3256,7 +3411,12 @@
    "network_infra",
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/aorimn/dislocker": {
   "id": "github.com/aorimn/dislocker",
@@ -3327,7 +3487,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/apache/airflow": {
   "id": "github.com/apache/airflow",
@@ -3539,7 +3704,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/apache/flink": {
   "id": "github.com/apache/flink",
@@ -3748,7 +3918,12 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/apache/spark": {
   "id": "github.com/apache/spark",
@@ -3951,7 +4126,12 @@
    "mcp_servers",
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/apify/crawlee": {
   "id": "github.com/apify/crawlee",
@@ -4046,7 +4226,12 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/aquasecurity/cloudsploit": {
   "id": "github.com/aquasecurity/cloudsploit",
@@ -4120,7 +4305,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/aquasecurity/kube-bench": {
   "id": "github.com/aquasecurity/kube-bench",
@@ -4195,7 +4385,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/aquasecurity/kube-hunter": {
   "id": "github.com/aquasecurity/kube-hunter",
@@ -4286,7 +4481,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/aquasecurity/tracee": {
   "id": "github.com/aquasecurity/tracee",
@@ -4381,7 +4581,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/aquasecurity/trivy": {
   "id": "github.com/aquasecurity/trivy",
@@ -4494,7 +4699,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/archivebox/abx-dl": {
   "id": "github.com/archivebox/abx-dl",
@@ -4572,7 +4782,12 @@
   "categories": [
    "web_archiving"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/archivebox/archivebox": {
   "id": "github.com/archivebox/archivebox",
@@ -4661,7 +4876,12 @@
   "categories": [
    "web_archiving"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/arcmira/arcmira": {
   "id": "github.com/arcmira/arcmira",
@@ -4732,7 +4952,12 @@
   "categories": [
    "uncategorized"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/argoproj/argo-cd": {
   "id": "github.com/argoproj/argo-cd",
@@ -4843,7 +5068,14 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/argoproj/argo-workflows": {
   "id": "github.com/argoproj/argo-workflows",
@@ -4939,7 +5171,14 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/aristocratos/btop": {
   "id": "github.com/aristocratos/btop",
@@ -5013,7 +5252,12 @@
    "documents_data",
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/arize-ai/phoenix": {
   "id": "github.com/arize-ai/phoenix",
@@ -5152,7 +5396,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/arpsyndicate/puncia": {
   "id": "github.com/arpsyndicate/puncia",
@@ -5222,7 +5471,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/arunhax/ah-osint": {
   "id": "github.com/arunhax/ah-osint",
@@ -5316,7 +5570,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/assafelovic/gpt-researcher": {
   "id": "github.com/assafelovic/gpt-researcher",
@@ -5463,7 +5722,14 @@
    "ai_agents",
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/assafkip/investigators-copilot": {
   "id": "github.com/assafkip/investigators-copilot",
@@ -5542,7 +5808,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/avast/retdec": {
   "id": "github.com/avast/retdec",
@@ -5675,7 +5946,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/barretlee/agent-pulse": {
   "id": "github.com/barretlee/agent-pulse",
@@ -5746,7 +6022,12 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bellingcat/adsb-history": {
   "id": "github.com/bellingcat/adsb-history",
@@ -5823,7 +6104,12 @@
    "osint",
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bellingcat/auto-archiver": {
   "id": "github.com/bellingcat/auto-archiver",
@@ -5912,7 +6198,12 @@
    "osint",
    "web_archiving"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bellingcat/councilsearcher": {
   "id": "github.com/bellingcat/councilsearcher",
@@ -6009,7 +6300,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bellingcat/geoclustering": {
   "id": "github.com/bellingcat/geoclustering",
@@ -6080,7 +6376,12 @@
    "osint",
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bellingcat/name-variant-search": {
   "id": "github.com/bellingcat/name-variant-search",
@@ -6151,7 +6452,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bellingcat/octosuite": {
   "id": "github.com/bellingcat/octosuite",
@@ -6227,7 +6533,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bellingcat/osm-search": {
   "id": "github.com/bellingcat/osm-search",
@@ -6304,7 +6615,12 @@
    "osint",
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bellingcat/sugartrail": {
   "id": "github.com/bellingcat/sugartrail",
@@ -6378,7 +6694,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bellingcat/wayback-google-analytics": {
   "id": "github.com/bellingcat/wayback-google-analytics",
@@ -6480,7 +6801,12 @@
    "osint",
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bendobrown/dark-light-viewer": {
   "id": "github.com/bendobrown/dark-light-viewer",
@@ -6544,7 +6870,12 @@
   "categories": [
    "uncategorized"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/berriai/litellm": {
   "id": "github.com/berriai/litellm",
@@ -6661,7 +6992,14 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/betterleaks/betterleaks": {
   "id": "github.com/betterleaks/betterleaks",
@@ -6954,7 +7292,14 @@
    "osint",
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/bitdefender/drakvuf": {
   "id": "github.com/bitdefender/drakvuf",
@@ -7071,7 +7416,12 @@
   "categories": [
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/blechschmidt/massdns": {
   "id": "github.com/blechschmidt/massdns",
@@ -7152,7 +7502,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/blockchain-etl/ethereum-etl": {
   "id": "github.com/blockchain-etl/ethereum-etl",
@@ -7228,7 +7583,12 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bluenviron/mediamtx": {
   "id": "github.com/bluenviron/mediamtx",
@@ -7304,7 +7664,12 @@
   "categories": [
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bogdanp/dramatiq": {
   "id": "github.com/bogdanp/dramatiq",
@@ -7383,7 +7748,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bonetrees/osint-mcp-gateway": {
   "id": "github.com/bonetrees/osint-mcp-gateway",
@@ -7480,7 +7850,12 @@
    "mcp_servers",
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/brave/brave-search-mcp-server": {
   "id": "github.com/brave/brave-search-mcp-server",
@@ -7560,7 +7935,12 @@
    "osint",
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/brcrusoe72/agent-search": {
   "id": "github.com/brcrusoe72/agent-search",
@@ -7653,7 +8033,12 @@
    "ai_agents",
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bridgecrewio/checkov": {
   "id": "github.com/bridgecrewio/checkov",
@@ -7837,7 +8222,12 @@
    "changed_by": "uip-agent",
    "note": "state corrected during the P0 review; the failed submodule evidence is preserved, not deleted"
   },
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/brightdata/brightdata-mcp": {
   "id": "github.com/brightdata/brightdata-mcp",
@@ -7913,7 +8303,12 @@
    "mcp_servers",
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/browser-use/browser-use": {
   "id": "github.com/browser-use/browser-use",
@@ -8007,8 +8402,15 @@
    "changed_by": "uip-agent",
    "note": "state corrected during the P0 review; re-checking needs the mirror store, not a data edit"
   },
-  "lfs_detection_scope": "root_only_not_full_tree",
-  "lfs_bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/browserbase/stagehand": {
   "id": "github.com/browserbase/stagehand",
@@ -8107,7 +8509,12 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/bytedance/deer-flow": {
   "id": "github.com/bytedance/deer-flow",
@@ -8276,7 +8683,15 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes",
+    "examples/deerflow-extension-office-preview/.gitattributes"
+   ]
+  }
  },
  "github.com/cacti/cacti": {
   "id": "github.com/cacti/cacti",
@@ -8451,7 +8866,14 @@
   "categories": [
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    "ui/.gitattributes"
+   ]
+  }
  },
  "github.com/capstone-engine/capstone": {
   "id": "github.com/capstone-engine/capstone",
@@ -8541,7 +8963,14 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/celery/celery": {
   "id": "github.com/celery/celery",
@@ -8629,7 +9058,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/cesiumgs/cesium": {
   "id": "github.com/cesiumgs/cesium",
@@ -8744,7 +9178,14 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/chadi0x/thebigbrother": {
   "id": "github.com/chadi0x/thebigbrother",
@@ -8868,7 +9309,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/champmq/thescrapper": {
   "id": "github.com/champmq/thescrapper",
@@ -8947,7 +9393,12 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/checkmk/checkmk": {
   "id": "github.com/checkmk/checkmk",
@@ -9057,7 +9508,14 @@
   "categories": [
    "socmint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/cilium/tetragon": {
   "id": "github.com/cilium/tetragon",
@@ -9157,7 +9615,29 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes",
+    "contrib/tetragon-rthooks/vendor/cel.dev/expr/.gitattributes",
+    "contrib/tetragon-rthooks/vendor/github.com/containerd/log/.gitattributes",
+    "contrib/tetragon-rthooks/vendor/github.com/containerd/ttrpc/.gitattributes",
+    "contrib/tetragon-rthooks/vendor/github.com/pelletier/go-toml/v2/.gitattributes",
+    "contrib/tetragon-rthooks/vendor/github.com/tetratelabs/wazero/.gitattributes",
+    "pkg/k8s/vendor/github.com/go-openapi/swag/.gitattributes",
+    "tools/vendor/cel.dev/expr/.gitattributes",
+    "tools/vendor/github.com/go-openapi/swag/.gitattributes",
+    "vendor/cel.dev/expr/.gitattributes",
+    "vendor/github.com/Microsoft/go-winio/.gitattributes",
+    "vendor/github.com/cilium/ebpf/.gitattributes",
+    "vendor/github.com/distribution/reference/.gitattributes",
+    "vendor/github.com/go-openapi/swag/.gitattributes",
+    "vendor/github.com/pelletier/go-toml/v2/.gitattributes",
+    "vendor/go.opentelemetry.io/otel/.gitattributes"
+   ]
+  }
  },
  "github.com/cisco-ai-defense/mcp-scanner": {
   "id": "github.com/cisco-ai-defense/mcp-scanner",
@@ -9232,7 +9712,12 @@
    "mcp_servers",
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/cisco-talos/clamav": {
   "id": "github.com/cisco-talos/clamav",
@@ -9340,7 +9825,14 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/cisofy/lynis": {
   "id": "github.com/cisofy/lynis",
@@ -9405,7 +9897,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/claude-world/notebooklm-skill": {
   "id": "github.com/claude-world/notebooklm-skill",
@@ -9485,7 +9982,12 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/clickhouse/clickhouse": {
   "id": "github.com/clickhouse/clickhouse",
@@ -9637,7 +10139,14 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/commixproject/commix": {
   "id": "github.com/commixproject/commix",
@@ -9709,7 +10218,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/comodosecurity/openedr": {
   "id": "github.com/comodosecurity/openedr",
@@ -9756,7 +10270,7 @@
    "LICENSE.md"
   ],
   "submodules": [],
-  "uses_lfs": false,
+  "uses_lfs": true,
   "dependency_manifests": {},
   "ecosystems": [],
   "install_hooks_flagged": [],
@@ -9774,7 +10288,20 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    "edrav2/.gitattributes",
+    "edrav2/eprj/awssdkcpp/aws-cpp-sdk-core/.gitattributes",
+    "edrav2/eprj/awssdkcpp/aws-cpp-sdk-firehose/.gitattributes"
+   ],
+   "lfs_rules_in": [
+    "edrav2/.gitattributes"
+   ]
+  },
+  "lfs_bytes_source": "not measured: the mirror store is not available in this clone"
  },
  "github.com/continuedev/continue": {
   "id": "github.com/continuedev/continue",
@@ -9888,7 +10415,12 @@
    "osint",
    "socmint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/crewaiinc/crewai": {
   "id": "github.com/crewaiinc/crewai",
@@ -9998,7 +10530,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/cs-si/eodag": {
   "id": "github.com/cs-si/eodag",
@@ -10077,7 +10614,14 @@
   "categories": [
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/cuckoosandbox/cuckoo": {
   "id": "github.com/cuckoosandbox/cuckoo",
@@ -10156,7 +10700,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/cyanheads/internet-archive-mcp-server": {
   "id": "github.com/cyanheads/internet-archive-mcp-server",
@@ -10231,7 +10780,14 @@
    "mcp_servers",
    "web_archiving"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/d4vinci/scrapling": {
   "id": "github.com/d4vinci/scrapling",
@@ -10307,7 +10863,12 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/d60/twikit": {
   "id": "github.com/d60/twikit",
@@ -10395,7 +10956,12 @@
   "categories": [
    "socmint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/dagster-io/dagster": {
   "id": "github.com/dagster-io/dagster",
@@ -10806,7 +11372,12 @@
    "mcp_servers",
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/darthnull/iosbackup": {
   "id": "github.com/darthnull/iosbackup",
@@ -10905,7 +11476,12 @@
    "ai_agents",
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/datahub-project/datahub": {
   "id": "github.com/datahub-project/datahub",
@@ -11012,7 +11588,12 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/dataresearchcenter/memorious": {
   "id": "github.com/dataresearchcenter/memorious",
@@ -11098,7 +11679,12 @@
    "osint",
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/dave-theunsub/clamtk": {
   "id": "github.com/dave-theunsub/clamtk",
@@ -11162,7 +11748,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/dbt-labs/dbt-core": {
   "id": "github.com/dbt-labs/dbt-core",
@@ -11351,7 +11942,14 @@
    "offensive_security",
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    "crates/dbt-tasks-sa/tests/fixtures/render_trace/.gitattributes"
+   ]
+  }
  },
  "github.com/decalage2/oletools": {
   "id": "github.com/decalage2/oletools",
@@ -11436,7 +12034,14 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/deepset-ai/haystack": {
   "id": "github.com/deepset-ai/haystack",
@@ -11562,7 +12167,12 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/derailed/k9s": {
   "id": "github.com/derailed/k9s",
@@ -11643,7 +12253,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/dessant/search-by-image": {
   "id": "github.com/dessant/search-by-image",
@@ -11715,7 +12330,12 @@
    "osint",
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/dfir-orc/dfir-orc": {
   "id": "github.com/dfir-orc/dfir-orc",
@@ -11805,7 +12425,14 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/didierstevens/didierstevenssuite": {
   "id": "github.com/didierstevens/didierstevenssuite",
@@ -11906,7 +12533,14 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/dirkjanm/ldapdomaindump": {
   "id": "github.com/dirkjanm/ldapdomaindump",
@@ -11984,7 +12618,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/dirkjanm/mitm6": {
   "id": "github.com/dirkjanm/mitm6",
@@ -12064,7 +12703,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/dissectmalware/xlmmacrodeobfuscator": {
   "id": "github.com/dissectmalware/xlmmacrodeobfuscator",
@@ -12148,7 +12792,12 @@
    "dfir",
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/django/django": {
   "id": "github.com/django/django",
@@ -12229,7 +12878,14 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/docling-project/docling": {
   "id": "github.com/docling-project/docling",
@@ -12343,7 +12999,12 @@
    "mcp_servers",
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/drolbr/overpass-api": {
   "id": "github.com/drolbr/overpass-api",
@@ -12413,7 +13074,12 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/duckdb/duckdb": {
   "id": "github.com/duckdb/duckdb",
@@ -12535,7 +13201,12 @@
    "osint",
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/dzhng/deep-research": {
   "id": "github.com/dzhng/deep-research",
@@ -12612,7 +13283,12 @@
    "ai_agents",
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/egnake/leakrecon": {
   "id": "github.com/egnake/leakrecon",
@@ -12704,7 +13380,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/enablesecurity/wafw00f": {
   "id": "github.com/enablesecurity/wafw00f",
@@ -12785,7 +13466,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/encod3d-sec/torch": {
   "id": "github.com/encod3d-sec/torch",
@@ -12865,7 +13551,12 @@
   "categories": [
    "darkweb_tor"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/encode/starlette": {
   "id": "github.com/encode/starlette",
@@ -12935,7 +13626,12 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/epi052/feroxbuster": {
   "id": "github.com/epi052/feroxbuster",
@@ -13015,7 +13711,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/erocarrera/pefile": {
   "id": "github.com/erocarrera/pefile",
@@ -13138,7 +13839,12 @@
    "web_intel",
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/exa-labs/exa-mcp-server": {
   "id": "github.com/exa-labs/exa-mcp-server",
@@ -13217,7 +13923,12 @@
    "web_intel",
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/exadel-inc/compreface": {
   "id": "github.com/exadel-inc/compreface",
@@ -13331,7 +14042,14 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/falco-talon/falco-talon": {
   "id": "github.com/falco-talon/falco-talon",
@@ -13401,7 +14119,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/falcosecurity/falco": {
   "id": "github.com/falcosecurity/falco",
@@ -13493,7 +14216,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/fastapi/fastapi": {
   "id": "github.com/fastapi/fastapi",
@@ -13563,7 +14291,12 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/felt/tippecanoe": {
   "id": "github.com/felt/tippecanoe",
@@ -13635,7 +14368,12 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ffmpeg/ffmpeg": {
   "id": "github.com/ffmpeg/ffmpeg",
@@ -13742,7 +14480,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/firecrawl/firecrawl": {
   "id": "github.com/firecrawl/firecrawl",
@@ -13864,7 +14607,16 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes",
+    "apps/api/.gitattributes",
+    "apps/api/native/.gitattributes"
+   ]
+  }
  },
  "github.com/firecrawl/firecrawl-mcp-server": {
   "id": "github.com/firecrawl/firecrawl-mcp-server",
@@ -13942,7 +14694,12 @@
    "mcp_servers",
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/fleetdm/fleet": {
   "id": "github.com/fleetdm/fleet",
@@ -14067,7 +14824,14 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    "packages/server/bin/.gitattributes"
+   ]
+  }
  },
  "github.com/fluxcd/flux2": {
   "id": "github.com/fluxcd/flux2",
@@ -14159,7 +14923,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/forrest-orr/moneta": {
   "id": "github.com/forrest-orr/moneta",
@@ -14233,7 +15002,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/fortra/impacket": {
   "id": "github.com/fortra/impacket",
@@ -14323,7 +15097,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/fox-it/dissect": {
   "id": "github.com/fox-it/dissect",
@@ -14394,7 +15173,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/freedesktop/poppler": {
   "id": "github.com/freedesktop/poppler",
@@ -14565,7 +15349,12 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/gacut/opentrace": {
   "id": "github.com/gacut/opentrace",
@@ -14642,7 +15431,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/gallopsled/pwntools": {
   "id": "github.com/gallopsled/pwntools",
@@ -14727,7 +15521,14 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/gboeing/osmnx": {
   "id": "github.com/gboeing/osmnx",
@@ -14805,7 +15606,12 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/geiserx/telegram-archive": {
   "id": "github.com/geiserx/telegram-archive",
@@ -14906,7 +15712,12 @@
    "socmint",
    "web_archiving"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/genymobile/scrcpy": {
   "id": "github.com/genymobile/scrcpy",
@@ -14983,7 +15794,12 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/geopandas/geopandas": {
   "id": "github.com/geopandas/geopandas",
@@ -15059,7 +15875,14 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/geopy/geopy": {
   "id": "github.com/geopy/geopy",
@@ -15140,7 +15963,12 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/geoserver/geoserver": {
   "id": "github.com/geoserver/geoserver",
@@ -15254,7 +16082,12 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ggml-org/llama.cpp": {
   "id": "github.com/ggml-org/llama.cpp",
@@ -15379,7 +16212,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/giasip/giasip-skills": {
   "id": "github.com/giasip/giasip-skills",
@@ -15443,7 +16281,12 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/giovabal/pulpit": {
   "id": "github.com/giovabal/pulpit",
@@ -15537,7 +16380,12 @@
   "categories": [
    "socmint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/giskard-ai/giskard": {
   "id": "github.com/giskard-ai/giskard",
@@ -15618,7 +16466,12 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/gitleaks/gitleaks": {
   "id": "github.com/gitleaks/gitleaks",
@@ -15779,7 +16632,12 @@
    "osint",
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/gitleaks/gitleaks-action": {
   "id": "github.com/gitleaks/gitleaks-action",
@@ -15852,7 +16710,12 @@
    "osint",
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/google/grr": {
   "id": "github.com/google/grr",
@@ -15939,7 +16802,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/google/rekall": {
   "id": "github.com/google/rekall",
@@ -16037,7 +16905,17 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes",
+    "rekall-core/.gitattributes",
+    "rekall-gui/.gitattributes",
+    "tools/layout_expert/.gitattributes"
+   ]
+  }
  },
  "github.com/google/timesketch": {
   "id": "github.com/google/timesketch",
@@ -16189,7 +17067,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/gorkemguler/metascout": {
   "id": "github.com/gorkemguler/metascout",
@@ -16280,7 +17163,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/gosom/google-maps-scraper": {
   "id": "github.com/gosom/google-maps-scraper",
@@ -16361,7 +17249,12 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/grafana/grafana": {
   "id": "github.com/grafana/grafana",
@@ -16535,7 +17428,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/greenbone/openvas-scanner": {
   "id": "github.com/greenbone/openvas-scanner",
@@ -16622,7 +17520,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/gstreamer/gstreamer": {
   "id": "github.com/gstreamer/gstreamer",
@@ -16742,7 +17645,14 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/guidobartoli/sherloq": {
   "id": "github.com/guidobartoli/sherloq",
@@ -16813,7 +17723,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/guymager/guymager": {
   "id": "github.com/guymager/guymager",
@@ -16910,7 +17825,14 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/hackunderway/tokintel": {
   "id": "github.com/hackunderway/tokintel",
@@ -16986,7 +17908,12 @@
    "socmint",
    "threat_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/hahwul/dalfox": {
   "id": "github.com/hahwul/dalfox",
@@ -17060,7 +17987,14 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/hasherezade/hollows_hunter": {
   "id": "github.com/hasherezade/hollows_hunter",
@@ -17158,7 +18092,12 @@
    "changed_by": "uip-agent",
    "note": "state corrected during the P0 review; the failed submodule evidence is preserved, not deleted"
   },
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/hasherezade/pe-sieve": {
   "id": "github.com/hasherezade/pe-sieve",
@@ -17253,7 +18192,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/hashicorp/packer": {
   "id": "github.com/hashicorp/packer",
@@ -17337,7 +18281,14 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/hashicorp/terraform-plugin-sdk": {
   "id": "github.com/hashicorp/terraform-plugin-sdk",
@@ -17416,7 +18367,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/hashicorp/vagrant": {
   "id": "github.com/hashicorp/vagrant",
@@ -17486,7 +18442,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/helm/helm": {
   "id": "github.com/helm/helm",
@@ -17564,7 +18525,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/horsicq/detect-it-easy": {
   "id": "github.com/horsicq/detect-it-easy",
@@ -17639,7 +18605,14 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/huggingface/transformers": {
   "id": "github.com/huggingface/transformers",
@@ -17829,7 +18802,12 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/icinga/icinga2": {
   "id": "github.com/icinga/icinga2",
@@ -17942,7 +18920,14 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/ilyagusev/academia_mcp": {
   "id": "github.com/ilyagusev/academia_mcp",
@@ -18022,7 +19007,12 @@
   "categories": [
    "mcp_servers"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/iojw/socialscan": {
   "id": "github.com/iojw/socialscan",
@@ -18097,7 +19087,12 @@
    "osint",
    "socmint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/iterative/dvc": {
   "id": "github.com/iterative/dvc",
@@ -18167,7 +19162,14 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/itzcrazykns/vane": {
   "id": "github.com/itzcrazykns/vane",
@@ -18242,7 +19244,12 @@
   "categories": [
    "uncategorized"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/jarryshaw/darc": {
   "id": "github.com/jarryshaw/darc",
@@ -18377,8 +19384,15 @@
    "changed_by": "uip-agent",
    "note": "state corrected during the P0 review; re-checking needs the mirror store, not a data edit"
   },
-  "lfs_detection_scope": "root_only_not_full_tree",
-  "lfs_bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/jgm/pandoc": {
   "id": "github.com/jgm/pandoc",
@@ -18457,7 +19471,14 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/jlowin/fastmcp": {
   "id": "github.com/jlowin/fastmcp",
@@ -18536,7 +19557,14 @@
   "categories": [
    "mcp_servers"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/johannesbuchner/imagehash": {
   "id": "github.com/johannesbuchner/imagehash",
@@ -18614,7 +19642,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/jsvine/pdfplumber": {
   "id": "github.com/jsvine/pdfplumber",
@@ -18698,7 +19731,12 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/junzis/pymodes": {
   "id": "github.com/junzis/pymodes",
@@ -18768,7 +19806,12 @@
   "categories": [
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/jupyter/notebook": {
   "id": "github.com/jupyter/notebook",
@@ -18871,7 +19914,12 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/jupyterlab/jupyterlab": {
   "id": "github.com/jupyterlab/jupyterlab",
@@ -19012,7 +20060,12 @@
    "darkweb_tor",
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/kaldi-asr/kaldi": {
   "id": "github.com/kaldi-asr/kaldi",
@@ -19140,7 +20193,14 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/kde/kdenlive": {
   "id": "github.com/kde/kdenlive",
@@ -19254,7 +20314,12 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/keplergl/kepler.gl": {
   "id": "github.com/keplergl/kepler.gl",
@@ -19363,7 +20428,12 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/kerberos-io/agent": {
   "id": "github.com/kerberos-io/agent",
@@ -19444,7 +20514,12 @@
    "ai_agents",
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/kestra-io/kestra": {
   "id": "github.com/kestra-io/kestra",
@@ -19556,7 +20631,14 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/kevoreilly/capev2": {
   "id": "github.com/kevoreilly/capev2",
@@ -19955,7 +21037,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/kevthehermit/ratdecoders": {
   "id": "github.com/kevthehermit/ratdecoders",
@@ -20035,7 +21122,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/keydet89/regripper": {
   "id": "github.com/keydet89/regripper",
@@ -20166,7 +21258,14 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    "bindings/csharp/.gitattributes"
+   ]
+  }
  },
  "github.com/kiminewt/pyshark": {
   "id": "github.com/kiminewt/pyshark",
@@ -20245,7 +21344,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/kirozaku/wiwok": {
   "id": "github.com/kirozaku/wiwok",
@@ -20322,7 +21426,12 @@
   "categories": [
    "uncategorized"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/kubernetes/kubernetes": {
   "id": "github.com/kubernetes/kubernetes",
@@ -20431,7 +21540,12 @@
   "categories": [
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/kyverno/kyverno": {
   "id": "github.com/kyverno/kyverno",
@@ -20518,7 +21632,14 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/langchain-ai/langchain": {
   "id": "github.com/langchain-ai/langchain",
@@ -20670,7 +21791,12 @@
    "osint",
    "threat_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/lgandx/coercer": {
   "id": "github.com/lgandx/coercer",
@@ -20768,7 +21894,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/libgeos/geos": {
   "id": "github.com/libgeos/geos",
@@ -20857,7 +21988,14 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/libimobiledevice/libimobiledevice": {
   "id": "github.com/libimobiledevice/libimobiledevice",
@@ -20929,7 +22067,14 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/libimobiledevice/usbmuxd": {
   "id": "github.com/libimobiledevice/usbmuxd",
@@ -21003,7 +22148,14 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/librenms/librenms": {
   "id": "github.com/librenms/librenms",
@@ -21116,7 +22268,14 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/libyal/libbde": {
   "id": "github.com/libyal/libbde",
@@ -21192,7 +22351,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/libyal/libesedb": {
   "id": "github.com/libyal/libesedb",
@@ -21268,7 +22432,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/libyal/libevtx": {
   "id": "github.com/libyal/libevtx",
@@ -21344,7 +22513,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/libyal/libewf": {
   "id": "github.com/libyal/libewf",
@@ -21420,7 +22594,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/libyal/libfsntfs": {
   "id": "github.com/libyal/libfsntfs",
@@ -21496,7 +22675,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/libyal/libqcow": {
   "id": "github.com/libyal/libqcow",
@@ -21572,7 +22756,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/libyal/libregf": {
   "id": "github.com/libyal/libregf",
@@ -21648,7 +22837,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/libyal/libvmdk": {
   "id": "github.com/libyal/libvmdk",
@@ -21724,7 +22918,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/libyal/libvshadow": {
   "id": "github.com/libyal/libvshadow",
@@ -21800,7 +22999,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/lief-project/lief": {
   "id": "github.com/lief-project/lief",
@@ -21914,7 +23118,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/linkwarden/linkwarden": {
   "id": "github.com/linkwarden/linkwarden",
@@ -22001,7 +23210,12 @@
   "categories": [
    "web_archiving"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/linux-audit/audit-userspace": {
   "id": "github.com/linux-audit/audit-userspace",
@@ -22075,7 +23289,14 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/log2timeline/dfvfs": {
   "id": "github.com/log2timeline/dfvfs",
@@ -22147,7 +23368,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/log2timeline/plaso": {
   "id": "github.com/log2timeline/plaso",
@@ -22223,7 +23449,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/lookyloo/hashlookup": {
   "id": "github.com/lookyloo/hashlookup",
@@ -22322,7 +23553,12 @@
   "categories": [
    "threat_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/lookyloo/passivedns": {
   "id": "github.com/lookyloo/passivedns",
@@ -22419,7 +23655,12 @@
   "categories": [
    "darkweb_tor"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ly4k/certipy": {
   "id": "github.com/ly4k/certipy",
@@ -22489,7 +23730,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/m-bain/whisperx": {
   "id": "github.com/m-bain/whisperx",
@@ -22559,7 +23805,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/magentron/chkrootkit": {
   "id": "github.com/magentron/chkrootkit",
@@ -22633,7 +23884,12 @@
    "ai_agents",
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/mahuttha/offensive-recon": {
   "id": "github.com/mahuttha/offensive-recon",
@@ -22697,7 +23953,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/malwaredb/malwaredb-rs": {
   "id": "github.com/malwaredb/malwaredb-rs",
@@ -22780,7 +24041,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/mandiant/capa": {
   "id": "github.com/mandiant/capa",
@@ -22914,7 +24180,14 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/mandiant/flare-fakenet-ng": {
   "id": "github.com/mandiant/flare-fakenet-ng",
@@ -22987,7 +24260,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/mandiant/flare-floss": {
   "id": "github.com/mandiant/flare-floss",
@@ -23146,8 +24424,15 @@
    "changed_by": "uip-agent",
    "note": "state corrected during the P0 review; re-checking needs the mirror store, not a data edit"
   },
-  "lfs_detection_scope": "root_only_not_full_tree",
-  "lfs_bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/mandiant/speakeasy": {
   "id": "github.com/mandiant/speakeasy",
@@ -23239,7 +24524,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/maplibre/maplibre-gl-js": {
   "id": "github.com/maplibre/maplibre-gl-js",
@@ -23374,7 +24664,12 @@
    "mcp_servers",
    "threat_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/mark3labs/mcp-go": {
   "id": "github.com/mark3labs/mcp-go",
@@ -23450,7 +24745,12 @@
    "mcp_servers",
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/maurosoria/dirsearch": {
   "id": "github.com/maurosoria/dirsearch",
@@ -23550,7 +24850,12 @@
    "osint",
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/mediaarea/mediainfo": {
   "id": "github.com/mediaarea/mediainfo",
@@ -23621,7 +24926,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/megadose/ignorant": {
   "id": "github.com/megadose/ignorant",
@@ -23693,7 +25003,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/megadose/onionsearch": {
   "id": "github.com/megadose/onionsearch",
@@ -23766,7 +25081,12 @@
    "osint",
    "darkweb_tor"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/megadose/toutatis": {
   "id": "github.com/megadose/toutatis",
@@ -23839,7 +25159,12 @@
    "osint",
    "socmint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/meltano/meltano": {
   "id": "github.com/meltano/meltano",
@@ -23922,7 +25247,12 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/metabase/metabase": {
   "id": "github.com/metabase/metabase",
@@ -24073,8 +25403,17 @@
   ],
   "lfs_integrity": "not_verified",
   "lfs_fsck": null,
-  "lfs_detection_scope": "root_only_not_full_tree",
-  "lfs_bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes",
+    "dotnet/.gitattributes",
+    "dotnet/test/AutoGen.Anthropic.Tests/images/.gitattributes"
+   ]
+  }
  },
  "github.com/microsoft/avml": {
   "id": "github.com/microsoft/avml",
@@ -24144,7 +25483,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/microsoft/markitdown": {
   "id": "github.com/microsoft/markitdown",
@@ -24222,7 +25566,14 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/microsoft/planetary-computer-sdk-for-python": {
   "id": "github.com/microsoft/planetary-computer-sdk-for-python",
@@ -24292,7 +25643,12 @@
   "categories": [
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/microsoft/semantic-kernel": {
   "id": "github.com/microsoft/semantic-kernel",
@@ -24366,7 +25722,14 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/microsoft/sysmonforlinux": {
   "id": "github.com/microsoft/sysmonforlinux",
@@ -24443,7 +25806,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/mifi/lossless-cut": {
   "id": "github.com/mifi/lossless-cut",
@@ -24526,7 +25894,14 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/mindee/doctr": {
   "id": "github.com/mindee/doctr",
@@ -24663,7 +26038,14 @@
    "ai_agents",
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/misp/misp": {
   "id": "github.com/misp/misp",
@@ -24863,7 +26245,12 @@
   "categories": [
    "threat_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/misp/misp-galaxy": {
   "id": "github.com/misp/misp-galaxy",
@@ -24934,7 +26321,12 @@
   "categories": [
    "threat_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/misp/misp-modules": {
   "id": "github.com/misp/misp-modules",
@@ -25020,7 +26412,12 @@
   "categories": [
    "threat_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/misp/misp-taxonomies": {
   "id": "github.com/misp/misp-taxonomies",
@@ -25084,7 +26481,12 @@
   "categories": [
    "threat_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/mitmproxy/mitmproxy": {
   "id": "github.com/mitmproxy/mitmproxy",
@@ -25174,7 +26576,14 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/mitre/caldera": {
   "id": "github.com/mitre/caldera",
@@ -25379,7 +26788,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/mlflow/mlflow": {
   "id": "github.com/mlflow/mlflow",
@@ -25486,7 +26900,14 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/mobsf/mobile-security-framework-mobsf": {
   "id": "github.com/mobsf/mobile-security-framework-mobsf",
@@ -25619,7 +27040,14 @@
   "categories": [
    "mcp_servers"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/modelcontextprotocol/python-sdk": {
   "id": "github.com/modelcontextprotocol/python-sdk",
@@ -25690,7 +27118,14 @@
   "categories": [
    "mcp_servers"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/modelcontextprotocol/rust-sdk": {
   "id": "github.com/modelcontextprotocol/rust-sdk",
@@ -25763,7 +27198,12 @@
   "categories": [
    "mcp_servers"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/modelcontextprotocol/typescript-sdk": {
   "id": "github.com/modelcontextprotocol/typescript-sdk",
@@ -25846,7 +27286,12 @@
   "categories": [
    "mcp_servers"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/moj-analytical-services/splink": {
   "id": "github.com/moj-analytical-services/splink",
@@ -25923,7 +27368,12 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/motion-project/motion": {
   "id": "github.com/motion-project/motion",
@@ -25993,7 +27443,12 @@
   "categories": [
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/motioneye-project/motioneye": {
   "id": "github.com/motioneye-project/motioneye",
@@ -26073,7 +27528,14 @@
   "categories": [
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/mpv-player/mpv": {
   "id": "github.com/mpv-player/mpv",
@@ -26161,7 +27623,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/muckrock/documentcloud": {
   "id": "github.com/muckrock/documentcloud",
@@ -26241,8 +27708,16 @@
   ],
   "lfs_integrity": "not_verified",
   "lfs_fsck": null,
-  "lfs_detection_scope": "root_only_not_full_tree",
-  "lfs_bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_bytes_source": "not measured: the import run predates LFS object-byte accounting and the mirror store is not present in any clone",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes",
+    "documentcloud/documents/processing/ocr/tesseract/.gitattributes"
+   ]
+  }
  },
  "github.com/mukul975/cve-mcp-server": {
   "id": "github.com/mukul975/cve-mcp-server",
@@ -26317,7 +27792,14 @@
    "mcp_servers",
    "threat_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/mukul975/malware-sandbox-mcp": {
   "id": "github.com/mukul975/malware-sandbox-mcp",
@@ -26388,7 +27870,14 @@
    "mcp_servers",
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/mukul975/threatswarm": {
   "id": "github.com/mukul975/threatswarm",
@@ -26460,7 +27949,12 @@
   "categories": [
    "threat_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/mvt-project/mvt": {
   "id": "github.com/mvt-project/mvt",
@@ -26540,7 +28034,12 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/nabla-c0d3/sslyze": {
   "id": "github.com/nabla-c0d3/sslyze",
@@ -26617,7 +28116,14 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/nagiosenterprises/nagioscore": {
   "id": "github.com/nagiosenterprises/nagioscore",
@@ -26690,7 +28196,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/naibowang/easyspider": {
   "id": "github.com/naibowang/easyspider",
@@ -26767,7 +28278,14 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/nationalsecurityagency/ghidra": {
   "id": "github.com/nationalsecurityagency/ghidra",
@@ -26869,7 +28387,12 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/nautobot/nautobot": {
   "id": "github.com/nautobot/nautobot",
@@ -27037,7 +28560,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/netbox-community/netbox": {
   "id": "github.com/netbox-community/netbox",
@@ -27161,7 +28689,14 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/netdata/netdata": {
   "id": "github.com/netdata/netdata",
@@ -27602,7 +29137,14 @@
    "network_infra",
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/nmap/nmap": {
   "id": "github.com/nmap/nmap",
@@ -27704,7 +29246,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/node-red/node-red": {
   "id": "github.com/node-red/node-red",
@@ -27775,7 +29322,14 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/nowsecure/r2frida": {
   "id": "github.com/nowsecure/r2frida",
@@ -27871,7 +29425,12 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ntop/ndpi": {
   "id": "github.com/ntop/ndpi",
@@ -27959,7 +29518,14 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/ntop/ntopng": {
   "id": "github.com/ntop/ntopng",
@@ -28149,7 +29715,12 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ocrmypdf/ocrmypdf": {
   "id": "github.com/ocrmypdf/ocrmypdf",
@@ -28223,7 +29794,14 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/octagonai/octagon-mcp-server": {
   "id": "github.com/octagonai/octagon-mcp-server",
@@ -28301,7 +29879,12 @@
   "categories": [
    "mcp_servers"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/oetiker/smokeping": {
   "id": "github.com/oetiker/smokeping",
@@ -28372,7 +29955,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/oisf/suricata": {
   "id": "github.com/oisf/suricata",
@@ -28452,7 +30040,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/oj/gobuster": {
   "id": "github.com/oj/gobuster",
@@ -28527,7 +30120,14 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/oksure/openalex-research-mcp": {
   "id": "github.com/oksure/openalex-research-mcp",
@@ -28599,7 +30199,12 @@
    "mcp_servers",
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ollama/ollama": {
   "id": "github.com/ollama/ollama",
@@ -28680,7 +30285,14 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/omkarcloud/google-maps-scraper": {
   "id": "github.com/omkarcloud/google-maps-scraper",
@@ -28744,7 +30356,12 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/onvif/onvif-device-manager": {
   "id": "github.com/onvif/onvif-device-manager",
@@ -28918,7 +30535,12 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/open-metadata/openmetadata": {
   "id": "github.com/open-metadata/openmetadata",
@@ -29038,7 +30660,14 @@
    "ai_agents",
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/open-policy-agent/opa": {
   "id": "github.com/open-policy-agent/opa",
@@ -29325,7 +30954,14 @@
    "darkweb_tor",
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/open-telemetry/opentelemetry-collector-contrib": {
   "id": "github.com/open-telemetry/opentelemetry-collector-contrib",
@@ -29470,7 +31106,14 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/openalpr/openalpr": {
   "id": "github.com/openalpr/openalpr",
@@ -29548,7 +31191,14 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/openarchive/save-app-ios": {
   "id": "github.com/openarchive/save-app-ios",
@@ -29626,7 +31276,12 @@
   "categories": [
    "web_archiving"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/opencost/opencost": {
   "id": "github.com/opencost/opencost",
@@ -29706,7 +31361,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/opencti-platform/connectors": {
   "id": "github.com/opencti-platform/connectors",
@@ -29886,7 +31546,14 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/opendronemap/odm": {
   "id": "github.com/opendronemap/odm",
@@ -29964,7 +31631,14 @@
   "categories": [
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/opendronemap/webodm": {
   "id": "github.com/opendronemap/webodm",
@@ -30091,7 +31765,12 @@
   "categories": [
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/opengeos/geoai": {
   "id": "github.com/opengeos/geoai",
@@ -30205,7 +31884,12 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/opengeos/geolibre": {
   "id": "github.com/opengeos/geolibre",
@@ -30330,7 +32014,14 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/opennms/opennms": {
   "id": "github.com/opennms/opennms",
@@ -30535,7 +32226,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/openrelik/openrelik-worker-plaso": {
   "id": "github.com/openrelik/openrelik-worker-plaso",
@@ -30609,7 +32305,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/openscap/openscap": {
   "id": "github.com/openscap/openscap",
@@ -30706,7 +32407,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/opensearch-project/opensearch": {
   "id": "github.com/opensearch-project/opensearch",
@@ -30883,7 +32589,12 @@
   "categories": [
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/opentofu/opentofu": {
   "id": "github.com/opentofu/opentofu",
@@ -30973,7 +32684,18 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes",
+    "internal/command/testdata/.gitattributes",
+    "internal/configs/testdata/.gitattributes",
+    "internal/getproviders/testdata/.gitattributes",
+    "internal/providercache/testdata/.gitattributes"
+   ]
+  }
  },
  "github.com/orfeotoolbox/otb": {
   "id": "github.com/orfeotoolbox/otb",
@@ -31069,7 +32791,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/osgeo/gdal": {
   "id": "github.com/osgeo/gdal",
@@ -31217,7 +32944,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/osintshifu/filegrail": {
   "id": "github.com/osintshifu/filegrail",
@@ -31299,7 +33031,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/osm2pgsql-dev/osm2pgsql": {
   "id": "github.com/osm2pgsql-dev/osm2pgsql",
@@ -31372,7 +33109,12 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/osmcode/osmium-tool": {
   "id": "github.com/osmcode/osmium-tool",
@@ -31444,7 +33186,14 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/osquery/osquery": {
   "id": "github.com/osquery/osquery",
@@ -31875,7 +33624,14 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/ossec/ossec-hids": {
   "id": "github.com/ossec/ossec-hids",
@@ -31951,7 +33707,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/p0f/p0f": {
   "id": "github.com/p0f/p0f",
@@ -32024,7 +33785,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/paddlepaddle/paddleocr": {
   "id": "github.com/paddlepaddle/paddleocr",
@@ -32130,7 +33896,12 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/panniantong/agent-reach": {
   "id": "github.com/panniantong/agent-reach",
@@ -32200,7 +33971,12 @@
   "categories": [
    "ai_agents"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/pathintegral-institute/mcp.science": {
   "id": "github.com/pathintegral-institute/mcp.science",
@@ -32289,7 +34065,12 @@
   "categories": [
    "mcp_servers"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/pennyw0rth/netexec": {
   "id": "github.com/pennyw0rth/netexec",
@@ -32370,7 +34151,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/photonixapp/photonix": {
   "id": "github.com/photonixapp/photonix",
@@ -32496,7 +34282,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/phpipam/phpipam": {
   "id": "github.com/phpipam/phpipam",
@@ -32565,7 +34356,14 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/pikepdf/pikepdf": {
   "id": "github.com/pikepdf/pikepdf",
@@ -32644,7 +34442,14 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/pminervini/deep-research-mcp": {
   "id": "github.com/pminervini/deep-research-mcp",
@@ -32738,7 +34543,12 @@
    "ai_agents",
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/postgis/postgis": {
   "id": "github.com/postgis/postgis",
@@ -32878,7 +34688,12 @@
   "categories": [
    "uncategorized"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/prefecthq/prefect": {
   "id": "github.com/prefecthq/prefect",
@@ -32992,7 +34807,14 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/preludeorg/labs": {
   "id": "github.com/preludeorg/labs",
@@ -33096,7 +34918,12 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/projectdiscovery/katana": {
   "id": "github.com/projectdiscovery/katana",
@@ -33184,7 +35011,12 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/projectdiscovery/naabu": {
   "id": "github.com/projectdiscovery/naabu",
@@ -33265,7 +35097,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/prometheus/prometheus": {
   "id": "github.com/prometheus/prometheus",
@@ -33355,7 +35192,14 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/promptfoo/promptfoo": {
   "id": "github.com/promptfoo/promptfoo",
@@ -33494,7 +35338,12 @@
    "socmint",
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/proxzima/darkspider": {
   "id": "github.com/proxzima/darkspider",
@@ -33580,7 +35429,12 @@
    "web_intel",
    "darkweb_tor"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/pulumi/pulumi": {
   "id": "github.com/pulumi/pulumi",
@@ -33690,7 +35544,12 @@
   "categories": [
    "dfir"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/pyannote/pyannote-audio": {
   "id": "github.com/pyannote/pyannote-audio",
@@ -33780,7 +35639,14 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/pycqa/bandit": {
   "id": "github.com/pycqa/bandit",
@@ -33865,7 +35731,12 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/pydantic/pydantic": {
   "id": "github.com/pydantic/pydantic",
@@ -34009,7 +35880,12 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/pytroll/satpy": {
   "id": "github.com/pytroll/satpy",
@@ -34087,7 +35963,14 @@
   "categories": [
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/qgis/qgis": {
   "id": "github.com/qgis/qgis",
@@ -34201,7 +36084,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/qpd-v/mcp-deepwebresearch": {
   "id": "github.com/qpd-v/mcp-deepwebresearch",
@@ -34273,7 +36161,12 @@
    "mcp_servers",
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/quark-engine/quark-engine": {
   "id": "github.com/quark-engine/quark-engine",
@@ -34355,7 +36248,12 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/quarkslab/quarklysis": {
   "id": "github.com/quarkslab/quarklysis",
@@ -34546,7 +36444,14 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    "selenium/authorization-server/.gitattributes"
+   ]
+  }
  },
  "github.com/radareorg/radare2": {
   "id": "github.com/radareorg/radare2",
@@ -34758,7 +36663,12 @@
   "categories": [
    "malware_re"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/radiantearth/stac-browser": {
   "id": "github.com/radiantearth/stac-browser",
@@ -34834,7 +36744,14 @@
    "web_intel",
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/rasterio/rasterio": {
   "id": "github.com/rasterio/rasterio",
@@ -34930,7 +36847,12 @@
   "categories": [
    "geoint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/rbsec/sslscan": {
   "id": "github.com/rbsec/sslscan",
@@ -35007,7 +36929,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/redcanaryco/atomic-red-team": {
   "id": "github.com/redcanaryco/atomic-red-team",
@@ -35119,7 +37046,12 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/refirmlabs/binwalk": {
   "id": "github.com/refirmlabs/binwalk",
@@ -35199,7 +37131,14 @@
    "malware_re",
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/rfxn/linux-malware-detect": {
   "id": "github.com/rfxn/linux-malware-detect",
@@ -35286,7 +37225,14 @@
    "malware_re",
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/rishvinreddy/mbox-viewer": {
   "id": "github.com/rishvinreddy/mbox-viewer",
@@ -35357,7 +37303,12 @@
   "categories": [
    "documents_data"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/ritchiemwewa/pyahmia": {
   "id": "github.com/ritchiemwewa/pyahmia",
@@ -35437,7 +37388,12 @@
   "categories": [
    "darkweb_tor"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/rizinorg/cutter": {
   "id": "github.com/rizinorg/cutter",
@@ -35537,7 +37493,12 @@
    "changed_by": "uip-agent",
    "note": "state corrected during the P0 review; the failed submodule evidence is preserved, not deleted"
   },
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/rizinorg/rizin": {
   "id": "github.com/rizinorg/rizin",
@@ -35646,7 +37607,14 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/roflcoopter/viseron": {
   "id": "github.com/roflcoopter/viseron",
@@ -35782,7 +37750,12 @@
   "categories": [
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/rogerbinns/nmon": {
   "id": "github.com/rogerbinns/nmon",
@@ -35937,7 +37910,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/roryclear/clearcam": {
   "id": "github.com/roryclear/clearcam",
@@ -36025,7 +38003,14 @@
   "categories": [
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/royhills/arp-scan": {
   "id": "github.com/royhills/arp-scan",
@@ -36096,7 +38081,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/rq/rq": {
   "id": "github.com/rq/rq",
@@ -36176,7 +38166,12 @@
   "categories": [
    "automation_orchestration"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/run-llama/llama_index": {
   "id": "github.com/run-llama/llama_index",
@@ -36291,7 +38286,12 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/s0md3v/arjun": {
   "id": "github.com/s0md3v/arjun",
@@ -36363,7 +38363,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/s0md3v/xsstrike": {
   "id": "github.com/s0md3v/xsstrike",
@@ -36438,7 +38443,12 @@
   "categories": [
    "offensive_security"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/saltstack/salt": {
   "id": "github.com/saltstack/salt",
@@ -36583,7 +38593,12 @@
   "categories": [
    "data_platform"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/scaso01/monster-search": {
   "id": "github.com/scaso01/monster-search",
@@ -36653,7 +38668,12 @@
   "categories": [
    "osint"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/scottlamb/moonfire-nvr": {
   "id": "github.com/scottlamb/moonfire-nvr",
@@ -36731,7 +38751,12 @@
   "categories": [
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/scottmartinanderson/clearfront": {
   "id": "github.com/scottmartinanderson/clearfront",
@@ -36814,7 +38839,12 @@
   "categories": [
    "uncategorized"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/scrapegraphai/scrapegraph-ai": {
   "id": "github.com/scrapegraphai/scrapegraph-ai",
@@ -36895,7 +38925,14 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/scrapy/scrapy": {
   "id": "github.com/scrapy/scrapy",
@@ -36970,7 +39007,14 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/searxng/searxng": {
   "id": "github.com/searxng/searxng",
@@ -37093,7 +39137,14 @@
   "categories": [
    "web_intel"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/secdev/scapy": {
   "id": "github.com/secdev/scapy",
@@ -37170,7 +39221,15 @@
   "categories": [
    "network_infra"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes",
+    "test/.gitattributes"
+   ]
+  }
  },
  "github.com/security-onion-solutions/securityonion": {
   "id": "github.com/security-onion-solutions/securityonion",
@@ -37238,7 +39297,12 @@
    "darkweb_tor",
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/semgrep/semgrep": {
   "id": "github.com/semgrep/semgrep",
@@ -37335,7 +39399,15 @@
   "categories": [
    "defensive_monitoring"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes",
+    "cli/src/semgrep/semgrep_interfaces/.gitattributes"
+   ]
+  }
  },
  "github.com/sensepost/objection": {
   "id": "github.com/sensepost/objection",
@@ -37416,7 +39488,12 @@
   "categories": [
    "mobile_devices"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/sentinel-hub/eo-learn": {
   "id": "github.com/sentinel-hub/eo-learn",
@@ -37537,7 +39614,12 @@
   "categories": [
    "satellite_air"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/sentryshot/sentryshot": {
   "id": "github.com/sentryshot/sentryshot",
@@ -37643,7 +39725,12 @@
   "categories": [
    "cctv_nvr"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/serengil/deepface": {
   "id": "github.com/serengil/deepface",
@@ -37725,7 +39812,14 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": [
+    ".gitattributes"
+   ]
+  }
  },
  "github.com/serengil/retinaface": {
   "id": "github.com/serengil/retinaface",
@@ -37802,7 +39896,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/sg4dylan/efficientir": {
   "id": "github.com/sg4dylan/efficientir",
@@ -37881,7 +39980,12 @@
   "categories": [
    "media_analysis"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/sgl-project/sglang": {
   "id": "github.com/sgl-project/sglang",
@@ -41941,7 +44045,12 @@
   "license_spdx": [
    "MIT"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/0x4m4/hexstrike-ai": {
   "id": "github.com/0x4m4/hexstrike-ai",
@@ -42086,7 +44195,12 @@
   "license_spdx": [
    "AGPL-3.0"
   ],
-  "lfs_detection_scope": "root_only_not_full_tree"
+  "lfs_detection_scope": "full_tree_api_scan",
+  "lfs_scan": {
+   "method": "GitHub trees API at the pinned commit; every .gitattributes path in the tree",
+   "at": "2026-12-08",
+   "attributes_files": []
+  }
  },
  "github.com/0xsobky/hackvault": {
   "id": "github.com/0xsobky/hackvault",

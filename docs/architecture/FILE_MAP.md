@@ -304,7 +304,7 @@ Total files: 342
 | `sources/inventory/SOURCE_IDENTITY_RESOLUTION.json.md` | SOURCE_IDENTITY_RESOLUTION.json |
 | `sources/inventory/SOURCE_INVENTORY_BASELINE.json` | snapshot": { |
 | `sources/inventory/SOURCE_INVENTORY_BASELINE.json.md` | SOURCE_INVENTORY_BASELINE.json |
-| `sources/inventory/integrity.json` | snapshot_id": "e22dbe4e73cbaa55", |
+| `sources/inventory/integrity.json` | snapshot_id": "1503208d21269b8c", |
 | `sources/inventory/integrity.json.md` | integrity.json |
 | `sources/inventory/repo_descriptions.json` | github.com/003random/getjs": { |
 | `sources/inventory/repo_descriptions.json.md` | repo_descriptions.json |
@@ -312,9 +312,9 @@ Total files: 342
 | `sources/lists/list-external-expansion-2026-12.md` | توسيع خارجي مستقل — 340 مشروعًا متحققًا (2026-12-08) |
 | `sources/lists/list-owner-message-osint-tools.md` | أدوات ومشاريع وردت في رسالة المالك (مدققة 2026-12-08) |
 | `sources/reports/IMPORT_PROJECTS.csv` | id,name,canonical_url,host,categories,project_type,maintenance_status,http_status,repo_status,license_status,license_spdx,import_state,pinned_commit,mirror_in_g |
-| `sources/reports/IMPORT_REPORT.md` | IMPORT_REPORT — snapshot e22dbe4e73cbaa55 (2026-12-08) |
+| `sources/reports/IMPORT_REPORT.md` | IMPORT_REPORT — snapshot 1503208d21269b8c (2026-12-08) |
 | `sources/reports/LICENSE_AUDIT.csv` | id,name,license_status,license_spdx,license_file_sha256,detector,legal_review,approved_for_execution,approved_for_archival |
-| `sources/reports/import_summary.json` | snapshot_id": "e22dbe4e73cbaa55", |
+| `sources/reports/import_summary.json` | snapshot_id": "1503208d21269b8c", |
 | `sources/reports/import_summary.json.md` | import_summary.json |
 | `sources/reports/projects.csv` | id,name,canonical_url,host,categories,project_type,maintenance_status,http_status,repo_status,license_status,license_spdx,import_state,pinned_commit,mirror_in_g |
 | `sources/source-index.schema.json` | title": "Source Index", |

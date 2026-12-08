@@ -603,7 +603,9 @@ def render_report(result: dict) -> str:
                          f"| `{inv['import']['state']}` |")
     lines += [
         "",
-        "`detection_scope: root_only_not_full_tree` marks a mirror whose LFS use was detected from the root",
+        "`full_tree` = the importer read every `.gitattributes` in the pinned tree. `full_tree_api_scan` = every",
+        "attribute path in the pinned tree was enumerated and read through the GitHub trees API. `root_only_not_full_tree`",
+        "marks a mirror whose LFS use was detected from the root",
         "`.gitattributes` alone: a nested attributes file could add LFS without being seen, so a project can only stop",
         "being called \"no LFS\" after a re-import with full-tree detection. New imports scan every `.gitattributes`.",
         "",

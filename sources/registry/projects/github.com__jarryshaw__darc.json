@@ -37,7 +37,7 @@
   "uses_lfs": true,
   "lfs": {
    "used": true,
-   "detection_scope": "root_only_not_full_tree",
+   "detection_scope": "full_tree_api_scan",
    "attributes_files": null,
    "fetch": "ok",
    "fetch_command": null,

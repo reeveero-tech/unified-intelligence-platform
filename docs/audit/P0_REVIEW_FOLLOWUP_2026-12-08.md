@@ -84,13 +84,19 @@ git-lfs without `fsck` therefore produces `lfs_unverified`, never a pass.
 Size: `lfs_bytes` is measured from `lfs/objects` only and is `null` with a reason when that directory is absent; the
 mirror total stays in `store_size_mb`. The old `lfs_bytes = store_size_mb` line is gone.
 
-**Detection covers the whole tree.** `detect_lfs()` lists the pinned commit and reads *every* `.gitattributes` in
+**Detection covers the whole tree — and the old count was wrong.** `detect_lfs()` lists the pinned commit and reads *every* `.gitattributes` in
 it, root first and deeper directories later, so a nested rule overrides a shallower one exactly as git does; comments
 and `[attr]` macro lines are ignored, and a later `-filter`/`!filter` cancels an earlier `filter=lfs`. `used` is
 `None` when the tree could not be listed — that is "not checked", never "does not use LFS" — and such a project is
 `lfs_unverified` rather than passing the gate. Records imported before this change carry
-`lfs_detection_scope: root_only_not_full_tree`: their "no LFS" answer came from the root file only, so it is not
-proof, and only a re-import can settle it.
+`lfs_detection_scope: root_only_not_full_tree` before this change; every imported GitHub mirror was then re-checked
+against its **whole tree at the pinned commit** through the GitHub trees API (373 mirrors, all with a pinned commit):
+17 have a `.gitattributes` below the root, and exactly one of them — `github.com/comodosecurity/openedr`
+(`edrav2/.gitattributes`) — sets `filter=lfs` while the registry said it does not use LFS. That project is now
+recorded as using LFS (`needs_review` kept, since it never claimed completion), so the project count for LFS is **6,
+not 5**, and every scanned mirror carries `lfs_detection_scope: full_tree_api_scan` with the attribute files found.
+
+The five previously known LFS sources after reclassification:
 
 **The state note says what happened.** `process()` builds the reason from the actual result instead of a fixed
 "lfs fetch failed" string: `LFS fetch failed: <stderr>` for a failed fetch, `LFS integrity check failed: <stderr>`
@@ -111,6 +117,7 @@ The five Git LFS sources after reclassification (from `sources/index/registry.js
 | `github.com/mandiant/flare-floss` | `not_verified` (no fsck recorded) | `lfs_unverified` |
 | `github.com/microsoft/autogen` | `not_verified` (no fsck recorded) | `needs_review` (unchanged reason) |
 | `github.com/muckrock/documentcloud` | `not_verified` (no fsck recorded) | `needs_review` (unchanged reason) |
+| `github.com/comodosecurity/openedr` | `not_recorded` (found by the full-tree scan; no fetch/check evidence) | `needs_review` (unchanged reason) |
 
 The three reclassified records keep a `state_reconciliation` block with the previous state, the reason and the
 date. Re-checking them needs the mirror store; the data now says "not verified" instead of implying it.

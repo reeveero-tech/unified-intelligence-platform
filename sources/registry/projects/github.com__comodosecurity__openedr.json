@@ -36,10 +36,10 @@
   "wrapper_note": null,
   "submodules_total": 0,
   "submodules_failed": 0,
-  "uses_lfs": false,
+  "uses_lfs": true,
   "lfs": {
-   "used": false,
-   "detection_scope": "root_only_not_full_tree",
+   "used": true,
+   "detection_scope": "full_tree_api_scan",
    "attributes_files": null,
    "fetch": null,
    "fetch_command": null,
@@ -47,7 +47,7 @@
    "integrity_command": null,
    "integrity_status": "not_recorded",
    "bytes": null,
-   "bytes_source": null
+   "bytes_source": "not measured: the mirror store is not available in this clone"
   },
   "store_in_git": false
  },
