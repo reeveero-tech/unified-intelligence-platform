@@ -1,14 +1,25 @@
 {
  "lists": [
-  "list-600-projects.md"
+  "list-600-projects.md",
+  "list-external-expansion-2026-12.md",
+  "list-owner-message-osint-tools.md"
  ],
- "occurrences": 600,
- "unique": 600,
+ "occurrences": 1067,
+ "unique": 1067,
  "duplicate_keys": 0,
  "by_host": {
+  "apify.com": 3,
   "codeberg.org": 2,
-  "github.com": 594,
+  "facecheck.id": 1,
+  "github.com": 1047,
   "gitlab.com": 3,
-  "gnu.org": 1
+  "gitlab.freedesktop.org": 1,
+  "gnu.org": 1,
+  "hub.docker.com": 1,
+  "maltego.com": 1,
+  "pipl.com": 1,
+  "pypi.org": 4,
+  "shadowdragon.io": 1,
+  "shodan.io": 1
  }
 }

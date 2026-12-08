@@ -9,8 +9,116 @@
    "description": "Copy to .env and fill in. Never commit .env. There are deliberately no working defaults."
   },
   {
-   "path": ".github/workflows/ci.yml",
-   "description": "name: ci"
+   "path": ".git/HEAD",
+   "description": "ref: refs/heads/main"
+  },
+  {
+   "path": ".git/config",
+   "description": "[core]"
+  },
+  {
+   "path": ".git/description",
+   "description": "Unnamed repository; edit this file 'description' to name the repository."
+  },
+  {
+   "path": ".git/hooks/applypatch-msg.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/commit-msg.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/fsmonitor-watchman.sample",
+   "description": "usr/bin/perl"
+  },
+  {
+   "path": ".git/hooks/post-update.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/pre-applypatch.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/pre-commit.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/pre-merge-commit.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/pre-push.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/pre-rebase.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/pre-receive.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/prepare-commit-msg.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/push-to-checkout.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/sendemail-validate.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/hooks/update.sample",
+   "description": "bin/sh"
+  },
+  {
+   "path": ".git/index",
+   "description": "DIRC\u0000\u0000\u0000\u0002\u0000\u0000\u0005nk\u0017TT\u0016k\u0017TT\u0016\u0000\u0000 \u0000\u000e\"\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0003\u0000\u0000\u0000}\u001f\u0006PXh귓uJVxKM\u0000"
+  },
+  {
+   "path": ".git/info/exclude",
+   "description": "git ls-files --others --exclude-from=.git/info/exclude"
+  },
+  {
+   "path": ".git/logs/HEAD",
+   "description": "0000000000000000000000000000000000000000 7377af53ed538b5f7e8e96c477fa44d09c71cba2 genspark_dev <genspark_dev@genspark.ai> 1796691028 +0000\tclone: from https://g"
+  },
+  {
+   "path": ".git/logs/refs/heads/main",
+   "description": "0000000000000000000000000000000000000000 7377af53ed538b5f7e8e96c477fa44d09c71cba2 genspark_dev <genspark_dev@genspark.ai> 1796691028 +0000\tclone: from https://g"
+  },
+  {
+   "path": ".git/logs/refs/remotes/origin/HEAD",
+   "description": "0000000000000000000000000000000000000000 7377af53ed538b5f7e8e96c477fa44d09c71cba2 genspark_dev <genspark_dev@genspark.ai> 1796691028 +0000\tclone: from https://g"
+  },
+  {
+   "path": ".git/objects/pack/pack-c6db07d2d84964302cff9bd2a567461b7a41a300.idx",
+   "description": "tOc\u0000\u0000\u0000\u0002\u0000\u0000\u0000"
+  },
+  {
+   "path": ".git/objects/pack/pack-c6db07d2d84964302cff9bd2a567461b7a41a300.pack",
+   "description": "PACK\u0000\u0000\u0000\u0002\u0000\u0000\u0007\u0015\u0015x[N0\u0014Yy9Ph\u0018\u0006LBi\u0007\u0002%Ad\u0016|7\u0017I\u0000UlaZ}]\u0003kYf\u0007[Z-s[6a\u00130(_u\u000e6nX\u0019t7v\u0018oV=d/ܖh="
+  },
+  {
+   "path": ".git/objects/pack/pack-c6db07d2d84964302cff9bd2a567461b7a41a300.rev",
+   "description": "RIDX\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0001\u0000\u0000\u0003\u0013\u0000\u0000\u0000\u0000\u0000\u0003q\u0000\u0000\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001$\u0000\u0000\u0005\u0000\u0000\u0004\u0000\u0000\u0006\u0000\u0000\u0004\u0000\u0000\u0000\u0005G\u0000\u0000\u0005C\u0000\u0000\u0004\u0000\u0000\u0005/\u0000\u0000\u0001\u0000\u0000\u0004\u0018\u0000\u0000\u00022\u0000\u0000\u0001\u0000\u0000\u0006\u0000\u0000\u0004\u0000\u0000\u0005\u0000\u0000\u0006\u0000\u0000\u0000\u0016\u0000\u0000\u0005\u0000\u0000\u0001\u0000\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000}\u0000\u0000\u0002\u0000\u0000\u0002 \u0000\u0000\u0005\u0000\u0000\u0001\u0000\u0000\u0003d\u0000\u0000\u0004\u0000\u0000\u0002&\u0000\u0000\u0000\u0013\u0000\u0000\u0005\u0000\u0000\u0003\u0004\u0000\u0000\u0003\u0000\u0000\u00026\u0000\u0000\u0002_\u0000\u0000\u0002"
+  },
+  {
+   "path": ".git/packed-refs",
+   "description": "pack-refs with: peeled fully-peeled sorted"
+  },
+  {
+   "path": ".git/refs/heads/main",
+   "description": "7377af53ed538b5f7e8e96c477fa44d09c71cba2"
+  },
+  {
+   "path": ".git/refs/remotes/origin/HEAD",
+   "description": "ref: refs/remotes/origin/main"
   },
   {
    "path": ".gitignore",
@@ -601,6 +709,10 @@
    "description": "Backend package definition (Python >=3.12, FastAPI). Installed in the image with `pip install .`."
   },
   {
+   "path": "ci/github-actions-ci.yml",
+   "description": "name: ci"
+  },
+  {
    "path": "collection/README.md",
    "description": "collection/"
   },
@@ -1129,6 +1241,14 @@
    "description": "600 مشروع وأداة"
   },
   {
+   "path": "sources/lists/list-external-expansion-2026-12.md",
+   "description": "توسيع خارجي مستقل — 340 مشروعًا متحققًا (2026-12-08)"
+  },
+  {
+   "path": "sources/lists/list-owner-message-osint-tools.md",
+   "description": "أدوات ومشاريع وردت في رسالة المالك (مدققة 2026-12-08)"
+  },
+  {
    "path": "sources/reports/import_summary.json",
    "description": "source_lists\": ["
   },
@@ -1211,6 +1331,10 @@
   {
    "path": "tests/unit/test_egress_proxy.py",
    "description": "Unit tests: egress proxy allowlist enforcement (deny-by-default, 403/407) and decision logging.\"\"\""
+  },
+  {
+   "path": "tests/unit/test_import_pipeline.py",
+   "description": "Unit tests: source index (canonicalisation, parsing, dedup) and source validation classification."
   },
   {
    "path": "tests/unit/test_runtime_hardening.py",

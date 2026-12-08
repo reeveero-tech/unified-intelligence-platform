@@ -2,6 +2,7 @@
 Script: validate_sources
 Status: IMPLEMENTED. For every record in sources/index/source_index.json, without any credentials:
   - reachability + canonical location (HTTP redirects reveal renamed/transferred repos)
+    A throttled forge (HTTP 403/429 after retries) is recorded as `rate_limited`, never as `unavailable`.
   - archived flag (forge page banner), default branch + HEAD commit (`git ls-remote --symref`)
   - license: fetches LICENSE/COPYING/NOTICE candidates at that exact commit and classifies SPDX by text signature.
     A project is only "license_verified" when a license FILE was found and classified; otherwise needs_review.
@@ -57,7 +58,11 @@ def classify(text: str) -> str | None:
     return None
 
 
-def http(url: str, method: str = "GET", limit: int = 400_000) -> tuple[int, str, str]:
+RETRY_STATUS = {0, 403, 408, 429, 500, 502, 503, 504}
+RATE_LIMITED = {403, 429}
+
+
+def _http_once(url: str, method: str = "GET", limit: int = 400_000) -> tuple[int, str, str]:
     req = urllib.request.Request(url, headers=UA, method=method)
     try:
         with urllib.request.urlopen(req, timeout=25) as r:
@@ -66,6 +71,23 @@ def http(url: str, method: str = "GET", limit: int = 400_000) -> tuple[int, str,
         return e.code, url, ""
     except Exception as e:  # noqa: BLE001
         return 0, url, f"{type(e).__name__}: {e}"
+
+
+def http(url: str, method: str = "GET", limit: int = 400_000, attempts: int = 3) -> tuple[int, str, str]:
+    """Fetch with bounded retries.
+
+    Transient/forge-throttling statuses (429, 403, 5xx, transport errors) are retried with backoff.
+    A throttled forge must never be recorded as an unavailable project.
+    """
+    last = (0, url, "")
+    for i in range(attempts):
+        st, final, body = _http_once(url, method, limit)
+        if st not in RETRY_STATUS:
+            return st, final, body
+        last = (st, final, body)
+        if i < attempts - 1:
+            time.sleep(1.5 * (i + 1))
+    return last
 
 
 def ls_remote(url: str) -> tuple[str | None, str | None, str | None]:
@@ -105,6 +127,7 @@ def validate(rec: dict) -> dict:
         return r
     st, final, body = http(rec["canonical_url"])
     r["http_status"] = st
+    r["rate_limited"] = st in RATE_LIMITED
     r["reachable"] = st == 200
     host = rec["host"]
     owner, repo = rec["owner"], rec["repo"]
@@ -118,9 +141,17 @@ def validate(rec: dict) -> dict:
     r["archived"] = bool(re.search(r"This repository has been archived|archived by the owner|This project is archived", body))
     branch, commit, err = ls_remote(r["resolved_url"] + ".git")
     r.update(default_branch=branch, head_commit=commit)
+    if commit:
+        # a successful git handshake proves the repository exists even when its web page is throttled
+        r["reachable"] = True
     if err:
         r["issues"].append(f"git ls-remote failed: {err}")
     if not r["reachable"] and not commit:
+        if st in RATE_LIMITED:
+            r["repo_status"] = "rate_limited"
+            r["license_status"] = "deferred"
+            r["issues"].append(f"forge answered HTTP {st} after retries: throttled/blocked, NOT proven unavailable")
+            return r
         r["repo_status"] = "unavailable"
         r["license_status"] = "unknown"
         return r
@@ -164,7 +195,20 @@ def main() -> None:
             if line.strip():
                 d = json.loads(line)
                 done[d["id"]] = d
-    todo = [r for r in index if r["id"] not in done or (a.retry_failed and done[r["id"]].get("repo_status") == "unavailable")]
+    retryable = {"unavailable", "rate_limited"}
+
+    def needs_retry(prev: dict) -> bool:
+        # records written before the rate-limit fix carry reachable=false with a throttling status
+        return (
+            prev.get("repo_status") in retryable
+            or prev.get("http_status") in RATE_LIMITED
+            or prev.get("reachable") is False
+        )
+
+    todo = [
+        r for r in index
+        if r["id"] not in done or (a.retry_failed and needs_retry(done[r["id"]]))
+    ]
     if a.limit:
         todo = todo[: a.limit]
     with OUT.open("a") as f, cf.ThreadPoolExecutor(a.workers) as ex:
